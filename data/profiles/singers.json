@@ -2085,5 +2085,388 @@
     ],
     "image": "/avatars/bruce-springsteen.jpg",
     "imageCredit": "Wikimedia Commons / Bruce Springsteen"
+  },
+  {
+    "awards": [
+      "Grammy Lifetime Achievement Award",
+      "Gramophone Hall of Fame (2012)"
+    ],
+    "bio": "Maria Callas was a Greek soprano and one of the most renowned and influential opera singers of the 20th century. Critics praised her bel canto technique, wide-ranging voice, and dramatic interpretations. Her repertoire ranged from classical opera seria to the bel canto operas of Donizetti, Bellini, and Rossini, and further to the works of Verdi and Puccini. Her musical and dramatic talents led to her being hailed as La Divina.",
+    "birthDate": "1923-12-02",
+    "birthPlace": "New York City, U.S.",
+    "category": "singers",
+    "country": "Greece",
+    "deathDate": "1977-09-16",
+    "famousWorks": [
+      {
+        "title": "Italian debut as La Gioconda in Verona",
+        "year": 1947
+      },
+      {
+        "title": "Legendary Tosca recording with Victor de Sabata",
+        "year": 1953
+      },
+      {
+        "title": "Metropolitan Opera debut as Norma",
+        "year": 1956
+      }
+    ],
+    "faq": [
+      {
+        "a": "Maria Callas was born on 2 December 1923 in New York City and died on 16 September 1977 in Paris, France.",
+        "q": "When was Maria Callas born and when did she die?"
+      },
+      {
+        "a": "She was hailed as \"La Divina\".",
+        "q": "What was Maria Callas's nickname?"
+      },
+      {
+        "a": "She was a soprano, celebrated for her bel canto technique and dramatic interpretations of opera roles.",
+        "q": "What type of singer was Maria Callas?"
+      }
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/Maria_Callas_1958_%28higher_resolution_cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "industry": "Music",
+    "languages": [
+      "Greek",
+      "English",
+      "Italian"
+    ],
+    "name": "Maria Callas",
+    "nickname": "La Divina",
+    "profession": "Opera Singer (Soprano)",
+    "related": [
+      "sigmund-freud",
+      "albert-einstein",
+      "penelope-cruz"
+    ],
+    "slug": "maria-callas",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maria_Callas"
+    ]
+  },
+  {
+    "awards": [
+      "UNICEF Goodwill Ambassador (1993)",
+      "Commander of the Legion of Honour, France",
+      "Officer of the National Order of Quebec, Canada"
+    ],
+    "bio": "Ioanna Mouschouri, known professionally as Nana Mouskouri, is a Greek singer and politician. Over the span of her career, she has released an estimated 450 albums in at least thirteen languages. In 1963, she represented Luxembourg at the Eurovision Song Contest with the song \"À force de prier\". From 1968 to 1976, she hosted her own BBC television show, Presenting Nana Mouskouri.",
+    "birthDate": "1934-10-13",
+    "birthPlace": "Chania, Crete, Greece",
+    "category": "singers",
+    "country": "Greece",
+    "famousWorks": [
+      {
+        "title": "Represented Luxembourg at the Eurovision Song Contest with \"À force de prier\"",
+        "year": 1963
+      },
+      {
+        "title": "Recorded theme song of The Umbrellas of Cherbourg",
+        "year": 1964
+      },
+      {
+        "title": "Hosted BBC show Presenting Nana Mouskouri (1968–1976)",
+        "year": 1968
+      }
+    ],
+    "faq": [
+      {
+        "a": "Nana Mouskouri was born on 13 October 1934 in Chania, Crete, Greece.",
+        "q": "When was Nana Mouskouri born?"
+      },
+      {
+        "a": "She has released an estimated 450 albums in at least thirteen languages.",
+        "q": "In how many languages has Nana Mouskouri recorded?"
+      },
+      {
+        "a": "In 1963, representing Luxembourg with the song \"À force de prier\".",
+        "q": "When did Nana Mouskouri compete at Eurovision?"
+      }
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/22/Nana_Mouskouri_1966.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "industry": "Music",
+    "languages": [
+      "Greek",
+      "French",
+      "English",
+      "German",
+      "Spanish",
+      "Italian"
+    ],
+    "name": "Nana Mouskouri",
+    "nickname": "",
+    "profession": "Singer",
+    "related": [
+      "penelope-cruz",
+      "leonardo-dicaprio",
+      "sigmund-freud"
+    ],
+    "slug": "nana-mouskouri",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nana_Mouskouri"
+    ]
+  },
+  {
+    "slug": "bono",
+    "name": "Bono",
+    "category": "singers",
+    "profession": "Singer-Songwriter",
+    "industry": "Music",
+    "country": "Ireland",
+    "birthDate": "1960-05-10",
+    "birthPlace": "Dublin, Ireland",
+    "languages": [
+      "English"
+    ],
+    "nickname": "Bono",
+    "bio": "Paul David Hewson, known by the nickname Bono, is an Irish singer-songwriter and activist. He is a founding member, the lead vocalist and primary lyricist of the rock band U2, which he formed with schoolmates in Dublin in 1976. As a member of U2, Bono has received 22 Grammy Awards and has been inducted into the Rock and Roll Hall of Fame. He is also an activist for social justice causes, co-founding DATA, EDUN, the ONE Campaign and Product Red to fight extreme poverty and HIV/AIDS in Africa.",
+    "famousWorks": [
+      {
+        "year": 1983,
+        "title": "War (album with U2)"
+      },
+      {
+        "year": 1987,
+        "title": "The Joshua Tree (album with U2)"
+      },
+      {
+        "year": 1991,
+        "title": "Achtung Baby (album with U2)"
+      },
+      {
+        "year": 2000,
+        "title": "All That You Can't Leave Behind (album with U2)"
+      }
+    ],
+    "awards": [
+      "22 Grammy Awards (with U2)",
+      "Rock and Roll Hall of Fame inductee (2005, with U2)",
+      "Time Person of the Year (2005)",
+      "Honorary knighthood (KBE, 2007)"
+    ],
+    "faq": [
+      {
+        "q": "When was Bono born?",
+        "a": "Bono, born Paul David Hewson, was born on 10 May 1960 in Dublin, Ireland."
+      },
+      {
+        "q": "Which band is Bono in?",
+        "a": "Bono is a founding member, lead vocalist and primary lyricist of the rock band U2, formed in Dublin in 1976."
+      },
+      {
+        "q": "What activism is Bono known for?",
+        "a": "He campaigns against extreme poverty and HIV/AIDS in Africa and co-founded DATA, EDUN, the ONE Campaign and Product Red."
+      }
+    ],
+    "related": [
+      "leonardo-dicaprio",
+      "elon-musk"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bono"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Bono_singing_in_Indianapolis_on_Joshua_Tree_Tour_2017_9-10-17.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "drake",
+    "name": "Drake",
+    "category": "singers",
+    "profession": "Rapper & Singer",
+    "industry": "Music",
+    "country": "Canada",
+    "birthDate": "1986-10-24",
+    "birthPlace": "Toronto, Ontario, Canada",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Aubrey Drake Graham is a Canadian rapper, singer and actor who first gained recognition as Jimmy Brooks in the teen drama series Degrassi: The Next Generation (2001-2008). His debut album Thank Me Later (2010) topped the Billboard 200, and albums such as Take Care (2011), Views (2016) and Scorpion (2018) made him one of the best-selling music artists in the world. He is credited with popularizing R&B sensibilities in hip-hop and founded the record label OVO Sound.",
+    "famousWorks": [
+      {
+        "year": 2010,
+        "title": "Thank Me Later"
+      },
+      {
+        "year": 2011,
+        "title": "Take Care"
+      },
+      {
+        "year": 2016,
+        "title": "Views"
+      },
+      {
+        "year": 2018,
+        "title": "Scorpion"
+      },
+      {
+        "year": 2021,
+        "title": "Certified Lover Boy"
+      }
+    ],
+    "awards": [
+      "Grammy Award for Best Rap Album",
+      "Grammy Award for Best Rap Song",
+      "Grammy Award for Best Melodic Rap Performance",
+      "Canada's Walk of Fame"
+    ],
+    "faq": [
+      {
+        "q": "When was Drake born?",
+        "a": "Drake was born on October 24, 1986, in Toronto, Canada."
+      },
+      {
+        "q": "What is Drake's real name?",
+        "a": "His full name is Aubrey Drake Graham."
+      },
+      {
+        "q": "What was Drake's breakthrough album?",
+        "a": "His debut album Thank Me Later (2010) debuted at number one on the Billboard 200 and included the hit single 'Best I Ever Had'."
+      }
+    ],
+    "related": [
+      "lionel-messi",
+      "cristiano-ronaldo"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Drake_(musician)"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "justin-bieber",
+    "name": "Justin Bieber",
+    "category": "singers",
+    "profession": "Singer",
+    "industry": "Music",
+    "country": "Canada",
+    "birthDate": "1994-03-01",
+    "birthPlace": "London, Ontario, Canada",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Justin Drew Bieber is a Canadian singer who rose to fame in the late 2000s after being discovered by talent manager Scooter Braun. His debut album My World 2.0 (2010) topped the US Billboard 200, and its lead single 'Baby' became one of the best-selling singles in the United States. With estimated sales of over 150 million records, he is one of the best-selling music artists of all time, with later hits including 'Sorry', 'Love Yourself' and 'Despacito'.",
+    "famousWorks": [
+      {
+        "year": 2010,
+        "title": "My World 2.0"
+      },
+      {
+        "year": 2012,
+        "title": "Believe"
+      },
+      {
+        "year": 2015,
+        "title": "Purpose"
+      },
+      {
+        "year": 2020,
+        "title": "Changes"
+      },
+      {
+        "year": 2021,
+        "title": "Justice"
+      }
+    ],
+    "awards": [
+      "Grammy Award for Best Dance/Electronic Recording",
+      "American Music Award for Artist of the Year",
+      "MTV Video Music Award for Best Pop Video",
+      "Queen Elizabeth II Diamond Jubilee Medal"
+    ],
+    "faq": [
+      {
+        "q": "When was Justin Bieber born?",
+        "a": "Justin Bieber was born on March 1, 1994, in London, Ontario, Canada."
+      },
+      {
+        "q": "How was Justin Bieber discovered?",
+        "a": "He was discovered by American talent manager Scooter Braun, who signed him to Raymond Braun Media Group."
+      },
+      {
+        "q": "What was Justin Bieber's breakthrough single?",
+        "a": "'Baby' (2010), from My World 2.0, became one of the best-selling singles in the United States."
+      }
+    ],
+    "related": [
+      "lionel-messi",
+      "cristiano-ronaldo"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Justin_Bieber"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_%28cropped_2%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "andrea-bocelli",
+    "name": "Andrea Bocelli",
+    "category": "singers",
+    "profession": "Tenor & Singer",
+    "industry": "Classical Crossover",
+    "country": "Italy",
+    "birthDate": "1958-09-22",
+    "birthPlace": "Lajatico, Tuscany, Italy",
+    "languages": [
+      "Italian"
+    ],
+    "nickname": "",
+    "bio": "Andrea Bocelli is an Italian tenor who rose to fame in 1994 after winning the newcomers' section of the Sanremo Music Festival with 'Il mare calmo della sera'. He has sold over 90 million records worldwide as a crossover performer bringing classical music to international pop charts. His album Romanza is one of the best-selling albums of all time, and his duet 'Con te partirò' with Sarah Brightman is one of the best-selling singles of all time.",
+    "famousWorks": [
+      {
+        "year": 1994,
+        "title": "Il mare calmo della sera"
+      },
+      {
+        "year": 1995,
+        "title": "Con te partirò"
+      },
+      {
+        "year": 1997,
+        "title": "Romanza"
+      },
+      {
+        "year": 1999,
+        "title": "Sacred Arias"
+      },
+      {
+        "year": 2019,
+        "title": "Sì"
+      }
+    ],
+    "awards": [
+      "Grand Officer of the Order of Merit of the Italian Republic",
+      "star on Hollywood Walk of Fame",
+      "Billboard Latin Music Lifetime Achievement Award",
+      "Golden Globe Award for Best Original Song"
+    ],
+    "faq": [
+      {
+        "q": "When was Andrea Bocelli born?",
+        "a": "Andrea Bocelli was born on 22 September 1958 in Lajatico, Tuscany, Italy."
+      },
+      {
+        "q": "How did Andrea Bocelli become famous?",
+        "a": "He rose to fame in 1994 after winning the newcomers' section of the 44th Sanremo Music Festival."
+      },
+      {
+        "q": "What is Andrea Bocelli's most famous song?",
+        "a": "'Con te partirò', his duet with Sarah Brightman, is one of the best-selling singles of all time."
+      }
+    ],
+    "related": [
+      "penelope-cruz",
+      "omar-sharif"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrea_Bocelli"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/2025_Andrea_Bocelli_in_the_White_House_Oval_Office_on_October_17_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

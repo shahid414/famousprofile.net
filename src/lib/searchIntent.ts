@@ -407,6 +407,62 @@ const DEMONYMS: Record<string, string> = {
   guatemala: "Guatemala",
   "puerto rican": "Puerto Rico",
   "puerto rico": "Puerto Rico",
+  // --- Added 2026-12-03 (GSC query audit): plural demonyms and aliases that
+  // real searchers used but the parser missed, so queries like "famous
+  // argentines" / "famous croats" / "most famous pakistanis" found no country.
+  argentinians: "Argentina",
+  argentines: "Argentina",
+  croats: "Croatia",
+  uruguayans: "Uruguay",
+  uruguyans: "Uruguay",
+  pakistanis: "Pakistan",
+  australians: "Australia",
+  egyptians: "Egypt",
+  mexicans: "Mexico",
+  canadians: "Canada",
+  germans: "Germany",
+  italians: "Italy",
+  danes: "Denmark",
+  swedes: "Sweden",
+  greeks: "Greece",
+  austrians: "Austria",
+  hungarians: "Hungary",
+  malaysians: "Malaysia",
+  "great britain": "United Kingdom",
+  espanha: "Spain",
+  // City aliases for "famous people from <city>" queries.
+  berlin: "Germany",
+  madrid: "Spain",
+  rome: "Italy",
+  tokyo: "Japan",
+  sydney: "Australia",
+  toronto: "Canada",
+  karachi: "Pakistan",
+  lahore: "Pakistan",
+  mumbai: "India",
+  delhi: "India",
+  dubai: "United Arab Emirates",
+  // Added 2026-12-03 (7-day GSC audit):
+  "south africans": "South Africa",
+  spaniards: "Spain",
+  iranians: "Iran",
+  persian: "Iran",
+  persians: "Iran",
+  milan: "Italy",
+  barcelona: "Spain",
+  nz: "New Zealand",
+  spanska: "Spain",
+  spanien: "Spain",
+  osterreich: "Austria",
+  niemcy: "Germany",
+  // Added 2026-12-03 (28-day GSC audit):
+  irishmen: "Ireland",
+  "new zealanders": "New Zealand",
+  holland: "Netherlands",
+  oaxaca: "Mexico",
+  "antigua y barbuda": "Antigua and Barbuda",
+  antigua: "Antigua and Barbuda",
+  barbuda: "Antigua and Barbuda",
 };
 
 /** Canonical country name -> demonym (adjective for Wikipedia queries). */
@@ -508,7 +564,7 @@ const PROFESSIONS: ProfessionEntry[] = [
   { words: ["comedian", "comedians", "stand-up comic"], category: "comedians", wikiWord: "comedian" },
   { words: ["model", "models", "supermodel", "supermodels"], category: "models", wikiWord: "model" },
   { words: ["politician", "politicians", "president", "presidents", "prime minister", "prime ministers", "leader", "leaders", "statesman", "statesmen"], category: "politicians", wikiWord: "politician" },
-  { words: ["youtuber", "youtubers", "youtube star"], category: "youtubers", wikiWord: "YouTuber" },
+  { words: ["youtuber", "youtubers", "youtube star", "youtubeur", "youtubeurs"], category: "youtubers", wikiWord: "YouTuber" },
   { words: ["influencer", "influencers", "tiktoker", "tiktokers", "instagram star"], category: "social-media-influencers", wikiWord: "influencer" },
   { words: ["gamer", "gamers", "esports player"], category: "gamers", wikiWord: "gamer" },
   { words: ["journalist", "journalists", "reporter", "reporters", "news anchor"], category: "journalists", wikiWord: "journalist" },
@@ -530,7 +586,7 @@ const NEW_WORDS = [
 const MODERN_WORDS = [
   "modern", "young", "younger", "youngest",
   "recent", "recently", "contemporary", "current",
-  "trending", "youth", "millennial",
+  "trending", "youth", "millennial", "today",
 ];
 
 const HISTORICAL_WORDS = [
@@ -547,12 +603,29 @@ const FILLER = new Set([
   "figure", "stars", "star", "from", "of", "the", "in", "and", "who",
   "are", "list", "all", "some", "most", "any", "find", "search", "show",
   "me", "world", "worldwide", "global", "international",
+  // Added 2026-12-03: question/generic words from real GSC queries
+  // ("what are some famous people in uruguay", "pakistan famous man",
+  // "iconic australians", "famosos da espanha").
+  "what", "is", "do", "does", "can", "you", "tell", "give", "name",
+  "man", "woman", "men", "women", "guy", "guys", "iconic",
+  "famosos", "famoso", "da", "please", "there", "here",
+  // Added 2026-12-03 (7-day GSC audit):
+  "someone", "somebody", "icons", "icon", "important", "profiles", "profile",
+  "biography", "bio", "short", "information", "about", "well", "known",
+  "celebs", "ppl", "one", "two", "three", "a", "an",
+  "personas", "personen", "personer", "beruhmte", "aus", "kanda", "kandisar",
+  "fran", "kjente", "fra", "znani", "classement",
+  // Added 2026-12-03 (28-day GSC audit):
+  "citizens", "citizen", "for", "personajes", "importantes", "de", "y", "great",
 ]);
 
 function normalize(raw: string): string {
   return raw
     .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
     .replace(/[’‘]/g, "'")
+    .replace(/'s\b/g, "")
     .replace(/[^a-z0-9\s'-]/g, " ")
     .replace(/\s+/g, " ")
     .trim();
@@ -596,7 +669,7 @@ export function parseSearchIntent(rawQuery: string, vocab: IntentVocabulary): Se
   }
   if (!era) {
     for (const w of NEW_WORDS) {
-      if (w === "new" && (containsPhrase(working, "new zealand") || containsPhrase(working, "new zealander"))) {
+      if (w === "new" && (containsPhrase(working, "new zealand") || containsPhrase(working, "new zealander") || containsPhrase(working, "new zealanders"))) {
         continue;
       }
       if (containsPhrase(working, w)) {
@@ -641,6 +714,18 @@ export function parseSearchIntent(rawQuery: string, vocab: IntentVocabulary): Se
     }
   }
 
+  // Strip any remaining country/city aliases so a second place name does not
+  // leak into the person name ("famous people from berlin germany" ->
+  // country Germany, leftover "berlin" must not become a person search).
+  // Added 2026-12-03 (GSC query audit).
+  if (country) {
+    for (const [alias] of aliasEntries) {
+      if (containsPhrase(working, alias)) {
+        working = removePhrase(working, alias);
+      }
+    }
+  }
+
   // ---- Profession ----
   let profession: string | null = null;
   let professionWord: string | null = null;
@@ -668,7 +753,7 @@ export function parseSearchIntent(rawQuery: string, vocab: IntentVocabulary): Se
   // ---- Leftover tokens = person name (if any) ----
   const leftover = working
     .split(" ")
-    .filter((t) => t && !FILLER.has(t))
+    .filter((t) => t && !FILLER.has(t) && !/^\d+$/.test(t))
     .join(" ")
     .trim();
   const personQuery = leftover || null;

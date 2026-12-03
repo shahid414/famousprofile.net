@@ -122,5 +122,63 @@
     ],
     "image": "/avatars/dave-chappelle.jpg",
     "imageCredit": "Wikimedia Commons / Dave Chappelle"
+  },
+  {
+    "slug": "trevor-noah",
+    "name": "Trevor Noah",
+    "category": "comedians",
+    "profession": "Comedian & Television Host",
+    "industry": "Television",
+    "country": "South Africa",
+    "birthDate": "1984-02-20",
+    "birthPlace": "Johannesburg, South Africa",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Trevor Noah is a South African comedian, writer, producer and television host who hosted The Daily Show on Comedy Central from 2015 to 2022. Born in Johannesburg, he began his career in South Africa in 2008 and hosted Tonight with Trevor Noah from 2010 to 2011. His autobiographical comedy book Born a Crime was published in 2016, and he has won two Primetime Emmy Awards.",
+    "famousWorks": [
+      {
+        "year": 2010,
+        "title": "Tonight with Trevor Noah"
+      },
+      {
+        "year": 2015,
+        "title": "The Daily Show"
+      },
+      {
+        "year": 2016,
+        "title": "Born a Crime"
+      }
+    ],
+    "awards": [
+      "Primetime Emmy Award for Outstanding Short Form Variety Series",
+      "NAACP Image Award for Outstanding Literary Work - Biography/Auto-biography",
+      "Thurber Prize for American Humor",
+      "MTV Movie & TV Award for Best Host"
+    ],
+    "faq": [
+      {
+        "q": "When was Trevor Noah born?",
+        "a": "Trevor Noah was born on 20 February 1984 in Johannesburg, South Africa."
+      },
+      {
+        "q": "Which show did Trevor Noah host in the United States?",
+        "a": "He hosted The Daily Show on Comedy Central from 2015 to 2022, succeeding Jon Stewart."
+      },
+      {
+        "q": "What is Trevor Noah's book called?",
+        "a": "His autobiographical comedy book is Born a Crime, published in 2016."
+      }
+    ],
+    "related": [
+      "elon-musk",
+      "jackie-chan"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Trevor_Noah"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/28/Trevor_Noah_%2853554114243%29_%28portrait_crop%29.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

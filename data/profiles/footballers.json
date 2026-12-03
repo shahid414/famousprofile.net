@@ -1985,5 +1985,458 @@
     ],
     "image": "/avatars/harry-kane.jpg",
     "imageCredit": "Wikimedia Commons / Harry Kane"
+  },
+  {
+    "awards": [
+      "Copa América winner (2011)",
+      "Coppa Italia winner (2012)",
+      "Serie A Top Scorer (2012–13)"
+    ],
+    "bio": "Edinson Roberto Cavani Gómez is a Uruguayan professional footballer who plays as a striker. Nicknamed \"El Matador\", he is regarded as one of the best strikers of his generation and has scored over 400 club goals. He won the Coppa Italia with Napoli in 2012 and finished as Serie A top scorer in the 2012–13 season. Cavani became Paris Saint-Germain's all-time top scorer in January 2018 and won the Copa América with Uruguay in 2011.",
+    "birthDate": "1987-02-14",
+    "birthPlace": "Salto, Uruguay",
+    "category": "footballers",
+    "country": "Uruguay",
+    "famousWorks": [
+      {
+        "title": "Won Copa América with Uruguay",
+        "year": 2011
+      },
+      {
+        "title": "Won Coppa Italia with Napoli",
+        "year": 2012
+      },
+      {
+        "title": "Serie A top scorer (2012–13 season)",
+        "year": 2013
+      },
+      {
+        "title": "Became Paris Saint-Germain's all-time top scorer",
+        "year": 2018
+      }
+    ],
+    "faq": [
+      {
+        "a": "Edinson Cavani was born on 14 February 1987 in Salto, Uruguay.",
+        "q": "When was Edinson Cavani born?"
+      },
+      {
+        "a": "His nickname is \"El Matador\".",
+        "q": "What is Edinson Cavani's nickname?"
+      },
+      {
+        "a": "He is famous for his spells at Napoli and Paris Saint-Germain, where he became the club's all-time top scorer in 2018.",
+        "q": "Which clubs is Cavani famous for playing at?"
+      }
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/PALMEIRAS_X_BOCA_JUNIORS_-_COPA_LIBERTADORES_2023_-_53286889335_%28cropped_2%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "industry": "Sports",
+    "languages": [
+      "Spanish"
+    ],
+    "name": "Edinson Cavani",
+    "nickname": "El Matador",
+    "profession": "Footballer (Striker)",
+    "related": [
+      "luis-suarez",
+      "lionel-messi",
+      "cristiano-ronaldo"
+    ],
+    "slug": "edinson-cavani",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edinson_Cavani"
+    ]
+  },
+  {
+    "awards": [
+      "European Golden Shoe (2005, 2009)",
+      "Pichichi Trophy (2005, 2009)",
+      "FIFA World Cup Golden Ball (2010)",
+      "UEFA Europa League winner (2010)"
+    ],
+    "bio": "Diego Martín Forlán Corazo is a Uruguayan professional football manager and former player. Nicknamed \"Cachavacha\", he is regarded as one of the best forwards of his generation. Forlán won the Pichichi Trophy and European Golden Shoe with Villarreal in 2005 and again with Atlético Madrid in 2009. He won the UEFA Europa League with Atlético in 2010 and the Copa América with Uruguay in 2011.",
+    "birthDate": "1979-05-19",
+    "birthPlace": "Montevideo, Uruguay",
+    "category": "footballers",
+    "country": "Uruguay",
+    "famousWorks": [
+      {
+        "title": "Won Pichichi Trophy and European Golden Shoe with Villarreal",
+        "year": 2005
+      },
+      {
+        "title": "Won Pichichi Trophy and European Golden Shoe with Atlético Madrid",
+        "year": 2009
+      },
+      {
+        "title": "Won UEFA Europa League with Atlético Madrid",
+        "year": 2010
+      },
+      {
+        "title": "Won Copa América with Uruguay",
+        "year": 2011
+      }
+    ],
+    "faq": [
+      {
+        "a": "Diego Forlán was born on 19 May 1979 in Montevideo, Uruguay.",
+        "q": "When was Diego Forlán born?"
+      },
+      {
+        "a": "His nickname is \"Cachavacha\".",
+        "q": "What is Diego Forlán's nickname?"
+      },
+      {
+        "a": "He won the Golden Ball as the best player of the 2010 FIFA World Cup, where Uruguay reached the semi-finals.",
+        "q": "What did Forlán win at the 2010 World Cup?"
+      }
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/U10_Diego_Forl%C3%A1n_7524.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "industry": "Sports",
+    "languages": [
+      "Spanish",
+      "English"
+    ],
+    "name": "Diego Forlán",
+    "nickname": "Cachavacha",
+    "profession": "Footballer & Manager",
+    "related": [
+      "luis-suarez",
+      "diego-maradona",
+      "lionel-messi"
+    ],
+    "slug": "diego-forlan",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diego_Forl%C3%A1n"
+    ]
+  },
+  {
+    "slug": "zlatan-ibrahimovic",
+    "name": "Zlatan Ibrahimović",
+    "category": "footballers",
+    "profession": "Footballer (Striker)",
+    "industry": "Football",
+    "country": "Sweden",
+    "birthDate": "1981-10-03",
+    "birthPlace": "Malmö, Sweden",
+    "languages": [
+      "Swedish",
+      "English"
+    ],
+    "nickname": "Ibra",
+    "bio": "Zlatan Ibrahimović is a Swedish former professional footballer who played as a striker and is regarded as one of the greatest strikers of all time. He won 34 trophies in his career and scored over 570 career goals, playing for clubs including Ajax, Juventus, Inter Milan, Barcelona, AC Milan, Paris Saint-Germain and Manchester United. His bicycle-kick goal for Sweden against England won the 2013 FIFA Puskás Award. He was awarded Guldbollen, given to the Swedish player of the year, a record 12 times.",
+    "famousWorks": [
+      {
+        "year": 2007,
+        "title": "Serie A title with Inter Milan"
+      },
+      {
+        "year": 2010,
+        "title": "La Liga title with Barcelona"
+      },
+      {
+        "year": 2013,
+        "title": "Ligue 1 title with Paris Saint-Germain"
+      },
+      {
+        "year": 2017,
+        "title": "UEFA Europa League with Manchester United"
+      },
+      {
+        "year": 2022,
+        "title": "Serie A title with AC Milan"
+      }
+    ],
+    "awards": [
+      "FIFA Puskás Award (2013)",
+      "Guldbollen — Swedish Player of the Year (record 12 times)",
+      "Serie A Footballer of the Year (3 times)",
+      "Ligue 1 Player of the Year (3 times)"
+    ],
+    "faq": [
+      {
+        "q": "When was Zlatan Ibrahimović born?",
+        "a": "Zlatan Ibrahimović was born on 3 October 1981 in Malmö, Sweden."
+      },
+      {
+        "q": "How many trophies did Zlatan Ibrahimović win?",
+        "a": "He won 34 trophies during his career and scored over 570 career goals."
+      },
+      {
+        "q": "What is Zlatan Ibrahimović famous for?",
+        "a": "He is famous for his acrobatic strikes and volleys, and his bicycle-kick goal for Sweden against England won the 2013 FIFA Puskás Award."
+      }
+    ],
+    "related": [
+      "cristiano-ronaldo",
+      "lionel-messi",
+      "luis-suarez"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zlatan_Ibrahimovi%C4%87"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Zlatan_Ibrahimovi%C4%87_nyc.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "jose-mourinho",
+    "name": "José Mourinho",
+    "category": "footballers",
+    "profession": "Football Manager",
+    "industry": "Football",
+    "country": "Portugal",
+    "birthDate": "1963-01-26",
+    "birthPlace": "Setúbal, Portugal",
+    "languages": [
+      "Portuguese",
+      "English",
+      "Spanish",
+      "Italian"
+    ],
+    "nickname": "The Special One",
+    "bio": "José Mário dos Santos Mourinho Félix is a Portuguese professional football manager nicknamed 'The Special One' and one of the most decorated managers of all time. He has won league championships in four countries, is one of only seven managers to have won the European Cup with two clubs, and is the only manager to have won all three current UEFA club competitions. With Inter Milan in 2010 he won a continental treble of Serie A, the Coppa Italia and the UEFA Champions League, and later that year was crowned the inaugural FIFA World Coach of the Year. He was named Portuguese Coach of the Century by the Portuguese Football Federation in 2015.",
+    "famousWorks": [
+      {
+        "year": 2004,
+        "title": "UEFA Champions League with Porto"
+      },
+      {
+        "year": 2005,
+        "title": "Premier League title with Chelsea"
+      },
+      {
+        "year": 2010,
+        "title": "UEFA Champions League with Inter Milan"
+      },
+      {
+        "year": 2012,
+        "title": "La Liga title with Real Madrid"
+      },
+      {
+        "year": 2022,
+        "title": "UEFA Europa Conference League with Roma"
+      }
+    ],
+    "awards": [
+      "FIFA World Coach of the Year (2010)",
+      "Portuguese Coach of the Century (2015)",
+      "UEFA Champions League winner with Porto (2004) and Inter Milan (2010)",
+      "Premier League champion with Chelsea (2005, 2006, 2015)"
+    ],
+    "faq": [
+      {
+        "q": "When was José Mourinho born?",
+        "a": "José Mourinho was born on 26 January 1963 in Setúbal, Portugal."
+      },
+      {
+        "q": "Why is José Mourinho called 'The Special One'?",
+        "a": "'The Special One' is Mourinho's famous nickname, which he gave himself when he became Chelsea manager in 2004."
+      },
+      {
+        "q": "Which European trophies has José Mourinho won?",
+        "a": "Mourinho is the only manager to have won all three current UEFA club competitions: the Champions League (Porto 2004, Inter Milan 2010), the UEFA Cup/Europa League and the UEFA Europa Conference League (Roma 2022)."
+      }
+    ],
+    "related": [
+      "cristiano-ronaldo",
+      "johan-cruyff",
+      "diego-maradona"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Mourinho"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Jos%C3%A9_Mourinho_20250206_%281%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "virgil-van-dijk",
+    "name": "Virgil van Dijk",
+    "category": "footballers",
+    "profession": "Footballer (Centre-Back)",
+    "industry": "Football",
+    "country": "Netherlands",
+    "birthDate": "1991-07-08",
+    "birthPlace": "Breda, Netherlands",
+    "languages": [
+      "Dutch",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Virgil van Dijk is a Dutch professional footballer who plays as a centre-back for and captains both Premier League club Liverpool and the Netherlands national team. He joined Liverpool from Southampton in January 2018 for £75 million, a then-world-record transfer fee for a defender. With Liverpool he won the UEFA Champions League in 2019 and the 2019–20 Premier League, ending the club's 30-year league title drought. He is the only defender to win the UEFA Men's Player of the Year Award and finished runner-up for both the Ballon d'Or and Best FIFA Men's Player in 2019.",
+    "famousWorks": [
+      {
+        "year": 2019,
+        "title": "UEFA Champions League with Liverpool"
+      },
+      {
+        "year": 2019,
+        "title": "UEFA Men's Player of the Year"
+      },
+      {
+        "year": 2020,
+        "title": "Premier League title with Liverpool"
+      }
+    ],
+    "awards": [
+      "UEFA Men's Player of the Year (2019)",
+      "PFA Players' Player of the Year (2019)",
+      "Premier League Player of the Season (2019)",
+      "Ballon d'Or runner-up (2019)"
+    ],
+    "faq": [
+      {
+        "q": "When was Virgil van Dijk born?",
+        "a": "Virgil van Dijk was born on 8 July 1991 in Breda, Netherlands."
+      },
+      {
+        "q": "Which club does Virgil van Dijk play for?",
+        "a": "He plays for Liverpool, which he captains, and also captains the Netherlands national team."
+      },
+      {
+        "q": "What record transfer fee was paid for Virgil van Dijk?",
+        "a": "Liverpool signed him from Southampton in January 2018 for £75 million, a then-world-record transfer fee for a defender."
+      }
+    ],
+    "related": [
+      "johan-cruyff",
+      "cristiano-ronaldo",
+      "lionel-messi"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Virgil_van_Dijk"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/20160604_AUT_NED_8876_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "ferenc-puskas",
+    "name": "Ferenc Puskás",
+    "category": "footballers",
+    "profession": "Footballer and Manager",
+    "industry": "Football",
+    "country": "Hungary",
+    "birthDate": "1927-04-01",
+    "deathDate": "2006-11-17",
+    "birthPlace": "Budapest, Hungary",
+    "languages": [
+      "Hungarian",
+      "Spanish"
+    ],
+    "nickname": "Galloping Major",
+    "bio": "Ferenc Puskás was a Hungarian professional footballer and manager widely regarded as one of the greatest players of all time and the greatest Hungarian footballer ever. He scored 84 goals in 85 international matches for Hungary, became an Olympic champion in 1952, and led his nation to the final of the 1954 World Cup. With Real Madrid he won three European Cups, and across his career he scored 802 goals in 792 official games.",
+    "famousWorks": [
+      {
+        "year": 1952,
+        "title": "Olympic Gold Medal with Hungary"
+      },
+      {
+        "year": 1954,
+        "title": "FIFA World Cup Final with Hungary"
+      },
+      {
+        "year": 1959,
+        "title": "European Cup with Real Madrid"
+      },
+      {
+        "year": 1960,
+        "title": "European Cup with Real Madrid"
+      },
+      {
+        "year": 1966,
+        "title": "European Cup with Real Madrid"
+      }
+    ],
+    "awards": [
+      "Olympic Champion (1952)",
+      "IFFHS Greatest Top Division Scorer of the 20th Century (1995)",
+      "FIFA 100 List of Greatest Living Players (2004)",
+      "FIFA Puskás Award Established in His Honour (2009)"
+    ],
+    "faq": [
+      {
+        "q": "When was Ferenc Puskás born?",
+        "a": "Ferenc Puskás was born on 1 April 1927 in Budapest, Hungary."
+      },
+      {
+        "q": "How many international goals did Puskás score?",
+        "a": "He scored 84 goals in 85 international matches for Hungary, and later played four international matches for Spain."
+      },
+      {
+        "q": "What is the FIFA Puskás Award?",
+        "a": "It is an award introduced by FIFA in 2009 for the player who scores the most beautiful goal of the year, named in honour of Ferenc Puskás."
+      }
+    ],
+    "related": [
+      "cristiano-ronaldo",
+      "lionel-messi",
+      "luka-modric"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ferenc_Pusk%C3%A1s"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Ferenc_Puskas_en_1965.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "ali-daei",
+    "name": "Ali Daei",
+    "category": "footballers",
+    "profession": "Footballer (Striker)",
+    "industry": "Professional Football (Soccer)",
+    "country": "Iran",
+    "birthDate": "1969-03-21",
+    "birthPlace": "Ardabil, Iran",
+    "languages": [
+      "Persian",
+      "Azerbaijani",
+      "English",
+      "German"
+    ],
+    "nickname": "Shahriar",
+    "bio": "Ali Daei is an Iranian former professional footballer and manager who played as a striker. He captained the Iranian national team between 2000 and 2006 and played in the Bundesliga for Arminia Bielefeld, Bayern Munich and Hertha Berlin. He is regarded as the greatest Iranian footballer of all time and was for many years the all-time top scorer in men's international football.",
+    "famousWorks": [
+      {
+        "year": 1998,
+        "title": "Bayern Munich"
+      },
+      {
+        "year": 1999,
+        "title": "Hertha Berlin"
+      },
+      {
+        "year": 2004,
+        "title": "Iran national team captain"
+      }
+    ],
+    "awards": [
+      "AFC Asian Footballer of the Year (1999)",
+      "Asian Football Hall of Fame"
+    ],
+    "faq": [
+      {
+        "q": "Who is Ali Daei?",
+        "a": "He is an Iranian former footballer and manager, regarded as the greatest Iranian footballer of all time."
+      },
+      {
+        "q": "When was Ali Daei born?",
+        "a": "He was born on 21 March 1969 in Ardabil, Iran."
+      },
+      {
+        "q": "Which European clubs did Ali Daei play for?",
+        "a": "He played in the Bundesliga for Arminia Bielefeld, Bayern Munich and Hertha Berlin."
+      }
+    ],
+    "related": [
+      "cristiano-ronaldo",
+      "lionel-messi",
+      "luis-suarez"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ali_Daei"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Ali_Daei%2C_Saipa_vs._Al-Rayyan_pre-match_conference.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

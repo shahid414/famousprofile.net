@@ -2368,5 +2368,595 @@
     ],
     "image": "/avatars/omar-sharif.jpg",
     "imageCredit": "Wikimedia Commons / Omar Sharif"
+  },
+  {
+    "slug": "saoirse-ronan",
+    "name": "Saoirse Ronan",
+    "category": "actors",
+    "profession": "Actress",
+    "industry": "Film",
+    "country": "Ireland",
+    "birthDate": "1994-04-12",
+    "birthPlace": "New York City, U.S.",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Saoirse Una Ronan is an Irish actress primarily known for her work in period dramas. She rose to prominence with Atonement (2007), which earned her an Academy Award nomination for Best Supporting Actress, and received further Academy Award nominations for Brooklyn (2015), Lady Bird (2017) and Little Women (2019). She has received a Golden Globe Award and a Scottish BAFTA Award, with nominations for four Academy Awards in total. The New York Times ranked her tenth on its list of the greatest actors of the 21st century in 2020.",
+    "famousWorks": [
+      {
+        "year": 2007,
+        "title": "Atonement"
+      },
+      {
+        "year": 2015,
+        "title": "Brooklyn"
+      },
+      {
+        "year": 2017,
+        "title": "Lady Bird"
+      },
+      {
+        "year": 2019,
+        "title": "Little Women"
+      },
+      {
+        "year": 2024,
+        "title": "The Outrun"
+      }
+    ],
+    "awards": [
+      "Golden Globe Award for Best Actress – Motion Picture Musical or Comedy (Lady Bird)",
+      "Scottish BAFTA Award",
+      "Named among the greatest actors of the 21st century by The New York Times (2020)"
+    ],
+    "faq": [
+      {
+        "q": "When was Saoirse Ronan born?",
+        "a": "Saoirse Ronan was born on 12 April 1994 in New York City, U.S."
+      },
+      {
+        "q": "How many Academy Award nominations does Saoirse Ronan have?",
+        "a": "She has received four Academy Award nominations, for Atonement, Brooklyn, Lady Bird and Little Women."
+      },
+      {
+        "q": "What is Saoirse Ronan's nationality?",
+        "a": "Saoirse Ronan is an Irish actress who also holds United States citizenship."
+      }
+    ],
+    "related": [
+      "michelle-yeoh",
+      "penelope-cruz",
+      "leonardo-dicaprio"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saoirse_Ronan"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/MKr349648_Saoirse_Ronan_%28The_Outrun%2C_Berlinale_2024%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "chow-yun-fat",
+    "name": "Chow Yun-fat",
+    "category": "actors",
+    "profession": "Actor",
+    "industry": "Film",
+    "country": "Hong Kong",
+    "birthDate": "1955-05-18",
+    "birthPlace": "Lamma Island, Hong Kong",
+    "languages": [
+      "Cantonese",
+      "English",
+      "Mandarin"
+    ],
+    "nickname": "Donald Chow",
+    "bio": "Chow Yun-fat is a Hong Kong actor whose film career spans more than forty-five years, with appearances in over 100 television drama series and films. He is widely known for his collaborations with filmmaker John Woo in Hong Kong action films such as A Better Tomorrow, The Killer, and Hard Boiled. His accolades include three Hong Kong Film Awards for Best Actor and two Golden Horse Awards for Best Actor.",
+    "famousWorks": [
+      {
+        "year": 1986,
+        "title": "A Better Tomorrow"
+      },
+      {
+        "year": 1989,
+        "title": "The Killer"
+      },
+      {
+        "year": 1992,
+        "title": "Hard Boiled"
+      },
+      {
+        "year": 2000,
+        "title": "Crouching Tiger, Hidden Dragon"
+      }
+    ],
+    "awards": [
+      "Hong Kong Film Award for Best Actor (Three Times)",
+      "Golden Horse Award for Best Leading Actor (Twice)",
+      "Asian Filmmaker of the Year, Busan International Film Festival (2023)"
+    ],
+    "faq": [
+      {
+        "q": "What are Chow Yun-fat's most famous films?",
+        "a": "His best-known films include A Better Tomorrow (1986), The Killer (1989), Hard Boiled (1992), and Crouching Tiger, Hidden Dragon (2000)."
+      },
+      {
+        "q": "How many Best Actor awards has Chow Yun-fat won?",
+        "a": "He has won three Hong Kong Film Awards for Best Actor and two Golden Horse Awards for Best Actor."
+      },
+      {
+        "q": "Where was Chow Yun-fat born?",
+        "a": "He was born on 18 May 1955 on Lamma Island, Hong Kong."
+      }
+    ],
+    "related": [
+      "jackie-chan",
+      "bruce-lee",
+      "michelle-yeoh"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chow_Yun-fat"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Chow_Yun_Fat_for_wiki.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "arnold-schwarzenegger",
+    "name": "Arnold Schwarzenegger",
+    "category": "actors",
+    "profession": "Actor, Bodybuilder and Politician",
+    "industry": "Film",
+    "country": "Austria",
+    "birthDate": "1947-07-30",
+    "birthPlace": "Thal, Styria, Austria",
+    "languages": [
+      "German",
+      "English"
+    ],
+    "nickname": "The Austrian Oak",
+    "bio": "Arnold Schwarzenegger is an Austrian and American actor, businessman, former politician, and former professional bodybuilder who served as the 38th Governor of California from 2003 to 2011. He gained worldwide fame as a Hollywood action star in films such as Conan the Barbarian and The Terminator, with his movies grossing over US$5.4 billion worldwide. As a bodybuilder he won the Mr. Olympia title seven times, in 1970–1975 and 1980.",
+    "famousWorks": [
+      {
+        "year": 1982,
+        "title": "Conan the Barbarian"
+      },
+      {
+        "year": 1984,
+        "title": "The Terminator"
+      },
+      {
+        "year": 1987,
+        "title": "Predator"
+      },
+      {
+        "year": 1990,
+        "title": "Total Recall"
+      },
+      {
+        "year": 1991,
+        "title": "Terminator 2: Judgment Day"
+      },
+      {
+        "year": 1994,
+        "title": "True Lies"
+      }
+    ],
+    "awards": [
+      "Golden Globe Award for New Star of the Year – Actor (Stay Hungry)",
+      "Primetime Emmy Award",
+      "Motion Picture Star on the Hollywood Walk of Fame (1984)",
+      "Seven-Time Mr. Olympia Champion (1970–1975, 1980)"
+    ],
+    "faq": [
+      {
+        "q": "Was Arnold Schwarzenegger a politician?",
+        "a": "Yes, he served as the 38th Governor of California from 2003 to 2011."
+      },
+      {
+        "q": "How many Mr. Olympia titles did Arnold Schwarzenegger win?",
+        "a": "He won the Mr. Olympia title seven times, in 1970–1975 and 1980."
+      },
+      {
+        "q": "What is Arnold Schwarzenegger's most famous movie role?",
+        "a": "He is best known for playing the Terminator in The Terminator (1984) and its sequels."
+      }
+    ],
+    "related": [
+      "leonardo-dicaprio",
+      "elon-musk"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arnold_Schwarzenegger"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "ryan-reynolds",
+    "name": "Ryan Reynolds",
+    "category": "actors",
+    "profession": "Actor & Film Producer",
+    "industry": "Hollywood",
+    "country": "Canada",
+    "birthDate": "1976-10-23",
+    "birthPlace": "Vancouver, British Columbia, Canada",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Ryan Rodney Reynolds is a Canadian actor, entrepreneur and film producer known for comedic and superhero films. Born and raised in Vancouver, he began acting at thirteen and later starred in films such as National Lampoon's Van Wilder (2002) and The Proposal (2009). He achieved his greatest commercial success as the title character in the Deadpool franchise (2016-2024), and his films as a leading actor have grossed billions of dollars worldwide.",
+    "famousWorks": [
+      {
+        "year": 2002,
+        "title": "National Lampoon's Van Wilder"
+      },
+      {
+        "year": 2009,
+        "title": "The Proposal"
+      },
+      {
+        "year": 2016,
+        "title": "Deadpool"
+      },
+      {
+        "year": 2018,
+        "title": "Deadpool 2"
+      },
+      {
+        "year": 2021,
+        "title": "Free Guy"
+      },
+      {
+        "year": 2024,
+        "title": "Deadpool & Wolverine"
+      }
+    ],
+    "awards": [
+      "MTV Movie Award for Best Fight",
+      "Saturn Awards",
+      "Canada's Walk of Fame",
+      "star on Hollywood Walk of Fame"
+    ],
+    "faq": [
+      {
+        "q": "When was Ryan Reynolds born?",
+        "a": "Ryan Reynolds was born on October 23, 1976, in Vancouver, Canada."
+      },
+      {
+        "q": "What is Ryan Reynolds best known for?",
+        "a": "He is best known for playing the title character in the Deadpool films (2016, 2018 and 2024)."
+      },
+      {
+        "q": "Was Ryan Reynolds nominated for a Golden Globe?",
+        "a": "Yes, his performance in Deadpool (2016) received a Golden Globe nomination."
+      }
+    ],
+    "related": [
+      "leonardo-dicaprio",
+      "jackie-chan"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ryan_Reynolds"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Deadpool_2_Japan_Premiere_Red_Carpet_Ryan_Reynolds_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "charlize-theron",
+    "name": "Charlize Theron",
+    "category": "actors",
+    "profession": "Actress & Producer",
+    "industry": "Hollywood",
+    "country": "South Africa",
+    "birthDate": "1975-08-07",
+    "birthPlace": "Benoni, Gauteng, South Africa",
+    "languages": [
+      "English",
+      "Afrikaans"
+    ],
+    "nickname": "",
+    "bio": "Charlize Theron is a South African and American actress and producer who rose to international prominence in the late 1990s with films such as The Devil's Advocate (1997) and The Cider House Rules (1999). She became the first South African to win the Academy Award for Best Actress for her portrayal of serial killer Aileen Wuornos in Monster (2003). She has also starred in commercially successful action films including Mad Max: Fury Road (2015) and Atomic Blonde (2017).",
+    "famousWorks": [
+      {
+        "year": 1997,
+        "title": "The Devil's Advocate"
+      },
+      {
+        "year": 2003,
+        "title": "Monster"
+      },
+      {
+        "year": 2005,
+        "title": "North Country"
+      },
+      {
+        "year": 2015,
+        "title": "Mad Max: Fury Road"
+      },
+      {
+        "year": 2019,
+        "title": "Bombshell"
+      }
+    ],
+    "awards": [
+      "Academy Award for Best Actress",
+      "Golden Globe Award",
+      "Screen Actors Guild Award for Outstanding Performance by a Female Actor in a Leading Role",
+      "star on Hollywood Walk of Fame"
+    ],
+    "faq": [
+      {
+        "q": "When was Charlize Theron born?",
+        "a": "Charlize Theron was born on 7 August 1975 in Benoni, South Africa."
+      },
+      {
+        "q": "For which film did Charlize Theron win an Oscar?",
+        "a": "She won the Academy Award for Best Actress for Monster (2003), playing Aileen Wuornos."
+      },
+      {
+        "q": "Is Charlize Theron an American citizen?",
+        "a": "Yes, she became an American citizen in 2007 while retaining her South African citizenship."
+      }
+    ],
+    "related": [
+      "leonardo-dicaprio",
+      "michelle-yeoh"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlize_Theron"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/CharlizeTheron-byPhilipRomano2.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "sophia-loren",
+    "name": "Sophia Loren",
+    "category": "actors",
+    "profession": "Actress",
+    "industry": "Cinema",
+    "country": "Italy",
+    "birthDate": "1934-09-20",
+    "birthPlace": "Rome, Italy",
+    "languages": [
+      "Italian",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Sophia Loren is an Italian actress whose career spans more than seven decades. She began her film career at age 16 in 1950, and her five-picture contract with Paramount in 1956 launched her international career. Her performance as Cesira in Two Women (1960) won her the Academy Award for Best Actress, making her the first performer to win an Oscar for a non-English-language performance.",
+    "famousWorks": [
+      {
+        "year": 1960,
+        "title": "Two Women"
+      },
+      {
+        "year": 1963,
+        "title": "Yesterday, Today and Tomorrow"
+      },
+      {
+        "year": 1964,
+        "title": "Marriage Italian Style"
+      }
+    ],
+    "awards": [
+      "Academy Award for Best Actress",
+      "Academy Honorary Award",
+      "BAFTA Award for Best Actress in a Leading Role",
+      "Cannes Film Festival Award for Best Actress"
+    ],
+    "faq": [
+      {
+        "q": "When was Sophia Loren born?",
+        "a": "Sophia Loren was born on 20 September 1934 in Rome, Italy."
+      },
+      {
+        "q": "For which film did Sophia Loren win an Oscar?",
+        "a": "She won the Academy Award for Best Actress for Two Women (1960), directed by Vittorio De Sica."
+      },
+      {
+        "q": "What record did Sophia Loren's Oscar set?",
+        "a": "She was the first performer to win an Academy Award for a non-English-language performance."
+      }
+    ],
+    "related": [
+      "penelope-cruz",
+      "omar-sharif"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sophia_Loren"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Gala_de_%C3%8Enchidere_TIFF_2016_%2827490660976%29_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "hugh-jackman",
+    "name": "Hugh Jackman",
+    "category": "actors",
+    "profession": "Actor & Singer",
+    "industry": "Hollywood",
+    "country": "Australia",
+    "birthDate": "1968-10-12",
+    "birthPlace": "Sydney, New South Wales, Australia",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Hugh Michael Jackman is an Australian actor, singer and producer prominent on both screen and stage. His breakthrough role came as Wolverine, whom he portrayed across the X-Men film franchise from X-Men (2000) to Deadpool & Wolverine (2024). For his role as Jean Valjean in Les Misérables (2012) he was nominated for the Academy Award for Best Actor and won a Golden Globe Award.",
+    "famousWorks": [
+      {
+        "year": 2000,
+        "title": "X-Men"
+      },
+      {
+        "year": 2006,
+        "title": "The Prestige"
+      },
+      {
+        "year": 2012,
+        "title": "Les Misérables"
+      },
+      {
+        "year": 2013,
+        "title": "Prisoners"
+      },
+      {
+        "year": 2017,
+        "title": "The Greatest Showman"
+      },
+      {
+        "year": 2024,
+        "title": "Deadpool & Wolverine"
+      }
+    ],
+    "awards": [
+      "Golden Globe Award for Best Actor - Motion Picture Musical or Comedy",
+      "Tony Award for Best Actor in a Musical",
+      "Primetime Emmy Award",
+      "Companion of the Order of Australia"
+    ],
+    "faq": [
+      {
+        "q": "When was Hugh Jackman born?",
+        "a": "Hugh Jackman was born on 12 October 1968 in Sydney, Australia."
+      },
+      {
+        "q": "What is Hugh Jackman's most famous role?",
+        "a": "He is best known for playing Wolverine in the X-Men films, from X-Men (2000) to Deadpool & Wolverine (2024)."
+      },
+      {
+        "q": "For which film was Hugh Jackman nominated for an Oscar?",
+        "a": "He was nominated for the Academy Award for Best Actor for Les Misérables (2012)."
+      }
+    ],
+    "related": [
+      "leonardo-dicaprio",
+      "jackie-chan"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Jackman"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Hugh_Jackman_Is_This_Thing_On-68_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "margot-robbie",
+    "name": "Margot Robbie",
+    "category": "actors",
+    "profession": "Actress & Film Producer",
+    "industry": "Hollywood",
+    "country": "Australia",
+    "birthDate": "1990-07-02",
+    "birthPlace": "Dalby, Queensland, Australia",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Margot Robbie is an Australian actress and film producer who began her career in Australian television, starring in the soap opera Neighbours from 2008 to 2011. Her breakthrough role came in Martin Scorsese's The Wolf of Wall Street (2013), and she achieved wider recognition playing Harley Quinn in three DC films. She received Academy Award nominations for I, Tonya (2017) and Bombshell (2019), and starred as the title character in Barbie (2023).",
+    "famousWorks": [
+      {
+        "year": 2013,
+        "title": "The Wolf of Wall Street"
+      },
+      {
+        "year": 2016,
+        "title": "Suicide Squad"
+      },
+      {
+        "year": 2017,
+        "title": "I, Tonya"
+      },
+      {
+        "year": 2019,
+        "title": "Once Upon a Time in Hollywood"
+      },
+      {
+        "year": 2023,
+        "title": "Barbie"
+      }
+    ],
+    "awards": [
+      "AACTA International Award for Best Actress",
+      "Critics' Choice Movie Award for Best Actress in a Comedy",
+      "Empire Award for Best Female Newcomer"
+    ],
+    "faq": [
+      {
+        "q": "When was Margot Robbie born?",
+        "a": "Margot Robbie was born on 2 July 1990 in Dalby, Queensland, Australia."
+      },
+      {
+        "q": "What was Margot Robbie's breakthrough film?",
+        "a": "Her breakthrough role was in Martin Scorsese's The Wolf of Wall Street (2013)."
+      },
+      {
+        "q": "For which films was Margot Robbie nominated for an Oscar?",
+        "a": "She received Academy Award nominations for I, Tonya (2017) and Bombshell (2019)."
+      }
+    ],
+    "related": [
+      "leonardo-dicaprio",
+      "michelle-yeoh"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Margot_Robbie"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Margot_Robbie_Wuthering_Heights_premiere_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "china-zorrilla",
+    "name": "China Zorrilla",
+    "category": "actors",
+    "profession": "Actress",
+    "industry": "Film & Theatre",
+    "country": "Uruguay",
+    "birthDate": "1922-03-14",
+    "deathDate": "2014-09-17",
+    "birthPlace": "Montevideo, Uruguay",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "China",
+    "bio": "China Zorrilla, born Concepción Zorrilla de San Martín, was a Uruguayan actress of theatre, film and television who was also a director, producer and writer. Immensely popular across the Río de la Plata region, she was often regarded as a grande dame of the South American stage. Her career spanned more than six decades in Uruguay and Argentina.",
+    "famousWorks": [
+      {
+        "year": 1985,
+        "title": "Esperando la carroza"
+      },
+      {
+        "year": 2004,
+        "title": "Conversaciones con mamá"
+      },
+      {
+        "year": 2010,
+        "title": "La vieja de atrás"
+      }
+    ],
+    "awards": [
+      "Cóndor de Plata Award for Best Actress",
+      "Konex Award"
+    ],
+    "faq": [
+      {
+        "q": "Who was China Zorrilla?",
+        "a": "She was a Uruguayan theatre, film and television actress, also a director, producer and writer, regarded as a grande dame of the South American stage."
+      },
+      {
+        "q": "When was China Zorrilla born?",
+        "a": "She was born on 14 March 1922 in Montevideo, Uruguay."
+      },
+      {
+        "q": "When did China Zorrilla die?",
+        "a": "She died on 17 September 2014 in Montevideo, Uruguay."
+      }
+    ],
+    "related": [
+      "luis-suarez",
+      "leonardo-dicaprio",
+      "salma-hayek"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/China_Zorrilla"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/China_Zorrilla_Uruguayan_Actor.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

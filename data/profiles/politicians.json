@@ -121,5 +121,181 @@
     ],
     "image": "/avatars/barack-obama.jpg",
     "imageCredit": "Wikimedia Commons / Barack Obama"
+  },
+  {
+    "awards": [
+      "Collar of the Order of the Aztec Eagle, Mexico (2014)",
+      "Order of the Flag of Republika Srpska (2016)",
+      "Grand Collar of the Order of the Liberator General San Martín, Argentina (2021)",
+      "Grand Collar of the Order of the Southern Cross, Brazil (2024)"
+    ],
+    "bio": "José Alberto \"Pepe\" Mujica Cordano was a Uruguayan politician who served as the 40th president of Uruguay from 2010 to 2015. A former guerrilla with the Tupamaros, he was imprisoned for 14 years during the military dictatorship in the 1970s and 1980s. He served as minister of Livestock, Agriculture, and Fisheries from 2005 to 2008 before winning the 2009 presidential election. While in office, Mujica was described as \"the world's poorest president\" due to his austere lifestyle and donation of around 90 percent of his salary to charities.",
+    "birthDate": "1935-05-20",
+    "birthPlace": "Montevideo, Uruguay",
+    "category": "politicians",
+    "country": "Uruguay",
+    "deathDate": "2025-05-13",
+    "famousWorks": [
+      {
+        "title": "Minister of Livestock, Agriculture, and Fisheries (2005–2008)",
+        "year": 2005
+      },
+      {
+        "title": "Won the Uruguayan presidential election",
+        "year": 2009
+      },
+      {
+        "title": "President of Uruguay (2010–2015)",
+        "year": 2010
+      }
+    ],
+    "faq": [
+      {
+        "a": "José Mujica was born on 20 May 1935 in Montevideo, Uruguay, and died on 13 May 2025.",
+        "q": "When was José Mujica born and when did he die?"
+      },
+      {
+        "a": "He served as the 40th president of Uruguay from 2010 to 2015.",
+        "q": "When was José Mujica president of Uruguay?"
+      },
+      {
+        "a": "Because of his austere lifestyle and his donation of around 90 percent of his US$12,000 monthly salary to charities.",
+        "q": "Why was Mujica called the world's poorest president?"
+      }
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Mujica.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "industry": "Politics",
+    "languages": [
+      "Spanish"
+    ],
+    "name": "José Mujica",
+    "nickname": "Pepe",
+    "profession": "Politician (Former President of Uruguay)",
+    "related": [
+      "luis-suarez",
+      "elon-musk",
+      "albert-einstein"
+    ],
+    "slug": "jose-mujica",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Mujica"
+    ]
+  },
+  {
+    "slug": "antonio-guterres",
+    "name": "António Guterres",
+    "category": "politicians",
+    "profession": "Politician & Diplomat",
+    "industry": "Politics",
+    "country": "Portugal",
+    "birthDate": "1949-04-30",
+    "birthPlace": "Santos-o-Velho, Lisbon, Portugal",
+    "languages": [
+      "Portuguese",
+      "English",
+      "French",
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "António Manuel de Oliveira Guterres is a Portuguese politician and diplomat who has served as the ninth Secretary-General of the United Nations since 2017. A member of the Portuguese Socialist Party, he served as prime minister of Portugal from 1995 to 2002 and as the party's secretary-general from 1992 to 2002. He was the United Nations High Commissioner for Refugees from 2005 to 2015, where he reformed the agency and addressed multiple global refugee crises. He studied physics and electrical engineering at Lisbon's Instituto Superior Técnico.",
+    "famousWorks": [
+      {
+        "year": 1995,
+        "title": "Prime Minister of Portugal (1995–2002)"
+      },
+      {
+        "year": 2005,
+        "title": "UN High Commissioner for Refugees (2005–2015)"
+      },
+      {
+        "year": 2017,
+        "title": "Secretary-General of the United Nations (since 2017)"
+      }
+    ],
+    "awards": [
+      "Grand Cross of the Military Order of Christ (2002)",
+      "Grand Cross of the Order of Liberty (2016)"
+    ],
+    "faq": [
+      {
+        "q": "When was António Guterres born?",
+        "a": "António Guterres was born on 30 April 1949 in Lisbon, Portugal."
+      },
+      {
+        "q": "What is António Guterres's current role?",
+        "a": "He has served as the ninth Secretary-General of the United Nations since 2017, succeeding Ban Ki-moon."
+      },
+      {
+        "q": "Was António Guterres prime minister of Portugal?",
+        "a": "Yes. He served as prime minister of Portugal from 1995 to 2002 and led the Socialist Party to legislative victories in 1995 and 1999."
+      }
+    ],
+    "related": [
+      "albert-einstein",
+      "sigmund-freud"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ant%C3%B3nio_Guterres"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Beate_Meinl-Reisinger_New-York_visit_-_March_2025_-_MGR8622_%28cropped_1%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "eva-peron",
+    "name": "Eva Perón",
+    "category": "politicians",
+    "profession": "Politician, Activist and Actress",
+    "industry": "Politics",
+    "country": "Argentina",
+    "birthDate": "1919-05-07",
+    "deathDate": "1952-07-26",
+    "birthPlace": "Los Toldos, Buenos Aires Province, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Evita",
+    "bio": "María Eva Duarte de Perón, better known as Eva \"Evita\" Perón, was an Argentine politician, activist, and actress who served as First Lady of Argentina from June 1946 until her death in July 1952, as the wife of President Juan Perón. Born into poverty in the rural village of Los Toldos, she moved to Buenos Aires at age 15 to pursue a career as a stage, radio, and film actress. She became a central figure of Peronism through the Eva Perón Foundation, a charitable organization she led from 1948.",
+    "famousWorks": [
+      {
+        "year": 1946,
+        "title": "First Lady of Argentina"
+      },
+      {
+        "year": 1948,
+        "title": "Eva Perón Foundation"
+      },
+      {
+        "year": 1951,
+        "title": "La Razón de mi vida (The Reason for My Life)"
+      }
+    ],
+    "awards": [
+      "Order of Isabella the Catholic (Spain)",
+      "Spiritual Leader of the Nation (Title Bestowed by the Argentine Congress)"
+    ],
+    "faq": [
+      {
+        "q": "Who was Eva Perón?",
+        "a": "Eva Perón, known as Evita, was the First Lady of Argentina from 1946 to 1952 as the wife of President Juan Perón."
+      },
+      {
+        "q": "What was the Eva Perón Foundation?",
+        "a": "It was a charitable organization founded in 1948 and led by Eva Perón, which provided aid to poor Argentinians."
+      },
+      {
+        "q": "When did Eva Perón die?",
+        "a": "She died on 26 July 1952 in Buenos Aires, Argentina."
+      }
+    ],
+    "related": [
+      "lionel-messi",
+      "diego-maradona"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eva_Per%C3%B3n"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/Evita_%28cropped%29.JPG",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

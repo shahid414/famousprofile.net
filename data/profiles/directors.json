@@ -124,5 +124,195 @@
     ],
     "image": "/avatars/steven-spielberg.jpg",
     "imageCredit": "Wikimedia Commons / Steven Spielberg"
+  },
+  {
+    "awards": [
+      "Academy Award for Best Director (The Shape of Water)",
+      "Academy Award for Best Picture (The Shape of Water)",
+      "Academy Award for Best Animated Feature (Pinocchio)",
+      "Golden Lion (Venice Film Festival)"
+    ],
+    "bio": "Guillermo del Toro Gómez is a Mexican filmmaker and actor. His work is characterized by a strong connection to fairy tales, gothicism, and horror, often blending the genres with visual or poetic beauty in the grotesque. He is known for pioneering dark fantasy in the film industry and for his use of practical special effects. Del Toro has won three Academy Awards, including Best Director and Best Picture for The Shape of Water.",
+    "birthDate": "1964-10-09",
+    "birthPlace": "Guadalajara, Jalisco, Mexico",
+    "category": "directors",
+    "country": "Mexico",
+    "famousWorks": [
+      {
+        "title": "Pan's Labyrinth",
+        "year": 2006
+      },
+      {
+        "title": "Pacific Rim",
+        "year": 2013
+      },
+      {
+        "title": "The Shape of Water",
+        "year": 2017
+      },
+      {
+        "title": "Guillermo del Toro's Pinocchio",
+        "year": 2022
+      }
+    ],
+    "faq": [
+      {
+        "a": "Guillermo del Toro was born on 9 October 1964 in Guadalajara, Jalisco, Mexico.",
+        "q": "When was Guillermo del Toro born?"
+      },
+      {
+        "a": "He has won three Academy Awards, including Best Director and Best Picture for The Shape of Water and Best Animated Feature for Pinocchio.",
+        "q": "How many Academy Awards has Guillermo del Toro won?"
+      },
+      {
+        "a": "He is known for dark fantasy and horror films such as Pan's Labyrinth, Pacific Rim and The Shape of Water.",
+        "q": "What is Guillermo del Toro known for?"
+      }
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Guillermo_del_Toro_at_the_2026_Sundance_Film_Festival_01_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "industry": "Film",
+    "languages": [
+      "Spanish",
+      "English"
+    ],
+    "name": "Guillermo del Toro",
+    "nickname": "",
+    "profession": "Film Director & Screenwriter",
+    "related": [
+      "leonardo-dicaprio",
+      "salma-hayek",
+      "penelope-cruz"
+    ],
+    "slug": "guillermo-del-toro",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guillermo_del_Toro"
+    ]
+  },
+  {
+    "slug": "ingmar-bergman",
+    "name": "Ingmar Bergman",
+    "category": "directors",
+    "profession": "Film Director & Screenwriter",
+    "industry": "Film",
+    "country": "Sweden",
+    "birthDate": "1918-07-14",
+    "deathDate": "2007-07-30",
+    "birthPlace": "Uppsala, Sweden",
+    "languages": [
+      "Swedish",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Ernst Ingmar Bergman was a Swedish filmmaker and theatre director considered one of the greatest and most important filmmakers in the history of cinema. Among his most acclaimed works are The Seventh Seal (1957), Wild Strawberries (1957), Persona (1966) and Fanny and Alexander (1982). He directed more than 60 films and documentaries, most of which he also wrote. His films won Academy Awards including three competitive wins for Best Foreign Language Film, and he personally received the Irving G. Thalberg Memorial Award.",
+    "famousWorks": [
+      {
+        "year": 1957,
+        "title": "The Seventh Seal"
+      },
+      {
+        "year": 1957,
+        "title": "Wild Strawberries"
+      },
+      {
+        "year": 1966,
+        "title": "Persona"
+      },
+      {
+        "year": 1972,
+        "title": "Cries and Whispers"
+      },
+      {
+        "year": 1982,
+        "title": "Fanny and Alexander"
+      }
+    ],
+    "awards": [
+      "Irving G. Thalberg Memorial Award (1970)",
+      "Career Golden Lion, Venice Film Festival (1971)",
+      "BAFTA Fellowship (1988)",
+      "Academy Award for Best Foreign Language Film (three wins for his films)"
+    ],
+    "faq": [
+      {
+        "q": "When was Ingmar Bergman born?",
+        "a": "Ingmar Bergman was born on 14 July 1918 in Uppsala, Sweden, and died on 30 July 2007 on Fårö, Sweden."
+      },
+      {
+        "q": "What are Ingmar Bergman's most famous films?",
+        "a": "His most acclaimed works include The Seventh Seal (1957), Wild Strawberries (1957), Persona (1966) and Fanny and Alexander (1982)."
+      },
+      {
+        "q": "How many films did Ingmar Bergman direct?",
+        "a": "Bergman directed more than 60 films and documentaries, most of which he also wrote."
+      }
+    ],
+    "related": [
+      "leonardo-dicaprio",
+      "michelle-yeoh"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ingmar_Bergman"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Ingmar_Bergman_%281966%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "abbas-kiarostami",
+    "name": "Abbas Kiarostami",
+    "category": "directors",
+    "profession": "Film Director",
+    "industry": "Cinema",
+    "country": "Iran",
+    "birthDate": "1940-06-22",
+    "deathDate": "2016-07-04",
+    "birthPlace": "Tehran, Iran",
+    "languages": [
+      "Persian"
+    ],
+    "nickname": "",
+    "bio": "Abbas Kiarostami was an Iranian film director, screenwriter, poet, photographer and producer. Active from 1970, he was involved in over forty films, including the Koker trilogy, Close-Up, Taste of Cherry and The Wind Will Carry Us. He is widely regarded as one of the most influential filmmakers in world cinema.",
+    "famousWorks": [
+      {
+        "year": 1990,
+        "title": "Close-Up"
+      },
+      {
+        "year": 1997,
+        "title": "Taste of Cherry"
+      },
+      {
+        "year": 1999,
+        "title": "The Wind Will Carry Us"
+      }
+    ],
+    "awards": [
+      "Palme d'Or at Cannes (1997) - Taste of Cherry",
+      "Grand Jury Prize at Venice (1999)"
+    ],
+    "faq": [
+      {
+        "q": "Who was Abbas Kiarostami?",
+        "a": "He was an Iranian film director, screenwriter, poet, photographer and producer, regarded as one of the most influential filmmakers in world cinema."
+      },
+      {
+        "q": "When was Abbas Kiarostami born?",
+        "a": "He was born on 22 June 1940 in Tehran, Iran."
+      },
+      {
+        "q": "Which award did Taste of Cherry win?",
+        "a": "Taste of Cherry (1997) won the Palme d'Or at the Cannes Film Festival."
+      }
+    ],
+    "related": [
+      "leonardo-dicaprio",
+      "salma-hayek",
+      "bruce-lee"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abbas_Kiarostami"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Kiarostami_Boroujerdi_%283%29%28Cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

@@ -121,5 +121,371 @@
     ],
     "image": "/avatars/jk-rowling.jpg",
     "imageCredit": "Wikimedia Commons / J. K. Rowling"
+  },
+  {
+    "slug": "fernando-pessoa",
+    "name": "Fernando Pessoa",
+    "category": "writers",
+    "profession": "Poet & Writer",
+    "industry": "Literature",
+    "country": "Portugal",
+    "birthDate": "1888-06-13",
+    "deathDate": "1935-11-30",
+    "birthPlace": "Lisbon, Kingdom of Portugal",
+    "languages": [
+      "Portuguese",
+      "English",
+      "French"
+    ],
+    "nickname": "",
+    "bio": "Fernando António Nogueira de Seabra Pessoa was a Portuguese poet, writer, literary critic, translator and publisher, described as one of the most significant literary figures of the 20th century and one of the greatest poets in Portuguese literature. He wrote both in his own name and under approximately seventy-five other names, which he called heteronyms — a term he invented — of which Alberto Caeiro, Álvaro de Campos and Ricardo Reis stand out. During his lifetime he published only one book in Portuguese, Mensagem (1934), while The Book of Disquiet was published posthumously in 1982. He also wrote in and translated from English and French.",
+    "famousWorks": [
+      {
+        "year": 1915,
+        "title": "Ode Marítima (as Álvaro de Campos, in Orpheu magazine)"
+      },
+      {
+        "year": 1934,
+        "title": "Mensagem"
+      },
+      {
+        "year": 1982,
+        "title": "The Book of Disquiet (published posthumously)"
+      }
+    ],
+    "awards": [
+      "Queen Victoria Prize (1903)",
+      "Antero de Quental Award (1934)"
+    ],
+    "faq": [
+      {
+        "q": "When was Fernando Pessoa born?",
+        "a": "Fernando Pessoa was born on 13 June 1888 in Lisbon, Portugal, and died on 30 November 1935 in Lisbon."
+      },
+      {
+        "q": "What are Fernando Pessoa's heteronyms?",
+        "a": "Pessoa wrote under approximately seventy-five other names, which he called heteronyms; the three best known are Alberto Caeiro, Álvaro de Campos and Ricardo Reis."
+      },
+      {
+        "q": "What is Fernando Pessoa's most famous work?",
+        "a": "His best-known works are Mensagem (1934), the only Portuguese book he published in his lifetime, and The Book of Disquiet, published posthumously in 1982."
+      }
+    ],
+    "related": [
+      "sigmund-freud",
+      "albert-einstein"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fernando_Pessoa"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Pessoa_chapeu.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "anne-frank",
+    "name": "Anne Frank",
+    "category": "writers",
+    "profession": "Diarist",
+    "industry": "Literature",
+    "country": "Netherlands",
+    "birthDate": "1929-06-12",
+    "deathDate": "1945-02",
+    "birthPlace": "Frankfurt, Germany",
+    "languages": [
+      "German",
+      "Dutch"
+    ],
+    "nickname": "",
+    "bio": "Annelies Marie Frank was a German-born Jewish diarist and Holocaust victim who gained worldwide notability posthumously for keeping a diary documenting her life in hiding during the German occupation of the Netherlands. Born in Frankfurt, Germany, she moved with her family to Amsterdam in 1934, and from July 1942 the family hid in a secret annex behind a bookcase in the building where her father Otto Frank worked. The family were arrested on 4 August 1944, and Anne died at the Bergen-Belsen concentration camp in February or March 1945. Her father published her diary in 1947, and it has since been translated from its original Dutch into many languages.",
+    "famousWorks": [
+      {
+        "year": 1947,
+        "title": "The Diary of a Young Girl (first published)"
+      },
+      {
+        "year": 1955,
+        "title": "The Diary of Anne Frank (stage play, won Pulitzer Prize for Drama)"
+      },
+      {
+        "year": 1959,
+        "title": "The Diary of Anne Frank (film)"
+      },
+      {
+        "year": 1960,
+        "title": "Anne Frank House museum opened in Amsterdam"
+      }
+    ],
+    "awards": [
+      "Time 100: The Most Important People of the Century (1999)",
+      "Diary inscribed in UNESCO Memory of the World International Register (2009)"
+    ],
+    "faq": [
+      {
+        "q": "When was Anne Frank born?",
+        "a": "Anne Frank was born on 12 June 1929 in Frankfurt, Germany. She died at Bergen-Belsen concentration camp in February or March 1945; the exact date is not known."
+      },
+      {
+        "q": "What is Anne Frank famous for?",
+        "a": "She is famous for the diary she kept while hiding with her family in a secret annex in Amsterdam from 1942 to 1944, published by her father Otto Frank in 1947 as The Diary of a Young Girl."
+      },
+      {
+        "q": "Where did Anne Frank hide?",
+        "a": "She hid in a secret annex concealed behind a bookcase in the building where her father worked in Amsterdam, from July 1942 until the family's arrest on 4 August 1944."
+      }
+    ],
+    "related": [
+      "sigmund-freud",
+      "albert-einstein"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anne_Frank"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Anne_Frank_passport_photo%2C_May_1942_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "naguib-mahfouz",
+    "name": "Naguib Mahfouz",
+    "category": "writers",
+    "profession": "Novelist, Screenwriter and Playwright",
+    "industry": "Literature",
+    "country": "Egypt",
+    "birthDate": "1911-12-11",
+    "deathDate": "2006-08-30",
+    "birthPlace": "Cairo, Egypt",
+    "languages": [
+      "Arabic"
+    ],
+    "nickname": "",
+    "bio": "Naguib Mahfouz was an Egyptian writer who won the 1988 Nobel Prize in Literature, with the Swedish Academy praising him for forming an Egyptian narrative art that applies to all mankind. Many of his novels were first published in serialized form, including Children of Gebelawi and Midaq Alley. His best-known works include the Cairo Trilogy, beginning with Palace Walk in 1956.",
+    "famousWorks": [
+      {
+        "year": 1947,
+        "title": "Midaq Alley"
+      },
+      {
+        "year": 1956,
+        "title": "Palace Walk (The Cairo Trilogy)"
+      },
+      {
+        "year": 1959,
+        "title": "Children of Gebelawi"
+      },
+      {
+        "year": 1977,
+        "title": "The Harafish"
+      }
+    ],
+    "awards": [
+      "Nobel Prize in Literature (1988)",
+      "Order of the Nile"
+    ],
+    "faq": [
+      {
+        "q": "When did Naguib Mahfouz win the Nobel Prize?",
+        "a": "He won the Nobel Prize in Literature in 1988."
+      },
+      {
+        "q": "What is Naguib Mahfouz's most famous work?",
+        "a": "His best-known works include the Cairo Trilogy, Children of Gebelawi, and Midaq Alley."
+      },
+      {
+        "q": "When was Naguib Mahfouz born and when did he die?",
+        "a": "He was born on 11 December 1911 in Cairo, Egypt, and died on 30 August 2006."
+      }
+    ],
+    "related": [
+      "omar-sharif",
+      "salma-hayek"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Naguib_Mahfouz"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Naguib_Mahfouz_HR.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "hans-christian-andersen",
+    "name": "Hans Christian Andersen",
+    "category": "writers",
+    "profession": "Writer and Poet",
+    "industry": "Literature",
+    "country": "Denmark",
+    "birthDate": "1805-04-02",
+    "deathDate": "1875-08-04",
+    "birthPlace": "Odense, Denmark",
+    "languages": [
+      "Danish"
+    ],
+    "nickname": "",
+    "bio": "Hans Christian Andersen was a Danish writer best remembered for his literary fairy tales, including The Little Mermaid, The Ugly Duckling, The Snow Queen, and The Emperor's New Clothes. A prolific writer of plays, travelogues, novels, and poems, his first novel The Improvisatore was published in 1835 to instant acclaim. His tales have been translated into languages all over the world.",
+    "famousWorks": [
+      {
+        "year": 1835,
+        "title": "The Princess and the Pea"
+      },
+      {
+        "year": 1837,
+        "title": "The Little Mermaid"
+      },
+      {
+        "year": 1837,
+        "title": "The Emperor's New Clothes"
+      },
+      {
+        "year": 1843,
+        "title": "The Ugly Duckling"
+      },
+      {
+        "year": 1844,
+        "title": "The Snow Queen"
+      }
+    ],
+    "awards": [
+      "Hans Christian Andersen Award Established in His Honour (1956)",
+      "The Little Mermaid Statue Unveiled in Copenhagen in Honour of His Tale (1913)"
+    ],
+    "faq": [
+      {
+        "q": "What are Hans Christian Andersen's most famous fairy tales?",
+        "a": "His best-known tales include The Little Mermaid, The Ugly Duckling, The Snow Queen, The Emperor's New Clothes, and The Princess and the Pea."
+      },
+      {
+        "q": "When was Hans Christian Andersen born?",
+        "a": "He was born on 2 April 1805 in Odense, Denmark, and died on 4 August 1875 in Copenhagen."
+      },
+      {
+        "q": "What is the Hans Christian Andersen Award?",
+        "a": "It is a pair of literary awards given by the International Board on Books for Young People (IBBY) for lasting contribution to children's literature; the writing award was first given in 1956."
+      }
+    ],
+    "related": [
+      "mads-mikkelsen",
+      "sigmund-freud"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hans_Christian_Andersen"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/HCA_by_Thora_Hallager_1869_crop.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "jorge-luis-borges",
+    "name": "Jorge Luis Borges",
+    "category": "writers",
+    "profession": "Writer, Poet and Translator",
+    "industry": "Literature",
+    "country": "Argentina",
+    "birthDate": "1899-08-24",
+    "deathDate": "1986-06-14",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Jorge Luis Borges was an Argentine short-story writer, essayist, poet, and translator regarded as a key figure in Spanish-language and international literature. His best-known works, Ficciones and El Aleph, are collections of short stories exploring dreams, labyrinths, infinity, mirrors, and mythology. His writing contributed to philosophical literature and fantasy and had a major influence on the magical realist movement in 20th-century Latin American literature.",
+    "famousWorks": [
+      {
+        "year": 1935,
+        "title": "A Universal History of Infamy"
+      },
+      {
+        "year": 1944,
+        "title": "Ficciones"
+      },
+      {
+        "year": 1949,
+        "title": "El Aleph"
+      },
+      {
+        "year": 1975,
+        "title": "The Book of Sand"
+      }
+    ],
+    "awards": [
+      "International Formentor Prize (1961)",
+      "Commandeur de l'Ordre des Arts et des Lettres (1962)",
+      "Miguel de Cervantes Prize (1979)"
+    ],
+    "faq": [
+      {
+        "q": "What are Jorge Luis Borges's most famous works?",
+        "a": "His best-known works are the short-story collections Ficciones (1944) and El Aleph (1949)."
+      },
+      {
+        "q": "Did Jorge Luis Borges win the Nobel Prize?",
+        "a": "No. His major honours include the International Formentor Prize in 1961, shared with Samuel Beckett, and the Miguel de Cervantes Prize in 1979."
+      },
+      {
+        "q": "When was Jorge Luis Borges born and when did he die?",
+        "a": "He was born on 24 August 1899 in Buenos Aires, Argentina, and died on 14 June 1986 in Geneva, Switzerland."
+      }
+    ],
+    "related": [
+      "lionel-messi",
+      "diego-maradona"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jorge_Luis_Borges"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Jorge_Luis_Borges_1951%2C_by_Grete_Stern_%28full%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "omar-khayyam",
+    "name": "Omar Khayyam",
+    "category": "writers",
+    "profession": "Poet & Polymath",
+    "industry": "Literature & Science",
+    "country": "Iran",
+    "birthDate": "1048-05-18",
+    "deathDate": "1131-12-04",
+    "birthPlace": "Nishapur, Iran",
+    "languages": [
+      "Persian",
+      "Arabic"
+    ],
+    "nickname": "",
+    "bio": "Omar Khayyam (1048–1131) was a Persian poet and polymath known for his contributions to mathematics, astronomy, philosophy and Persian literature. He was born in Nishapur, Iran, and lived during the Seljuk era. His Rubaiyat, a collection of quatrains, became world-famous through Edward FitzGerald's English translation.",
+    "famousWorks": [
+      {
+        "year": 1077,
+        "title": "Treatise on Demonstration of Problems of Algebra"
+      },
+      {
+        "year": 1079,
+        "title": "Jalali calendar reform"
+      },
+      {
+        "year": 1859,
+        "title": "Rubaiyat of Omar Khayyam (FitzGerald translation)"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "Who was Omar Khayyam?",
+        "a": "He was a Persian poet and polymath known for contributions to mathematics, astronomy, philosophy and Persian literature."
+      },
+      {
+        "q": "When was Omar Khayyam born?",
+        "a": "He was born on 18 May 1048 in Nishapur, Iran."
+      },
+      {
+        "q": "What is Omar Khayyam famous for?",
+        "a": "He is famous for the Rubaiyat quatrains and for major work in algebra and astronomy, including the Jalali calendar."
+      }
+    ],
+    "related": [
+      "albert-einstein",
+      "leonardo-dicaprio",
+      "michelle-yeoh"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Omar_Khayyam"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Hakim_Omar_Khayam_-_panoramio.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

@@ -121,5 +121,178 @@
     ],
     "image": "/avatars/warren-buffett.jpg",
     "imageCredit": "Wikimedia Commons / Warren Buffett"
+  },
+  {
+    "awards": [
+      "Officer of the Order of the British Empire (OBE) (2002)",
+      "Panglima Jasa Negara (PJN), Malaysia"
+    ],
+    "bio": "Jimmy Choo Yeang Keat is a Malaysian fashion designer based in the United Kingdom. He co-founded Jimmy Choo Ltd, which became known for its handmade women's shoes. After studying in London, he opened his first shop in 1986 and built the Jimmy Choo name into a global luxury brand. He was appointed an OBE in 2002 for services to the shoe and fashion industry.",
+    "birthDate": "1948-11-15",
+    "birthPlace": "Bukit Mertajam, Penang, Malaysia",
+    "category": "business-leaders",
+    "country": "Malaysia",
+    "famousWorks": [
+      {
+        "title": "Opened his first shoe shop in London",
+        "year": 1986
+      },
+      {
+        "title": "Co-founded Jimmy Choo Ltd",
+        "year": 1996
+      },
+      {
+        "title": "Jimmy Choo brand acquired by Michael Kors (Capri Holdings)",
+        "year": 2017
+      }
+    ],
+    "faq": [
+      {
+        "a": "Jimmy Choo was born on 15 November 1948 in Bukit Mertajam, Penang, Malaysia.",
+        "q": "When was Jimmy Choo born?"
+      },
+      {
+        "a": "He is famous for co-founding Jimmy Choo Ltd, the luxury brand known for handmade women's shoes.",
+        "q": "What is Jimmy Choo famous for?"
+      },
+      {
+        "a": "He opened his first shop in London in 1986.",
+        "q": "When did Jimmy Choo open his first shop?"
+      }
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Jimmy_Choo_2016.png",
+    "imageCredit": "Wikimedia Commons",
+    "industry": "Fashion",
+    "languages": [
+      "English",
+      "Malay"
+    ],
+    "name": "Jimmy Choo",
+    "nickname": "",
+    "profession": "Fashion Designer & Entrepreneur",
+    "related": [
+      "michelle-yeoh",
+      "elon-musk",
+      "leonardo-dicaprio"
+    ],
+    "slug": "jimmy-choo",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Choo"
+    ]
+  },
+  {
+    "awards": [
+      "Forbes World's Richest Person (2010–2013)",
+      "CEO of the Year, Latin Trade magazine (2003)",
+      "Honorary doctorate in public service, George Washington University (2012)"
+    ],
+    "bio": "Carlos Slim Helú is a Mexican businessman, investor, and philanthropist. From 2010 to 2013, Slim was ranked as the richest person in the world by Forbes business magazine. He derived his fortune from his extensive holdings in a considerable number of Mexican companies through his conglomerate, Grupo Carso. The core of his fortune derives from telecommunications, where he owns América Móvil, the Mexican carrier Telcel, and Telmex.",
+    "birthDate": "1940-01-28",
+    "birthPlace": "Mexico City, Mexico",
+    "category": "business-leaders",
+    "country": "Mexico",
+    "famousWorks": [
+      {
+        "title": "Acquired Telmex in its privatization",
+        "year": 1990
+      },
+      {
+        "title": "Ranked world's richest person by Forbes (2010–2013)",
+        "year": 2010
+      }
+    ],
+    "faq": [
+      {
+        "a": "Carlos Slim was born on 28 January 1940 in Mexico City, Mexico.",
+        "q": "When was Carlos Slim born?"
+      },
+      {
+        "a": "He is known for Grupo Carso and telecommunications companies América Móvil, Telcel and Telmex.",
+        "q": "What companies is Carlos Slim known for?"
+      },
+      {
+        "a": "Forbes ranked him as the richest person in the world from 2010 to 2013.",
+        "q": "When was Carlos Slim the richest person in the world?"
+      }
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Carlos_Slim_%2845680472234%29_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "industry": "Telecommunications",
+    "languages": [
+      "Spanish",
+      "English"
+    ],
+    "name": "Carlos Slim",
+    "nickname": "",
+    "profession": "Businessman & Investor",
+    "related": [
+      "elon-musk",
+      "salma-hayek",
+      "leonardo-dicaprio"
+    ],
+    "slug": "carlos-slim",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carlos_Slim"
+    ]
+  },
+  {
+    "slug": "george-soros",
+    "name": "George Soros",
+    "category": "business-leaders",
+    "profession": "Investor and Philanthropist",
+    "industry": "Finance",
+    "country": "Hungary",
+    "birthDate": "1930-08-12",
+    "birthPlace": "Budapest, Hungary",
+    "languages": [
+      "Hungarian",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "George Soros is a Hungarian and American investor and philanthropist who founded Soros Fund Management and advised the Quantum Fund. He famously profited about US$1 billion from a short sale of the pound sterling during the 1992 Black Wednesday UK currency crisis. He has donated more than US$32 billion to the Open Society Foundations, and in 2020 Forbes called him the most generous giver in terms of percentage of net worth.",
+    "famousWorks": [
+      {
+        "year": 1970,
+        "title": "Soros Fund Management"
+      },
+      {
+        "year": 1987,
+        "title": "The Alchemy of Finance"
+      },
+      {
+        "year": 1998,
+        "title": "The Crisis of Global Capitalism"
+      },
+      {
+        "year": 2008,
+        "title": "The New Paradigm for Financial Markets"
+      }
+    ],
+    "awards": [
+      "Presidential Medal of Freedom (2025)",
+      "Financial Times Person of the Year (2018)"
+    ],
+    "faq": [
+      {
+        "q": "When was George Soros born?",
+        "a": "George Soros was born on 12 August 1930 in Budapest, Hungary."
+      },
+      {
+        "q": "What is George Soros known for?",
+        "a": "He is known for founding Soros Fund Management, advising the Quantum Fund, and founding the Open Society Foundations."
+      },
+      {
+        "q": "What happened on Black Wednesday in 1992?",
+        "a": "Soros made a profit of about US$1 billion from a short sale of pounds sterling during the 1992 Black Wednesday UK currency crisis."
+      }
+    ],
+    "related": [
+      "elon-musk"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Soros"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/George_Soros%2C_Founder_and_Chairman_of_the_Open_Society_Foundations%2C_visits_the_EC_%283x4_cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

@@ -124,5 +124,187 @@
     ],
     "image": "/avatars/nikola-tesla.jpg",
     "imageCredit": "Wikimedia Commons / Nikola Tesla"
+  },
+  {
+    "slug": "alfred-nobel",
+    "name": "Alfred Nobel",
+    "category": "inventors",
+    "profession": "Chemist, Inventor & Engineer",
+    "industry": "Science & Industry",
+    "country": "Sweden",
+    "birthDate": "1833-10-21",
+    "deathDate": "1896-12-10",
+    "birthPlace": "Stockholm, Sweden",
+    "languages": [
+      "Swedish",
+      "Russian",
+      "French",
+      "English",
+      "German",
+      "Italian"
+    ],
+    "nickname": "",
+    "bio": "Alfred Bernhard Nobel was a Swedish chemist, inventor, engineer and businessman who held 355 patents during his life. He is best known for inventing dynamite, an explosive made using nitroglycerin that was patented in 1867, and he later invented gelignite in 1875 and ballistite in 1887. He owned the iron and steel company Bofors, which he developed into a major manufacturer of cannons and other armaments. Upon his death, Nobel donated his fortune to a foundation to fund the Nobel Prizes, and the synthetic element nobelium was named after him.",
+    "famousWorks": [
+      {
+        "year": 1867,
+        "title": "Dynamite (patented)"
+      },
+      {
+        "year": 1875,
+        "title": "Gelignite"
+      },
+      {
+        "year": 1887,
+        "title": "Ballistite"
+      },
+      {
+        "year": 1901,
+        "title": "Nobel Prizes first awarded (established by his will)"
+      }
+    ],
+    "awards": [
+      "Officer of the Order of Legion of Honour",
+      "Member of the Royal Swedish Academy of Sciences",
+      "The element nobelium named in his honour"
+    ],
+    "faq": [
+      {
+        "q": "When was Alfred Nobel born?",
+        "a": "Alfred Nobel was born on 21 October 1833 in Stockholm, Sweden, and died on 10 December 1896 in Sanremo, Italy."
+      },
+      {
+        "q": "What did Alfred Nobel invent?",
+        "a": "He invented dynamite, patented in 1867, and later invented gelignite in 1875 and ballistite in 1887. He held 355 patents in total."
+      },
+      {
+        "q": "Why are the Nobel Prizes named after Alfred Nobel?",
+        "a": "Upon his death, Nobel donated his fortune to a foundation to fund the Nobel Prizes, which annually recognize those who have conferred the greatest benefit to mankind."
+      }
+    ],
+    "related": [
+      "albert-einstein",
+      "sigmund-freud"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alfred_Nobel"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Alfred_Nobel3.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "erno-rubik",
+    "name": "Ernő Rubik",
+    "category": "inventors",
+    "profession": "Inventor, Architect and Professor",
+    "industry": "Puzzle Design",
+    "country": "Hungary",
+    "birthDate": "1944-07-13",
+    "birthPlace": "Budapest, Hungary",
+    "languages": [
+      "Hungarian",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Ernő Rubik is a Hungarian architect and inventor widely known for creating the Rubik's Cube in 1974, as well as Rubik's Magic and Rubik's Snake. He worked as a professor of architecture and design, and in 2009 he was appointed an honorary professor of Keimyung University in Daegu, South Korea. His cube became one of the best-selling puzzle toys in history.",
+    "famousWorks": [
+      {
+        "year": 1974,
+        "title": "Rubik's Cube"
+      },
+      {
+        "year": 1981,
+        "title": "Rubik's Snake"
+      },
+      {
+        "year": 1986,
+        "title": "Rubik's Magic"
+      }
+    ],
+    "awards": [
+      "Prize for the Reputation of Hungary (1997)",
+      "Kossuth Prize (2007)",
+      "Moholy-Nagy Prize (2008)"
+    ],
+    "faq": [
+      {
+        "q": "When did Ernő Rubik invent the Rubik's Cube?",
+        "a": "He created the Rubik's Cube in 1974."
+      },
+      {
+        "q": "What else did Ernő Rubik invent?",
+        "a": "He also created Rubik's Magic and Rubik's Snake."
+      },
+      {
+        "q": "Where was Ernő Rubik born?",
+        "a": "He was born on 13 July 1944 in Budapest, Hungary."
+      }
+    ],
+    "related": [
+      "albert-einstein"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ern%C5%91_Rubik"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/Erno_Rubik_Genius_Gala_2014.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "leonardo-da-vinci",
+    "name": "Leonardo da Vinci",
+    "category": "inventors",
+    "profession": "Polymath, Painter & Engineer",
+    "industry": "Renaissance Art & Science",
+    "country": "Italy",
+    "birthDate": "1452-04-15",
+    "deathDate": "1519-05-02",
+    "birthPlace": "Anchiano, Vinci, Tuscany, Italy",
+    "languages": [
+      "Italian"
+    ],
+    "nickname": "",
+    "bio": "Leonardo di ser Piero da Vinci was an Italian polymath of the High Renaissance active as a painter, draughtsman, engineer, scientist, anatomist, sculptor and architect. Born in or near Vinci in Tuscany, he was educated in Florence by the painter Andrea del Verrocchio and later worked in Milan and Florence. His notebooks contain drawings and notes on anatomy, astronomy, botany and engineering, and he is identified as one of the greatest painters in the history of Western art.",
+    "famousWorks": [
+      {
+        "year": 1489,
+        "title": "Lady with an Ermine"
+      },
+      {
+        "year": 1490,
+        "title": "Vitruvian Man"
+      },
+      {
+        "year": 1495,
+        "title": "The Last Supper"
+      },
+      {
+        "year": 1503,
+        "title": "Mona Lisa"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "When was Leonardo da Vinci born?",
+        "a": "Leonardo da Vinci was born on 15 April 1452 in or near Vinci, Tuscany, Italy."
+      },
+      {
+        "q": "When did Leonardo da Vinci die?",
+        "a": "He died on 2 May 1519 in France, where he had spent his last three years at the invitation of King Francis I."
+      },
+      {
+        "q": "What are Leonardo da Vinci's most famous paintings?",
+        "a": "His most famous works include the Mona Lisa and The Last Supper."
+      }
+    ],
+    "related": [
+      "albert-einstein",
+      "sigmund-freud"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leonardo_da_Vinci"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/16/Francesco_Melzi_-_Portrait_of_Leonardo_%28colour_correction%29.png",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

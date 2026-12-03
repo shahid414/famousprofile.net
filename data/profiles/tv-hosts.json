@@ -116,5 +116,62 @@
     ],
     "image": "/avatars/david-letterman.jpg",
     "imageCredit": "Wikimedia Commons / David Letterman"
+  },
+  {
+    "slug": "steve-irwin",
+    "name": "Steve Irwin",
+    "category": "tv-hosts",
+    "profession": "Conservationist & Television Host",
+    "industry": "Wildlife Television",
+    "country": "Australia",
+    "birthDate": "1962-02-22",
+    "deathDate": "2006-09-04",
+    "birthPlace": "Upper Ferntree Gully, Victoria, Australia",
+    "languages": [
+      "English"
+    ],
+    "nickname": "The Crocodile Hunter",
+    "bio": "Stephen Robert Irwin was an Australian conservationist, zookeeper, television personality and wildlife educator nicknamed the 'Crocodile Hunter'. He achieved international fame in the late 1990s through The Crocodile Hunter, the wildlife documentary series he co-hosted with his wife Terri. The couple co-owned and operated Australia Zoo in Beerwah, Queensland, and Irwin died on 4 September 2006 from a stingray injury while filming in the Great Barrier Reef.",
+    "famousWorks": [
+      {
+        "year": 1996,
+        "title": "The Crocodile Hunter"
+      },
+      {
+        "year": 1999,
+        "title": "Croc Files"
+      },
+      {
+        "year": 2002,
+        "title": "The Crocodile Hunter Diaries"
+      }
+    ],
+    "awards": [
+      "Queensland Australian of the Year award",
+      "star on Hollywood Walk of Fame"
+    ],
+    "faq": [
+      {
+        "q": "When was Steve Irwin born?",
+        "a": "Steve Irwin was born on 22 February 1962 in Upper Ferntree Gully, Victoria, Australia."
+      },
+      {
+        "q": "How did Steve Irwin die?",
+        "a": "He died on 4 September 2006 from an injury caused by a stingray while filming an underwater documentary in the Great Barrier Reef."
+      },
+      {
+        "q": "What was Steve Irwin's nickname?",
+        "a": "He was nicknamed the 'Crocodile Hunter', after his internationally broadcast wildlife documentary series."
+      }
+    ],
+    "related": [
+      "jackie-chan",
+      "bruce-lee"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Steve_Irwin"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Steve_Irwin_December_2005_%284x5_cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

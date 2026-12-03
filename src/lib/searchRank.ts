@@ -316,7 +316,17 @@ export function scoreLocalProfile(profile: Profile, intent: SearchIntent): numbe
   // profile's category slug only — a director whose bio mentions acting
   // must NOT appear in an actors search.
   if (intent.country && norm(profile.country) !== intent.country.toLowerCase()) return -1;
-  if (intent.profession && norm(profile.category) !== intent.profession.toLowerCase()) return -1;
+  if (intent.profession) {
+    const cat = norm(profile.category);
+    const want = intent.profession.toLowerCase();
+    // "athletes" is an umbrella intent: sportspeople are filed under their
+    // sport (footballers/cricketers/boxers/wrestlers), mirroring the
+    // Wikipedia-side ATHLETE_SYNONYMS. Added 2026-12-03 ("famous athletes
+    // from uruguay" returned no local profiles).
+    const sportsCats = ["athletes", "footballers", "cricketers", "boxers", "wrestlers"];
+    const ok = want === "athletes" ? sportsCats.includes(cat) : cat === want;
+    if (!ok) return -1;
+  }
   // Era intents are a HARD filter too: a profile that fails eraCompatible
   // must never appear in that era's result set (e.g. a 1966-born actor
   // must not appear in a "new generation" search, even if she is the
