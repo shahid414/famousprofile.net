@@ -7,6 +7,7 @@ import {
   getProfileBySlug,
   getCategoryBySlug,
   getRelatedProfiles,
+  getFeaturedProfiles,
   getProfilesByCategory,
   countryToSlug,
 } from "@/lib/data";
@@ -380,6 +381,202 @@ function RelatedStrip({ profiles }: { profiles: Profile[] }) {
   );
 }
 
+/* Bottom related-profiles row: always fill to a full desktop line
+   (8 cards) from existing local profiles only. Explicit related profiles
+   come first, then same category + country, same category, same country,
+   featured profiles, then the rest of the dataset in its stored order.
+   Self/duplicates are never shown; right-rail profiles are skipped
+   unless the dataset cannot otherwise fill the row. */
+const RELATED_ROW_TARGET = 8;
+
+const UK_COUNTRY_VARIANTS = new Set([
+  "United Kingdom",
+  "England",
+  "Scotland, United Kingdom",
+]);
+
+function countryMatches(a?: string, b?: string): boolean {
+  if (!a || !b) return false;
+  if (a === b) return true;
+  return UK_COUNTRY_VARIANTS.has(a) && UK_COUNTRY_VARIANTS.has(b);
+}
+
+function fillRelatedRow({
+  explicit = [],
+  category,
+  country,
+  hardExclude,
+  softExclude,
+}: {
+  explicit?: Profile[];
+  category?: string;
+  country?: string;
+  hardExclude: Set<string>;
+  softExclude?: Set<string>;
+}): Profile[] {
+  const selected: Profile[] = [];
+  const seen = new Set<string>();
+
+  const add = (profile: Profile | undefined, allowSoftExcluded = false) => {
+    if (!profile || selected.length >= RELATED_ROW_TARGET) return;
+    if (seen.has(profile.slug) || hardExclude.has(profile.slug)) return;
+    if (!allowSoftExcluded && softExclude?.has(profile.slug)) return;
+    seen.add(profile.slug);
+    selected.push(profile);
+  };
+
+  explicit.forEach((profile) => add(profile));
+
+  // Dedupe the pool by slug (dataset order is the deterministic tiebreak).
+  const pool: Profile[] = [];
+  const poolSeen = new Set<string>();
+  for (const profile of getAllProfiles()) {
+    if (poolSeen.has(profile.slug)) continue;
+    poolSeen.add(profile.slug);
+    pool.push(profile);
+  }
+
+  const tiers: ((profile: Profile) => boolean)[] = [];
+  if (category && country) {
+    tiers.push(
+      (p) => p.category === category && countryMatches(p.country, country)
+    );
+  }
+  if (category) tiers.push((p) => p.category === category);
+  if (country) tiers.push((p) => countryMatches(p.country, country));
+
+  const fillFromTiers = (allowSoftExcluded: boolean) => {
+    for (const tier of tiers) {
+      pool.filter(tier).forEach((profile) => add(profile, allowSoftExcluded));
+    }
+    getFeaturedProfiles(RELATED_ROW_TARGET).forEach((profile) =>
+      add(profile, allowSoftExcluded)
+    );
+    pool.forEach((profile) => add(profile, allowSoftExcluded));
+  };
+
+  fillFromTiers(false);
+  if (selected.length < RELATED_ROW_TARGET) fillFromTiers(true);
+  return selected;
+}
+
+/* Wikipedia-backed profiles have no local category/country fields, so
+   infer them (for related-row ordering only; nothing is displayed) from
+   the Wikipedia description, falling back to the start of the extract.
+   The earliest keyword in the text wins, e.g. "American actor and film
+   producer" -> actors / United States. No match -> featured/dataset fill. */
+const WIKI_CATEGORY_KEYWORDS: [RegExp, string][] = [
+  [/\b(actor|actress)\b/i, "actors"],
+  [/\b(singer|rapper|musician|songwriter|vocalist)\b/i, "singers"],
+  [/\bcricketer\b/i, "cricketers"],
+  [/\b(footballer|soccer player)\b/i, "footballers"],
+  [/\bboxer\b/i, "boxers"],
+  [/\bwrestler\b/i, "wrestlers"],
+  [
+    /\b(tennis player|basketball player|sprinter|swimmer|athlete|gymnast|golfer|mixed martial artist)\b/i,
+    "athletes",
+  ],
+  [/\bfilm director\b/i, "directors"],
+  [/\b(physician|surgeon|doctor)\b/i, "doctors"],
+  [
+    /\b(physicist|chemist|biologist|astronomer|scientist|mathematician)\b/i,
+    "scientists",
+  ],
+  [/\b(inventor|engineer)\b/i, "inventors"],
+  [/\b(author|novelist|poet|writer|playwright)\b/i, "writers"],
+  [
+    /\b(politician|president|prime minister|statesman|stateswoman)\b/i,
+    "politicians",
+  ],
+  [
+    /\b(businessman|businesswoman|entrepreneur|investor|ceo|founder)\b/i,
+    "business-leaders",
+  ],
+  [/\bmodel\b/i, "models"],
+  [/\bcomedian\b/i, "comedians"],
+  [/\b(journalist|broadcaster|news anchor)\b/i, "journalists"],
+  [/\b(lawyer|attorney)\b/i, "lawyers"],
+  [/\barchitect\b/i, "architects"],
+  [/\beconomist\b/i, "economists"],
+  [/\byoutuber\b/i, "youtubers"],
+  [/\b(television host|tv host|talk show host|presenter)\b/i, "tv-hosts"],
+];
+
+const WIKI_COUNTRY_ADJECTIVES: [RegExp, string][] = [
+  [/\bamerican\b/i, "United States"],
+  [/\bbritish\b/i, "United Kingdom"],
+  [/\benglish\b/i, "England"],
+  [/\bscottish\b/i, "United Kingdom"],
+  [/\bindian\b/i, "India"],
+  [/\bpakistani\b/i, "Pakistan"],
+  [/\baustralian\b/i, "Australia"],
+  [/\bitalian\b/i, "Italy"],
+  [/\bgerman\b/i, "Germany"],
+  [/\bspanish\b/i, "Spain"],
+  [/\bcanadian\b/i, "Canada"],
+  [/\bsouth african\b/i, "South Africa"],
+  [/\buruguayan\b/i, "Uruguay"],
+  [/\bfrench\b/i, "France"],
+  [/\bbrazilian\b/i, "Brazil"],
+  [/\b(argentine|argentinian)\b/i, "Argentina"],
+  [/\bhong kong\b/i, "Hong Kong"],
+  [/\birish\b/i, "Ireland"],
+  [/\bdanish\b/i, "Denmark"],
+  [/\bmexican\b/i, "Mexico"],
+  [/\baustrian\b/i, "Austria"],
+  [/\bgreek\b/i, "Greece"],
+  [/\bhungarian\b/i, "Hungary"],
+  [/\bswedish\b/i, "Sweden"],
+  [/\biranian\b/i, "Iran"],
+  [/\bportuguese\b/i, "Portugal"],
+  [/\bmalaysian\b/i, "Malaysia"],
+  [/\begyptian\b/i, "Egypt"],
+  [/\bcroatian\b/i, "Croatia"],
+  [/\bdutch\b/i, "Netherlands"],
+  [/\bsouth korean\b/i, "South Korea"],
+  [/\bjamaican\b/i, "Jamaica"],
+  [/\bsri lankan\b/i, "Sri Lanka"],
+  [/\bnew zealand\b/i, "New Zealand"],
+  [/\bpolish\b/i, "Poland"],
+  [/\bchilean\b/i, "Chile"],
+  [/\bchinese\b/i, "China"],
+  [/\bnorwegian\b/i, "Norway"],
+  [/\bbelgian\b/i, "Belgium"],
+  [/\brussian\b/i, "Russia"],
+  [/\bbarbadian\b/i, "Barbados"],
+  [/\bcolombian\b/i, "Colombia"],
+];
+
+function earliestKeywordMatch(
+  text: string,
+  keywords: [RegExp, string][]
+): string | undefined {
+  let best: { index: number; value: string } | undefined;
+  for (const [pattern, value] of keywords) {
+    const match = pattern.exec(text);
+    if (match && (!best || match.index < best.index)) {
+      best = { index: match.index, value };
+    }
+  }
+  return best?.value;
+}
+
+function inferWikiCategoryCountry(wiki: WikiProfileData): {
+  category?: string;
+  country?: string;
+} {
+  const description = wiki.description || "";
+  const lead = (wiki.extract || "").slice(0, 300);
+  return {
+    category:
+      earliestKeywordMatch(description, WIKI_CATEGORY_KEYWORDS) ||
+      earliestKeywordMatch(lead, WIKI_CATEGORY_KEYWORDS),
+    country:
+      earliestKeywordMatch(description, WIKI_COUNTRY_ADJECTIVES) ||
+      earliestKeywordMatch(lead, WIKI_COUNTRY_ADJECTIVES),
+  };
+}
+
 function FaqPanel({ faq }: { faq: { q: string; a: string }[] }) {
   if (!faq || faq.length === 0) return null;
   return (
@@ -479,11 +676,19 @@ export default async function UniversalPersonPage({ params }: Props) {
   // SCENARIO 1: Published Local Directory Profile (Curated with complete assets)
   if (localProfile) {
     const category = getCategoryBySlug(localProfile.category);
-    const relatedProfiles = getRelatedProfiles(localProfile.related);
-    const relatedSlugs = new Set(relatedProfiles.map((p) => p.slug));
+    const explicitRelated = getRelatedProfiles(localProfile.related);
+    const relatedSlugs = new Set(explicitRelated.map((p) => p.slug));
     const categoryPeers = getProfilesByCategory(localProfile.category)
       .filter((p) => p.slug !== localProfile.slug && !relatedSlugs.has(p.slug))
       .slice(0, 3);
+    // Fill the bottom row to a full line, skipping right-rail duplicates.
+    const relatedProfiles = fillRelatedRow({
+      explicit: explicitRelated,
+      category: localProfile.category,
+      country: localProfile.country,
+      hardExclude: new Set([localProfile.slug]),
+      softExclude: new Set(categoryPeers.map((p) => p.slug)),
+    });
     const isDeceased = Boolean(localProfile.deathDate);
 
     // Schema.org Person JSON-LD
@@ -790,9 +995,23 @@ export default async function UniversalPersonPage({ params }: Props) {
     notFound();
   }
 
-  // Related personalities from local database to give internal link value
-  const allProfiles = getAllProfiles();
-  const relatedPersonalities = allProfiles.slice(0, 3);
+  // Related personalities from local database to give internal link value:
+  // fill the bottom row to a full line, ordered by the category/country
+  // inferred from the Wikipedia description where available.
+  const inferred = inferWikiCategoryCountry(wiki);
+  const wikiNameKey = stripDiacritics(wiki.title.toLowerCase()).trim();
+  const relatedPersonalities = fillRelatedRow({
+    category: inferred.category,
+    country: inferred.country,
+    hardExclude: new Set([
+      params.slug,
+      ...getAllProfiles()
+        .filter(
+          (p) => stripDiacritics(p.name.toLowerCase()).trim() === wikiNameKey
+        )
+        .map((p) => p.slug),
+    ]),
+  });
 
   // Dynamic FAQs for structured data and FAQ Accordion
   const wikiFaqs = [

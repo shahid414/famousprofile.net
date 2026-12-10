@@ -836,8 +836,11 @@ html.dark [class~="dark:focus-within:border-indigo-400"]:focus-within {border-co
   font-size: 24px; font-weight: 600; letter-spacing: .03em; color: #ef7622; margin: 0 0 16px;
 }
 .pb-profile-strip-row {
-  display: grid; gap: 15px; justify-content: start;
-  grid-template-columns: repeat(auto-fill, 145px);
+  display: grid; gap: 15px;
+  /* Fluid columns: 8 filled cards span the full row on desktop
+     (~139px each inside the 1216px content column), wrapping to
+     fewer, readable columns on narrower screens. */
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
 }
 .pb-profile-strip-card { display: block; min-width: 0; }
 .pb-profile-strip-img { position: relative; aspect-ratio: 3 / 5; background: #242424; overflow: hidden; }
@@ -865,6 +868,5 @@ html.dark [class~="dark:focus-within:border-indigo-400"]:focus-within {border-co
   .pb-profile-grid { grid-template-columns: minmax(0, 1fr); padding-top: 16px; }
   .pb-profile-split { grid-template-columns: 135px minmax(0, 1fr); max-width: 420px; }
   .pb-profile-panel { padding: 20px 16px; }
-  .pb-profile-strip-row { grid-template-columns: repeat(auto-fill, 140px); gap: 15px; }
   .pb-profile-bottom-search { padding: 20px 16px; }
 }
