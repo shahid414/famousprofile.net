@@ -32,12 +32,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${category.title} Profiles - Biographies & Facts`,
     description: category.seoDescription,
     alternates: {
-      canonical: `https://profilebook.org/category/${params.slug}`,
+      canonical: `https://famousprofile-net.vercel.app/category/${params.slug}`,
     },
     openGraph: {
       title: `${category.title} - ProfileBook`,
       description: category.seoDescription,
-      url: `https://profilebook.org/category/${params.slug}`,
+      url: `https://famousprofile-net.vercel.app/category/${params.slug}`,
     },
   };
 }

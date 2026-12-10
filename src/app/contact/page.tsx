@@ -7,6 +7,8 @@ import { Mail, Clock, ShieldCheck, Sparkles } from "lucide-react";
 export const metadata: Metadata = {
   title: "Contact & Corrections - ProfileBook",
   description: "Submit fact corrections, profile addition suggestions, or removal requests to the ProfileBook editorial team.",
+  alternates: { canonical: "https://famousprofile-net.vercel.app/contact" },
+  openGraph: { url: "https://famousprofile-net.vercel.app/contact" },
 };
 
 export default function ContactPage() {

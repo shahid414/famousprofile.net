@@ -2,7 +2,6 @@ const fs = require("fs");
 const path = require("path");
 
 const baseUrl = "https://famousprofile-net.vercel.app";
-const today = new Date().toISOString(); // Full ISO datetime
 
 function countryToSlug(country) {
   return country
@@ -37,9 +36,12 @@ const profileFiles = fs.readdirSync(profilesDir).filter((f) => f.endsWith(".json
 const profiles = [];
 const countrySet = new Set();
 
+const seenSlugs = new Set();
 profileFiles.forEach((file) => {
   const list = JSON.parse(fs.readFileSync(path.join(profilesDir, file), "utf8"));
   list.forEach((p) => {
+    if (seenSlugs.has(p.slug)) return;
+    seenSlugs.add(p.slug);
     profiles.push(p);
     if (p.country) {
       countrySet.add(p.country.trim());
@@ -58,7 +60,6 @@ xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
 staticPages.forEach((p) => {
   xml += `  <url>\n`;
   xml += `    <loc>${baseUrl}${p.path}</loc>\n`;
-  xml += `    <lastmod>${today}</lastmod>\n`;
   xml += `    <changefreq>${p.changefreq}</changefreq>\n`;
   xml += `    <priority>${p.priority}</priority>\n`;
   xml += `  </url>\n`;
@@ -68,7 +69,6 @@ staticPages.forEach((p) => {
 categories.forEach((cat) => {
   xml += `  <url>\n`;
   xml += `    <loc>${baseUrl}/category/${cat.slug}</loc>\n`;
-  xml += `    <lastmod>${today}</lastmod>\n`;
   xml += `    <changefreq>weekly</changefreq>\n`;
   xml += `    <priority>0.9</priority>\n`;
   xml += `  </url>\n`;
@@ -78,7 +78,6 @@ categories.forEach((cat) => {
 profiles.forEach((p) => {
   xml += `  <url>\n`;
   xml += `    <loc>${baseUrl}/people/${p.slug}</loc>\n`;
-  xml += `    <lastmod>${today}</lastmod>\n`;
   xml += `    <changefreq>weekly</changefreq>\n`;
   xml += `    <priority>0.8</priority>\n`;
   xml += `  </url>\n`;
@@ -89,7 +88,6 @@ countries.forEach((country) => {
   const slug = countryToSlug(country);
   xml += `  <url>\n`;
   xml += `    <loc>${baseUrl}/countries/${slug}</loc>\n`;
-  xml += `    <lastmod>${today}</lastmod>\n`;
   xml += `    <changefreq>weekly</changefreq>\n`;
   xml += `    <priority>0.7</priority>\n`;
   xml += `  </url>\n`;

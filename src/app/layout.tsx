@@ -3,9 +3,10 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import SplashScreen from "@/components/SplashScreen";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://profilebook.org"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "ProfileBook - Discover Profiles of Famous People Worldwide",
     template: "%s | ProfileBook",
@@ -29,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://profilebook.org",
+    url: SITE_URL,
     siteName: "ProfileBook",
     title: "ProfileBook - Famous People Directory Worldwide",
     description:

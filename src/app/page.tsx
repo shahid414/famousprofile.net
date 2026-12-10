@@ -7,11 +7,17 @@ import {
   getAllCountries,
   getProfilesByCategory,
 } from "@/lib/data";
+import type { Metadata } from "next";
 import WikiLiveSearch from "@/components/WikiLiveSearch";
 import SearchBar from "@/components/SearchBar";
 import CategoryCard from "@/components/CategoryCard";
 import ProfileCard from "@/components/ProfileCard";
 import { Sparkles, Globe, Clock, Layers, ShieldCheck, Flame, Compass } from "lucide-react";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "https://famousprofile-net.vercel.app" },
+  openGraph: { url: "https://famousprofile-net.vercel.app" },
+};
 
 export default function HomePage() {
   const categories = getAllCategories();

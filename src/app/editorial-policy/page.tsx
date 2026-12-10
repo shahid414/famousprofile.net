@@ -8,12 +8,12 @@ export const metadata: Metadata = {
   description:
     "Learn about ProfileBook's editorial guidelines, factual verification standards, neutrality policies, and rapid factual correction workflows.",
   alternates: {
-    canonical: "https://profilebook.org/editorial-policy",
+    canonical: "https://famousprofile-net.vercel.app/editorial-policy",
   },
   openGraph: {
     title: "Editorial Policy | ProfileBook",
     description: "Our standards of factual accuracy, neutrality, and transparent sourcing.",
-    url: "https://profilebook.org/editorial-policy",
+    url: "https://famousprofile-net.vercel.app/editorial-policy",
   },
 };
 

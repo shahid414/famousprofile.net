@@ -8,6 +8,8 @@ import { Globe, Users, Sparkles } from "lucide-react";
 export const metadata: Metadata = {
   title: "Browse by Country - Personalities Worldwide",
   description: "Explore famous people, world leaders, athletes, and pioneers organized by their country of origin.",
+  alternates: { canonical: "https://famousprofile-net.vercel.app/countries" },
+  openGraph: { url: "https://famousprofile-net.vercel.app/countries" },
 };
 
 export default function CountriesIndexPage() {

@@ -288,13 +288,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: `${localProfile.name} - Biography, Facts & Career Highlights`,
       description,
       alternates: {
-        canonical: `https://profilebook.org/people/${localProfile.slug}`,
+        canonical: `https://famousprofile-net.vercel.app/people/${localProfile.slug}`,
       },
       openGraph: {
         title: `${localProfile.name} | ProfileBook`,
         description,
         type: "profile",
-        url: `https://profilebook.org/people/${localProfile.slug}`,
+        url: `https://famousprofile-net.vercel.app/people/${localProfile.slug}`,
         images: localProfile.image ? [{ url: localProfile.image, alt: localProfile.name }] : [],
       },
       twitter: {
@@ -325,13 +325,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${wiki.title} - Biography, Career & Facts`,
     description,
     alternates: {
-      canonical: `https://profilebook.org/people/${params.slug}`,
+      canonical: `https://famousprofile-net.vercel.app/people/${params.slug}`,
     },
     openGraph: {
       title: `${wiki.title} | ProfileBook`,
       description,
       type: "profile",
-      url: `https://profilebook.org/people/${params.slug}`,
+      url: `https://famousprofile-net.vercel.app/people/${params.slug}`,
       images: wiki.image ? [{ url: wiki.image, alt: wiki.title }] : [],
     },
     twitter: {
@@ -375,7 +375,7 @@ export default async function UniversalPersonPage({ params }: Props) {
       },
       knowsLanguage: localProfile.languages,
       sameAs: localProfile.sources,
-      mainEntityOfPage: `https://profilebook.org/people/${localProfile.slug}`,
+      mainEntityOfPage: `https://famousprofile-net.vercel.app/people/${localProfile.slug}`,
     };
 
     // BreadcrumbList JSON-LD
@@ -387,13 +387,13 @@ export default async function UniversalPersonPage({ params }: Props) {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://profilebook.org",
+          item: "https://famousprofile-net.vercel.app",
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Famous Personalities",
-          item: "https://profilebook.org/people",
+          item: "https://famousprofile-net.vercel.app/people",
         },
         ...(category
           ? [
@@ -401,13 +401,13 @@ export default async function UniversalPersonPage({ params }: Props) {
                 "@type": "ListItem",
                 position: 3,
                 name: category.title,
-                item: `https://profilebook.org/category/${category.slug}`,
+                item: `https://famousprofile-net.vercel.app/category/${category.slug}`,
               },
               {
                 "@type": "ListItem",
                 position: 4,
                 name: localProfile.name,
-                item: `https://profilebook.org/people/${localProfile.slug}`,
+                item: `https://famousprofile-net.vercel.app/people/${localProfile.slug}`,
               },
             ]
           : [
@@ -415,7 +415,7 @@ export default async function UniversalPersonPage({ params }: Props) {
                 "@type": "ListItem",
                 position: 3,
                 name: localProfile.name,
-                item: `https://profilebook.org/people/${localProfile.slug}`,
+                item: `https://famousprofile-net.vercel.app/people/${localProfile.slug}`,
               },
             ]),
       ],
@@ -704,7 +704,7 @@ export default async function UniversalPersonPage({ params }: Props) {
     ...(wiki.birthYear ? { birthDate: wiki.birthYear } : {}),
     ...(wiki.deathYear ? { deathDate: wiki.deathYear } : {}),
     sameAs: [wiki.sourceUrl],
-    mainEntityOfPage: `https://profilebook.org/people/${params.slug}`,
+    mainEntityOfPage: `https://famousprofile-net.vercel.app/people/${params.slug}`,
   };
 
   // BreadcrumbList JSON-LD
@@ -716,19 +716,19 @@ export default async function UniversalPersonPage({ params }: Props) {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://profilebook.org",
+        item: "https://famousprofile-net.vercel.app",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Famous Personalities",
-        item: "https://profilebook.org/people",
+        item: "https://famousprofile-net.vercel.app/people",
       },
       {
         "@type": "ListItem",
         position: 3,
         name: wiki.title,
-        item: `https://profilebook.org/people/${params.slug}`,
+        item: `https://famousprofile-net.vercel.app/people/${params.slug}`,
       },
     ],
   };

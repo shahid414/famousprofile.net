@@ -11,13 +11,13 @@ export const metadata: Metadata = {
   description:
     "Explore the comprehensive directory of famous people, world leaders, iconic athletes, Nobel laureates, scientists, and creators documented on ProfileBook.",
   alternates: {
-    canonical: "https://profilebook.org/people",
+    canonical: "https://famousprofile-net.vercel.app/people",
   },
   openGraph: {
     title: "Famous Personalities Directory | ProfileBook",
     description:
       "Explore curated profiles, biographies, and career highlights of iconic figures worldwide.",
-    url: "https://profilebook.org/people",
+    url: "https://famousprofile-net.vercel.app/people",
   },
 };
 

@@ -5,6 +5,8 @@ import SearchBar from "@/components/SearchBar";
 export const metadata: Metadata = {
   title: "Privacy Policy - ProfileBook",
   description: "ProfileBook privacy policy regarding data collection, cookies, and local theme preferences.",
+  alternates: { canonical: "https://famousprofile-net.vercel.app/privacy-policy" },
+  openGraph: { url: "https://famousprofile-net.vercel.app/privacy-policy" },
 };
 
 export default function PrivacyPolicyPage() {

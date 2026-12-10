@@ -7,6 +7,8 @@ import { AlertTriangle, ShieldCheck, Mail, Sparkles } from "lucide-react";
 export const metadata: Metadata = {
   title: "Disclaimer & Corrections Policy - ProfileBook",
   description: "Legal disclaimer regarding public information compilation, copyright, error corrections, and profile removals.",
+  alternates: { canonical: "https://famousprofile-net.vercel.app/disclaimer" },
+  openGraph: { url: "https://famousprofile-net.vercel.app/disclaimer" },
 };
 
 export default function DisclaimerPage() {

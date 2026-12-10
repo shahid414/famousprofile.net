@@ -19,13 +19,13 @@ export default function Breadcrumbs({ items }: Props) {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://profilebook.org",
+        item: "https://famousprofile-net.vercel.app",
       },
       ...items.map((item, idx) => ({
         "@type": "ListItem",
         position: idx + 2,
         name: item.label,
-        ...(item.href ? { item: `https://profilebook.org${item.href}` } : {}),
+        ...(item.href ? { item: `https://famousprofile-net.vercel.app${item.href}` } : {}),
       })),
     ],
   };

@@ -8,12 +8,12 @@ export const metadata: Metadata = {
   description:
     "Explanation of ProfileBook's compliance with Wikipedia's Creative Commons CC BY-SA 4.0 license, Wikimedia Commons media usage, and citation attribution standards.",
   alternates: {
-    canonical: "https://profilebook.org/attribution-policy",
+    canonical: "https://famousprofile-net.vercel.app/attribution-policy",
   },
   openGraph: {
     title: "Sources & Attribution Policy | ProfileBook",
     description: "Creative Commons and Wikimedia Commons licensing transparency on ProfileBook.",
-    url: "https://profilebook.org/attribution-policy",
+    url: "https://famousprofile-net.vercel.app/attribution-policy",
   },
 };
 

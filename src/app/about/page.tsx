@@ -6,6 +6,8 @@ import { BookOpen, ShieldCheck, Database, Award } from "lucide-react";
 export const metadata: Metadata = {
   title: "About Us - ProfileBook Biographical Directory",
   description: "Learn about the ProfileBook mission to build an accessible, accurate, and completely transparent encyclopedia of world-renowned figures.",
+  alternates: { canonical: "https://famousprofile-net.vercel.app/about" },
+  openGraph: { url: "https://famousprofile-net.vercel.app/about" },
 };
 
 export default function AboutPage() {
