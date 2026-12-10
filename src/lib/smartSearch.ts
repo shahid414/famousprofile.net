@@ -27,6 +27,8 @@ import { isFamousPersonality } from "@/lib/wikiFilter";
 import { buildDiscoveryQueries } from "./wikiDiscovery";
 import {
   parseSearchIntent,
+  personNameCandidate,
+  eraWordAtNameTail,
   findDemonymMentions,
   demonymFor,
   normalizeCountryForMatch,
@@ -203,6 +205,40 @@ async function fetchWikiPages(query: string, limit = 40): Promise<RawWikiPage[]>
 }
 
 /**
+ * Wikipedia's own "did you mean" suggestion for a query, via the
+ * MediaWiki search API (list=search returns searchinfo.suggestion).
+ * This is how a misspelling of a person who is NOT in the local
+ * dataset ("Gandi", "Mahatna Gandi") can still resolve: Wikipedia
+ * suggests the corrected spelling, we fetch that, and the unchanged
+ * name-relevance gate decides whether the article really is the
+ * requested person. No profile or spelling is invented locally.
+ * Returns null on any failure (offline, no suggestion, bad shape).
+ */
+async function fetchWikiSuggestion(query: string): Promise<string | null> {
+  const endpoint =
+    "https://en.wikipedia.org/w/api.php?action=query&list=search" +
+    `&srsearch=${encodeURIComponent(query)}&srinfo=suggestion&srlimit=1` +
+    "&format=json&formatversion=2";
+  try {
+    const res = await fetch(endpoint, {
+      headers: { "User-Agent": WIKI_USER_AGENT, Accept: "application/json" },
+      next: { revalidate: 60 },
+    });
+    if (!res.ok) return null;
+    const data = await res.json();
+    const suggestion = data?.query?.searchinfo?.suggestion;
+    if (typeof suggestion !== "string") return null;
+    const trimmed = suggestion.trim();
+    if (!trimmed || trimmed.toLowerCase() === query.trim().toLowerCase()) {
+      return null;
+    }
+    return trimmed;
+  } catch {
+    return null;
+  }
+}
+
+/**
  * Deep-discovery pool cache (server-side, in-memory).
  *
  * A deep run fires 12-16 parallel Wikipedia queries and takes 1-3s. The
@@ -308,7 +344,60 @@ export async function smartSearch(
   const query = (rawQuery || "").trim();
   const countries = getAllCountries().map((c) => c.country);
   const categories = getAllCategories().map((c) => c.slug);
-  const intent = parseSearchIntent(query, { countries, categories });
+  let intent = parseSearchIntent(query, { countries, categories });
+
+  // Name rescue: a person's name can contain a country/profession/era
+  // word, which the parser strips as an intent signal ("Michael
+  // Jordan" -> country Jordan + person "michael", so every Michael
+  // outranked him; "Angus Young" -> era modern + "angus"). When the
+  // full typing (filler removed, intent words kept) matches a known
+  // local profile's name clearly better than the stripped parse, the
+  // typing IS that person's name: search it as a pure person query.
+  // Context typings are unaffected — "Mexican Einstein" and
+  // "Einstein scientist" do not match any full name, so their
+  // country/profession parse stands. Only runs when a person leftover
+  // exists, so bare country/profession/era searches never change.
+  const allProfiles = getAllProfiles();
+  const nameCandidate =
+    intent.kind === "person" && intent.personQuery
+      ? personNameCandidate(query)
+      : "";
+  if (intent.kind === "person" && intent.personQuery) {
+    const candidate = nameCandidate;
+    if (candidate && candidate !== intent.personQuery) {
+      let bestFull = 0;
+      let bestStripped = 0;
+      for (const p of allProfiles) {
+        bestFull = Math.max(
+          bestFull,
+          scoreNameMatch(candidate, p.name),
+          p.nickname ? scoreNameMatch(candidate, p.nickname) : 0
+        );
+        bestStripped = Math.max(
+          bestStripped,
+          scoreNameMatch(intent.personQuery, p.name),
+          p.nickname ? scoreNameMatch(intent.personQuery, p.nickname) : 0
+        );
+      }
+      if (
+        (bestFull >= 80 && bestFull > bestStripped) ||
+        (bestFull >= 65 && bestFull >= bestStripped + 8)
+      ) {
+        intent = {
+          ...intent,
+          kind: "person",
+          country: null,
+          demonym: null,
+          profession: null,
+          professionWord: null,
+          professionSynonyms: null,
+          era: null,
+          personQuery: candidate,
+          wikiQueries: [query],
+        };
+      }
+    }
+  }
 
   const empty: SmartSearchResult = {
     query,
@@ -335,9 +424,8 @@ export async function smartSearch(
   }
 
   // ---- Local search: score every profile, then diversity-select ----
-  const allProfiles = getAllProfiles();
   const seenSlugs = new Set<string>();
-  const scored = allProfiles
+  let scored = allProfiles
     .map((p) => ({ profile: p, score: scoreLocalProfile(p, intent) }))
     .filter((s) => s.score >= 0)
     .sort((a, b) => b.score - a.score || a.profile.name.localeCompare(b.profile.name))
@@ -349,9 +437,17 @@ export async function smartSearch(
       seenSlugs.add(s.profile.slug);
       return true;
     });
-  const localTotal = scored.length;
+  // Person search with a confident top hit (exact/full-name/prefix,
+  // >= 85): drop weak fuzzy strangers (< 70) below it ("Cristiano" must not
+  // list Christiane Amanpour under Cristiano Ronaldo). When the top
+  // hit itself is fuzzy, near-miss suggestions stay — they may be
+  // what the user meant.
+  if (intent.kind === "person" && scored.length > 0 && scored[0].score >= 85) {
+    scored = scored.filter((s) => s.score >= 70);
+  }
+  let localTotal = scored.length;
   const selected = selectDiverse(scored, localCap, intent);
-  const local = selected.map((s) => toLocalItem(s.profile));
+  let local = selected.map((s) => toLocalItem(s.profile));
 
   // ---- Wikipedia discovery with intent-derived queries ----
   let wikipedia: WikiSearchItem[] = [];
@@ -409,6 +505,9 @@ export async function smartSearch(
     interface ScoredWiki {
       page: RawWikiPage;
       score: number;
+      /** Person intents: title-match score (>= 60), or 30/15 for an
+       *  exact/fuzzy excerpt-only match. 0 for non-person intents. */
+      titleScore: number;
       birthYear: number | null;
       deathYear: number | null;
       queryIndex: number;
@@ -461,15 +560,55 @@ export async function smartSearch(
         if (intent.kind === "person" && intent.personQuery) {
           const titleBase = page.title.replace(/\([^)]*\)\s*$/, "").trim();
           personTitleScore = scoreNameMatch(intent.personQuery, titleBase);
+          // The parser may have stripped an intent word that is really
+          // part of the name ("Angus Young" -> era + "angus",
+          // "Michael Jordan" -> country + "michael"; the local name
+          // rescue cannot help when the person is Wikipedia-only).
+          // Score the full typing too and keep the better match, so
+          // the exact-title article outranks a longer name sharing
+          // the stripped token ("Angus Scott-Young"). Context typings
+          // are unaffected: "Mexican Einstein" matches no full title,
+          // so the stripped score stands.
+          if (nameCandidate && nameCandidate !== intent.personQuery) {
+            personTitleScore = Math.max(
+              personTitleScore,
+              scoreNameMatch(nameCandidate, titleBase)
+            );
+          }
           if (personTitleScore < 60) {
             const excerptLeadTokens = nameTokens(
               (page.excerpt ? stripHtml(page.excerpt) : "").slice(0, 200)
             );
-            const excerptHasName =
-              personTokens.length > 0 &&
-              personTokens.every((t) => excerptLeadTokens.includes(t));
-            if (!excerptHasName) return;
-            personTitleScore = 15; // excerpt-only match: related, ranks low
+            // Every name token must appear in the excerpt lead. A fuzzy
+            // excerpt token must be a CLOSE typo (score >= 75, e.g.
+            // "tesfay" ~ "tesfaye" = 85) and longer than 3 letters:
+            // the looser >= 60 gate let relatives and strangers in on
+            // a near-surname ("Mahatma Gandi" -> Kasturba Gandhi's
+            // excerpt, "SRK" -> unrelated excerpts containing a
+            // 1-edit token), burying the intended person. Short
+            // tokens / acronyms therefore need an exact excerpt hit.
+            const excerptKinds = personTokens.map((t) =>
+              excerptLeadTokens.includes(t)
+                ? "exact"
+                : t.length > 3 &&
+                    excerptLeadTokens.some(
+                      (et) => scoreNameMatch(t, et) >= 75
+                    )
+                  ? "fuzzy"
+                  : null
+            );
+            if (
+              personTokens.length === 0 ||
+              excerptKinds.some((k) => k === null)
+            ) {
+              return;
+            }
+            // Excerpt-only match ranks below every title match; an
+            // all-exact excerpt (real name of a stage-named person,
+            // "Abel Tesfaye" -> "The Weeknd") outranks a fuzzy one.
+            personTitleScore = excerptKinds.every((k) => k === "exact")
+              ? 30
+              : 15;
           }
         }
         // Country intents: the result's PRIMARY association must be that
@@ -554,41 +693,140 @@ export async function smartSearch(
           description: page.description,
           excerpt: page.excerpt,
         });
-        if (intent.era) {
+        // Era filter, except when the era word is the surname tail of
+        // the typed name ("Angus Young"): filtering by it would
+        // exclude the requested person himself.
+        const eraFromSurname =
+          intent.kind === "person" &&
+          nameCandidate !== intent.personQuery &&
+          eraWordAtNameTail(nameCandidate, intent.era);
+        if (intent.era && !eraFromSurname) {
           if (years.birthYear === null && years.deathYear === null) return;
           if (!wikiEraCompatible(years.birthYear, years.deathYear !== null, intent.era)) return;
         }
         afterEra++;
         seenWikiNames.add(normName);
-        // Base score: Wikipedia relevance order (first query wins ties).
-        let score = 100 - qi * 5 - pi * 2;
-        // Person intents: the name-match quality dominates Wikipedia's
-        // order, so the exact-title article leads the Wikipedia section.
-        if (personTitleScore > 0) score += personTitleScore;
         const { birthYear, deathYear } = years;
-        score += Math.max(-25, Math.min(25, eraBonus(birthYear, deathYear !== null, intent.era)));
-        // Profession-word bonus (e.g. description "Mexican actor" for an actors search).
-        if (intent.professionWord) {
-          const hay = `${page.title} ${page.description || ""}`.toLowerCase();
-          const w = intent.professionWord.toLowerCase();
-          if (hay.includes(w) || hay.includes(`${w}s`)) score += 10;
+        let score: number;
+        if (intent.kind === "person") {
+          // Person intents: name-match quality DOMINATES Wikipedia's
+          // relevance order (x3, position only a tie-breaker), so an
+          // exact-title article always leads — previously the
+          // position penalty (2/result) could bury "Angus Young"
+          // (title 100, deep in Wikipedia's list) under "Angus
+          // Scott-Young" (title 80, listed first). Era is only a
+          // nudge here; it must not overturn the name match.
+          score =
+            personTitleScore * 3 -
+            pi -
+            qi * 2 +
+            Math.max(
+              -5,
+              Math.min(
+                5,
+                eraBonus(birthYear, deathYear !== null, intent.era)
+              )
+            );
+        } else {
+          // Base score: Wikipedia relevance order (first query wins ties).
+          score = 100 - qi * 5 - pi * 2;
+          score += Math.max(-25, Math.min(25, eraBonus(birthYear, deathYear !== null, intent.era)));
+          // Profession-word bonus (e.g. description "Mexican actor" for an actors search).
+          if (intent.professionWord) {
+            const hay = `${page.title} ${page.description || ""}`.toLowerCase();
+            const w = intent.professionWord.toLowerCase();
+            if (hay.includes(w) || hay.includes(`${w}s`)) score += 10;
+          }
         }
-        candidates.push({ page, score, birthYear, deathYear, queryIndex: qi });
+        candidates.push({
+          page,
+          score,
+          titleScore: personTitleScore,
+          birthYear,
+          deathYear,
+          queryIndex: qi,
+        });
       });
     };
     pagesPerQuery.forEach((pages, qi) => processPages(pages, qi));
 
-    // Typo fallback (person intents only): if the raw query produced no
-    // usable Wikipedia candidate — Wikipedia returns nothing for
-    // "Cristiano Ronlado" and junk for "Elon Msk" — retry once with the
-    // longest name token ("Cristiano", "Elon"), which Wikipedia resolves
-    // to the right person; the name-relevance gate above (fuzzy token
-    // matching) then keeps only the genuinely matching articles. One
-    // extra fetch, only on the zero-result path.
-    if (intent.kind === "person" && candidates.length === 0 && personTokens.length >= 2) {
-      const longest = [...personTokens].sort((a, b) => b.length - a.length)[0];
-      const fallbackPages = await fetchWikiPages(longest, fetchLimit);
-      processPages(fallbackPages, wikiQueries.length);
+    // Typo fallback (person intents only): if the raw query produced
+    // no TITLE match — Wikipedia returns nothing for a joined typing
+    // ("michaeljordan", "mahatmagandhi") and only excerpt-mention
+    // junk for "Angus Yong" / "Abel Tesfay", even though a candidate
+    // or two slipped through — retry with the longest name token
+    // ("Cristiano", "Elon"), which Wikipedia resolves to the right
+    // person; with Wikipedia's own did-you-mean suggestion for the
+    // full typing ("michaeljordan" -> "michael jordan",
+    // "angus yong" -> "angus young", for people absent from the
+    // local dataset); then with the remaining name token (both words
+    // misspelled). The name-relevance gate above (fuzzy matching
+    // against the ORIGINAL typing) keeps only genuinely matching
+    // articles, so a wrong suggestion can never surface a stranger,
+    // and title-score-dominant ranking puts the resolved person
+    // first. The suggestion is fetched even when the longest token
+    // IS the whole query (joined names) — the previous zero-result
+    // loop skipped it in exactly that case. Extra fetches happen
+    // only when no title match exists and stop at the first one.
+    const hasTitleMatch = () =>
+      candidates.some((c) => c.titleScore >= 60);
+    if (
+      intent.kind === "person" &&
+      personTokens.length >= 1 &&
+      !hasTitleMatch()
+    ) {
+      const tried = new Set(wikiQueries.map((q) => q.toLowerCase()));
+      const tokenQueries = Array.from(new Set(personTokens))
+        .filter((t) => t.length >= 3 && !tried.has(t.toLowerCase()))
+        .sort((a, b) => b.length - a.length)
+        .slice(0, 2);
+      let fallbackQi = wikiQueries.length;
+      // Longest-token pages and the suggestion lookup in parallel.
+      const [suggestion, firstTokenPages] = await Promise.all([
+        fetchWikiSuggestion(intent.personQuery || query),
+        tokenQueries[0]
+          ? fetchWikiPages(tokenQueries[0], fetchLimit)
+          : Promise.resolve(null),
+      ]);
+      if (firstTokenPages) {
+        tried.add(tokenQueries[0].toLowerCase());
+        processPages(firstTokenPages, fallbackQi++);
+      }
+      if (
+        !hasTitleMatch() &&
+        suggestion &&
+        !tried.has(suggestion.toLowerCase())
+      ) {
+        tried.add(suggestion.toLowerCase());
+        processPages(
+          await fetchWikiPages(suggestion, fetchLimit),
+          fallbackQi++
+        );
+      }
+      if (!hasTitleMatch() && tokenQueries[1]) {
+        processPages(
+          await fetchWikiPages(tokenQueries[1], fetchLimit),
+          fallbackQi++
+        );
+      }
+    }
+
+    // Short single-token queries (acronym-like: "SRK", "xyz") with no
+    // title match: excerpt-only hits are mentions, not the person —
+    // "SRK" matched a Bosnian corps abbreviation and actors whose
+    // references mention SRK, while the intended Shah Rukh Khan is
+    // already the local profile (deduped above). Drop them rather
+    // than confidently listing strangers. Longer single tokens keep
+    // excerpt matches ("Tesfaye" -> The Weeknd).
+    if (
+      intent.kind === "person" &&
+      personTokens.length === 1 &&
+      personTokens[0].length <= 4 &&
+      !candidates.some((c) => c.titleScore >= 60)
+    ) {
+      for (let i = candidates.length - 1; i >= 0; i--) {
+        if (candidates[i].titleScore < 60) candidates.splice(i, 1);
+      }
     }
 
     let picked: ScoredWiki[];
@@ -690,6 +928,33 @@ export async function smartSearch(
         discoveryMs,
       };
     }
+  }
+
+  // Wikipedia-confirmed name cleanup: when an intent word was stripped
+  // from a typed name whose owner is NOT in the local dataset
+  // ("Michael Jordan" -> country Jordan + "michael"), the local
+  // section fills with wrong first-name matches. If Wikipedia's
+  // results contain the full typed name as an article title and no
+  // local profile matches that full name, those local hits are not
+  // the requested person — drop them so the correct Wikipedia profile
+  // leads. Context typings ("Mexican Einstein") never trigger this:
+  // no article title matches the full typing.
+  if (
+    intent.kind === "person" &&
+    nameCandidate &&
+    nameCandidate !== intent.personQuery &&
+    local.length > 0 &&
+    wikipedia.some(
+      (w) =>
+        scoreNameMatch(
+          nameCandidate,
+          w.name.replace(/\([^)]*\)\s*$/, "").trim()
+        ) >= 80
+    ) &&
+    !local.some((l) => scoreNameMatch(nameCandidate, l.name) >= 60)
+  ) {
+    local = local.filter((l) => scoreNameMatch(nameCandidate, l.name) >= 60);
+    localTotal = local.length;
   }
 
   // ---- Era groups for the results page (local results only) ----

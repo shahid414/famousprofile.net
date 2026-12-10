@@ -579,7 +579,7 @@ const PROFESSIONS: ProfessionEntry[] = [
 /** Words that mean NEW GENERATION (strict: born 2000 or later, living). */
 const NEW_WORDS = [
   "new", "newer", "newest", "latest", "emerging", "rising",
-  "gen z", "gen-z",
+  "gen z", "gen-z", "genz",
 ];
 
 /** Words that mean MODERN (born 1990 or later, living preferred). */
@@ -617,6 +617,10 @@ const FILLER = new Set([
   "fran", "kjente", "fra", "znani", "classement",
   // Added 2026-12-03 (28-day GSC audit):
   "citizens", "citizen", "for", "personajes", "importantes", "de", "y", "great",
+  // "new generation actors": "generation" carries no intent of its own
+  // (the era comes from "new"); without this it leaked into the person
+  // name and the query searched for a person called "generation".
+  "generation",
 ]);
 
 function normalize(raw: string): string {
@@ -630,6 +634,78 @@ function normalize(raw: string): string {
     .replace(/\s+/g, " ")
     .trim();
 }
+
+/**
+ * The query with only filler words removed — country/profession/era
+ * words KEPT. A person's name can contain such a word ("Michael
+ * Jordan", "Angus Young", "Bryan Singer"), and the intent parser
+ * strips it as a country/era/profession signal; the search core uses
+ * this candidate to check whether the full typing is actually a known
+ * person's name before trusting the stripped parse.
+ */
+export function personNameCandidate(rawQuery: string): string {
+  return normalize(rawQuery || "")
+    .split(" ")
+    .filter((t) => t && !FILLER.has(t) && !/^\d+$/.test(t))
+    .join(" ")
+    .trim();
+}
+
+/**
+ * True when the era signal came from the LAST word of the name
+ * candidate ("Angus Young" -> era modern from "young", a surname),
+ * rather than from a leading era adjective ("young Angus",
+ * "historical Shakespeare"). The search core uses this to avoid
+ * era-filtering the very person whose surname supplied the era word.
+ */
+export function eraWordAtNameTail(candidate: string, era: Era): boolean {
+  if (!era || !candidate) return false;
+  const words =
+    era === "historical" ? HISTORICAL_WORDS : era === "modern" ? MODERN_WORDS : NEW_WORDS;
+  const tokens = candidate.split(" ").filter(Boolean);
+  return tokens.length >= 2 && words.includes(tokens[tokens.length - 1]);
+}
+
+/** Small Damerau-Levenshtein distance for intent-word typo matching. */
+function intentEditDistance(a: string, b: string): number {
+  if (a === b) return 0;
+  const dp: number[][] = Array.from({ length: a.length + 1 }, (_, i) => [
+    i,
+    ...Array(b.length).fill(0),
+  ]);
+  for (let j = 1; j <= b.length; j++) dp[0][j] = j;
+  for (let i = 1; i <= a.length; i++) {
+    for (let j = 1; j <= b.length; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      dp[i][j] = Math.min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost);
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) {
+        dp[i][j] = Math.min(dp[i][j], dp[i - 2][j - 2] + 1);
+      }
+    }
+  }
+  return dp[a.length][b.length];
+}
+
+/**
+ * Is `token` a plausible typo of the intent word `word`? Conservative:
+ * both at least 5 letters, 1 edit (2 for 9+ letters), similarity at
+ * least 0.8 — "mexco" ~ "mexico", "acters" ~ "actors",
+ * "histrical" ~ "historical".
+ */
+function isIntentTypo(token: string, word: string): boolean {
+  if (token.length < 5 || word.length < 5 || word.includes(" ")) return false;
+  const dist = intentEditDistance(token, word);
+  const budget = Math.max(token.length, word.length) >= 9 ? 2 : 1;
+  return dist <= budget && 1 - dist / Math.max(token.length, word.length) >= 0.8;
+}
+
+/** Words that mark a broad/browse query rather than a person's name. */
+const BROAD_CONTEXT = new Set([
+  "famous", "famed", "popular", "best", "top", "greatest", "well-known",
+  "wellknown", "renowned", "notable", "people", "person", "persons",
+  "personalities", "personality", "celebrities", "celebrity", "figures",
+  "figure", "stars", "star", "from", "list", "iconic", "icons", "icon",
+]);
 
 /** Remove a matched phrase (word-boundary aware) from the working string. */
 function removePhrase(text: string, phrase: string): string {
@@ -751,12 +827,75 @@ export function parseSearchIntent(rawQuery: string, vocab: IntentVocabulary): Se
   }
 
   // ---- Leftover tokens = person name (if any) ----
-  const leftover = working
+  let leftoverTokens = working
     .split(" ")
-    .filter((t) => t && !FILLER.has(t) && !/^\d+$/.test(t))
-    .join(" ")
-    .trim();
-  const personQuery = leftover || null;
+    .filter((t) => t && !FILLER.has(t) && !/^\d+$/.test(t));
+
+  // ---- Typo-tolerant intent words ----
+  // A misspelled country/profession/era word ("famous acters from
+  // Mexico", "famous people from Mexco", "histrical famous people")
+  // must not leak into the person name. Fuzzy intent matching runs
+  // ONLY with broad-search context (a browse word like "famous" /
+  // "people" / "from", or another intent component already found
+  // exactly), so a bare name typing is never reinterpreted as a
+  // country or profession. Ambiguous typos (two equally close
+  // countries/professions) are left alone.
+  const hasBroadContext =
+    normalize(raw)
+      .split(" ")
+      .some((t) => BROAD_CONTEXT.has(t)) ||
+    Boolean(country || profession || era);
+  if (leftoverTokens.length > 0 && hasBroadContext) {
+    const remaining: string[] = [];
+    for (const token of leftoverTokens) {
+      let consumed = false;
+      if (!country) {
+        const hits = new Set<string>();
+        for (const [alias, canonical] of Object.entries(DEMONYMS)) {
+          if (isIntentTypo(token, alias)) hits.add(canonical);
+        }
+        if (hits.size === 1) {
+          country = Array.from(hits)[0];
+          demonym = demonymFor(country);
+          consumed = true;
+        }
+      }
+      if (!consumed && !profession) {
+        const hits = new Map<string, ProfessionEntry>();
+        for (const entry of PROFESSIONS) {
+          if (!vocab.categories.includes(entry.category)) continue;
+          if (entry.words.some((w) => isIntentTypo(token, w))) {
+            hits.set(entry.category, entry);
+          }
+        }
+        if (hits.size === 1) {
+          const entry = Array.from(hits.values())[0];
+          profession = entry.category;
+          professionWord = entry.wikiWord;
+          professionSynonyms = entry.words;
+          consumed = true;
+        }
+      }
+      if (!consumed && !era) {
+        const eraWords: [Era, string[]][] = [
+          ["historical", HISTORICAL_WORDS],
+          ["modern", MODERN_WORDS],
+          ["new", NEW_WORDS],
+        ];
+        for (const [eraName, words] of eraWords) {
+          if (words.some((w) => isIntentTypo(token, w))) {
+            era = eraName;
+            consumed = true;
+            break;
+          }
+        }
+      }
+      if (!consumed) remaining.push(token);
+    }
+    leftoverTokens = remaining;
+  }
+
+  const personQuery = leftoverTokens.join(" ").trim() || null;
 
   // ---- Kind ----
   let kind: SearchKind;

@@ -154,16 +154,25 @@ export interface ScoredProfile {
 const norm = (s: string | undefined | null): string => (s || "").toLowerCase();
 
 /**
- * Normalize a name for matching: lowercase, strip diacritics, punctuation
- * to spaces, collapse whitespace. "Shah Rukh Khan" -> "shah rukh khan",
- * "Charli D'Amelio" -> "charli d amelio", "Ronaldo Nazário" -> "ronaldo
- * nazario".
+ * Normalize a name for matching: lowercase, strip diacritics, drop
+ * possessives/apostrophes (joining the parts), punctuation to spaces,
+ * collapse whitespace. "Shah Rukh Khan" -> "shah rukh khan",
+ * "Charli D'Amelio" -> "charli damelio", "Ronaldo Nazário" -> "ronaldo
+ * nazario", "Ronaldo's" -> "ronaldo". Letters NFD cannot decompose
+ * (ß æ œ ø ł đ þ) are transliterated so a plain-ASCII typing still
+ * matches the accented spelling.
  */
+const TRANSLITERATE: Record<string, string> = {
+  ß: "ss", æ: "ae", œ: "oe", ø: "o", ł: "l", đ: "d", þ: "th", ð: "d",
+};
 export function normalizeForMatch(s: string | undefined | null): string {
   return (s || "")
     .toLowerCase()
     .normalize("NFD")
     .replace(/[̀-ͯ]/g, "")
+    .replace(/[ßæœøłđþð]/g, (ch) => TRANSLITERATE[ch] || ch)
+    .replace(/['’]s\b/g, "")
+    .replace(/['’]/g, "")
     .replace(/[^a-z0-9\s]/g, " ")
     .replace(/\s+/g, " ")
     .trim();
@@ -205,59 +214,179 @@ export function editDistance(a: string, b: string): number {
   return dp[al][bl];
 }
 
-/** Typo budget for one token: 1 edit for short tokens, 2 for longer ones. */
-function tokenBudget(token: string): number {
-  return token.length >= 6 ? 2 : 1;
+/**
+ * Typo budget for one token pair, scaled by the longer token: a 3-4
+ * letter token tolerates 1 edit, 5-8 letters 2 edits ("leonal" ~
+ * "lionel"), 9+ letters 3 edits. A similarity floor (below) stops the
+ * budget from accepting unrelated short tokens.
+ */
+function tokenBudget(a: string, b: string): number {
+  const len = Math.max(a.length, b.length);
+  if (len <= 4) return 1;
+  if (len <= 8) return 2;
+  return 3;
 }
 
-type TokenMatch = "exact" | "prefix" | "fuzzy" | "none";
+type TokenMatchKind = "exact" | "prefix" | "substring" | "fuzzy" | "initial" | "none";
 
-function matchToken(queryToken: string, nameTokensList: string[]): TokenMatch {
-  if (nameTokensList.includes(queryToken)) return "exact";
-  if (queryToken.length >= 3 && nameTokensList.some((t) => t.startsWith(queryToken))) {
-    return "prefix";
+interface TokenQuality {
+  kind: TokenMatchKind;
+  /** 0..1 — 1 is an exact token. */
+  quality: number;
+}
+
+const NO_MATCH: TokenQuality = { kind: "none", quality: 0 };
+
+/**
+ * Quality of one query token against one candidate token.
+ *
+ * `anchorAssisted` is true when another query token already matched a
+ * different candidate token exactly. With that anchor the remaining
+ * token may be a heavier spelling variant ("Mohamed Ali" ~ "Muhammad
+ * Ali": similarity 0.625, same first letter) — without an anchor the
+ * same looseness would turn gibberish into confident matches, so a
+ * lone token must clear the stricter budget + similarity floor.
+ */
+function tokenQuality(
+  q: string,
+  c: string,
+  anchorAssisted: boolean
+): TokenQuality {
+  if (q === c) return { kind: "exact", quality: 1 };
+  // Initial: "C Ronaldo" / "Cristiano R". Only ever counts inside a
+  // multi-token query (enforced by the caller), never on its own.
+  if (q.length === 1 && c.startsWith(q)) return { kind: "initial", quality: 0.68 };
+  if (q.length >= 3 && c.startsWith(q)) {
+    return { kind: "prefix", quality: 0.9 + 0.08 * (q.length / c.length) };
   }
-  const budget = tokenBudget(queryToken);
-  if (nameTokensList.some((t) => editDistance(queryToken, t) <= budget)) {
-    return "fuzzy";
+  if (q.length >= 4 && c.includes(q)) return { kind: "substring", quality: 0.78 };
+  // Fuzzy: both sides need at least 3 letters, so "srk" can never
+  // fuzzy-match a 2-letter nickname fragment, and short tokens must
+  // keep their first letter ("kahn" ~ "khan" yes, "bob" ~ "rob" no).
+  if (q.length < 3 || c.length < 3) return NO_MATCH;
+  const dist = editDistance(q, c);
+  const sim = 1 - dist / Math.max(q.length, c.length);
+  // A different first letter needs a much closer match: a first-letter
+  // typo ("bonaldo" ~ "ronaldo", sim 0.86) is plausible, but
+  // "ronaldoo" ~ "donaldson" (sim 0.67) is a different person.
+  if (q[0] !== c[0] && sim < 0.8) return NO_MATCH;
+  if (dist <= tokenBudget(q, c) && sim >= 0.62) {
+    return { kind: "fuzzy", quality: 0.35 + 0.6 * sim };
   }
-  return "none";
+  if (
+    anchorAssisted &&
+    q.length >= 5 &&
+    c.length >= 5 &&
+    q[0] === c[0] &&
+    sim >= 0.6
+  ) {
+    return { kind: "fuzzy", quality: 0.45 + 0.35 * sim };
+  }
+  return NO_MATCH;
+}
+
+interface AssignedMatch {
+  qIndex: number;
+  /** Candidate token indexes consumed (2 for a joined-token match). */
+  cSpan: number[];
+  kind: TokenMatchKind;
+  quality: number;
 }
 
 /**
- * Score how well a query name matches a candidate name. Returns 0 when
- * there is no trustworthy match (the confidence guard: every query token
- * must match exactly, by prefix, or within the typo budget — or at least
- * half of them with one exact match — so random queries never match).
- *
- * Ladder (exact always outranks fuzzy):
- *   100 exact normalized equality
- *    95 space-insensitive equality ("shahrukh khan" ~ "shah rukh khan")
- *    85 candidate starts with the query
- *    80 every query token present in the candidate (any order)
- *    70 every query token is a prefix of a candidate token
- *    65 candidate contains the query as a substring
- *    60 every query token matches within the typo budget
- *  30-55 partial token match (>= half of the tokens, >= 1 exact)
+ * Assign query tokens to DISTINCT candidate tokens (greedy, best
+ * quality first), so one candidate token cannot satisfy two query
+ * tokens and token order does not matter ("Ronaldo Cristiano").
+ * Adjacent candidate tokens may also be joined as one target, so a
+ * joined typing matches a split name ("shahruk" ~ "shah rukh",
+ * "dicaprio" ~ "di caprio") and vice versa via the caller's
+ * query-merge variants.
  */
-export function scoreNameMatch(query: string, candidate: string): number {
-  const q = normalizeForMatch(query);
-  const n = normalizeForMatch(candidate);
-  if (!q || !n) return 0;
-  if (n === q) return 100;
-  if (n.replace(/\s/g, "") === q.replace(/\s/g, "")) return 95;
-  if (n.startsWith(q)) return 85;
+function assignTokens(
+  qTokens: string[],
+  nTokens: string[],
+  anchorAssisted: boolean
+): AssignedMatch[] {
+  const targets: { text: string; span: number[] }[] = nTokens.map((t, i) => ({
+    text: t,
+    span: [i],
+  }));
+  for (let i = 0; i + 1 < nTokens.length; i++) {
+    targets.push({ text: nTokens[i] + nTokens[i + 1], span: [i, i + 1] });
+  }
+  const pairs: AssignedMatch[] = [];
+  qTokens.forEach((q, qIndex) => {
+    for (const target of targets) {
+      // A joined target only makes sense for a joined typing: require
+      // the query token to be long enough to plausibly hold two words.
+      if (target.span.length === 2 && q.length < 5) continue;
+      const { kind, quality } = tokenQuality(q, target.text, anchorAssisted);
+      // A joined target needs a closer fuzzy match (similarity >= 0.8)
+      // than a real token: "muhammadali" must not fuzzy-match the
+      // joined "mohammadrafi" of a different person.
+      if (target.span.length === 2 && kind === "fuzzy" && quality < 0.83) continue;
+      if (quality > 0) {
+        pairs.push({
+          qIndex,
+          cSpan: target.span,
+          kind,
+          // Slight penalty: a joined match is a touch less certain
+          // than the same match against a single real token.
+          quality: target.span.length === 2 && kind !== "exact" ? quality * 0.97 : quality,
+        });
+      }
+    }
+  });
+  pairs.sort((a, b) => b.quality - a.quality);
+  const usedQ = new Set<number>();
+  const usedC = new Set<number>();
+  const assigned: AssignedMatch[] = [];
+  for (const pair of pairs) {
+    if (usedQ.has(pair.qIndex)) continue;
+    if (pair.cSpan.some((i) => usedC.has(i))) continue;
+    // An initial only counts when another token anchors the match.
+    if (pair.kind === "initial" && qTokens.length < 2) continue;
+    usedQ.add(pair.qIndex);
+    pair.cSpan.forEach((i) => usedC.add(i));
+    assigned.push(pair);
+  }
+  return assigned;
+}
 
-  const qTokens = q.split(" ").filter(Boolean);
-  const nTokens = n.split(" ").filter(Boolean);
-  const matches = qTokens.map((t) => matchToken(t, nTokens));
-  const exactCount = matches.filter((m) => m === "exact").length;
-  const matchedCount = matches.filter((m) => m !== "none").length;
+/** Token-assignment score for one tokenization of the query. */
+function tokenScore(qTokens: string[], nTokens: string[]): number {
+  // First pass without anchor assistance finds the exact anchors; if
+  // some token is left unmatched but another matched exactly, retry
+  // with the looser variant budget for the remaining token(s).
+  let assigned = assignTokens(qTokens, nTokens, false);
+  if (
+    assigned.length < qTokens.length &&
+    assigned.some((m) => m.kind === "exact")
+  ) {
+    const assisted = assignTokens(qTokens, nTokens, true);
+    if (assisted.length > assigned.length) assigned = assisted;
+  }
+  const matchedCount = assigned.length;
+  const exactCount = assigned.filter((m) => m.kind === "exact").length;
+  const fuzzyCount = assigned.filter(
+    (m) => m.kind === "fuzzy" || m.kind === "initial"
+  ).length;
+  const avgQuality =
+    matchedCount > 0
+      ? assigned.reduce((sum, m) => sum + m.quality, 0) / matchedCount
+      : 0;
 
-  if (exactCount === qTokens.length) return 80;
-  if (matches.every((m) => m === "exact" || m === "prefix")) return 70;
-  if (n.includes(q)) return 65;
-  if (matchedCount === qTokens.length) return 60;
+  if (matchedCount === qTokens.length && matchedCount > 0) {
+    if (exactCount === qTokens.length) return 80;
+    if (fuzzyCount === 0) {
+      // Exact/prefix/substring only ("Hank" ~ "Hanks", "Shah Ruk Khan").
+      return Math.round(60 + 14 * avgQuality);
+    }
+    // Fuzzy involved: graded by quality and typo count, so an exact
+    // anchor + one typo ("Cristano Ronaldo" ~72) outranks two typos
+    // ("Cristano Ronalod" ~67), which outranks a lone fuzzy token.
+    return Math.round(46 + 30 * avgQuality - 3 * fuzzyCount);
+  }
   // Partial token match: only for 3+ token queries (e.g. "Barack Hussein
   // Obama" -> "Barack Obama"). A 2-token query matching just the surname
   // ("Serena Williams" -> "Robin Williams") is NOT the requested person
@@ -268,9 +397,77 @@ export function scoreNameMatch(query: string, candidate: string): number {
     matchedCount >= Math.ceil(qTokens.length / 2) &&
     exactCount >= 1
   ) {
-    return 30 + Math.round(25 * (matchedCount / qTokens.length));
+    const partial = 30 + Math.round(25 * (matchedCount / qTokens.length));
+    // Two exact tokens of a longer typing ("Cristiano Ronaldo Jr") is a
+    // strong local signal, but stays below the Wikipedia title gate.
+    return exactCount >= 2 ? Math.max(partial, 52) : partial;
   }
   return 0;
+}
+
+/**
+ * Score how well a query name matches a candidate name. Returns 0 when
+ * there is no trustworthy match (the confidence guard: every query
+ * token must match exactly, by prefix/substring, or within the typo
+ * budget — or, for 3+ token queries, at least half of them with one
+ * exact match — so random queries never match).
+ *
+ * Ladder (exact always outranks fuzzy; fuzzy is graded so the intended
+ * person ranks above near-miss strangers):
+ *   100 exact normalized equality
+ *    95 space-insensitive equality ("shahrukh khan" ~ "shah rukh khan")
+ *    85 candidate starts with the query
+ * 84-90 joined-name fuzzy ("shahruk khan" ~ "shah rukh khan", 1 edit
+ *       across the whole space-free name, similarity >= 0.85)
+ *    80 every query token present in the candidate (any order)
+ * 71-74 exact/prefix/substring tokens only
+ * 60-77 every token matched with typos (exact anchor + 1 typo highest,
+ *       lone fuzzy token lowest; >= 60 is the Wikipedia title gate)
+ * 30-55 partial token match (3+ tokens, >= half, >= 1 exact)
+ */
+export function scoreNameMatch(query: string, candidate: string): number {
+  const q = normalizeForMatch(query);
+  const n = normalizeForMatch(candidate);
+  if (!q || !n) return 0;
+  if (n === q) return 100;
+  const qJoined = q.replace(/\s/g, "");
+  const nJoined = n.replace(/\s/g, "");
+  if (nJoined === qJoined) return 95;
+  if (n.startsWith(q)) return 85;
+
+  const qTokens = q.split(" ").filter(Boolean);
+  const nTokens = n.split(" ").filter(Boolean);
+  let best = tokenScore(qTokens, nTokens);
+
+  // Split typing of a joined name word: also try merging each adjacent
+  // query pair ("di caprio" -> "dicaprio", "shah rukh" -> "shahrukh").
+  for (let i = 0; i + 1 < qTokens.length; i++) {
+    const merged = [
+      ...qTokens.slice(0, i),
+      qTokens[i] + qTokens[i + 1],
+      ...qTokens.slice(i + 2),
+    ];
+    // Merged variants only count for exact/prefix-grade matches;
+    // a loose fuzzy merged match is how "Muhammad Ali" would
+    // otherwise match "Mohammad Rafi" as one joined token.
+    const mergedScore = tokenScore(merged, nTokens);
+    if (mergedScore >= 70) best = Math.max(best, mergedScore);
+  }
+
+  // Whole-name fuzzy on the space-free forms: catches a typo combined
+  // with a join/split difference in one comparison ("shahruk khan",
+  // "cristano ronaldo") that per-token matching alone would miss.
+  if (qJoined.length >= 6) {
+    const dist = editDistance(qJoined, nJoined);
+    const sim = 1 - dist / Math.max(qJoined.length, nJoined.length);
+    const budget = qJoined.length >= 14 ? 3 : qJoined.length >= 8 ? 2 : 1;
+    if (dist <= budget && sim >= 0.85) {
+      best = Math.max(best, Math.round(84 + (sim - 0.85) * 40));
+    }
+  }
+
+  if (best === 0 && q.length >= 4 && n.includes(q)) return 65;
+  return best;
 }
 
 /**
@@ -292,9 +489,16 @@ export function scoreLocalProfile(profile: Profile, intent: SearchIntent): numbe
     // names never match. Nicknames/stage names score slightly lower
     // than the real name ("King Khan", "ScarJo").
     const nameScore = scoreNameMatch(q, profile.name);
-    const nicknameScore = profile.nickname
-      ? Math.max(0, scoreNameMatch(q, profile.nickname) - 15)
+    // Nicknames need a stronger raw match than real names: a loose
+    // fuzzy hit on a descriptive nickname ("SRK" ~ the "SR4" in Sergio
+    // Ramos's nickname, "Ronalod" ~ "Donald Chow") is a stranger, not
+    // the requested person. Exact/prefix nickname matches ("King
+    // Khan", "ScarJo", "CR7") still score, 15 below the real name.
+    const rawNicknameScore = profile.nickname
+      ? scoreNameMatch(q, profile.nickname)
       : 0;
+    const nicknameScore =
+      rawNicknameScore >= 70 ? rawNicknameScore - 15 : 0;
     let score = Math.max(nameScore, nicknameScore);
     if (score === 0) {
       const ql = q.toLowerCase();
