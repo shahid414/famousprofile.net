@@ -188,7 +188,7 @@ export default function SearchBar({
     <div ref={containerRef} className={`relative w-full ${className}`}>
       <form onSubmit={handleSearchSubmit} className="relative w-full">
         <div
-          className={`relative flex items-center w-full rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 transition-all shadow-sm focus-within:ring-2 focus-within:ring-indigo-500 focus-within:border-transparent ${size === "large" ? "py-2 px-3 text-base shadow-md" : "py-1.5 px-3 text-sm"
+          className={`pb-search-pill relative flex items-center w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 transition-all shadow-sm focus-within:ring-2 focus-within:ring-indigo-500 focus-within:border-transparent ${size === "large" ? "py-2 px-3 text-base shadow-md" : "py-1.5 px-3 text-sm"
             }`}
         >
           <div className="shrink-0 text-slate-400 mr-2.5">
@@ -228,7 +228,7 @@ export default function SearchBar({
 
           <button
             type="submit"
-            className="shrink-0 px-3 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-xs transition shadow-sm active:scale-95"
+            className="pb-btn shrink-0 px-4 py-2 rounded-full bg-indigo-600 hover:bg-indigo-700 text-white transition shadow-sm active:scale-95"
           >
             Search
           </button>

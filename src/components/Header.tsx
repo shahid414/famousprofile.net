@@ -4,7 +4,6 @@ import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X, Globe, FolderTree, Users, Sparkles, Search } from "lucide-react";
-import ThemeToggle from "./ThemeToggle";
 import Logo from "./Logo";
 
 export default function Header() {
@@ -21,9 +20,18 @@ export default function Header() {
   ];
 
   return (
-    <header className="sticky top-0 z-40 w-full border-b border-slate-200/80 dark:border-slate-800/80 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md transition-colors shadow-sm">
-      {/* Top Colorful Accent Line */}
-      <div className="h-[3px] w-full bg-gradient-to-r from-blue-600 via-indigo-600 via-purple-600 to-cyan-400" />
+    <header className="pb-header sticky top-0 z-40 w-full backdrop-blur-md shadow-sm">
+      {/* Utility strip */}
+      <div className="pb-utility-strip w-full">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-7 flex items-center justify-between gap-4">
+          <span className="truncate">Discover famous people worldwide</span>
+          <span className="hidden sm:flex items-center gap-4 shrink-0">
+            <Link href="/people">People</Link>
+            <Link href="/countries">Countries</Link>
+            <Link href="/about">About</Link>
+          </span>
+        </div>
+      </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
         {/* Brand Logo */}
@@ -35,7 +43,7 @@ export default function Header() {
         </Link>
 
         {/* Desktop Navigation Links */}
-        <nav className="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <nav className="hidden lg:flex items-center gap-6 text-[14px] font-semibold text-slate-600 dark:text-slate-300">
           <Link
             href="/people"
             className={`transition flex items-center gap-1.5 ${
@@ -142,7 +150,6 @@ export default function Header() {
             <span className="hidden sm:inline">Search</span>
           </Link>
 
-          <ThemeToggle />
 
           {/* Mobile hamburger */}
           <button

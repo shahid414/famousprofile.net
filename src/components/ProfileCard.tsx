@@ -170,12 +170,12 @@ export default function ProfileCard({ profile }: Props) {
       <div className="p-5 sm:p-6 flex flex-col justify-between flex-1 space-y-4">
         <div>
           {/* Subtitle / Profession with dynamic theme color */}
-          <p className={`text-xs font-bold uppercase tracking-wider line-clamp-1 ${currentTheme.text}`}>
+          <p className={`pb-card-meta line-clamp-1 ${currentTheme.text}`}>
             {profile.profession}
           </p>
 
           {/* Famous Name */}
-          <h3 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors line-clamp-1 mt-1 tracking-tight">
+          <h3 className="pb-card-name text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors line-clamp-1 mt-1">
             {profile.name}
           </h3>
 
@@ -208,7 +208,7 @@ export default function ProfileCard({ profile }: Props) {
             <span className="text-slate-400 dark:text-slate-500 font-medium truncate max-w-[160px]">
               {profile.nickname ? `"${profile.nickname}"` : profile.industry || "Biography"}
             </span>
-            <span className="inline-flex items-center gap-1.5 font-bold text-indigo-600 dark:text-indigo-400 group-hover:text-indigo-700 dark:group-hover:text-indigo-300 transition-colors">
+            <span className="pb-btn inline-flex items-center gap-1.5 text-indigo-600 dark:text-indigo-400 group-hover:text-indigo-700 dark:group-hover:text-indigo-300 transition-colors">
               <span>View Profile</span>
               <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
             </span>

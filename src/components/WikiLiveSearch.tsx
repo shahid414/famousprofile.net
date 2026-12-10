@@ -104,7 +104,7 @@ function ResultCard({
 
         {/* Info */}
         <div className="flex-1 min-w-0 space-y-1">
-          <h3 className="text-lg font-bold text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors line-clamp-1">
+          <h3 className="pb-result-name text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors line-clamp-1">
             {name}
           </h3>
 
@@ -134,7 +134,7 @@ function ResultCard({
 
         <Link
           href={url}
-          className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition-all shadow-sm active:scale-95"
+          className="pb-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-indigo-600 hover:bg-indigo-700 text-white transition-all shadow-sm active:scale-95"
         >
           <span>View Profile</span>
           <ArrowRight className="w-3.5 h-3.5" />
@@ -309,7 +309,7 @@ export default function WikiLiveSearch() {
           <span>ProfileBook Live Search • Powered by Global Knowledge API</span>
         </div>
 
-        <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+        <h2 className="pb-hero-title text-slate-900 dark:text-white">
           Explore Any{" "}
           <span className="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 bg-clip-text text-transparent">
             Famous Personality
@@ -323,7 +323,7 @@ export default function WikiLiveSearch() {
 
       {/* Responsive Search Bar with Search Button */}
       <form onSubmit={handleFormSubmit} className="max-w-2xl mx-auto">
-        <div className="relative flex items-center shadow-lg rounded-2xl overflow-hidden border-2 border-indigo-500/30 dark:border-indigo-500/40 bg-white dark:bg-slate-900 focus-within:border-indigo-600 dark:focus-within:border-indigo-400 transition-all duration-200">
+        <div className="pb-search-pill relative flex items-center shadow-lg overflow-hidden border-2 border-indigo-500/30 dark:border-indigo-500/40 bg-white dark:bg-slate-900 focus-within:border-indigo-600 dark:focus-within:border-indigo-400 transition-all duration-200">
           <div className="pl-4 text-slate-400">
             {isLoading ? (
               <Loader2 className="w-5 h-5 text-indigo-600 animate-spin" />
@@ -356,7 +356,7 @@ export default function WikiLiveSearch() {
 
           <button
             type="submit"
-            className="absolute right-2 px-4 py-2 text-xs sm:text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-700 active:scale-95 rounded-xl transition-all flex items-center gap-1.5 shadow-sm"
+            className="pb-btn absolute right-2 px-5 py-2.5 text-white bg-indigo-600 hover:bg-indigo-700 active:scale-95 rounded-full transition-all flex items-center gap-1.5 shadow-sm"
           >
             <span>Search</span>
           </button>

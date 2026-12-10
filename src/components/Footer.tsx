@@ -15,9 +15,9 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="relative border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 text-slate-600 dark:text-slate-400 mt-20 transition-colors">
+    <footer className="pb-footer relative mt-20">
       {/* Brand Accent Top Line */}
-      <div className="h-[2px] w-full bg-gradient-to-r from-blue-600 via-indigo-600 via-purple-600 to-cyan-400" />
+      <div className="pb-accent-line h-[3px] w-full" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Brand & Purpose */}

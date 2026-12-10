@@ -46,7 +46,7 @@ export default function HomePage() {
         {/* Hero Visual Spotlight Graphic */}
         <div className="relative pt-10 max-w-4xl mx-auto">
           <div className="text-center mb-3">
-            <span className="text-xs font-bold text-indigo-600 dark:text-indigo-400 uppercase tracking-widest bg-indigo-50 dark:bg-indigo-950/60 px-3 py-1 rounded-full border border-indigo-200/60 dark:border-indigo-800/60">
+            <span className="inline-block max-w-full text-xs font-bold text-indigo-600 dark:text-indigo-400 uppercase tracking-[0.12em] bg-indigo-50 dark:bg-indigo-950/60 px-3 py-1 rounded-full border border-indigo-200/60 dark:border-indigo-800/60">
               ✦ Explore Curated Profile Highlights ✦
             </span>
           </div>

@@ -54,7 +54,7 @@ export default function CategoryCard({ category, count }: Props) {
 
         {/* Title & Description */}
         <div>
-          <h3 className="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors line-clamp-1 tracking-tight">
+          <h3 className="pb-category-name text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors line-clamp-1">
             {category.title}
           </h3>
 
