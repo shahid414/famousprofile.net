@@ -731,15 +731,25 @@ html.dark [class~="dark:focus-within:border-indigo-400"]:focus-within {border-co
 .pb-profile-subtitle { margin: 8px 0 0; font-size: 15px; font-style: italic; color: #b8b8b8; }
 .pb-profile-subtitle .pb-profile-dot { color: #ef7622; font-style: normal; padding: 0 6px; }
 .pb-profile-tabs {
-  display: flex; flex-wrap: wrap; gap: 8px 28px;
+  /* Sticky under the site header (utility strip 28px + bar 64px).
+     Single row; scrolls horizontally on narrow screens. */
+  position: sticky; top: 92px; z-index: 30;
+  display: flex; flex-wrap: nowrap; gap: 8px 28px;
   padding: 14px 24px 16px; background: #121212;
   border-bottom: 1px solid #2a2a2a;
+  overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
 }
+.pb-profile-tabs::-webkit-scrollbar { display: none; }
 .pb-profile-tabs a {
   font-size: 13px; font-weight: 700; letter-spacing: .12em;
   text-transform: uppercase; color: #9a9a9a; padding: 4px 0;
+  white-space: nowrap; border-bottom: 2px solid transparent;
 }
-.pb-profile-tabs a:first-child, .pb-profile-tabs a:hover { color: #fff; }
+.pb-profile-tabs a:hover { color: #fff; }
+.pb-profile-tabs a.pb-profile-tab-active { color: #fff; border-bottom-color: #ef7622; }
+.pb-profile-tabs a:focus-visible {
+  color: #fff; outline: 2px solid #ef7622; outline-offset: 3px;
+}
 .pb-profile-search {
   display: flex; align-items: center; gap: 16px;
   padding: 14px 24px; background: #181818; border-bottom: 1px solid #2a2a2a;
@@ -764,7 +774,11 @@ html.dark [class~="dark:focus-within:border-indigo-400"]:focus-within {border-co
   font-family: var(--font-oswald), "Arial Narrow", sans-serif;
   font-size: 40px; font-weight: 500; letter-spacing: .04em;
 }
-.pb-profile-facts { padding: 14px 10px; text-align: center; }
+.pb-profile-facts { padding: 14px 10px; text-align: center; scroll-margin-top: 156px; }
+.pb-profile-facts-heading {
+  font-size: 13px; font-weight: 700; letter-spacing: .12em;
+  text-transform: uppercase; color: #ef7622; margin: 0 0 12px;
+}
 .pb-profile-facts dl { margin: 0; display: flex; flex-direction: column; gap: 12px; }
 .pb-profile-facts dt {
   font-family: Georgia, "Times New Roman", serif; font-style: italic;
@@ -788,7 +802,7 @@ html.dark [class~="dark:focus-within:border-indigo-400"]:focus-within {border-co
   flex: 0 0 52px; font-weight: 700; font-size: 13px; color: #ef7622;
 }
 .pb-profile-work-row .pb-profile-work-title { font-size: 14px; font-weight: 600; color: #f2f3f3; line-height: 1.35; }
-.pb-profile-panel { background: #0d0d0d; padding: 24px; scroll-margin-top: 120px; }
+.pb-profile-panel { background: #0d0d0d; padding: 24px; scroll-margin-top: 156px; }
 .pb-profile-panel h2 {
   font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: 400;
   font-size: 17px; line-height: 1.3; letter-spacing: 0; text-transform: none;
@@ -796,6 +810,11 @@ html.dark [class~="dark:focus-within:border-indigo-400"]:focus-within {border-co
 }
 .pb-profile-panel p { font-size: 15.5px; line-height: 1.5; color: #d6d6d6; margin: 0 0 14px; overflow-wrap: anywhere; }
 .pb-profile-panel p:last-child { margin-bottom: 0; }
+.pb-profile-panel .pb-profile-empty-note { color: #9a9a9a; font-style: italic; }
+.pb-profile-panel .pb-profile-attribution { font-size: 12.5px; color: #8a8a8a; }
+.pb-profile-panel .pb-profile-attribution a { color: #4691e3; }
+.pb-profile-panel .pb-profile-attribution a:hover { text-decoration: underline; }
+.pb-profile-panel .pb-profile-work-row:first-of-type { border-top: 0; }
 .pb-profile-awards { list-style: none; margin: 0; padding: 0; }
 .pb-profile-awards li {
   font-size: 15px; line-height: 1.45; color: #d6d6d6;
@@ -831,7 +850,7 @@ html.dark [class~="dark:focus-within:border-indigo-400"]:focus-within {border-co
 .pb-profile-rail-links a:first-of-type { border-top: 0; }
 .pb-profile-rail-links a:hover { color: #f59a52; }
 .pb-profile-rail-links .pb-profile-rail-note { font-size: 13px; line-height: 1.5; color: #9a9a9a; margin: 0 0 6px; }
-.pb-profile-strip { margin-top: 36px; scroll-margin-top: 120px; }
+.pb-profile-strip { margin-top: 36px; scroll-margin-top: 156px; }
 .pb-profile-strip h2 {
   font-size: 24px; font-weight: 600; letter-spacing: .03em; color: #ef7622; margin: 0 0 16px;
 }

@@ -17,6 +17,21 @@ import {
   selectSameCountryRow,
 } from "@/lib/relatedRow";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import ProfileTabs from "@/components/ProfileTabs";
+import {
+  buildLocalFacts,
+  buildLocalFaq,
+  buildWikiFaq,
+  formatProfileDate,
+  keyWorksHeading,
+  type ProfileFact,
+  type ProfileWork,
+} from "@/lib/profileSections";
+import {
+  fetchWikiBioSupplement,
+  fetchWikidataEnrichment,
+  wikiTitleFromSources,
+} from "@/lib/profileEnrichment";
 import SearchBar from "@/components/SearchBar";
 import { Profile } from "@/types";
 
@@ -263,22 +278,6 @@ async function fetchWikiProfile(slug: string): Promise<WikiProfileData | null> {
 
 /* ---------- Profile detail presentation helpers (existing data only) ---------- */
 
-function formatProfileDate(dateStr?: string): string | null {
-  if (!dateStr) return null;
-  const parts = dateStr.split("-");
-  if (parts.length === 3) {
-    const date = new Date(parseInt(parts[0]), parseInt(parts[1]) - 1, parseInt(parts[2]));
-    if (!isNaN(date.getTime())) {
-      return date.toLocaleDateString("en-US", {
-        year: "numeric",
-        month: "long",
-        day: "numeric",
-      });
-    }
-  }
-  return dateStr;
-}
-
 function profileInitials(fullName: string): string {
   const parts = fullName.replace(/\(.*?\)/g, "").trim().split(/\s+/).filter(Boolean);
   if (parts.length === 0) return "?";
@@ -313,23 +312,12 @@ function PortraitImage({
   return <Image src={image} alt={name} fill sizes={sizes} priority={priority} />;
 }
 
-function ProfileTabs({ items }: { items: { label: string; href: string }[] }) {
-  return (
-    <nav className="pb-profile-tabs" aria-label="Profile sections">
-      {items.map((item) => (
-        <a key={item.href} href={item.href}>
-          {item.label}
-        </a>
-      ))}
-    </nav>
-  );
-}
-
-function FactsPanel({ facts }: { facts: { label: string; value: string }[] }) {
+function FactsPanel({ facts }: { facts: ProfileFact[] }) {
   const visible = facts.filter((f) => f.value && f.value.trim() !== "");
   if (visible.length === 0) return null;
   return (
     <div className="pb-profile-facts" id="facts">
+      <h2 className="pb-profile-facts-heading">Facts</h2>
       <dl>
         {visible.map((fact) => (
           <div key={fact.label}>
@@ -408,6 +396,53 @@ function FaqPanel({ faq }: { faq: { q: string; a: string }[] }) {
           <p>{item.a}</p>
         </details>
       ))}
+    </section>
+  );
+}
+
+function WorksPanel({
+  heading,
+  works,
+  name,
+}: {
+  heading: string;
+  works: ProfileWork[];
+  name: string;
+}) {
+  return (
+    <section className="pb-profile-panel" id="works">
+      <h2>{heading}</h2>
+      {works.length > 0 ? (
+        works.map((work, idx) => (
+          <div className="pb-profile-work-row" key={idx}>
+            <span className="pb-profile-year">{work.year ?? ""}</span>
+            <span className="pb-profile-work-title">{work.title}</span>
+          </div>
+        ))
+      ) : (
+        <p className="pb-profile-empty-note">
+          No verified key works listed yet for {name}.
+        </p>
+      )}
+    </section>
+  );
+}
+
+function AwardsPanel({ awards, name }: { awards: string[]; name: string }) {
+  return (
+    <section className="pb-profile-panel" id="awards">
+      <h2>Major Awards &amp; Honors</h2>
+      {awards.length > 0 ? (
+        <ul className="pb-profile-awards">
+          {awards.map((award, idx) => (
+            <li key={idx}>{award}</li>
+          ))}
+        </ul>
+      ) : (
+        <p className="pb-profile-empty-note">
+          No verified awards listed yet for {name}.
+        </p>
+      )}
     </section>
   );
 }
@@ -519,6 +554,25 @@ export default async function UniversalPersonPage({ params }: Props) {
     });
     const isDeceased = Boolean(localProfile.deathDate);
 
+    // Section enrichment, only where local data is missing/thin:
+    // thin bios (<400 chars) get a short Wikipedia summary supplement
+    // for the exact article in the profile's own sources; profiles
+    // with no local awards check Wikidata P166. Cached 24h, and any
+    // failure falls back to local data alone.
+    const wikiTitle = wikiTitleFromSources(localProfile.sources);
+    const bioSupplement =
+      wikiTitle && localProfile.bio.length < 400
+        ? await fetchWikiBioSupplement(wikiTitle)
+        : null;
+    let awards = localProfile.awards || [];
+    if (awards.length === 0 && wikiTitle) {
+      const enrichment = await fetchWikidataEnrichment(wikiTitle);
+      if (enrichment && enrichment.awards.length > 0) {
+        awards = enrichment.awards;
+      }
+    }
+    const profileFaq = buildLocalFaq(localProfile, awards);
+
     // Schema.org Person JSON-LD
     const personJsonLd = {
       "@context": "https://schema.org",
@@ -587,11 +641,11 @@ export default async function UniversalPersonPage({ params }: Props) {
 
     // FAQPage JSON-LD
     const faqJsonLd =
-      localProfile.faq && localProfile.faq.length > 0
+      profileFaq.length > 0
         ? {
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            mainEntity: localProfile.faq.map((item) => ({
+            mainEntity: profileFaq.map((item) => ({
               "@type": "Question",
               name: item.q,
               acceptedAnswer: {
@@ -656,15 +710,9 @@ export default async function UniversalPersonPage({ params }: Props) {
           items={[
             { label: "Biography", href: "#biography" },
             { label: "Facts", href: "#facts" },
-            ...(localProfile.famousWorks && localProfile.famousWorks.length > 0
-              ? [{ label: "Key Works", href: "#works" }]
-              : []),
-            ...(localProfile.awards && localProfile.awards.length > 0
-              ? [{ label: "Awards", href: "#awards" }]
-              : []),
-            ...(localProfile.faq && localProfile.faq.length > 0
-              ? [{ label: "FAQ", href: "#faq" }]
-              : []),
+            { label: "Key Works", href: "#works" },
+            { label: "Awards", href: "#awards" },
+            { label: "FAQ", href: "#faq" },
             ...(relatedProfiles.length > 0
               ? [{ label: "Related Profiles", href: "#related" }]
               : []),
@@ -691,66 +739,46 @@ export default async function UniversalPersonPage({ params }: Props) {
                 />
               </div>
               <FactsPanel
-                facts={[
-                  {
-                    label: isDeceased ? "Born" : "Birth Date",
-                    value: formatProfileDate(localProfile.birthDate) || "",
-                  },
-                  ...(isDeceased
-                    ? [{ label: "Died", value: formatProfileDate(localProfile.deathDate) || "" }]
-                    : []),
-                  { label: "Birthplace", value: localProfile.birthPlace || "" },
-                  { label: "Country", value: localProfile.country || "" },
-                  {
-                    label: "Languages",
-                    value:
-                      localProfile.languages && localProfile.languages.length > 0
-                        ? localProfile.languages.join(", ")
-                        : "",
-                  },
-                  ...(localProfile.industry
-                    ? [{ label: "Industry", value: localProfile.industry }]
-                    : []),
-                ]}
+                facts={buildLocalFacts(localProfile, category?.title)}
               />
             </div>
             {localProfile.imageCredit && (
               <p className="pb-profile-credit">Image: {localProfile.imageCredit}</p>
             )}
 
-            {localProfile.famousWorks && localProfile.famousWorks.length > 0 && (
-              <div className="pb-profile-mini" id="works">
-                <h2>
-                  Key <span>Works</span>
-                </h2>
-                {localProfile.famousWorks.map((work, idx) => (
-                  <div className="pb-profile-work-row" key={idx}>
-                    <span className="pb-profile-year">{work.year}</span>
-                    <span className="pb-profile-work-title">{work.title}</span>
-                  </div>
-                ))}
-              </div>
-            )}
           </aside>
 
           <div className="pb-profile-center">
             <section className="pb-profile-panel" id="biography">
               <h2>Biography &amp; Life Overview</h2>
               <p>{localProfile.bio}</p>
+              {bioSupplement && (
+                <>
+                  <p>{bioSupplement.text}</p>
+                  <p className="pb-profile-attribution">
+                    Additional biographical summary from{" "}
+                    <a
+                      href={bioSupplement.sourceUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Wikipedia
+                    </a>{" "}
+                    (CC BY-SA 4.0).
+                  </p>
+                </>
+              )}
             </section>
 
-            {localProfile.awards && localProfile.awards.length > 0 && (
-              <section className="pb-profile-panel" id="awards">
-                <h2>Major Awards &amp; Honors</h2>
-                <ul className="pb-profile-awards">
-                  {localProfile.awards.map((award, idx) => (
-                    <li key={idx}>{award}</li>
-                  ))}
-                </ul>
-              </section>
-            )}
+            <WorksPanel
+              heading={keyWorksHeading(localProfile.category)}
+              works={localProfile.famousWorks || []}
+              name={localProfile.name}
+            />
 
-            <FaqPanel faq={localProfile.faq} />
+            <AwardsPanel awards={awards} name={localProfile.name} />
+
+            <FaqPanel faq={profileFaq} />
 
             {localProfile.sources && localProfile.sources.length > 0 && (
               <section className="pb-profile-panel">
@@ -845,31 +873,34 @@ export default async function UniversalPersonPage({ params }: Props) {
     ]),
   });
 
-  // Dynamic FAQs for structured data and FAQ Accordion
-  const wikiFaqs = [
-    {
-      q: `Who is ${wiki.title}?`,
-      a: wiki.paragraphs[0] || `${wiki.title} is a notable global personality recognized as ${wiki.description}.`,
-    },
-    {
-      q: `What is ${wiki.title} best known for?`,
-      a: wiki.paragraphs[1] || `${wiki.title} has earned international acclaim and public recognition as ${wiki.description}.`,
-    },
-    {
-      q: `What are verified timeline facts about ${wiki.title}?`,
-      a: `${wiki.title} is indexed in ProfileBook's global biographical archive${
-        wiki.birthYear
-          ? ` with a documented birth year of ${wiki.birthYear}${
-              wiki.deathYear ? ` and passed away in ${wiki.deathYear}` : " (Active/Living)"
-            }.`
-          : " as a prominent contemporary figure."
-      }`,
-    },
-    {
-      q: `How is information for ${wiki.title} maintained on ProfileBook?`,
-      a: `Biographical facts, career achievements, and background for ${wiki.title} are curated from verified open encyclopedic archives and distributed in compliance with the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).`,
-    },
-  ];
+  // Wikidata enrichment (works P800/P1686, awards P166, facts) for
+  // the exact Wikipedia article; cached 24h, graceful fallback to
+  // description-only facts when unavailable.
+  const enrichment = await fetchWikidataEnrichment(wiki.title);
+  const wikiWorks = enrichment?.works || [];
+  const wikiAwards = enrichment?.awards || [];
+  const wikiBorn = enrichment?.born || wiki.birthYear;
+  const wikiDied = enrichment?.died || wiki.deathYear;
+  const wikiCountry =
+    enrichment && enrichment.countries.length > 0
+      ? enrichment.countries.join(", ")
+      : inferred.country;
+
+  // FAQs generated only from verified facts shown on this page; the
+  // same array drives the visible FAQ and the FAQPage schema.
+  const wikiFaqs = buildWikiFaq({
+    name: wiki.title,
+    description: wiki.description,
+    born: wikiBorn,
+    died: wikiDied,
+    birthplace: enrichment?.birthplace,
+    country:
+      enrichment && enrichment.countries.length > 0
+        ? enrichment.countries[enrichment.countries.length - 1]
+        : inferred.country,
+    works: wikiWorks,
+    awards: wikiAwards,
+  });
 
   // Schema.org Person JSON-LD for Wikipedia personalities
   const wikiPersonJsonLd = {
@@ -954,6 +985,8 @@ export default async function UniversalPersonPage({ params }: Props) {
         items={[
           { label: "Biography", href: "#biography" },
           { label: "Facts", href: "#facts" },
+          { label: "Key Works", href: "#works" },
+          { label: "Awards", href: "#awards" },
           { label: "FAQ", href: "#faq" },
           ...(relatedPersonalities.length > 0
             ? [{ label: "Related Profiles", href: "#related" }]
@@ -979,8 +1012,34 @@ export default async function UniversalPersonPage({ params }: Props) {
               facts={[
                 { label: "Name", value: wiki.title },
                 { label: "Profession", value: wiki.description },
-                ...(wiki.birthYear ? [{ label: "Born", value: wiki.birthYear }] : []),
-                ...(wiki.deathYear ? [{ label: "Died", value: wiki.deathYear }] : []),
+                ...(enrichment && enrichment.occupations.length > 0
+                  ? [
+                      {
+                        label: "Occupation",
+                        value: enrichment.occupations
+                          .map((o) => o.charAt(0).toUpperCase() + o.slice(1))
+                          .join(", "),
+                      },
+                    ]
+                  : []),
+                ...(wikiBorn
+                  ? [{ label: wikiDied ? "Born" : "Birth Date", value: wikiBorn }]
+                  : []),
+                ...(wikiDied ? [{ label: "Died", value: wikiDied }] : []),
+                ...(enrichment?.birthplace
+                  ? [{ label: "Birthplace", value: enrichment.birthplace }]
+                  : []),
+                ...(wikiCountry ? [{ label: "Country", value: wikiCountry }] : []),
+                ...(enrichment && enrichment.languages.length > 0
+                  ? [
+                      {
+                        label: "Languages",
+                        value: enrichment.languages
+                          .map((l) => l.charAt(0).toUpperCase() + l.slice(1))
+                          .join(", "),
+                      },
+                    ]
+                  : []),
               ]}
             />
           </div>
@@ -994,6 +1053,14 @@ export default async function UniversalPersonPage({ params }: Props) {
               <p key={idx}>{paragraph}</p>
             ))}
           </section>
+
+          <WorksPanel
+            heading={keyWorksHeading(inferred.category)}
+            works={wikiWorks}
+            name={wiki.title}
+          />
+
+          <AwardsPanel awards={wikiAwards} name={wiki.title} />
 
           <FaqPanel faq={wikiFaqs} />
 
@@ -1022,6 +1089,17 @@ export default async function UniversalPersonPage({ params }: Props) {
                   {wiki.sourceUrl}
                 </a>
               </li>
+              {enrichment && (
+                <li>
+                  <a
+                    href={`https://www.wikidata.org/wiki/${enrichment.qid}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {`https://www.wikidata.org/wiki/${enrichment.qid}`}
+                  </a>
+                </li>
+              )}
               <li>
                 <Link href="/attribution-policy">Attribution Policy</Link>
               </li>
