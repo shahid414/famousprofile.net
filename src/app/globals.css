@@ -861,9 +861,40 @@ html.dark [class~="dark:focus-within:border-indigo-400"]:focus-within {border-co
      fewer, readable columns on narrower screens. */
   grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
 }
-.pb-profile-strip-card { display: block; min-width: 0; }
-.pb-profile-strip-img { position: relative; aspect-ratio: 3 / 5; background: #242424; overflow: hidden; }
-.pb-profile-strip-img img { object-fit: cover; object-position: top center; }
+.pb-profile-strip-card { display: block; min-width: 0; cursor: pointer; }
+/* Bottom related row hover (Fandango-style): the card frame stays fixed
+   and only the image inside scales, clipped by the rounded frame.
+   No lift, shadow, overlay, or layout shift; neighbours do not move. */
+.pb-profile-strip-img {
+  position: relative; aspect-ratio: 3 / 5; background: #242424;
+  overflow: hidden; border-radius: 6px;
+}
+.pb-profile-strip-img img, .pb-profile-strip-img .pb-profile-initials {
+  object-fit: cover; object-position: top center;
+  transform-origin: center;
+  transition: transform 250ms ease-out;
+}
+@media (hover: hover) and (pointer: fine) {
+  .pb-profile-strip-card:hover .pb-profile-strip-img img,
+  .pb-profile-strip-card:hover .pb-profile-strip-img .pb-profile-initials {
+    transform: scale(1.10);
+  }
+}
+.pb-profile-strip-card:focus-visible .pb-profile-strip-img img,
+.pb-profile-strip-card:focus-visible .pb-profile-strip-img .pb-profile-initials {
+  transform: scale(1.10);
+}
+@media (prefers-reduced-motion: reduce) {
+  .pb-profile-strip-img img, .pb-profile-strip-img .pb-profile-initials {
+    transition: none;
+  }
+  .pb-profile-strip-card:hover .pb-profile-strip-img img,
+  .pb-profile-strip-card:hover .pb-profile-strip-img .pb-profile-initials,
+  .pb-profile-strip-card:focus-visible .pb-profile-strip-img img,
+  .pb-profile-strip-card:focus-visible .pb-profile-strip-img .pb-profile-initials {
+    transform: none;
+  }
+}
 .pb-profile-strip-card .pb-profile-strip-name {
   display: block; font-size: 15px; font-weight: 700; color: #fff;
   line-height: 1.3; margin-top: 10px; overflow-wrap: anywhere;
