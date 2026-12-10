@@ -7,31 +7,12 @@ import {
   getProfileBySlug,
   getCategoryBySlug,
   getRelatedProfiles,
+  getProfilesByCategory,
+  countryToSlug,
 } from "@/lib/data";
 import { isFamousPersonality } from "@/lib/wikiFilter";
 import Breadcrumbs from "@/components/Breadcrumbs";
-import AvatarPlaceholder from "@/components/AvatarPlaceholder";
-import QuickFactsTable from "@/components/QuickFactsTable";
-import WorksTable from "@/components/WorksTable";
-import FAQAccordion from "@/components/FAQAccordion";
-import ProfileCard from "@/components/ProfileCard";
 import SearchBar from "@/components/SearchBar";
-import {
-  Award,
-  ExternalLink,
-  ShieldCheck,
-  MapPin,
-  Briefcase,
-  Sparkles,
-  Globe,
-  BookOpen,
-  Calendar,
-  CheckCircle2,
-  Clock,
-  ArrowRight,
-  Info,
-  User,
-} from "lucide-react";
 import { Profile } from "@/types";
 
 interface Props {
@@ -268,6 +249,152 @@ async function fetchWikiProfile(slug: string): Promise<WikiProfileData | null> {
   }
 }
 
+
+/* ---------- Profile detail presentation helpers (existing data only) ---------- */
+
+function formatProfileDate(dateStr?: string): string | null {
+  if (!dateStr) return null;
+  const parts = dateStr.split("-");
+  if (parts.length === 3) {
+    const date = new Date(parseInt(parts[0]), parseInt(parts[1]) - 1, parseInt(parts[2]));
+    if (!isNaN(date.getTime())) {
+      return date.toLocaleDateString("en-US", {
+        year: "numeric",
+        month: "long",
+        day: "numeric",
+      });
+    }
+  }
+  return dateStr;
+}
+
+function profileInitials(fullName: string): string {
+  const parts = fullName.replace(/\(.*?\)/g, "").trim().split(/\s+/).filter(Boolean);
+  if (parts.length === 0) return "?";
+  if (parts.length === 1) return parts[0].substring(0, 2).toUpperCase();
+  return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+}
+
+function hasUsableImage(image?: string | null): image is string {
+  return Boolean(
+    image && image.trim() !== "" && !image.endsWith("placeholder.svg")
+  );
+}
+
+function PortraitImage({
+  name,
+  image,
+  priority = false,
+  sizes,
+}: {
+  name: string;
+  image?: string | null;
+  priority?: boolean;
+  sizes: string;
+}) {
+  if (!hasUsableImage(image)) {
+    return (
+      <div className="pb-profile-initials" aria-label={name} role="img">
+        {profileInitials(name)}
+      </div>
+    );
+  }
+  return <Image src={image} alt={name} fill sizes={sizes} priority={priority} />;
+}
+
+function ProfileTabs({ items }: { items: { label: string; href: string }[] }) {
+  return (
+    <nav className="pb-profile-tabs" aria-label="Profile sections">
+      {items.map((item) => (
+        <a key={item.href} href={item.href}>
+          {item.label}
+        </a>
+      ))}
+    </nav>
+  );
+}
+
+function FactsPanel({ facts }: { facts: { label: string; value: string }[] }) {
+  const visible = facts.filter((f) => f.value && f.value.trim() !== "");
+  if (visible.length === 0) return null;
+  return (
+    <div className="pb-profile-facts" id="facts">
+      <dl>
+        {visible.map((fact) => (
+          <div key={fact.label}>
+            <dt>{fact.label}</dt>
+            <dd>{fact.value}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  );
+}
+
+function yearsMeta(profile: Profile): string {
+  const birthYear = profile.birthDate ? profile.birthDate.split("-")[0] : "";
+  if (profile.deathDate) {
+    const deathYear = profile.deathDate.split("-")[0];
+    return birthYear ? `${birthYear} \u2013 ${deathYear}` : deathYear;
+  }
+  return birthYear ? `b. ${birthYear}` : "";
+}
+
+function FeatureCard({ profile }: { profile: Profile }) {
+  const meta = [profile.profession, yearsMeta(profile)].filter(Boolean).join(" \u00b7 ");
+  return (
+    <Link href={`/people/${profile.slug}`} className="pb-profile-feature">
+      <span className="pb-profile-feature-img" style={{ display: "block" }}>
+        <PortraitImage name={profile.name} image={profile.image} sizes="300px" />
+      </span>
+      <span className="pb-profile-feature-caption" style={{ display: "block" }}>
+        <span className="pb-profile-feature-title">{profile.name}</span>
+        {meta && <span className="pb-profile-feature-meta">{meta}</span>}
+      </span>
+    </Link>
+  );
+}
+
+function RelatedStrip({ profiles }: { profiles: Profile[] }) {
+  if (profiles.length === 0) return null;
+  return (
+    <section className="pb-profile-strip" id="related">
+      <h2>Related Profiles</h2>
+      <div className="pb-profile-strip-row">
+        {profiles.map((rel) => {
+          const meta = [rel.profession, rel.country, yearsMeta(rel)]
+            .filter(Boolean)
+            .join(" \u00b7 ");
+          return (
+            <Link key={rel.slug} href={`/people/${rel.slug}`} className="pb-profile-strip-card">
+              <span className="pb-profile-strip-img" style={{ display: "block" }}>
+                <PortraitImage name={rel.name} image={rel.image} sizes="145px" />
+              </span>
+              <span className="pb-profile-strip-name">{rel.name}</span>
+              {meta && <span className="pb-profile-strip-meta">{meta}</span>}
+            </Link>
+          );
+        })}
+      </div>
+    </section>
+  );
+}
+
+function FaqPanel({ faq }: { faq: { q: string; a: string }[] }) {
+  if (!faq || faq.length === 0) return null;
+  return (
+    <section className="pb-profile-panel pb-profile-faq" id="faq">
+      <h2>Frequently Asked Questions</h2>
+      {faq.map((item, idx) => (
+        <details key={idx} open={idx === 0}>
+          <summary>{item.q}</summary>
+          <p>{item.a}</p>
+        </details>
+      ))}
+    </section>
+  );
+}
+
 // Static generation params for all pre-curated profiles
 export async function generateStaticParams() {
   const profiles = getAllProfiles();
@@ -353,6 +480,10 @@ export default async function UniversalPersonPage({ params }: Props) {
   if (localProfile) {
     const category = getCategoryBySlug(localProfile.category);
     const relatedProfiles = getRelatedProfiles(localProfile.related);
+    const relatedSlugs = new Set(relatedProfiles.map((p) => p.slug));
+    const categoryPeers = getProfilesByCategory(localProfile.category)
+      .filter((p) => p.slug !== localProfile.slug && !relatedSlugs.has(p.slug))
+      .slice(0, 3);
     const isDeceased = Boolean(localProfile.deathDate);
 
     // Schema.org Person JSON-LD
@@ -439,7 +570,7 @@ export default async function UniversalPersonPage({ params }: Props) {
         : null;
 
     return (
-      <article className="space-y-10">
+      <article className="pb-profile">
         {/* Structured Data Schemas */}
         <script
           type="application/ld+json"
@@ -456,196 +587,192 @@ export default async function UniversalPersonPage({ params }: Props) {
           />
         )}
 
-        {/* Breadcrumb Navigation */}
         <Breadcrumbs
           items={[
             { label: "People", href: "/people" },
             ...(category
-              ? [
-                  {
-                    label: category.title,
-                    href: `/category/${category.slug}`,
-                  },
-                ]
+              ? [{ label: category.title, href: `/category/${category.slug}` }]
               : []),
             { label: localProfile.name },
           ]}
         />
 
-        {/* Quick Dual Personality Search Bar */}
-        <div className="bg-gradient-to-r from-indigo-50/80 via-white to-purple-50/80 dark:from-indigo-950/40 dark:via-slate-900 dark:to-purple-950/40 border border-indigo-100 dark:border-indigo-900/50 rounded-2xl p-4 md:p-5 shadow-sm space-y-2">
-          <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
-            <span className="font-semibold text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
-              <Sparkles className="w-3.5 h-3.5 text-indigo-500" />
-              Explore Another Personality
-            </span>
-            <span className="text-[11px] text-indigo-600 dark:text-indigo-400 font-medium hidden sm:inline">
-              Searches our directory &amp; live Wikipedia
-            </span>
-          </div>
+        <header className="pb-profile-head">
+          <h1>
+            {localProfile.name}{" "}
+            <span className="pb-profile-section-word">Biography</span>
+          </h1>
+          <p className="pb-profile-subtitle">
+            {localProfile.profession}
+            {localProfile.country && (
+              <>
+                <span className="pb-profile-dot" aria-hidden="true">•</span>
+                {localProfile.country}
+              </>
+            )}
+            {localProfile.nickname && (
+              <>
+                <span className="pb-profile-dot" aria-hidden="true">•</span>
+                &ldquo;{localProfile.nickname}&rdquo;
+              </>
+            )}
+          </p>
+        </header>
+
+        <ProfileTabs
+          items={[
+            { label: "Biography", href: "#biography" },
+            { label: "Facts", href: "#facts" },
+            ...(localProfile.famousWorks && localProfile.famousWorks.length > 0
+              ? [{ label: "Key Works", href: "#works" }]
+              : []),
+            ...(localProfile.awards && localProfile.awards.length > 0
+              ? [{ label: "Awards", href: "#awards" }]
+              : []),
+            ...(localProfile.faq && localProfile.faq.length > 0
+              ? [{ label: "FAQ", href: "#faq" }]
+              : []),
+            ...(relatedProfiles.length > 0
+              ? [{ label: "Related Profiles", href: "#related" }]
+              : []),
+          ]}
+        />
+
+        <div className="pb-profile-search">
+          <span className="pb-profile-search-label">Explore another personality</span>
           <SearchBar
-            placeholder={`Search any personality worldwide (e.g. Messi, Marie Curie, Einstein)...`}
-            size="large"
+            placeholder="Search any personality worldwide (e.g. Messi, Marie Curie, Einstein)..."
+            size="compact"
           />
         </div>
 
-        {/* SECTION 1: Name + Photo + Profession Header */}
-        <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 md:p-10 shadow-sm">
-          <div className="flex flex-col md:flex-row items-start md:items-center gap-6 md:gap-8">
-            <AvatarPlaceholder
-              name={localProfile.name}
-              image={localProfile.image}
-              imageCredit={localProfile.imageCredit}
-              size="xl"
-              className="shrink-0"
-            />
-
-            <div className="space-y-3 min-w-0 flex-1">
-              <div className="flex items-center gap-2.5 flex-wrap">
-                <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-800">
-                  <CheckCircle2 className="w-3.5 h-3.5" />
-                  Verified Directory Profile
-                </span>
-
-                {isDeceased && (
-                  <span className="px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">
-                    Memorial ({localProfile.birthDate.split("-")[0]} – {localProfile.deathDate?.split("-")[0]})
-                  </span>
-                )}
-
-                {localProfile.nickname && (
-                  <span className="text-xs text-slate-500 dark:text-slate-400 italic">
-                    &ldquo;{localProfile.nickname}&rdquo;
-                  </span>
-                )}
+        <div className="pb-profile-grid">
+          <aside className="pb-profile-left">
+            <div className="pb-profile-split">
+              <div className="pb-profile-portrait">
+                <PortraitImage
+                  name={localProfile.name}
+                  image={localProfile.image}
+                  priority
+                  sizes="135px"
+                />
               </div>
-
-              <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-                {localProfile.name}
-              </h1>
-
-              <p className="text-lg sm:text-xl font-medium text-indigo-600 dark:text-indigo-400">
-                {localProfile.profession}
-              </p>
-
-              <div className="flex items-center gap-4 text-xs sm:text-sm text-slate-500 dark:text-slate-400 flex-wrap pt-1">
-                <span className="inline-flex items-center gap-1.5">
-                  <MapPin className="w-4 h-4 text-slate-400" />
-                  {localProfile.country}
-                </span>
-                {localProfile.industry && (
-                  <span className="inline-flex items-center gap-1.5">
-                    <Briefcase className="w-4 h-4 text-slate-400" />
-                    {localProfile.industry}
-                  </span>
-                )}
-              </div>
+              <FactsPanel
+                facts={[
+                  {
+                    label: isDeceased ? "Born" : "Birth Date",
+                    value: formatProfileDate(localProfile.birthDate) || "",
+                  },
+                  ...(isDeceased
+                    ? [{ label: "Died", value: formatProfileDate(localProfile.deathDate) || "" }]
+                    : []),
+                  { label: "Birthplace", value: localProfile.birthPlace || "" },
+                  { label: "Country", value: localProfile.country || "" },
+                  {
+                    label: "Languages",
+                    value:
+                      localProfile.languages && localProfile.languages.length > 0
+                        ? localProfile.languages.join(", ")
+                        : "",
+                  },
+                  ...(localProfile.industry
+                    ? [{ label: "Industry", value: localProfile.industry }]
+                    : []),
+                ]}
+              />
             </div>
+            {localProfile.imageCredit && (
+              <p className="pb-profile-credit">Image: {localProfile.imageCredit}</p>
+            )}
+
+            {localProfile.famousWorks && localProfile.famousWorks.length > 0 && (
+              <div className="pb-profile-mini" id="works">
+                <h2>
+                  Key <span>Works</span>
+                </h2>
+                {localProfile.famousWorks.map((work, idx) => (
+                  <div className="pb-profile-work-row" key={idx}>
+                    <span className="pb-profile-year">{work.year}</span>
+                    <span className="pb-profile-work-title">{work.title}</span>
+                  </div>
+                ))}
+              </div>
+            )}
+          </aside>
+
+          <div className="pb-profile-center">
+            <section className="pb-profile-panel" id="biography">
+              <h2>Biography &amp; Life Overview</h2>
+              <p>{localProfile.bio}</p>
+            </section>
+
+            {localProfile.awards && localProfile.awards.length > 0 && (
+              <section className="pb-profile-panel" id="awards">
+                <h2>Major Awards &amp; Honors</h2>
+                <ul className="pb-profile-awards">
+                  {localProfile.awards.map((award, idx) => (
+                    <li key={idx}>{award}</li>
+                  ))}
+                </ul>
+              </section>
+            )}
+
+            <FaqPanel faq={localProfile.faq} />
+
+            {localProfile.sources && localProfile.sources.length > 0 && (
+              <section className="pb-profile-panel">
+                <h2>Verified Public Citations &amp; Sourcing</h2>
+                <ul className="pb-profile-sources">
+                  {localProfile.sources.map((src, idx) => (
+                    <li key={idx}>
+                      <a href={src} target="_blank" rel="noopener noreferrer">
+                        {src}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
           </div>
+
+          <aside className="pb-profile-rail">
+            {categoryPeers.length > 0 && (
+              <>
+                <h2>
+                  More in <span>{category ? category.title : localProfile.category}</span>
+                </h2>
+                {categoryPeers.map((peer) => (
+                  <FeatureCard key={peer.slug} profile={peer} />
+                ))}
+              </>
+            )}
+            <div className="pb-profile-rail-links">
+              <h2>
+                Explore <span>ProfileBook</span>
+              </h2>
+              {category && (
+                <Link href={`/category/${category.slug}`}>{category.title}</Link>
+              )}
+              {localProfile.country && (
+                <Link href={`/countries/${countryToSlug(localProfile.country)}`}>
+                  Famous people from {localProfile.country}
+                </Link>
+              )}
+              <Link href="/people">All Famous Personalities</Link>
+              <Link href="/countries">Browse by Country</Link>
+            </div>
+          </aside>
         </div>
 
-        {/* SECTION 2: Quick Facts Table */}
-        <QuickFactsTable profile={localProfile} />
+        <RelatedStrip profiles={relatedProfiles} />
 
-        {/* SECTION 3: Short Biography */}
-        <section className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 md:p-8 shadow-sm space-y-3">
-          <h2 className="text-lg font-bold text-slate-900 dark:text-white pb-3 border-b border-slate-100 dark:border-slate-800">
-            Biography &amp; Life Overview
-          </h2>
-          <p className="text-base sm:text-lg text-slate-700 dark:text-slate-200 leading-relaxed font-normal">
-            {localProfile.bio}
+        <section className="pb-profile-bottom-search">
+          <h2>Looking for Another Figure or Personality?</h2>
+          <p>
+            Instant live search across our directory and millions of English
+            Wikipedia articles.
           </p>
-        </section>
-
-        {/* SECTION 4: Key Works / Achievements Table */}
-        <WorksTable works={localProfile.famousWorks} />
-
-        {/* SECTION 5: Awards */}
-        {localProfile.awards && localProfile.awards.length > 0 && (
-          <section className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 md:p-8 shadow-sm">
-            <h2 className="text-lg font-bold text-slate-900 dark:text-white mb-4 pb-3 border-b border-slate-100 dark:border-slate-800 flex items-center gap-2">
-              <Award className="w-5 h-5 text-amber-500" />
-              Major Awards &amp; Honors
-            </h2>
-            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              {localProfile.awards.map((award, idx) => (
-                <li
-                  key={idx}
-                  className="flex items-start gap-3 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/40 border border-slate-100 dark:border-slate-800"
-                >
-                  <div className="p-1.5 rounded-lg bg-amber-100 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5">
-                    <Award className="w-4 h-4" />
-                  </div>
-                  <span className="text-sm font-medium text-slate-800 dark:text-slate-200">
-                    {award}
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
-
-        {/* SECTION 6: FAQ */}
-        <FAQAccordion faq={localProfile.faq} />
-
-        {/* SECTION 7: Related Profiles */}
-        {relatedProfiles.length > 0 && (
-          <section className="space-y-4">
-            <div className="flex items-center justify-between">
-              <h2 className="text-xl font-bold text-slate-900 dark:text-white">
-                Related Personalities
-              </h2>
-              <span className="text-xs text-slate-500 dark:text-slate-400">
-                Notable figures from related realms
-              </span>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-              {relatedProfiles.map((rel) => (
-                <ProfileCard key={rel.slug} profile={rel} />
-              ))}
-            </div>
-          </section>
-        )}
-
-        {/* SECTION 8: Sources & Citations */}
-        {localProfile.sources && localProfile.sources.length > 0 && (
-          <section className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-sm">
-            <h2 className="text-sm font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3 flex items-center gap-1.5">
-              <ShieldCheck className="w-4 h-4 text-emerald-500" />
-              Verified Public Citations &amp; Sourcing
-            </h2>
-            <ul className="space-y-2 text-xs">
-              {localProfile.sources.map((src, idx) => (
-                <li key={idx}>
-                  <a
-                    href={src}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-indigo-600 dark:text-indigo-400 hover:underline break-all"
-                  >
-                    <ExternalLink className="w-3.5 h-3.5 shrink-0" />
-                    {src}
-                  </a>
-                </li>
-              ))}
-            </ul>
-            <p className="text-[11px] text-slate-400 dark:text-slate-500 mt-4 pt-3 border-t border-slate-100 dark:border-slate-800">
-              Image note: {localProfile.imageCredit || "Neutral vector placeholder avatar."}
-            </p>
-          </section>
-        )}
-
-        {/* SECTION 9: Bottom Personality Discovery Search Bar */}
-        <section className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 md:p-8 shadow-sm text-center space-y-4">
-          <div className="max-w-xl mx-auto space-y-2">
-            <h3 className="text-xl font-bold text-slate-900 dark:text-white">
-              Looking for Another Figure or Personality?
-            </h3>
-            <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
-              Instant live search across our directory and millions of English Wikipedia articles.
-            </p>
-          </div>
-          <div className="max-w-2xl mx-auto">
+          <div className="pb-profile-search-wrap">
             <SearchBar
               placeholder="Type any name (e.g. Cristiano Ronaldo, Steve Jobs, Newton)..."
               size="large"
@@ -748,7 +875,7 @@ export default async function UniversalPersonPage({ params }: Props) {
   };
 
   return (
-    <article className="space-y-10">
+    <article className="pb-profile">
       {/* Structured Data Schemas */}
       <script
         type="application/ld+json"
@@ -763,246 +890,116 @@ export default async function UniversalPersonPage({ params }: Props) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(wikiFaqJsonLd) }}
       />
 
-      {/* Breadcrumb Navigation */}
-      <Breadcrumbs
+      <Breadcrumbs items={[{ label: "People", href: "/people" }, { label: wiki.title }]} />
+
+      <header className="pb-profile-head">
+        <h1>
+          {wiki.title} <span className="pb-profile-section-word">Biography</span>
+        </h1>
+        <p className="pb-profile-subtitle">{wiki.description}</p>
+      </header>
+
+      <ProfileTabs
         items={[
-          { label: "People", href: "/people" },
-          { label: wiki.title },
+          { label: "Biography", href: "#biography" },
+          { label: "Facts", href: "#facts" },
+          { label: "FAQ", href: "#faq" },
+          ...(relatedPersonalities.length > 0
+            ? [{ label: "Related Profiles", href: "#related" }]
+            : []),
         ]}
       />
 
-      {/* Quick Dual Personality Search Bar */}
-      <div className="bg-gradient-to-r from-indigo-50/80 via-white to-purple-50/80 dark:from-indigo-950/40 dark:via-slate-900 dark:to-purple-950/40 border border-indigo-100 dark:border-indigo-900/50 rounded-2xl p-4 md:p-5 shadow-sm space-y-2">
-        <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
-          <span className="font-semibold text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
-            <Sparkles className="w-3.5 h-3.5 text-indigo-500" />
-            Explore Another Personality
-          </span>
-          <span className="text-[11px] text-indigo-600 dark:text-indigo-400 font-medium hidden sm:inline">
-            Direct lookup across verified figures
-          </span>
-        </div>
+      <div className="pb-profile-search">
+        <span className="pb-profile-search-label">Explore another personality</span>
         <SearchBar
-          placeholder={`Search any personality worldwide (e.g. Cristiano Ronaldo, Messi, Marie Curie, Bill Gates)...`}
-          size="large"
+          placeholder="Search any personality worldwide (e.g. Cristiano Ronaldo, Messi, Marie Curie)..."
+          size="compact"
         />
       </div>
 
-      {/* Hero Header Card - Standard ProfileBook Design */}
-      <div className="bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 rounded-3xl p-6 md:p-10 shadow-sm relative overflow-hidden">
-        <div className="flex flex-col md:flex-row items-start md:items-center gap-6 md:gap-10">
-          {/* Portrait Showcase */}
-          <div className="relative w-36 h-44 sm:w-48 sm:h-56 rounded-3xl overflow-hidden bg-slate-100 dark:bg-slate-800 shrink-0 border-2 border-slate-200 dark:border-slate-700 shadow-md">
-            {wiki.image ? (
-              <Image
-                src={wiki.image}
-                alt={wiki.title}
-                fill
-                sizes="(max-width: 640px) 144px, 192px"
-                className="object-cover object-top"
-                priority
-              />
-            ) : (
-              <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-indigo-700 to-slate-900 text-white font-black text-4xl">
-                {wiki.title.substring(0, 2).toUpperCase()}
-              </div>
-            )}
+      <div className="pb-profile-grid">
+        <aside className="pb-profile-left">
+          <div className="pb-profile-split">
+            <div className="pb-profile-portrait">
+              <PortraitImage name={wiki.title} image={wiki.image} priority sizes="135px" />
+            </div>
+            <FactsPanel
+              facts={[
+                { label: "Name", value: wiki.title },
+                { label: "Profession", value: wiki.description },
+                ...(wiki.birthYear ? [{ label: "Born", value: wiki.birthYear }] : []),
+                ...(wiki.deathYear ? [{ label: "Died", value: wiki.deathYear }] : []),
+              ]}
+            />
           </div>
+          <p className="pb-profile-credit">Image: {wiki.imageCredit}</p>
+        </aside>
 
-          {/* Details & SEO Metadata */}
-          <div className="space-y-3 min-w-0 flex-1">
-            <div className="flex items-center gap-2 flex-wrap">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-800 shadow-sm">
-                <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500" />
-                Verified Personality Profile
-              </span>
-
-              {(wiki.birthYear || wiki.deathYear) && (
-                <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
-                  <Calendar className="w-3 h-3" />
-                  {wiki.birthYear ? `b. ${wiki.birthYear}` : "Era"}
-                  {wiki.deathYear ? ` – d. ${wiki.deathYear}` : " – Present"}
-                </span>
-              )}
-            </div>
-
-            <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-              {wiki.title}
-            </h1>
-
-            <p className="text-lg sm:text-xl font-medium text-indigo-600 dark:text-indigo-400 capitalize">
-              {wiki.description}
-            </p>
-
-            <div className="flex items-center gap-4 text-xs sm:text-sm text-slate-500 dark:text-slate-400 pt-1 flex-wrap">
-              <span className="inline-flex items-center gap-1.5">
-                <Globe className="w-4 h-4 text-indigo-500" />
-                Global Public Figure
-              </span>
-              <span className="inline-flex items-center gap-1.5">
-                <ShieldCheck className="w-4 h-4 text-emerald-500" />
-                Verified Archival Records
-              </span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* SECTION 2: Quick Facts Grid (Matches ProfileBook QuickFactsTable design) */}
-      <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-sm">
-        <h2 className="text-lg font-bold text-slate-900 dark:text-white mb-4 pb-3 border-b border-slate-100 dark:border-slate-800">
-          Quick Facts
-        </h2>
-        <dl className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-4">
-          <div className="flex items-start gap-3">
-            <div className="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-indigo-600 dark:text-indigo-400 mt-0.5">
-              <User className="w-4 h-4" />
-            </div>
-            <div>
-              <dt className="text-xs font-medium text-slate-500 dark:text-slate-400">Canonical Name</dt>
-              <dd className="text-sm font-semibold text-slate-900 dark:text-white mt-0.5">{wiki.title}</dd>
-            </div>
-          </div>
-
-          <div className="flex items-start gap-3">
-            <div className="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-indigo-600 dark:text-indigo-400 mt-0.5">
-              <Briefcase className="w-4 h-4" />
-            </div>
-            <div>
-              <dt className="text-xs font-medium text-slate-500 dark:text-slate-400">Profession / Realm</dt>
-              <dd className="text-sm font-semibold text-slate-900 dark:text-white mt-0.5 capitalize">{wiki.description}</dd>
-            </div>
-          </div>
-
-          <div className="flex items-start gap-3">
-            <div className="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-indigo-600 dark:text-indigo-400 mt-0.5">
-              <Calendar className="w-4 h-4" />
-            </div>
-            <div>
-              <dt className="text-xs font-medium text-slate-500 dark:text-slate-400">Timeline / Lifespan</dt>
-              <dd className="text-sm font-semibold text-slate-900 dark:text-white mt-0.5">
-                {wiki.birthYear ? `Born ${wiki.birthYear}` : "Contemporary Era"}
-                {wiki.deathYear ? ` – Died ${wiki.deathYear}` : wiki.birthYear ? " – Present" : ""}
-              </dd>
-            </div>
-          </div>
-
-          <div className="flex items-start gap-3">
-            <div className="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-indigo-600 dark:text-indigo-400 mt-0.5">
-              <CheckCircle2 className="w-4 h-4 text-emerald-500" />
-            </div>
-            <div>
-              <dt className="text-xs font-medium text-slate-500 dark:text-slate-400">Verification Status</dt>
-              <dd className="text-sm font-semibold text-emerald-600 dark:text-emerald-400 mt-0.5 flex items-center gap-1">
-                <span>ProfileBook Verified Index</span>
-              </dd>
-            </div>
-          </div>
-
-          <div className="flex items-start gap-3">
-            <div className="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-indigo-600 dark:text-indigo-400 mt-0.5">
-              <Globe className="w-4 h-4" />
-            </div>
-            <div>
-              <dt className="text-xs font-medium text-slate-500 dark:text-slate-400">Directory Sphere</dt>
-              <dd className="text-sm font-semibold text-slate-900 dark:text-white mt-0.5">Global Notable Figures</dd>
-            </div>
-          </div>
-
-          <div className="flex items-start gap-3">
-            <div className="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-indigo-600 dark:text-indigo-400 mt-0.5">
-              <ShieldCheck className="w-4 h-4" />
-            </div>
-            <div>
-              <dt className="text-xs font-medium text-slate-500 dark:text-slate-400">Content Licensing</dt>
-              <dd className="text-sm font-semibold text-slate-900 dark:text-white mt-0.5">CC BY-SA 4.0 Verified</dd>
-            </div>
-          </div>
-        </dl>
-      </div>
-
-      {/* SECTION 3: Biography & Career Highlights */}
-      <section className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 md:p-10 shadow-sm space-y-6">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white pb-4 border-b border-slate-100 dark:border-slate-800 flex items-center gap-2">
-          <BookOpen className="w-5 h-5 text-indigo-600 dark:text-indigo-400" />
-          Biography &amp; Career Highlights
-        </h2>
-
-        <div className="space-y-5 text-base sm:text-lg text-slate-700 dark:text-slate-300 leading-relaxed font-normal">
-          {wiki.paragraphs.map((paragraph: string, idx: number) => (
-            <p key={idx}>{paragraph}</p>
-          ))}
-        </div>
-      </section>
-
-      {/* SECTION 4: Frequently Asked Questions */}
-      <FAQAccordion faq={wikiFaqs} />
-
-      {/* SECTION 5: Related Personalities */}
-      {relatedPersonalities.length > 0 && (
-        <section className="space-y-4">
-          <div className="flex items-center justify-between">
-            <h2 className="text-xl font-bold text-slate-900 dark:text-white">
-              Explore More Personalities
-            </h2>
-            <Link
-              href="/people"
-              className="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline flex items-center gap-1"
-            >
-              <span>View all directory</span>
-              <ArrowRight className="w-3.5 h-3.5" />
-            </Link>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-            {relatedPersonalities.map((rel: Profile) => (
-              <ProfileCard key={rel.slug} profile={rel} />
+        <div className="pb-profile-center">
+          <section className="pb-profile-panel" id="biography">
+            <h2>Biography &amp; Career Highlights</h2>
+            {wiki.paragraphs.map((paragraph: string, idx: number) => (
+              <p key={idx}>{paragraph}</p>
             ))}
-          </div>
-        </section>
-      )}
+          </section>
 
-      {/* SECTION 6: Citation, Licensing & Compliance Box */}
-      <section className="bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-sm space-y-3">
-        <div className="flex items-center justify-between gap-3 flex-wrap pb-3 border-b border-slate-200 dark:border-slate-800">
-          <div className="flex items-center gap-2">
-            <ShieldCheck className="w-5 h-5 text-emerald-500" />
-            <h2 className="text-sm font-bold uppercase tracking-wider text-slate-700 dark:text-slate-300">
-              ProfileBook Knowledge Sources &amp; Licensing Compliance
-            </h2>
-          </div>
-          <Link
-            href="/attribution-policy"
-            className="text-xs font-medium text-indigo-600 dark:text-indigo-400 hover:underline"
-          >
-            Attribution Policy &rarr;
-          </Link>
+          <FaqPanel faq={wikiFaqs} />
+
+          <section className="pb-profile-panel">
+            <h2>ProfileBook Knowledge Sources &amp; Licensing Compliance</h2>
+            <p>
+              Biographical facts, career achievements, and background for{" "}
+              <strong>{wiki.title}</strong> are compiled from verified open
+              knowledge repositories (English MediaWiki API) and rendered using
+              ProfileBook UI. Text is distributed under the{" "}
+              <a
+                href="https://creativecommons.org/licenses/by-sa/4.0/"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ color: "#4691e3", textDecoration: "underline" }}
+              >
+                Creative Commons Attribution-ShareAlike 4.0 International License
+                (CC BY-SA 4.0)
+              </a>
+              . All trademarks and media copyrights belong to their respective
+              copyright holders.
+            </p>
+            <ul className="pb-profile-sources">
+              <li>
+                <a href={wiki.sourceUrl} target="_blank" rel="noopener noreferrer">
+                  {wiki.sourceUrl}
+                </a>
+              </li>
+              <li>
+                <Link href="/attribution-policy">Attribution Policy</Link>
+              </li>
+            </ul>
+          </section>
         </div>
 
-        <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-          Biographical facts, career achievements, and background for <strong>{wiki.title}</strong> are compiled from verified open knowledge repositories (English MediaWiki API) and rendered using ProfileBook UI. Text is distributed under the{" "}
-          <a
-            href="https://creativecommons.org/licenses/by-sa/4.0/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-indigo-600 dark:text-indigo-400 font-semibold underline"
-          >
-            Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)
-          </a>
-          . All trademarks and media copyrights belong to their respective copyright holders.
-        </p>
-      </section>
+        <aside className="pb-profile-rail">
+          <h2>
+            Explore <span>ProfileBook</span>
+          </h2>
+          <div className="pb-profile-rail-links">
+            <p className="pb-profile-rail-note">
+              Browse curated profiles of famous people from every industry
+              worldwide.
+            </p>
+            <Link href="/people">All Famous Personalities</Link>
+            <Link href="/countries">Browse by Country</Link>
+            <Link href="/attribution-policy">Attribution Policy</Link>
+          </div>
+        </aside>
+      </div>
 
-      {/* SECTION 7: Bottom Discovery Search Bar */}
-      <section className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 md:p-8 shadow-sm text-center space-y-4">
-        <div className="max-w-xl mx-auto space-y-2">
-          <h3 className="text-xl font-bold text-slate-900 dark:text-white">
-            Search Another Famous Personality
-          </h3>
-          <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
-            Instant dual lookup across our directory and open knowledge records.
-          </p>
-        </div>
-        <div className="max-w-2xl mx-auto">
+      <RelatedStrip profiles={relatedPersonalities} />
+
+      <section className="pb-profile-bottom-search">
+        <h2>Search Another Famous Personality</h2>
+        <p>Instant dual lookup across our directory and open knowledge records.</p>
+        <div className="pb-profile-search-wrap">
           <SearchBar
             placeholder="Search figures (e.g. Cristiano Ronaldo, Steve Jobs, Elon Musk, Marie Curie)..."
             size="large"
