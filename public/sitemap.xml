@@ -421,6 +421,36 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://famousprofile-net.vercel.app/people/bryan-cranston</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/emilia-clarke</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/jenna-ortega</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/millie-bobby-brown</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/hugh-laurie</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/gillian-anderson</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://famousprofile-net.vercel.app/people/zaha-hadid</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

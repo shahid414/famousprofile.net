@@ -3785,5 +3785,419 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Paul_Mescal_at_the_Toronto_International_Film_Festival_in_2025_2_%28cropped_2%29.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "bryan-cranston",
+    "name": "Bryan Cranston",
+    "category": "actors",
+    "profession": "Television Actor",
+    "industry": "Television and Film",
+    "country": "United States",
+    "birthDate": "1956-03-07",
+    "birthPlace": "Hollywood, Los Angeles, California, USA",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Bryan Lee Cranston is an American actor, director and producer who first gained prominence as Hal in the Fox sitcom Malcolm in the Middle (2000-2006). He gained stardom for his dramatic leading role as Walter White in the AMC crime drama Breaking Bad (2008-2013), winning the Primetime Emmy Award for Outstanding Lead Actor in a Drama Series four times. He later starred in the drama series Your Honor and earned Academy Award and BAFTA nominations for portraying Dalton Trumbo in the film Trumbo (2015).",
+    "famousWorks": [
+      {
+        "year": 2000,
+        "title": "Malcolm in the Middle (as Hal)"
+      },
+      {
+        "year": 2008,
+        "title": "Breaking Bad (as Walter White)"
+      },
+      {
+        "year": 2011,
+        "title": "Drive"
+      },
+      {
+        "year": 2012,
+        "title": "Argo"
+      },
+      {
+        "year": 2015,
+        "title": "Trumbo"
+      },
+      {
+        "year": 2020,
+        "title": "Your Honor"
+      }
+    ],
+    "awards": [
+      "7 Primetime Emmy Awards, including 4 for Outstanding Lead Actor in a Drama Series for Breaking Bad",
+      "Golden Globe Award for Best Actor - Television Series Drama (Breaking Bad)",
+      "2 Tony Awards",
+      "Laurence Olivier Award for Best Actor (Network)",
+      "Academy Award nomination for Best Actor (Trumbo)"
+    ],
+    "faq": [
+      {
+        "q": "What is Bryan Cranston best known for?",
+        "a": "He is best known for playing Walter White in the AMC crime drama series Breaking Bad (2008-2013) and Hal in the sitcom Malcolm in the Middle."
+      },
+      {
+        "q": "When was Bryan Cranston born?",
+        "a": "Bryan Cranston was born on 7 March 1956 in Hollywood, Los Angeles, California, USA."
+      },
+      {
+        "q": "How many Emmy Awards has Bryan Cranston won?",
+        "a": "He has won seven Primetime Emmy Awards, including four for Outstanding Lead Actor in a Drama Series for Breaking Bad."
+      }
+    ],
+    "related": [
+      "leonardo-dicaprio",
+      "brad-pitt",
+      "tom-hanks"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bryan_Cranston"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/BryanCranston-byPhilipRomano_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "emilia-clarke",
+    "name": "Emilia Clarke",
+    "category": "actors",
+    "profession": "Television Actress",
+    "industry": "Television and Film",
+    "country": "United Kingdom",
+    "birthDate": "1986-10-23",
+    "birthPlace": "London, England, United Kingdom",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Emilia Isobel Euphemia Rose Clarke is an English actress who achieved international recognition for her role as Daenerys Targaryen in the HBO fantasy series Game of Thrones (2011-2019), for which she received nominations for four Primetime Emmy Awards. She is also widely known for playing Sarah Connor in Terminator: Genisys (2015) and Qi'ra in Solo: A Star Wars Story (2018), and for starring in the romantic dramas Me Before You (2016) and Last Christmas (2019). She played G'iah in the Marvel miniseries Secret Invasion (2023).",
+    "famousWorks": [
+      {
+        "year": 2011,
+        "title": "Game of Thrones (as Daenerys Targaryen)"
+      },
+      {
+        "year": 2015,
+        "title": "Terminator: Genisys"
+      },
+      {
+        "year": 2016,
+        "title": "Me Before You"
+      },
+      {
+        "year": 2018,
+        "title": "Solo: A Star Wars Story"
+      },
+      {
+        "year": 2019,
+        "title": "Last Christmas"
+      },
+      {
+        "year": 2023,
+        "title": "Secret Invasion"
+      }
+    ],
+    "awards": [
+      "4 Primetime Emmy Award nominations for Game of Thrones"
+    ],
+    "faq": [
+      {
+        "q": "What is Emilia Clarke best known for?",
+        "a": "She is best known for playing Daenerys Targaryen in the HBO fantasy series Game of Thrones (2011-2019)."
+      },
+      {
+        "q": "When was Emilia Clarke born?",
+        "a": "Emilia Clarke was born on 23 October 1986 in London, England."
+      },
+      {
+        "q": "Has Emilia Clarke been nominated for an Emmy Award?",
+        "a": "Yes. She received four Primetime Emmy Award nominations for Game of Thrones."
+      }
+    ],
+    "related": [
+      "daniel-day-lewis",
+      "audrey-hepburn",
+      "charlie-chaplin"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Emilia_Clarke"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Emilia_Clarke_at_the_2023_Harper%27s_Bazaar_Women_of_the_Year_Awards.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "jenna-ortega",
+    "name": "Jenna Ortega",
+    "category": "actors",
+    "profession": "Television Actress",
+    "industry": "Television and Film",
+    "country": "United States",
+    "birthDate": "2002-09-27",
+    "birthPlace": "Rancho Mirage, California, USA",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Jenna Marie Ortega is an American actress known for her work in horror. She received recognition as young Jane in Jane the Virgin (2014-2019), led the Disney Channel series Stuck in the Middle (2016-2018), and played Ellie Alves in the thriller series You (2019). She rose to wider prominence in the slasher films Scream (2022), X (2022) and Scream VI (2023), and gained international recognition for her portrayal of Wednesday Addams in the Netflix series Wednesday (2022-present), earning Golden Globe, Primetime Emmy and Screen Actors Guild nominations.",
+    "famousWorks": [
+      {
+        "year": 2014,
+        "title": "Jane the Virgin"
+      },
+      {
+        "year": 2016,
+        "title": "Stuck in the Middle (as Harley Diaz)"
+      },
+      {
+        "year": 2019,
+        "title": "You (as Ellie Alves)"
+      },
+      {
+        "year": 2022,
+        "title": "Wednesday (as Wednesday Addams)"
+      },
+      {
+        "year": 2022,
+        "title": "Scream"
+      },
+      {
+        "year": 2024,
+        "title": "Beetlejuice Beetlejuice"
+      }
+    ],
+    "awards": [
+      "Imagen Award for Stuck in the Middle",
+      "Golden Globe, Primetime Emmy and Screen Actors Guild nominations for Wednesday",
+      "Featured on Forbes 30 Under 30 list (2024)"
+    ],
+    "faq": [
+      {
+        "q": "What is Jenna Ortega best known for?",
+        "a": "She is best known for playing Wednesday Addams in the Netflix horror comedy series Wednesday (2022-present)."
+      },
+      {
+        "q": "When was Jenna Ortega born?",
+        "a": "Jenna Ortega was born on 27 September 2002 in Rancho Mirage, California, USA."
+      },
+      {
+        "q": "Why is Jenna Ortega called a scream queen?",
+        "a": "Media publications have called her Gen Z's scream queen for her work in horror, including Scream, X, Scream VI and Wednesday."
+      }
+    ],
+    "related": [
+      "leonardo-dicaprio",
+      "brad-pitt",
+      "tom-hanks"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jenna_Ortega"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Jenna_Ortega-63799_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "millie-bobby-brown",
+    "name": "Millie Bobby Brown",
+    "category": "actors",
+    "profession": "Television Actress",
+    "industry": "Television and Film",
+    "country": "United Kingdom",
+    "birthDate": "2004-02-19",
+    "birthPlace": "Marbella, Andalusia, Spain",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Millie Bonnie Bongiovi, known professionally as Millie Bobby Brown, is a British actress and film producer. She gained international recognition for playing Eleven in the Netflix science fiction series Stranger Things (2016-2025), for which she received nominations for two Primetime Emmy Awards. In 2018 she was featured in the Time 100 list and became the youngest person ever appointed as a UNICEF Goodwill Ambassador. She starred in Godzilla: King of the Monsters (2019) and starred in and produced the Enola Holmes films and Damsel (2024).",
+    "famousWorks": [
+      {
+        "year": 2016,
+        "title": "Stranger Things (as Eleven)"
+      },
+      {
+        "year": 2019,
+        "title": "Godzilla: King of the Monsters"
+      },
+      {
+        "year": 2020,
+        "title": "Enola Holmes"
+      },
+      {
+        "year": 2022,
+        "title": "Enola Holmes 2"
+      },
+      {
+        "year": 2024,
+        "title": "Damsel"
+      },
+      {
+        "year": 2025,
+        "title": "The Electric State"
+      }
+    ],
+    "awards": [
+      "2 Primetime Emmy Award nominations for Stranger Things",
+      "Featured in Time 100 list (2018)",
+      "Youngest person appointed as a UNICEF Goodwill Ambassador"
+    ],
+    "faq": [
+      {
+        "q": "What is Millie Bobby Brown best known for?",
+        "a": "She is best known for playing Eleven in the Netflix science fiction series Stranger Things (2016-2025)."
+      },
+      {
+        "q": "When was Millie Bobby Brown born?",
+        "a": "Millie Bobby Brown was born on 19 February 2004 in Marbella, Spain, to British parents."
+      },
+      {
+        "q": "Has Millie Bobby Brown been nominated for an Emmy Award?",
+        "a": "Yes. She received two Primetime Emmy Award nominations for Stranger Things."
+      }
+    ],
+    "related": [
+      "daniel-day-lewis",
+      "audrey-hepburn",
+      "charlie-chaplin"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Millie_Bobby_Brown"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Millie_Bobby_Brown_2025_%281%29.png",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "hugh-laurie",
+    "name": "Hugh Laurie",
+    "category": "actors",
+    "profession": "Television Actor",
+    "industry": "Television and Film",
+    "country": "United Kingdom",
+    "birthDate": "1959-06-11",
+    "birthPlace": "Oxford, England, United Kingdom",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "James Hugh Calum Laurie is an English actor, comedian and musician. He first gained recognition in the comedy double act Fry and Laurie with Stephen Fry, in A Bit of Fry & Laurie, Jeeves and Wooster and Blackadder. From 2004 to 2012 he starred as Dr Gregory House in the Fox medical drama House, receiving two Golden Globe Awards for the role. He later won a Golden Globe for The Night Manager and received his tenth Emmy Award nomination for Veep. He was appointed CBE in 2018 for services to drama.",
+    "famousWorks": [
+      {
+        "year": 1987,
+        "title": "A Bit of Fry & Laurie"
+      },
+      {
+        "year": 1990,
+        "title": "Jeeves and Wooster"
+      },
+      {
+        "year": 2004,
+        "title": "House (as Dr Gregory House)"
+      },
+      {
+        "year": 2016,
+        "title": "The Night Manager"
+      },
+      {
+        "year": 2015,
+        "title": "Veep"
+      }
+    ],
+    "awards": [
+      "2 Golden Globe Awards for House",
+      "Golden Globe Award for The Night Manager",
+      "10 Primetime Emmy Award nominations",
+      "Appointed CBE for services to drama (2018)"
+    ],
+    "faq": [
+      {
+        "q": "What is Hugh Laurie best known for?",
+        "a": "He is best known for starring as Dr Gregory House in the Fox medical drama series House (2004-2012)."
+      },
+      {
+        "q": "When was Hugh Laurie born?",
+        "a": "Hugh Laurie was born on 11 June 1959 in Oxford, England."
+      },
+      {
+        "q": "How many Golden Globe Awards has Hugh Laurie won?",
+        "a": "He won two Golden Globe Awards for House and a further Golden Globe for The Night Manager."
+      }
+    ],
+    "related": [
+      "daniel-day-lewis",
+      "audrey-hepburn",
+      "charlie-chaplin"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Laurie"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Hugh_Laurie%2C_from_a_bit_of_Fry_%26_Laurie%2C_http---en.wikipedia.org-wiki-Hugh_laurie_%289450843901%29_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "gillian-anderson",
+    "name": "Gillian Anderson",
+    "category": "actors",
+    "profession": "Television Actress",
+    "industry": "Television and Film",
+    "country": "United States",
+    "birthDate": "1968-08-09",
+    "birthPlace": "Chicago, Illinois, USA",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Gillian Leigh Anderson is an American actress and writer who received international fame for starring as FBI Special Agent Dana Scully in the Fox science fiction mystery series The X-Files, winning a Primetime Emmy Award for the role. Her other credits include DSU Stella Gibson in The Fall (2013-2016), Jean Milburn in the Netflix comedy-drama Sex Education (2019-2023), and Margaret Thatcher in the fourth season of The Crown (2020), for which she earned her second Golden Globe and Primetime Emmy Awards.",
+    "famousWorks": [
+      {
+        "year": 1993,
+        "title": "The X-Files (as Dana Scully)"
+      },
+      {
+        "year": 2000,
+        "title": "The House of Mirth"
+      },
+      {
+        "year": 2013,
+        "title": "The Fall (as Stella Gibson)"
+      },
+      {
+        "year": 2019,
+        "title": "Sex Education (as Jean Milburn)"
+      },
+      {
+        "year": 2020,
+        "title": "The Crown (as Margaret Thatcher)"
+      }
+    ],
+    "awards": [
+      "2 Primetime Emmy Awards (The X-Files and The Crown)",
+      "2 Golden Globe Awards",
+      "4 Screen Actors Guild Awards",
+      "Evening Standard Theatre Award for Best Actress (A Streetcar Named Desire)"
+    ],
+    "faq": [
+      {
+        "q": "What is Gillian Anderson best known for?",
+        "a": "She is best known for playing FBI Special Agent Dana Scully in the Fox science fiction mystery series The X-Files."
+      },
+      {
+        "q": "When was Gillian Anderson born?",
+        "a": "Gillian Anderson was born on 9 August 1968 in Chicago, Illinois, USA."
+      },
+      {
+        "q": "How many Emmy Awards has Gillian Anderson won?",
+        "a": "She has won two Primetime Emmy Awards, for The X-Files and for playing Margaret Thatcher in The Crown."
+      }
+    ],
+    "related": [
+      "leonardo-dicaprio",
+      "brad-pitt",
+      "tom-hanks"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gillian_Anderson"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Gillian_Anderson_at_Fan_Expo_Denver_2026_02.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]
