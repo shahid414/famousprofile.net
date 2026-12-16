@@ -661,5 +661,185 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Antonio_Costa_Portrait_2024_%28cropped%29.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "mohamed-elbaradei",
+    "name": "Mohamed ElBaradei",
+    "category": "politicians",
+    "profession": "Diplomat and Law Scholar",
+    "industry": "Politics and Diplomacy",
+    "country": "Egypt",
+    "birthDate": "1942-06-17",
+    "birthPlace": "Cairo, Egypt",
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Mohamed ElBaradei is an Egyptian law scholar and diplomat who served as Director General of the International Atomic Energy Agency from 1997 to 2009. He and the IAEA shared the Nobel Peace Prize in 2005 for efforts to prevent nuclear energy from being used for military purposes.",
+    "famousWorks": [
+      {
+        "year": 1997,
+        "title": "Director General of the IAEA"
+      },
+      {
+        "year": 2005,
+        "title": "Nobel Peace Prize"
+      }
+    ],
+    "awards": [
+      "Nobel Peace Prize (2005)"
+    ],
+    "faq": [
+      {
+        "q": "Why did Mohamed ElBaradei win the Nobel Peace Prize?",
+        "a": "For his work leading the IAEA against the military use of nuclear energy."
+      }
+    ],
+    "related": [
+      "ahmed-zewail",
+      "naguib-mahfouz"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mohamed_ElBaradei"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Mohamed_el-Baradei.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "boutros-boutros-ghali",
+    "name": "Boutros Boutros-Ghali",
+    "category": "politicians",
+    "profession": "Diplomat and Politician",
+    "industry": "Politics and Diplomacy",
+    "country": "Egypt",
+    "birthDate": "1922-11-14",
+    "birthPlace": "Cairo, Egypt",
+    "languages": [
+      "Arabic",
+      "French",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Boutros Boutros-Ghali was an Egyptian diplomat who served as the sixth Secretary-General of the United Nations from 1992 to 1996, the first African to hold the post. Earlier he was Egypt's Minister of State for Foreign Affairs and played a role in the Egypt-Israel peace process.",
+    "famousWorks": [
+      {
+        "year": 1992,
+        "title": "Secretary-General of the United Nations"
+      },
+      {
+        "year": 1992,
+        "title": "An Agenda for Peace"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "When was Boutros Boutros-Ghali UN Secretary-General?",
+        "a": "From 1992 to 1996."
+      }
+    ],
+    "related": [
+      "anwar-sadat"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boutros_Boutros-Ghali"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Boutros_Boutros_Ghali_%281993%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "deathDate": "2016-02-16"
+  },
+  {
+    "slug": "anwar-sadat",
+    "name": "Anwar Sadat",
+    "category": "politicians",
+    "profession": "President of Egypt",
+    "industry": "Politics",
+    "country": "Egypt",
+    "birthDate": "1918-12-25",
+    "birthPlace": "Mit Abu al-Kum, Egypt",
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Anwar Sadat was President of Egypt from 1970 until his assassination in 1981. He led Egypt in the 1973 October War and then made a historic visit to Jerusalem in 1977, leading to the 1979 Egypt-Israel peace treaty. He shared the Nobel Peace Prize in 1978.",
+    "famousWorks": [
+      {
+        "year": 1973,
+        "title": "October War"
+      },
+      {
+        "year": 1977,
+        "title": "Visit to Jerusalem"
+      },
+      {
+        "year": 1979,
+        "title": "Egypt-Israel Peace Treaty"
+      }
+    ],
+    "awards": [
+      "Nobel Peace Prize (1978)"
+    ],
+    "faq": [
+      {
+        "q": "Why did Anwar Sadat win the Nobel Peace Prize?",
+        "a": "For the peace process with Israel that led to the 1979 treaty."
+      }
+    ],
+    "related": [
+      "boutros-boutros-ghali"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anwar_Sadat"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Anwar_Sadat_cropped_%28cropped%29%282%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "deathDate": "1981-10-06"
+  },
+  {
+    "slug": "angela-merkel",
+    "name": "Angela Merkel",
+    "category": "politicians",
+    "profession": "Politician and Former Chancellor of Germany",
+    "industry": "Politics",
+    "country": "Germany",
+    "birthDate": "1954-07-17",
+    "birthPlace": "Hamburg, Germany",
+    "languages": [
+      "German",
+      "Russian",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Angela Merkel served as Chancellor of Germany from 2005 to 2021, the first woman and first former East German to hold the office. A trained quantum chemist, she led Germany through the financial crisis, the eurozone crisis and the 2015 refugee crisis, becoming one of the world's most influential leaders.",
+    "famousWorks": [
+      {
+        "year": 2005,
+        "title": "Chancellor of Germany"
+      },
+      {
+        "year": 2015,
+        "title": "Refugee policy decision"
+      }
+    ],
+    "awards": [
+      "Time Person of the Year (2015)"
+    ],
+    "faq": [
+      {
+        "q": "How long was Angela Merkel Chancellor of Germany?",
+        "a": "From 2005 to 2021, sixteen years."
+      }
+    ],
+    "related": [
+      "albert-einstein",
+      "franz-beckenbauer"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Angela_Merkel"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Angela_Merkel_2019_cropped.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

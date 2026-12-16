@@ -116,5 +116,47 @@
     ],
     "image": "/avatars/gigi-hadid.jpg",
     "imageCredit": "Wikimedia Commons / Gigi Hadid"
+  },
+  {
+    "slug": "claudia-schiffer",
+    "name": "Claudia Schiffer",
+    "category": "models",
+    "profession": "Fashion Model",
+    "industry": "Fashion",
+    "country": "Germany",
+    "birthDate": "1970-08-25",
+    "birthPlace": "Rheinberg, Germany",
+    "languages": [
+      "German",
+      "English",
+      "French"
+    ],
+    "nickname": "",
+    "bio": "Claudia Schiffer is a German model who rose to fame in the early 1990s as one of the world's top supermodels. She appeared on more than a thousand magazine covers and was the face of campaigns for Chanel, Versace and Guess.",
+    "famousWorks": [
+      {
+        "year": 1990,
+        "title": "Guess campaign"
+      },
+      {
+        "year": 1991,
+        "title": "Chanel campaign"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "When did Claudia Schiffer become famous?",
+        "a": "In the early 1990s as a leading supermodel."
+      }
+    ],
+    "related": [
+      "naomi-campbell"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Claudia_Schiffer"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Claudia_Schiffer_2009.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

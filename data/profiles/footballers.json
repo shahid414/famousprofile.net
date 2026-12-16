@@ -2656,5 +2656,99 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Luis_Figo_2023.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "hugo-sanchez",
+    "name": "Hugo Sánchez",
+    "category": "footballers",
+    "profession": "Professional Footballer (Striker)",
+    "industry": "Professional Football (Soccer)",
+    "country": "Mexico",
+    "birthDate": "1958-07-11",
+    "birthPlace": "Mexico City, Mexico",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Hugol",
+    "bio": "Hugo Sánchez is a Mexican former professional footballer, widely regarded as Mexico's greatest footballer. A prolific striker for Real Madrid in the 1980s, he won five La Liga titles and five Pichichi trophies as the league's top scorer, and represented Mexico at three FIFA World Cups.",
+    "famousWorks": [
+      {
+        "year": 1985,
+        "title": "La Liga with Real Madrid"
+      },
+      {
+        "year": 1986,
+        "title": "UEFA Cup with Real Madrid"
+      },
+      {
+        "year": 1990,
+        "title": "European Golden Shoe"
+      }
+    ],
+    "awards": [
+      "European Golden Shoe (1990)",
+      "Pichichi Trophy (five times)"
+    ],
+    "faq": [
+      {
+        "q": "Which club is Hugo Sánchez most famous for?",
+        "a": "Real Madrid, where he won five La Liga titles."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugo_S%C3%A1nchez"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Huguito.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "toni-kroos",
+    "name": "Toni Kroos",
+    "category": "footballers",
+    "profession": "Professional Footballer (Midfielder)",
+    "industry": "Professional Football (Soccer)",
+    "country": "Germany",
+    "birthDate": "1990-01-04",
+    "birthPlace": "Greifswald, Germany",
+    "languages": [
+      "German",
+      "Spanish",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Toni Kroos is a German former professional footballer who played as a midfielder for Bayern Munich and Real Madrid. He won the 2014 FIFA World Cup with Germany and six UEFA Champions League titles, retiring in 2024 after winning another European title with Real Madrid.",
+    "famousWorks": [
+      {
+        "year": 2014,
+        "title": "FIFA World Cup with Germany"
+      },
+      {
+        "year": 2016,
+        "title": "UEFA Champions League with Real Madrid"
+      },
+      {
+        "year": 2024,
+        "title": "UEFA Champions League with Real Madrid"
+      }
+    ],
+    "awards": [
+      "FIFA World Cup (2014)",
+      "UEFA Champions League (6 times)"
+    ],
+    "faq": [
+      {
+        "q": "When did Toni Kroos retire?",
+        "a": "He retired in 2024 after Euro 2024."
+      }
+    ],
+    "related": [
+      "manuel-neuer"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Toni_Kroos"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Toni_Kroos_Real_Madrid_2021.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

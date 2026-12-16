@@ -3397,5 +3397,109 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Liam_Neeson_Deauville_2012_2.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "gael-garcia-bernal",
+    "name": "Gael García Bernal",
+    "category": "actors",
+    "profession": "Actor and Filmmaker",
+    "industry": "Film",
+    "country": "Mexico",
+    "birthDate": "1978-11-30",
+    "birthPlace": "Guadalajara, Jalisco, Mexico",
+    "languages": [
+      "Spanish",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Gael García Bernal is a Mexican actor and filmmaker who rose to fame with Amores Perros and Y Tu Mamá También. His international career includes The Motorcycle Diaries, Babel and the television series Mozart in the Jungle, for which he won a Golden Globe Award.",
+    "famousWorks": [
+      {
+        "year": 2000,
+        "title": "Amores Perros"
+      },
+      {
+        "year": 2001,
+        "title": "Y Tu Mamá También"
+      },
+      {
+        "year": 2004,
+        "title": "The Motorcycle Diaries"
+      },
+      {
+        "year": 2006,
+        "title": "Babel"
+      }
+    ],
+    "awards": [
+      "Golden Globe Award for Best Actor in a Television Series (2016) - Mozart in the Jungle"
+    ],
+    "faq": [
+      {
+        "q": "Which film made Gael García Bernal famous?",
+        "a": "Amores Perros (2000) brought him international attention."
+      }
+    ],
+    "related": [
+      "salma-hayek"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gael_Garc%C3%ADa_Bernal"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Seminci_2026b_-_Gael_Garc%C3%ADa_Bernal_-_9_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "monica-bellucci",
+    "name": "Monica Bellucci",
+    "category": "actors",
+    "profession": "Actress and Model",
+    "industry": "Film",
+    "country": "Italy",
+    "birthDate": "1964-09-30",
+    "birthPlace": "Città di Castello, Italy",
+    "languages": [
+      "Italian",
+      "French",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Monica Bellucci is an Italian actress and model known for Malèna, The Matrix Reloaded and Revolutions, and Spectre, in which she became the oldest Bond girl at the time. She began as a fashion model before building an international film career in Italian, French and English-language cinema.",
+    "famousWorks": [
+      {
+        "year": 2000,
+        "title": "Malèna"
+      },
+      {
+        "year": 2003,
+        "title": "The Matrix Reloaded"
+      },
+      {
+        "year": 2004,
+        "title": "The Passion of the Christ"
+      },
+      {
+        "year": 2015,
+        "title": "Spectre"
+      }
+    ],
+    "awards": [
+      "David di Donatello for Best Supporting Actress (2003) - Remember Me, My Love"
+    ],
+    "faq": [
+      {
+        "q": "Which James Bond film did Monica Bellucci appear in?",
+        "a": "Spectre (2015)."
+      }
+    ],
+    "related": [
+      "sophia-loren",
+      "penelope-cruz"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Monica_Bellucci"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Monica_Bellucci_at_%22Kettic%C3%A8%22_photocall_during_the_79th_Locarno_Film_Festival_2_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

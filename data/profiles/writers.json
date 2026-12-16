@@ -1026,5 +1026,100 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Revolutionary_Joyce_Better_Contrast.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "octavio-paz",
+    "name": "Octavio Paz",
+    "category": "writers",
+    "profession": "Poet, Writer and Diplomat",
+    "industry": "Literature",
+    "country": "Mexico",
+    "birthDate": "1914-03-31",
+    "birthPlace": "Mexico City, Mexico",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Octavio Paz was a Mexican poet, writer and diplomat, regarded as one of the most influential writers of the 20th century. His best-known work, The Labyrinth of Solitude, examined Mexican identity. He won the Nobel Prize in Literature in 1990 and also served as Mexico's ambassador to India.",
+    "famousWorks": [
+      {
+        "year": 1950,
+        "title": "The Labyrinth of Solitude"
+      },
+      {
+        "year": 1957,
+        "title": "Sunstone"
+      },
+      {
+        "year": 1968,
+        "title": "Configurations"
+      }
+    ],
+    "awards": [
+      "Nobel Prize in Literature (1990)",
+      "Miguel de Cervantes Prize (1981)"
+    ],
+    "faq": [
+      {
+        "q": "What is Octavio Paz best known for?",
+        "a": "His poetry and The Labyrinth of Solitude, his study of Mexican identity."
+      },
+      {
+        "q": "When did Octavio Paz win the Nobel Prize?",
+        "a": "He won the Nobel Prize in Literature in 1990."
+      }
+    ],
+    "related": [
+      "naguib-mahfouz"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Octavio_Paz"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Octavio_Paz_-_1988_Malm%C3%B6.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "deathDate": "1998-04-19"
+  },
+  {
+    "slug": "dante-alighieri",
+    "name": "Dante Alighieri",
+    "category": "writers",
+    "profession": "Poet and Philosopher",
+    "industry": "Literature",
+    "country": "Italy",
+    "birthDate": "1265-05-01",
+    "birthPlace": "Florence, Italy",
+    "languages": [
+      "Italian",
+      "Latin"
+    ],
+    "nickname": "",
+    "bio": "Dante Alighieri was an Italian poet and philosopher best known for the Divine Comedy, widely considered one of the greatest works of world literature. Written in Italian rather than Latin, it helped establish the Italian language. He also wrote the Vita Nuova and political works, and spent his final years in exile from Florence.",
+    "famousWorks": [
+      {
+        "year": 1295,
+        "title": "Vita Nuova"
+      },
+      {
+        "year": 1320,
+        "title": "Divine Comedy"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "What is Dante Alighieri's most famous work?",
+        "a": "The Divine Comedy, describing a journey through Hell, Purgatory and Paradise."
+      }
+    ],
+    "related": [
+      "leonardo-da-vinci",
+      "william-shakespeare"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dante_Alighieri"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Bargello_-_Kapelle_Fresko_2a.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "deathDate": "1321-09-14"
   }
 ]

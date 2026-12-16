@@ -1910,5 +1910,46 @@
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Abdus_Salam_1987.jpg",
     "imageCredit": "Wikimedia Commons",
     "deathDate": "1996-11-21"
+  },
+  {
+    "slug": "ahmed-zewail",
+    "name": "Ahmed Zewail",
+    "category": "scientists",
+    "profession": "Chemist",
+    "industry": "Chemistry",
+    "country": "Egypt",
+    "birthDate": "1946-02-26",
+    "birthPlace": "Damanhur, Egypt",
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Ahmed Zewail was an Egyptian-American chemist known as the father of femtochemistry. He won the Nobel Prize in Chemistry in 1999 for studies of chemical reactions on femtosecond timescales, observing how atoms move during a reaction.",
+    "famousWorks": [
+      {
+        "year": 1999,
+        "title": "Nobel Prize in Chemistry for femtochemistry"
+      }
+    ],
+    "awards": [
+      "Nobel Prize in Chemistry (1999)"
+    ],
+    "faq": [
+      {
+        "q": "What did Ahmed Zewail win the Nobel Prize for?",
+        "a": "Pioneering femtochemistry, observing chemical reactions in femtoseconds."
+      }
+    ],
+    "related": [
+      "mohamed-elbaradei",
+      "naguib-mahfouz"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ahmed_Zewail"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Ahmed_Zewail_HD2009_Othmer_Gold_Medal_portrait.JPG",
+    "imageCredit": "Wikimedia Commons",
+    "deathDate": "2016-08-02"
   }
 ]

@@ -305,11 +305,11 @@ intentEq("bekannte Personlichketen aus Berlin", "Famous people from Germany");
 intentEq("historische berühmte Menschen aus Deutschland", "Historical famous people from Germany");
 intentEq("neue berühmte Menschen aus Deutschland", "New famous people from Germany");
 // Deterministic local counts/tops for the headline German queries.
-check("de local count Germany = 8", localTop("berühmte Menschen aus Deutschland", 100).length === 8,
+check("de local count Germany = 13", localTop("berühmte Menschen aus Deutschland", 100).length === 13,
   `got ${localTop("berühmte Menschen aus Deutschland", 100).length}`);
 topIs("berühmte Menschen aus Deutschland", "Albert Einstein");
 topIs("berühmte Menschen aus Österreich", "Arnold Schwarzenegger");
-topIs("berühmte Schauspieler aus Mexiko", "Salma Hayek");
+topIs("berühmte Schauspieler aus Mexiko", "Gael García Bernal");
 topIs("berühmte Fußballer aus Deutschland", "Franz Beckenbauer");
 // ß normalizes to ss instead of splitting the word.
 check("personNameCandidate Fußballer -> fussballer",

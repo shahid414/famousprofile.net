@@ -917,5 +917,149 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Katie_Taylor_2012_%28cropped%29.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "jannik-sinner",
+    "name": "Jannik Sinner",
+    "category": "athletes",
+    "profession": "Professional Tennis Player",
+    "industry": "Tennis",
+    "country": "Italy",
+    "birthDate": "2001-08-16",
+    "birthPlace": "San Candido, Italy",
+    "languages": [
+      "Italian",
+      "German",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Jannik Sinner is an Italian professional tennis player who reached world No. 1 in the ATP rankings in 2024, the first Italian to do so. He won his first Grand Slam title at the 2024 Australian Open and added the US Open title the same year.",
+    "famousWorks": [
+      {
+        "year": 2024,
+        "title": "Australian Open title"
+      },
+      {
+        "year": 2024,
+        "title": "US Open title"
+      },
+      {
+        "year": 2025,
+        "title": "Australian Open title"
+      }
+    ],
+    "awards": [
+      "ATP Year-End No. 1 (2024)"
+    ],
+    "faq": [
+      {
+        "q": "When did Jannik Sinner become world No. 1?",
+        "a": "In June 2024, the first Italian tennis player to reach No. 1."
+      }
+    ],
+    "related": [
+      "carlos-alcaraz"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jannik_Sinner"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Jannik_Sinner_2025_US_Open.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "michael-schumacher",
+    "name": "Michael Schumacher",
+    "category": "athletes",
+    "profession": "Formula One Racing Driver",
+    "industry": "Motorsport",
+    "country": "Germany",
+    "birthDate": "1969-01-03",
+    "birthPlace": "Hürth, Germany",
+    "languages": [
+      "German",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Michael Schumacher is a German former Formula One driver, a seven-time World Champion widely regarded as one of the greatest drivers in the sport's history. He won two titles with Benetton and five consecutive titles with Ferrari between 2000 and 2004, holding records for wins and championships for many years.",
+    "famousWorks": [
+      {
+        "year": 1994,
+        "title": "First Formula One World Championship"
+      },
+      {
+        "year": 2000,
+        "title": "Formula One title with Ferrari"
+      },
+      {
+        "year": 2004,
+        "title": "Seventh Formula One World Championship"
+      }
+    ],
+    "awards": [
+      "Formula One World Champion (7 times)"
+    ],
+    "faq": [
+      {
+        "q": "How many Formula One titles did Michael Schumacher win?",
+        "a": "Seven World Championships."
+      }
+    ],
+    "related": [
+      "steffi-graf",
+      "toni-kroos"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Schumacher"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Michael_Schumacher%2C_September_2005.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "steffi-graf",
+    "name": "Steffi Graf",
+    "category": "athletes",
+    "profession": "Professional Tennis Player",
+    "industry": "Tennis",
+    "country": "Germany",
+    "birthDate": "1969-06-14",
+    "birthPlace": "Mannheim, Germany",
+    "languages": [
+      "German",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Steffi Graf is a German former professional tennis player who won 22 Grand Slam singles titles. In 1988 she achieved the Golden Slam, winning all four Grand Slam tournaments and the Olympic gold medal in the same year, a feat no other player has matched.",
+    "famousWorks": [
+      {
+        "year": 1988,
+        "title": "Golden Slam"
+      },
+      {
+        "year": 1988,
+        "title": "Olympic gold medal, Seoul"
+      },
+      {
+        "year": 1999,
+        "title": "French Open title"
+      }
+    ],
+    "awards": [
+      "22 Grand Slam singles titles",
+      "Olympic gold medal (1988)"
+    ],
+    "faq": [
+      {
+        "q": "What is Steffi Graf's Golden Slam?",
+        "a": "Winning all four Grand Slams and Olympic gold in 1988."
+      }
+    ],
+    "related": [
+      "michael-schumacher"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Steffi_Graf"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Steffi_Graf_in_Hamburg_2010_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

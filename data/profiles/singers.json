@@ -2890,5 +2890,239 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Enya_-_The_Orlando_Sentinel_%281989%29_%28cropped%29.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "juan-gabriel",
+    "name": "Juan Gabriel",
+    "category": "singers",
+    "profession": "Singer and Songwriter",
+    "industry": "Music",
+    "country": "Mexico",
+    "birthDate": "1950-01-07",
+    "birthPlace": "Parácuaro, Michoacán, Mexico",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "El Divo de Juárez",
+    "bio": "Juan Gabriel, born Alberto Aguilera Valadez, was a Mexican singer and songwriter known as El Divo de Juárez. One of the best-selling Latin music artists, he wrote songs including Amor Eterno and Querida, blending ranchera, mariachi and pop styles across a career spanning more than four decades.",
+    "famousWorks": [
+      {
+        "year": 1984,
+        "title": "Recuerdos, Vol. II"
+      },
+      {
+        "year": 1990,
+        "title": "Juan Gabriel en el Palacio de Bellas Artes"
+      },
+      {
+        "year": 2015,
+        "title": "Los Dúo"
+      }
+    ],
+    "awards": [
+      "Latin Grammy Hall of Fame induction",
+      "Billboard Latin Music Hall of Fame (1996)"
+    ],
+    "faq": [
+      {
+        "q": "What was Juan Gabriel's nickname?",
+        "a": "He was known as El Divo de Juárez."
+      },
+      {
+        "q": "What are Juan Gabriel's famous songs?",
+        "a": "Amor Eterno and Querida are among his best-known songs."
+      }
+    ],
+    "related": [
+      "vicente-fernandez",
+      "shakira"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juan_Gabriel"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Juan_Gabriel_in_1985_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "deathDate": "2016-08-28"
+  },
+  {
+    "slug": "vicente-fernandez",
+    "name": "Vicente Fernández",
+    "category": "singers",
+    "profession": "Ranchera Singer and Actor",
+    "industry": "Music",
+    "country": "Mexico",
+    "birthDate": "1940-02-17",
+    "birthPlace": "Guadalajara, Jalisco, Mexico",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "El Rey de la Música Ranchera",
+    "bio": "Vicente Fernández was a Mexican ranchera singer and actor known as El Rey de la Música Ranchera, the King of Ranchera Music. His recording career began in the 1960s and his songs, including El Rey and Volver, Volver, made him a symbol of Mexican traditional music worldwide.",
+    "famousWorks": [
+      {
+        "year": 1972,
+        "title": "Volver, Volver"
+      },
+      {
+        "year": 1976,
+        "title": "El Rey"
+      },
+      {
+        "year": 2016,
+        "title": "Un Azteca en el Azteca"
+      }
+    ],
+    "awards": [
+      "Latin Grammy Hall of Fame induction",
+      "Hollywood Walk of Fame star"
+    ],
+    "faq": [
+      {
+        "q": "Why is Vicente Fernández called El Rey?",
+        "a": "He is known as El Rey de la Música Ranchera, the King of Ranchera Music."
+      }
+    ],
+    "related": [
+      "juan-gabriel",
+      "shakira"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vicente_Fern%C3%A1ndez"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Vicente_Fern%C3%A1ndez_-_Pepsi_Center_-_06.11.11.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "deathDate": "2021-12-12"
+  },
+  {
+    "slug": "luciano-pavarotti",
+    "name": "Luciano Pavarotti",
+    "category": "singers",
+    "profession": "Operatic Tenor",
+    "industry": "Classical Music",
+    "country": "Italy",
+    "birthDate": "1935-10-12",
+    "birthPlace": "Modena, Italy",
+    "languages": [
+      "Italian"
+    ],
+    "nickname": "",
+    "bio": "Luciano Pavarotti was an Italian operatic tenor, one of the most celebrated voices of the 20th century. Famous for Nessun Dorma, he was a member of the Three Tenors with Plácido Domingo and José Carreras, bringing opera to mass audiences through stadium concerts and recordings.",
+    "famousWorks": [
+      {
+        "year": 1972,
+        "title": "La Fille du Régiment (Metropolitan Opera)"
+      },
+      {
+        "year": 1990,
+        "title": "The Three Tenors in Concert"
+      },
+      {
+        "year": 1994,
+        "title": "The 3 Tenors in Concert 1994"
+      }
+    ],
+    "awards": [
+      "Grammy Legend Award (1998)",
+      "Kennedy Center Honors (2001)"
+    ],
+    "faq": [
+      {
+        "q": "What song is Luciano Pavarotti most famous for?",
+        "a": "Nessun Dorma from Puccini's Turandot."
+      }
+    ],
+    "related": [
+      "andrea-bocelli"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luciano_Pavarotti"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Luciano_Pavarotti_2004.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "deathDate": "2007-09-06"
+  },
+  {
+    "slug": "umm-kulthum",
+    "name": "Umm Kulthum",
+    "category": "singers",
+    "profession": "Singer and Actress",
+    "industry": "Music",
+    "country": "Egypt",
+    "birthDate": "1898-12-31",
+    "birthPlace": "Tamay ez-Zahayra, Egypt",
+    "languages": [
+      "Arabic"
+    ],
+    "nickname": "Star of the East",
+    "bio": "Umm Kulthum was an Egyptian singer and actress known as the Star of the East, widely regarded as one of the greatest voices in Arabic music. Her monthly radio concerts drew audiences across the Arab world for decades, and her songs include Enta Omri and Alf Leila wa Leila.",
+    "famousWorks": [
+      {
+        "year": 1964,
+        "title": "Enta Omri"
+      },
+      {
+        "year": 1969,
+        "title": "Alf Leila wa Leila"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "What was Umm Kulthum's nickname?",
+        "a": "She was known as the Star of the East."
+      }
+    ],
+    "related": [
+      "amr-diab"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Umm_Kulthum"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Umm_Kulthum_as_Fatimah.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "deathDate": "1975-02-03"
+  },
+  {
+    "slug": "amr-diab",
+    "name": "Amr Diab",
+    "category": "singers",
+    "profession": "Singer and Actor",
+    "industry": "Music",
+    "country": "Egypt",
+    "birthDate": "1961-10-11",
+    "birthPlace": "Port Said, Egypt",
+    "languages": [
+      "Arabic"
+    ],
+    "nickname": "",
+    "bio": "Amr Diab is an Egyptian singer known as the father of Mediterranean music, blending Arabic pop with western rhythms. His song Nour El Ain became a worldwide hit in 1996, and he has won multiple World Music Awards as the best-selling Middle Eastern artist.",
+    "famousWorks": [
+      {
+        "year": 1996,
+        "title": "Nour El Ain"
+      },
+      {
+        "year": 2000,
+        "title": "Tamally Maak"
+      }
+    ],
+    "awards": [
+      "World Music Award for Best-Selling Middle Eastern Artist (multiple times)"
+    ],
+    "faq": [
+      {
+        "q": "What is Amr Diab's most famous song?",
+        "a": "Nour El Ain, released in 1996."
+      }
+    ],
+    "related": [
+      "umm-kulthum",
+      "mohamed-salah"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Amr_Diab"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/Amr_Abdul_Baset_Diab.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

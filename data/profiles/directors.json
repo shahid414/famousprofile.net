@@ -529,5 +529,157 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Pedro_Almod%C3%B3var-69720_%28cropped%29.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "alfonso-cuaron",
+    "name": "Alfonso Cuarón",
+    "category": "directors",
+    "profession": "Film Director and Screenwriter",
+    "industry": "Film",
+    "country": "Mexico",
+    "birthDate": "1961-11-28",
+    "birthPlace": "Mexico City, Mexico",
+    "languages": [
+      "Spanish",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Alfonso Cuarón is a Mexican filmmaker known for Y Tu Mamá También, Children of Men, Gravity and Roma. He became the first Latin American director to win the Academy Award for Best Director, for Gravity, and won the award again for Roma.",
+    "famousWorks": [
+      {
+        "year": 2001,
+        "title": "Y Tu Mamá También"
+      },
+      {
+        "year": 2006,
+        "title": "Children of Men"
+      },
+      {
+        "year": 2013,
+        "title": "Gravity"
+      },
+      {
+        "year": 2018,
+        "title": "Roma"
+      }
+    ],
+    "awards": [
+      "Academy Award for Best Director (2014) - Gravity",
+      "Academy Award for Best Director (2019) - Roma"
+    ],
+    "faq": [
+      {
+        "q": "Which Alfonso Cuarón films won Best Director Oscars?",
+        "a": "Gravity and Roma."
+      }
+    ],
+    "related": [
+      "guillermo-del-toro"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alfonso_Cuar%C3%B3n"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/DisclaimerBFILFF101024_%2888_of_113%29_%2854062275143%29_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "federico-fellini",
+    "name": "Federico Fellini",
+    "category": "directors",
+    "profession": "Film Director and Screenwriter",
+    "industry": "Film",
+    "country": "Italy",
+    "birthDate": "1920-01-20",
+    "birthPlace": "Rimini, Italy",
+    "languages": [
+      "Italian"
+    ],
+    "nickname": "",
+    "bio": "Federico Fellini was an Italian film director known for La Strada, La Dolce Vita, 8½ and Amarcord. His distinctive blend of fantasy, memory and spectacle, often called Felliniesque, made him one of the most influential directors in cinema history.",
+    "famousWorks": [
+      {
+        "year": 1954,
+        "title": "La Strada"
+      },
+      {
+        "year": 1960,
+        "title": "La Dolce Vita"
+      },
+      {
+        "year": 1963,
+        "title": "8½"
+      },
+      {
+        "year": 1973,
+        "title": "Amarcord"
+      }
+    ],
+    "awards": [
+      "Academy Award for Best Foreign Language Film - La Strada, Nights of Cabiria, 8½ and Amarcord",
+      "Honorary Academy Award (1993)"
+    ],
+    "faq": [
+      {
+        "q": "What are Federico Fellini's most famous films?",
+        "a": "La Strada, La Dolce Vita, 8½ and Amarcord."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Federico_Fellini"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Federico_Fellini_010.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "deathDate": "1993-10-31"
+  },
+  {
+    "slug": "youssef-chahine",
+    "name": "Youssef Chahine",
+    "category": "directors",
+    "profession": "Film Director",
+    "industry": "Film",
+    "country": "Egypt",
+    "birthDate": "1926-01-25",
+    "birthPlace": "Alexandria, Egypt",
+    "languages": [
+      "Arabic",
+      "French",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Youssef Chahine was an Egyptian film director, a central figure of Egyptian cinema for more than five decades. His films include Cairo Station, The Land and the autobiographical Alexandria trilogy. He received a lifetime achievement award at the Cannes Film Festival in 1997.",
+    "famousWorks": [
+      {
+        "year": 1958,
+        "title": "Cairo Station"
+      },
+      {
+        "year": 1969,
+        "title": "The Land"
+      },
+      {
+        "year": 1979,
+        "title": "Alexandria... Why?"
+      }
+    ],
+    "awards": [
+      "Cannes Film Festival 50th Anniversary Prize (1997)"
+    ],
+    "faq": [
+      {
+        "q": "What are Youssef Chahine's famous films?",
+        "a": "Cairo Station, The Land and Alexandria... Why?"
+      }
+    ],
+    "related": [
+      "omar-sharif",
+      "naguib-mahfouz"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Youssef_Chahine"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Youssef_Chahine_1978.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "deathDate": "2008-07-27"
   }
 ]
