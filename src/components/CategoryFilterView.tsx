@@ -74,8 +74,9 @@ export default function CategoryFilterView({ profiles }: Props) {
           return b.name.localeCompare(a.name);
         }
         if (sortBy === "newest") {
-          const yearA = parseInt(a.birthDate?.split("-")[0] || "0", 10);
-          const yearB = parseInt(b.birthDate?.split("-")[0] || "0", 10);
+          const yr = (d?: string) => { const m = (d || "").match(/^(-?\d{1,4})/); return m ? parseInt(m[1], 10) : 0; };
+          const yearA = yr(a.birthDate);
+          const yearB = yr(b.birthDate);
           return yearB - yearA;
         }
         return 0;

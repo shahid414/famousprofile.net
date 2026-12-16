@@ -1352,6 +1352,10 @@
       {
         "q": "What was his role in Pakistan winning the 2009 T20 World Cup?",
         "a": "He won Man of the Match in both the semifinal (vs South Africa) and the final at Lord's (vs Sri Lanka), scoring fifty and hitting the winning runs."
+      },
+      {
+        "q": "When was Shahid Afridi born?",
+        "a": "His birth year is disputed: official records long gave 1980, his autobiography said 1975, and 1 March 1977 is now commonly used."
       }
     ],
     "related": [
@@ -1364,7 +1368,8 @@
       "https://www.espncricinfo.com/player/shahid-afridi-42639"
     ],
     "image": "/avatars/shahid-afridi.jpg",
-    "imageCredit": "Wikimedia Commons / Shahid Afridi"
+    "imageCredit": "Wikimedia Commons / Shahid Afridi",
+    "birthDateDisplay": "1 March 1977 (birth year disputed; official records long gave 1980, his autobiography said 1975)"
   },
   {
     "slug": "kumar-sangakkara",

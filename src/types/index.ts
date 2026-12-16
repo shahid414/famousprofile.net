@@ -17,6 +17,9 @@ export interface Profile {
   country: string;
   birthDate: string;
   deathDate?: string;
+  /** Honest display text for circa/disputed/baptism dates; overrides formatted birthDate. */
+  birthDateDisplay?: string;
+  deathDateDisplay?: string;
   birthPlace: string;
   languages: string[];
   nickname: string;

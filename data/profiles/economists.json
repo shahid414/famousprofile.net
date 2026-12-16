@@ -6,7 +6,7 @@
     "profession": "Philosopher & Political Economist",
     "industry": "Classical Economics & Moral Philosophy",
     "country": "United Kingdom",
-    "birthDate": "1723-06-05",
+    "birthDate": "1723",
     "deathDate": "1790-07-17",
     "birthPlace": "Kirkcaldy, Fife, Scotland",
     "languages": [
@@ -55,7 +55,8 @@
       "https://www.adamsmith.org"
     ],
     "image": "/avatars/adam-smith.jpg",
-    "imageCredit": "Wikimedia Commons / Adam Smith"
+    "imageCredit": "Wikimedia Commons / Adam Smith",
+    "birthDateDisplay": "1723 (baptised 5 June 1723, Old Style; exact birth date unknown)"
   },
   {
     "slug": "john-maynard-keynes",

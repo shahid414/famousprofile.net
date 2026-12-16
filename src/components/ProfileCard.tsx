@@ -15,9 +15,10 @@ export default function ProfileCard({ profile }: Props) {
   const isDeceased = Boolean(profile.deathDate);
 
   const getYearsText = () => {
-    const birthYear = profile.birthDate ? profile.birthDate.split("-")[0] : "";
+    const yr = (d?: string) => { const m = (d || "").match(/^(-?\d{1,4})/); if (!m) return ""; const y = parseInt(m[1], 10); return y < 0 ? `${Math.abs(y)} BCE` : String(y); };
+    const birthYear = yr(profile.birthDate);
     if (isDeceased) {
-      const deathYear = profile.deathDate ? profile.deathDate.split("-")[0] : "";
+      const deathYear = yr(profile.deathDate);
       return `${birthYear} – ${deathYear}`;
     }
     return birthYear ? `b. ${birthYear}` : "";

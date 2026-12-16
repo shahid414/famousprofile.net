@@ -3162,7 +3162,7 @@
     "profession": "Singer and Actress",
     "industry": "Music",
     "country": "Egypt",
-    "birthDate": "1898-12-31",
+    "birthDate": "1904",
     "birthPlace": "Tamay ez-Zahayra, Egypt",
     "languages": [
       "Arabic"
@@ -3188,6 +3188,10 @@
       {
         "q": "What was Umm Kulthum's nickname?",
         "a": "She was known as the Star of the East."
+      },
+      {
+        "q": "When was Umm Kulthum born?",
+        "a": "Her birth year is disputed. Most modern sources give 1904, while some older sources give 31 December 1898."
       }
     ],
     "related": [
@@ -3200,7 +3204,8 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Umm_Kulthum_as_Fatimah.jpg",
     "imageCredit": "Wikimedia Commons",
-    "deathDate": "1975-02-03"
+    "deathDate": "1975-02-03",
+    "birthDateDisplay": "1904 (birth year disputed; some sources give 31 December 1898)"
   },
   {
     "slug": "amr-diab",

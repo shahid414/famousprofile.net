@@ -331,9 +331,10 @@ function FactsPanel({ facts }: { facts: ProfileFact[] }) {
 }
 
 function yearsMeta(profile: Profile): string {
-  const birthYear = profile.birthDate ? profile.birthDate.split("-")[0] : "";
+  const yr = (d?: string) => { const m = (d || "").match(/^(-?\d{1,4})/); if (!m) return ""; const y = parseInt(m[1], 10); return y < 0 ? `${Math.abs(y)} BCE` : String(y); };
+  const birthYear = yr(profile.birthDate);
   if (profile.deathDate) {
-    const deathYear = profile.deathDate.split("-")[0];
+    const deathYear = yr(profile.deathDate);
     return birthYear ? `${birthYear} \u2013 ${deathYear}` : deathYear;
   }
   return birthYear ? `b. ${birthYear}` : "";

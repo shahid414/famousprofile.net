@@ -32,14 +32,14 @@ export default function QuickFactsTable({ profile }: Props) {
     },
     {
       label: isDeceased ? "Born" : "Birth Date",
-      value: `${formatDate(profile.birthDate)}`,
+      value: profile.birthDateDisplay || `${formatDate(profile.birthDate)}`,
       icon: Calendar,
     },
     ...(isDeceased
       ? [
           {
             label: "Died",
-            value: `${formatDate(profile.deathDate)}`,
+            value: profile.deathDateDisplay || `${formatDate(profile.deathDate)}`,
             icon: Calendar,
           },
         ]

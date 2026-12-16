@@ -6,7 +6,7 @@
     "profession": "Playwright, Poet & Actor",
     "industry": "Classical Literature & Theater",
     "country": "United Kingdom",
-    "birthDate": "1564-04-26",
+    "birthDate": "1564",
     "deathDate": "1616-04-23",
     "birthPlace": "Stratford-upon-Avon, Warwickshire, England",
     "languages": [
@@ -48,6 +48,10 @@
       {
         "q": "How many sonnets did Shakespeare publish?",
         "a": "He published a collection of 154 sonnets in 1609 dealing with themes of love, beauty, morality, and time."
+      },
+      {
+        "q": "When was William Shakespeare born?",
+        "a": "His exact birth date is unknown. He was baptised on 26 April 1564, and 23 April is traditionally given as his birthday."
       }
     ],
     "related": [
@@ -60,7 +64,8 @@
       "https://www.shakespeare.org.uk"
     ],
     "image": "/avatars/william-shakespeare.jpg",
-    "imageCredit": "Wikimedia Commons / William Shakespeare"
+    "imageCredit": "Wikimedia Commons / William Shakespeare",
+    "birthDateDisplay": "1564 (baptised 26 April 1564; exact birth date unknown, traditionally 23 April)"
   },
   {
     "slug": "jk-rowling",
@@ -189,7 +194,7 @@
     "industry": "Literature",
     "country": "Netherlands",
     "birthDate": "1929-06-12",
-    "deathDate": "1945-02",
+    "deathDate": "1945",
     "birthPlace": "Frankfurt, Germany",
     "languages": [
       "German",
@@ -241,7 +246,8 @@
       "https://en.wikipedia.org/wiki/Anne_Frank"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Anne_Frank_passport_photo%2C_May_1942_%28cropped%29.jpg",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "deathDateDisplay": "February or March 1945 (exact date unrecorded)"
   },
   {
     "slug": "naguib-mahfouz",
@@ -439,8 +445,8 @@
     "profession": "Poet & Polymath",
     "industry": "Literature & Science",
     "country": "Iran",
-    "birthDate": "1048-05-18",
-    "deathDate": "1131-12-04",
+    "birthDate": "1048",
+    "deathDate": "1131",
     "birthPlace": "Nishapur, Iran",
     "languages": [
       "Persian",
@@ -470,7 +476,7 @@
       },
       {
         "q": "When was Omar Khayyam born?",
-        "a": "He was born on 18 May 1048 in Nishapur, Iran."
+        "a": "He was born in Nishapur in 1048. The exact day is not certain; 18 May is the conventional date."
       },
       {
         "q": "What is Omar Khayyam famous for?",
@@ -486,7 +492,9 @@
       "https://en.wikipedia.org/wiki/Omar_Khayyam"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Hakim_Omar_Khayam_-_panoramio.jpg",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "birthDateDisplay": "1048 (18 May is conventional, not certain)",
+    "deathDateDisplay": "1131 (4 December is conventional, not certain)"
   },
   {
     "slug": "eduardo-galeano",
@@ -1086,7 +1094,7 @@
     "profession": "Poet and Philosopher",
     "industry": "Literature",
     "country": "Italy",
-    "birthDate": "1265-05-01",
+    "birthDate": "1265",
     "birthPlace": "Florence, Italy",
     "languages": [
       "Italian",
@@ -1109,6 +1117,10 @@
       {
         "q": "What is Dante Alighieri's most famous work?",
         "a": "The Divine Comedy, describing a journey through Hell, Purgatory and Paradise."
+      },
+      {
+        "q": "When was Dante Alighieri born?",
+        "a": "Dante was born in Florence around 1265. His exact birth date is unknown."
       }
     ],
     "related": [
@@ -1120,6 +1132,8 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Bargello_-_Kapelle_Fresko_2a.jpg",
     "imageCredit": "Wikimedia Commons",
-    "deathDate": "1321-09-14"
+    "deathDate": "1321",
+    "birthDateDisplay": "c. 1265 (exact date unknown)",
+    "deathDateDisplay": "September 1321 (traditionally 14 September)"
   }
 ]

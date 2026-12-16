@@ -63,10 +63,10 @@ export function buildLocalFacts(
     { label: "Industry", value: profile.industry || "" },
     {
       label: isDeceased ? "Born" : "Birth Date",
-      value: formatProfileDate(profile.birthDate) || "",
+      value: profile.birthDateDisplay || formatProfileDate(profile.birthDate) || "",
     },
     ...(isDeceased
-      ? [{ label: "Died", value: formatProfileDate(profile.deathDate) || "" }]
+      ? [{ label: "Died", value: profile.deathDateDisplay || formatProfileDate(profile.deathDate) || "" }]
       : []),
     { label: "Birthplace", value: profile.birthPlace || "" },
     { label: "Country", value: profile.country || "" },
@@ -135,13 +135,18 @@ export function buildLocalFaq(profile: Profile, awards: string[]): FAQItem[] {
     generated.push({ q: `Who is ${name}?`, a });
   }
 
-  const born = formatProfileDate(profile.birthDate);
+  const born = profile.birthDateDisplay || formatProfileDate(profile.birthDate);
   if (born) {
-    let a = `${name} was born on ${born}`;
+    let a = profile.birthDateDisplay
+      ? `${name} was born ${born}`
+      : `${name} was born on ${born}`;
     if (profile.birthPlace) a += ` in ${profile.birthPlace}`;
     a += ".";
-    const died = formatProfileDate(profile.deathDate);
-    if (died) a += ` ${name} died on ${died}.`;
+    const died = profile.deathDateDisplay || formatProfileDate(profile.deathDate);
+    if (died)
+      a += profile.deathDateDisplay
+        ? ` ${name} died ${died}.`
+        : ` ${name} died on ${died}.`;
     generated.push({
       q: `When and where was ${name} born?`,
       a,

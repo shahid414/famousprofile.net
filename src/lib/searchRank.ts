@@ -23,7 +23,7 @@ import {
 /** Extract the birth year from a "YYYY-MM-DD" (or BCE "-YYYY-MM-DD") date. */
 export function birthYearOf(profile: Profile): number | null {
   const raw = (profile.birthDate || "").trim();
-  const m = raw.match(/^(-?\d{1,4})-\d{2}-\d{2}$/);
+  const m = raw.match(/^(-?\d{1,4})(?:-\d{2}(?:-\d{2})?)?$/);
   if (!m) return null;
   const year = parseInt(m[1], 10);
   return Number.isFinite(year) ? year : null;
@@ -32,7 +32,7 @@ export function birthYearOf(profile: Profile): number | null {
 export function deathYearOf(profile: Profile): number | null {
   const raw = (profile.deathDate || "").trim();
   if (!raw) return null;
-  const m = raw.match(/^(-?\d{1,4})-\d{2}-\d{2}$/);
+  const m = raw.match(/^(-?\d{1,4})(?:-\d{2}(?:-\d{2})?)?$/);
   if (!m) return null;
   const year = parseInt(m[1], 10);
   return Number.isFinite(year) ? year : null;

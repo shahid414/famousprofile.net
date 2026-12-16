@@ -146,9 +146,9 @@
     "category": "doctors",
     "profession": "Ancient Physician & Philosopher",
     "industry": "Classical Medicine & Medical Ethics",
-    "country": "Greece",
-    "birthDate": "0460-01-01",
-    "deathDate": "0370-01-01",
+    "country": "Ancient Greece",
+    "birthDate": "-0460",
+    "deathDate": "-0370",
     "birthPlace": "Kos, Ancient Greece",
     "languages": [
       "Ancient Greek"
@@ -207,7 +207,9 @@
       "https://www.nlm.nih.gov/hmd/greek/greek_hippocrates.html"
     ],
     "image": "/avatars/hippocrates.jpg",
-    "imageCredit": "Wikimedia Commons / Hippocrates"
+    "imageCredit": "Wikimedia Commons / Hippocrates",
+    "birthDateDisplay": "c. 460 BCE",
+    "deathDateDisplay": "c. 370 BCE"
   },
   {
     "slug": "edward-jenner",
@@ -686,7 +688,7 @@
     "profession": "Physician, Philosopher & Polymath",
     "industry": "Classical Islamic & Early Modern Medicine",
     "country": "Iran",
-    "birthDate": "0980-08-23",
+    "birthDate": "0980",
     "deathDate": "1037-06-22",
     "birthPlace": "Afshana, Samanid Empire (Modern Uzbekistan)",
     "languages": [
@@ -743,7 +745,8 @@
       "https://www.nlm.nih.gov/hmd/arabic/bioI.html"
     ],
     "image": "/avatars/ibn-sina.jpg",
-    "imageCredit": "Wikimedia Commons / Avicenna"
+    "imageCredit": "Wikimedia Commons / Avicenna",
+    "birthDateDisplay": "c. 980"
   },
   {
     "slug": "al-zahrawi",
@@ -752,8 +755,8 @@
     "profession": "Surgeon, Physician & Chemist",
     "industry": "Operative Surgery & Medical Devices",
     "country": "Spain",
-    "birthDate": "0936-01-01",
-    "deathDate": "1013-01-01",
+    "birthDate": "0936",
+    "deathDate": "1013",
     "birthPlace": "Madinat al-Zahra, Caliphate of Córdoba",
     "languages": [
       "Arabic"
@@ -808,7 +811,9 @@
       "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3586061/"
     ],
     "image": "/avatars/placeholder.svg",
-    "imageCredit": "Public Domain / Wikimedia Commons"
+    "imageCredit": "Public Domain / Wikimedia Commons",
+    "birthDateDisplay": "936 (exact date unknown)",
+    "deathDateDisplay": "1013 (exact date unknown)"
   },
   {
     "slug": "sushruta",
@@ -817,8 +822,8 @@
     "profession": "Ancient Surgeon & Physician",
     "industry": "Ancient Indian Surgery & Rhinoplasty",
     "country": "India",
-    "birthDate": "0600-01-01",
-    "deathDate": "0500-01-01",
+    "birthDate": "-0600",
+    "deathDate": "-0500",
     "birthPlace": "Kashi (Varanasi), Ancient India",
     "languages": [
       "Sanskrit"
@@ -873,7 +878,9 @@
       "https://www.britannica.com/biography/Sushruta"
     ],
     "image": "/avatars/sushruta.jpg",
-    "imageCredit": "Wikimedia Commons / Sushruta"
+    "imageCredit": "Wikimedia Commons / Sushruta",
+    "birthDateDisplay": "date unknown (traditionally placed c. 600 BCE)",
+    "deathDateDisplay": "date unknown (ancient India; exact dates are disputed)"
   },
   {
     "slug": "tu-youyou",

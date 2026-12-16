@@ -207,7 +207,8 @@
       "https://royalsociety.org/collections/isaac-newton/"
     ],
     "image": "/avatars/isaac-newton.jpg",
-    "imageCredit": "Wikimedia Commons / Godfrey Kneller (1689)"
+    "imageCredit": "Wikimedia Commons / Godfrey Kneller (1689)",
+    "birthDateDisplay": "4 January 1643 (New Style; 25 December 1642 Old Style)"
   },
   {
     "slug": "stephen-hawking",
@@ -1619,8 +1620,8 @@
     "profession": "Mathematician, Physicist & Engineer",
     "industry": "Classical Geometry & Hydrostatics",
     "country": "Ancient Greece",
-    "birthDate": "-0287-01-01",
-    "deathDate": "-0212-01-01",
+    "birthDate": "-0287",
+    "deathDate": "-0212",
     "birthPlace": "Syracuse, Magna Graecia (Sicily)",
     "languages": [
       "Ancient Greek (Doric)"
@@ -1669,7 +1670,9 @@
       "https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/"
     ],
     "image": "/avatars/archimedes.jpg",
-    "imageCredit": "Wikimedia Commons / Domenico Fetti (1620)"
+    "imageCredit": "Wikimedia Commons / Domenico Fetti (1620)",
+    "birthDateDisplay": "c. 287 BCE",
+    "deathDateDisplay": "c. 212 BCE"
   },
   {
     "slug": "aristotle",
@@ -1678,8 +1681,8 @@
     "profession": "Philosopher & Natural Scientist",
     "industry": "Natural Philosophy & Biology",
     "country": "Ancient Greece",
-    "birthDate": "-0384-01-01",
-    "deathDate": "-0322-01-01",
+    "birthDate": "-0384",
+    "deathDate": "-0322",
     "birthPlace": "Stageira, Chalcidice, Greece",
     "languages": [
       "Ancient Greek"
@@ -1729,7 +1732,9 @@
       "https://plato.stanford.edu/entries/aristotle/"
     ],
     "image": "/avatars/aristotle.jpg",
-    "imageCredit": "Wikimedia Commons / Lysippos bust at the Louvre (c. 330 BC)"
+    "imageCredit": "Wikimedia Commons / Lysippos bust at the Louvre (c. 330 BC)",
+    "birthDateDisplay": "c. 384 BCE",
+    "deathDateDisplay": "322 BCE"
   },
   {
     "slug": "subrahmanyan-chandrasekhar",
