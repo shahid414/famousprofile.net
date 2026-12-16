@@ -124,7 +124,7 @@
       "Two-time Undisputed Super Middleweight Champion (2025)",
       "World championships in four weight classes"
     ],
-    "bio": "Santos Saúl \"Canelo\" Álvarez Barragán is a Mexican professional boxer. He has held multiple world championships in four weight classes, from light middleweight to light heavyweight, including unified titles in three of those weight classes. In 2021, Álvarez became the first boxer in history to become the undisputed super middleweight champion, before becoming a two-time undisputed super middleweight champion in 2025. He also held the Ring magazine super middleweight title from 2020 to 2025.",
+    "bio": "Santos Saúl \"Canelo\" Álvarez Barragán is a Mexican professional boxer. He has held multiple world championships in four weight classes, from light middleweight to light heavyweight, including unified titles in three of those weight classes. In 2021, Álvarez became the first boxer in history to become the undisputed super middleweight champion, before becoming a two-time undisputed super middleweight champion in 2025. He also held the Ring magazine super middleweight title from 2020 to 2025. He lost the undisputed super middleweight titles to Terence Crawford in September 2025, then regained the WBC super middleweight title by beating Christian Mbilli on 31 October 2026, taking his record to 64-3-2.",
     "birthDate": "1990-07-18",
     "birthPlace": "Guadalajara, Jalisco, Mexico",
     "category": "boxers",
@@ -141,6 +141,10 @@
       {
         "title": "Became two-time undisputed super middleweight champion",
         "year": 2025
+      },
+      {
+        "year": 2026,
+        "title": "Regained WBC super middleweight title vs Christian Mbilli"
       }
     ],
     "faq": [
@@ -155,6 +159,10 @@
       {
         "a": "In 2021 he became the first boxer in history to become the undisputed super middleweight champion.",
         "q": "What historic title did Canelo win in 2021?"
+      },
+      {
+        "q": "Is Canelo Álvarez still undisputed champion?",
+        "a": "No. He lost the undisputed super middleweight titles to Terence Crawford in September 2025 and regained the WBC title against Christian Mbilli on 31 October 2026."
       }
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/Sa%C3%BAl_%C3%81lvarez.png",
@@ -173,7 +181,8 @@
     ],
     "slug": "canelo-alvarez",
     "sources": [
-      "https://en.wikipedia.org/wiki/Canelo_%C3%81lvarez"
+      "https://en.wikipedia.org/wiki/Canelo_%C3%81lvarez",
+      "https://www.reuters.com/sports/canelo-defeats-mbilli-by-unanimous-decision-reclaim-super-middleweight-title-2026-10-31/"
     ]
   }
 ]

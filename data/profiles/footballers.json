@@ -13,7 +13,7 @@
       "English"
     ],
     "nickname": "La Pulga (The Flea) / Leo",
-    "bio": "Lionel Andrés Messi is an Argentine professional footballer and captain widely considered the greatest football player of all time. Having spent the majority of his career with FC Barcelona, he won 35 trophies there, scoring a record 672 goals. In December 2022, he fulfilled his lifelong destiny by captaining Argentina to victory in the FIFA World Cup in Qatar, winning his eighth Ballon d'Or in 2023.",
+    "bio": "Lionel Andrés Messi is an Argentine professional footballer who captains Inter Miami widely considered the greatest football player of all time. Having spent the majority of his career with FC Barcelona, he won 35 trophies there, scoring a record 672 goals. In December 2022, he fulfilled his lifelong destiny by captaining Argentina to victory in the FIFA World Cup in Qatar, winning his eighth Ballon d'Or in 2023. He joined Inter Miami in 2023 and retired from Argentina duty in 2026, announcing the decision on 31 August and playing his farewell match on 6 October, finishing with 126 goals in 208 appearances.",
     "famousWorks": [
       {
         "year": 2009,
@@ -54,6 +54,10 @@
       {
         "q": "What did he accomplish in the 2022 World Cup?",
         "a": "He captained Argentina to the World Cup trophy, scoring two goals in the final and winning the tournament's Golden Ball."
+      },
+      {
+        "q": "Has Lionel Messi retired from Argentina?",
+        "a": "Yes. He announced his Argentina retirement on 31 August 2026 and played his farewell match on 6 October 2026, finishing with 126 goals in 208 appearances. He continues at club level with Inter Miami."
       }
     ],
     "related": [
@@ -63,7 +67,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Lionel_Messi",
-      "https://www.messi.com"
+      "https://www.messi.com",
+      "https://www.sportskeeda.com/football/news-neymar-crowns-cristiano-ronaldo-lionel-messi-goats-hilarious-farmyard-joke-instagram"
     ],
     "image": "/avatars/lionel-messi.jpg",
     "imageCredit": "Wikimedia Commons (CC BY-SA / Public Domain)"
@@ -83,7 +88,7 @@
       "Spanish"
     ],
     "nickname": "CR7",
-    "bio": "Cristiano Ronaldo dos Santos Aveiro is a Portuguese professional footballer and captain regarded as one of the greatest goalscorers in the history of the sport. The all-time leading goalscorer in men's international football and the UEFA Champions League, he has won five Ballon d'Or awards and five UEFA Champions League titles. He captained Portugal to historic continental glory at UEFA Euro 2016.",
+    "bio": "Cristiano Ronaldo dos Santos Aveiro is a Portuguese professional footballer who plays for Al-Nassr regarded as one of the greatest goalscorers in the history of the sport. The all-time leading goalscorer in men's international football and the UEFA Champions League, he has won five Ballon d'Or awards and five UEFA Champions League titles. He captained Portugal to historic continental glory at UEFA Euro 2016. He retired from Portugal duty on 5 November 2026 after 234 caps and 146 international goals, while continuing his club career with Al-Nassr.",
     "famousWorks": [
       {
         "year": 2008,
@@ -110,7 +115,7 @@
       "5 Ballon d'Or Awards",
       "4 European Golden Shoes",
       "5 UEFA Champions League Titles",
-      "All-time top scorer in men's international football (130+ goals)"
+      "All-time top scorer in men's international football (146 goals)"
     ],
     "faq": [
       {
@@ -124,6 +129,10 @@
       {
         "q": "What is his UEFA Champions League record?",
         "a": "He is the all-time top goalscorer in Champions League history with 140 goals."
+      },
+      {
+        "q": "Has Cristiano Ronaldo retired from Portugal?",
+        "a": "Yes. He announced his Portugal retirement on 5 November 2026 after 234 caps and 146 goals. He continues at club level with Al-Nassr."
       }
     ],
     "related": [
@@ -133,7 +142,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
-      "https://www.cristianoronaldo.com"
+      "https://www.cristianoronaldo.com",
+      "https://ballondor.com/news/posts/the-end-of-an-era-the-careers-of-cristiano-ronaldo-lionel-messi-and-neymar-with-their-national-teams"
     ],
     "image": "/avatars/cristiano-ronaldo.jpg",
     "imageCredit": "Wikimedia Commons (CC BY-SA / Public Domain)"
@@ -484,7 +494,7 @@
       "English"
     ],
     "nickname": "Ney / O Menino da Vila",
-    "bio": "Neymar da Silva Santos Júnior is a Brazilian professional footballer celebrated for his flair, mesmerizing dribbling, and playmaking creativity. Surpassing Pelé to become the all-time top goalscorer for the Brazil national team with 79 goals, he formed the iconic 'MSN' attacking trio with Messi and Suárez at Barcelona, winning the continental Treble in 2015. He also led Brazil to Olympic Gold on home soil in 2016.",
+    "bio": "Neymar da Silva Santos Júnior is a Brazilian professional footballer who plays for Santos celebrated for his flair, mesmerizing dribbling, and playmaking creativity. Surpassing Pelé to become the all-time top goalscorer for the Brazil national team with 80 goals, he formed the iconic 'MSN' attacking trio with Messi and Suárez at Barcelona, winning the continental Treble in 2015. He also led Brazil to Olympic Gold on home soil in 2016. He returned to Santos in January 2025 and retired from Brazil duty after the 2026 World Cup round-of-16 loss to Norway, finishing with 80 goals in 130 appearances.",
     "famousWorks": [
       {
         "year": 2011,
@@ -508,7 +518,7 @@
       }
     ],
     "awards": [
-      "All-time top goalscorer in Brazil national team history (79 goals)",
+      "All-time top goalscorer in Brazil national team history (80 goals)",
       "FIFA Puskás Award (2011)",
       "Olympic Gold Medal (Rio 2016)",
       "Samba Gold Award (Record 6 times)"
@@ -516,7 +526,7 @@
     "faq": [
       {
         "q": "Who is Brazil's all-time top goalscorer?",
-        "a": "Neymar holds the record with 79 official international goals, breaking Pelé's longstanding record of 77."
+        "a": "Neymar holds the record with 80 official international goals, breaking Pelé's longstanding record of 77."
       },
       {
         "q": "What was Neymar's role in the 2016 Rio Olympics?",
@@ -525,6 +535,10 @@
       {
         "q": "What was the highest transfer fee in football history?",
         "a": "Neymar's transfer from Barcelona to Paris Saint-Germain in 2017 for a world-record €222 million."
+      },
+      {
+        "q": "Has Neymar retired from Brazil?",
+        "a": "Yes. He retired from Brazil duty after the 2026 World Cup loss to Norway, finishing as Brazil’s all-time top scorer with 80 goals in 130 appearances. He plays club football for Santos."
       }
     ],
     "related": [
@@ -534,7 +548,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Neymar",
-      "https://www.neymarjr.com"
+      "https://www.neymarjr.com",
+      "https://ballondor.com/news/posts/the-end-of-an-era-the-careers-of-cristiano-ronaldo-lionel-messi-and-neymar-with-their-national-teams"
     ],
     "image": "/avatars/neymar.jpg",
     "imageCredit": "Wikimedia Commons / Neymar"
@@ -752,7 +767,7 @@
       "Spanish"
     ],
     "nickname": "Lukita / The Midfield Maestro",
-    "bio": "Luka Modrić is a Croatian professional footballer who plays as a central midfielder for Real Madrid and captains the Croatia national team. Widely regarded as one of the greatest midfielders of all time, his trivela passes, defensive tenacity, and vision ended the ten-year Messi-Ronaldo duopoly by winning the 2018 Ballon d'Or. He led underdog Croatia to the 2018 World Cup final and has won six UEFA Champions League titles.",
+    "bio": "Luka Modrić is a Croatian professional footballer who plays as a central midfielder for AC Milan and captains the Croatia national team. Widely regarded as one of the greatest midfielders of all time, his trivela passes, defensive tenacity, and vision ended the ten-year Messi-Ronaldo duopoly by winning the 2018 Ballon d'Or. He led underdog Croatia to the 2018 World Cup final and has won six UEFA Champions League titles. He joined AC Milan in July 2025 after leaving Real Madrid and remains Croatia captain.",
     "famousWorks": [
       {
         "year": 2014,
@@ -798,7 +813,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Luka_Modri%C4%87",
-      "https://www.realmadrid.com/en/about-real-madrid/history/football-legends/luka-modric"
+      "https://www.realmadrid.com/en/about-real-madrid/history/football-legends/luka-modric",
+      "https://www.footballpickr.com/players"
     ],
     "image": "/avatars/luka-modric.jpg",
     "imageCredit": "Wikimedia Commons / Luka Modrić"
@@ -951,7 +967,7 @@
       "Spanish"
     ],
     "nickname": "Lewangoalski / The Machine",
-    "bio": "Robert Lewandowski is a Polish professional footballer and captain acclaimed as one of the most prolific and complete number nines in modern football history. Spending glorious years with Borussia Dortmund and Bayern Munich before joining Barcelona, he scored over 600 career goals. In 2021, he broke Gerd Müller's mythical 49-year-old Bundesliga single-season record by scoring 41 goals in just 29 games.",
+    "bio": "Robert Lewandowski is a Polish professional footballer and captain acclaimed as one of the most prolific and complete number nines in modern football history. Spending glorious years with Borussia Dortmund and Bayern Munich before joining Barcelona and then Chicago Fire in June 2026, he scored over 600 career goals. In 2021, he broke Gerd Müller's mythical 49-year-old Bundesliga single-season record by scoring 41 goals in just 29 games. He signed for Chicago Fire on 29 June 2026 after leaving Barcelona.",
     "famousWorks": [
       {
         "year": 2013,
@@ -997,7 +1013,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Robert_Lewandowski",
-      "https://www.fcbarcelona.com/en/football/first-team/staff/players/robert-lewandowski"
+      "https://www.fcbarcelona.com/en/football/first-team/staff/players/robert-lewandowski",
+      "https://www.footballpickr.com/players"
     ],
     "image": "/avatars/robert-lewandowski.jpg",
     "imageCredit": "Wikimedia Commons / Robert Lewandowski"
@@ -1017,7 +1034,7 @@
       "Arabic"
     ],
     "nickname": "KB9 / King Karim",
-    "bio": "Karim Mostafa Benzema is a French professional footballer celebrated for his creative link-up play, tactical intelligence, and clutch finishing. The second all-time highest goalscorer and top assist provider in Real Madrid history, he won 25 trophies including five UEFA Champions Leagues. His miraculous 2021–22 campaign, delivering back-to-back Champions League knockout hat-tricks, earned him the 2022 Ballon d'Or by a landslide.",
+    "bio": "Karim Mostafa Benzema is a French professional footballer celebrated for his creative link-up play, tactical intelligence, and clutch finishing. The second all-time highest goalscorer and top assist provider in Real Madrid history, he won 25 trophies including five UEFA Champions Leagues. His miraculous 2021–22 campaign, delivering back-to-back Champions League knockout hat-tricks, earned him the 2022 Ballon d'Or by a landslide. He became a free agent on 31 August 2026 when his Al-Hilal contract was terminated by mutual consent.",
     "famousWorks": [
       {
         "year": 2014,
@@ -1063,7 +1080,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Karim_Benzema",
-      "https://www.realmadrid.com/en/about-real-madrid/history/football-legends/karim-benzema"
+      "https://www.realmadrid.com/en/about-real-madrid/history/football-legends/karim-benzema",
+      "https://www.transfermarkt.co.uk/statistik/vertragslosespieler?sort=spieler_id"
     ],
     "image": "/avatars/karim-benzema.jpg",
     "imageCredit": "Wikimedia Commons / Karim Benzema"
@@ -1082,7 +1100,7 @@
       "English"
     ],
     "nickname": "The Egyptian King / Mo Salah",
-    "bio": "Mohamed Salah Hamed Mahrous Ghaly is an Egyptian professional footballer who plays as a right winger for Liverpool and captains Egypt. Renowned for his blistering speed, close control, and deadly curling left-foot shots, he became the all-time leading Premier League goalscorer for Liverpool. He guided Liverpool to Champions League triumph in 2019 and their first Premier League title in thirty years in 2020.",
+    "bio": "Mohamed Salah Hamed Mahrous Ghaly is an Egyptian professional footballer who plays as a right winger for Trabzonspor and captains Egypt. Renowned for his blistering speed, close control, and deadly curling left-foot shots, he became the all-time leading Premier League goalscorer for Liverpool. He guided Liverpool to Champions League triumph in 2019 and their first Premier League title in thirty years in 2020. He left Liverpool in summer 2026 and signed for Trabzonspor in August 2026.",
     "famousWorks": [
       {
         "year": 2017,
@@ -1128,7 +1146,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Mohamed_Salah",
-      "https://www.liverpoolfc.com/team/mens/player/mohamed-salah"
+      "https://www.liverpoolfc.com/team/mens/player/mohamed-salah",
+      "https://www.footballpickr.com/players"
     ],
     "image": "/avatars/mohamed-salah.jpg",
     "imageCredit": "Wikimedia Commons / Mohamed Salah"
@@ -1149,7 +1168,7 @@
       "German"
     ],
     "nickname": "KDB",
-    "bio": "Kevin De Bruyne is a Belgian professional footballer and captain universally acknowledged as the supreme midfield playmaker of his generation. Armed with unmatched passing vision, thunderous long-range shooting, and pinpoint whip on crosses, he holds the Premier League record for fastest to 100 assists. As vice-captain, he steered Manchester City to six Premier League titles and their historic continental Treble in 2023.",
+    "bio": "Kevin De Bruyne is a Belgian professional footballer who plays for Napoli universally acknowledged as the supreme midfield playmaker of his generation. Armed with unmatched passing vision, thunderous long-range shooting, and pinpoint whip on crosses, he holds the Premier League record for fastest to 100 assists. He steered Manchester City to six Premier League titles and their historic continental Treble in 2023. He joined Napoli in June 2025 after leaving Manchester City, and the Belgium captaincy passed to Youri Tielemans in September 2025.",
     "famousWorks": [
       {
         "year": 2018,
@@ -1195,7 +1214,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Kevin_De_Bruyne",
-      "https://www.mancity.com/players/kevin-de-bruyne"
+      "https://www.mancity.com/players/kevin-de-bruyne",
+      "https://www.footballpickr.com/players"
     ],
     "image": "/avatars/kevin-de-bruyne.jpg",
     "imageCredit": "Wikimedia Commons / Kevin De Bruyne"
@@ -1869,7 +1889,7 @@
       "English"
     ],
     "nickname": "El Capitán / SR4",
-    "bio": "Sergio Ramos García is a Spanish professional footballer widely regarded as one of the greatest and most clutch defenders in football history. Renowned for his fierce tackling, aerial dominance, and extraordinary goalscoring record for a defender (over 130 career goals), he captained Real Madrid to three consecutive Champions League triumphs. His 93rd-minute equalizer in the 2014 Champions League final remains the most iconic goal in Real Madrid's modern history.",
+    "bio": "Sergio Ramos García is a Spanish professional footballer widely regarded as one of the greatest and most clutch defenders in football history. Renowned for his fierce tackling, aerial dominance, and extraordinary goalscoring record for a defender (over 130 career goals), he captained Real Madrid to three consecutive Champions League triumphs. His 93rd-minute equalizer in the 2014 Champions League final remains the most iconic goal in Real Madrid's modern history. He has been a free agent since leaving Monterrey at the end of 2025 and has not announced his retirement.",
     "famousWorks": [
       {
         "year": 2010,
@@ -1915,7 +1935,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Sergio_Ramos",
-      "https://www.realmadrid.com/en/about-real-madrid/history/football-legends/sergio-ramos"
+      "https://www.realmadrid.com/en/about-real-madrid/history/football-legends/sergio-ramos",
+      "https://www.transfermarkt.co.uk/statistik/vertragslosespieler?sort=spieler_id"
     ],
     "image": "/avatars/sergio-ramos.jpg",
     "imageCredit": "Wikimedia Commons / Sergio Ramos"
@@ -1992,7 +2013,7 @@
       "Coppa Italia winner (2012)",
       "Serie A Top Scorer (2012–13)"
     ],
-    "bio": "Edinson Roberto Cavani Gómez is a Uruguayan professional footballer who plays as a striker. Nicknamed \"El Matador\", he is regarded as one of the best strikers of his generation and has scored over 400 club goals. He won the Coppa Italia with Napoli in 2012 and finished as Serie A top scorer in the 2012–13 season. Cavani became Paris Saint-Germain's all-time top scorer in January 2018 and won the Copa América with Uruguay in 2011.",
+    "bio": "Edinson Roberto Cavani Gómez is a Uruguayan professional footballer who plays as a striker. Nicknamed \"El Matador\", he is regarded as one of the best strikers of his generation and has scored over 400 club goals. He won the Coppa Italia with Napoli in 2012 and finished as Serie A top scorer in the 2012–13 season. Cavani became Paris Saint-Germain's all-time top scorer in January 2018 and won the Copa América with Uruguay in 2011. He retired from Uruguay duty in May 2024 and became a free agent in July 2026 after leaving Boca Juniors by mutual consent.",
     "birthDate": "1987-02-14",
     "birthPlace": "Salto, Uruguay",
     "category": "footballers",
@@ -2045,7 +2066,8 @@
     ],
     "slug": "edinson-cavani",
     "sources": [
-      "https://en.wikipedia.org/wiki/Edinson_Cavani"
+      "https://en.wikipedia.org/wiki/Edinson_Cavani",
+      "https://www.transfermarkt.co.uk/statistik/vertragslosespieler?sort=spieler_id"
     ]
   },
   {
@@ -2511,7 +2533,7 @@
       "Portuguese"
     ],
     "nickname": "La Pantera",
-    "bio": "Darwin Gabriel Núñez Ribeiro is a Uruguayan professional footballer who plays as a striker for the Uruguay national team. He came through Peñarol’s youth academy and was promoted to the first team in 2017, later playing for Almería, Benfica and Liverpool. At Benfica he won the Bola de Prata as Primeira Liga top scorer in 2021–22 with 26 goals in 28 games. He scored on his senior international debut for Uruguay against Peru in 2019.",
+    "bio": "Darwin Gabriel Núñez Ribeiro is a Uruguayan professional footballer who plays as a striker for Al-Diriyah on loan and the Uruguay national team. He came through Peñarol’s youth academy and was promoted to the first team in 2017, later playing for Almería, Benfica and Liverpool. At Benfica he won the Bola de Prata as Primeira Liga top scorer in 2021–22 with 26 goals in 28 games. He scored on his senior international debut for Uruguay against Peru in 2019. He moved from Liverpool to Al-Hilal in August 2025 and joined Al-Diriyah on loan in August 2026.",
     "famousWorks": [
       {
         "year": 2017,
@@ -2550,7 +2572,8 @@
       "diego-forlan"
     ],
     "sources": [
-      "https://en.wikipedia.org/wiki/Darwin_N%C3%BA%C3%B1ez"
+      "https://en.wikipedia.org/wiki/Darwin_N%C3%BA%C3%B1ez",
+      "https://www.footballpickr.com/players"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Darwin_N%C3%BA%C3%B1ez_%28cropped%29.jpg",
     "imageCredit": "Wikimedia Commons"

@@ -63,7 +63,7 @@
     "slug": "nikola-tesla",
     "name": "Nikola Tesla",
     "category": "inventors",
-    "profession": "Electrical & Mechanical Engineer, Futurist",
+    "profession": "Inventor, Electrical & Mechanical Engineer, Physicist & Futurist",
     "industry": "Electromagnetism & Wireless Technology",
     "country": "United States",
     "birthDate": "1856-07-10",
@@ -76,7 +76,8 @@
       "French",
       "Czech",
       "Italian",
-      "Latin"
+      "Latin",
+      "Hungarian"
     ],
     "nickname": "The Master of Lightning",
     "bio": "Nikola Tesla was a Serbian-American engineer and futurist best known for his revolutionary contributions to the design of the modern alternating current (AC) electricity supply system. After emigrating to the United States and working briefly with Thomas Edison, he partnered with George Westinghouse to commercialize AC polyphase power transmission, triumphed in the 'War of the Currents', and conducted visionary experiments in wireless electrical transmission and radio technology.",
@@ -101,7 +102,9 @@
     "awards": [
       "Edison Medal of the AIEE (1916)",
       "John Scott Medal (1934)",
-      "The SI unit of magnetic flux density 'Tesla' (T) is named in his honor"
+      "The SI unit of magnetic flux density 'Tesla' (T) is named in his honor",
+      "Elliott Cresson Medal (1894)",
+      "Order of St. Sava (1892)"
     ],
     "faq": [
       {
@@ -111,6 +114,14 @@
       {
         "q": "What was Tesla's Wardenclyffe Tower intended for?",
         "a": "Constructed on Long Island in 1901, it was an ambitious experimental facility intended to transmit transatlantic wireless messages, telephony, and wireless electrical energy without cables."
+      },
+      {
+        "q": "What was the 'War of the Currents' between Tesla and Edison?",
+        "a": "It was a commercial rivalry in the late 1880s where Thomas Edison promoted direct current (DC) while Nikola Tesla and George Westinghouse proved alternating current (AC) was far superior for transmitting electricity over long distances safely and economically."
+      },
+      {
+        "q": "What is the Tesla coil used for?",
+        "a": "Invented in 1891, the Tesla coil produces high-voltage, low-current, high-frequency alternating-current electricity, and served as the cornerstone for wireless telegraphy, spark-gap radio transmitters, and early medical electrotherapy."
       }
     ],
     "related": [
@@ -120,7 +131,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Nikola_Tesla",
-      "https://www.teslasociety.com"
+      "https://www.teslasociety.com",
+      "https://www.ieee.org/about/awards/bios/edison-recipients.html"
     ],
     "image": "/avatars/nikola-tesla.jpg",
     "imageCredit": "Wikimedia Commons / Nikola Tesla"

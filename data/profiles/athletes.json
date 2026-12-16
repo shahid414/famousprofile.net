@@ -240,7 +240,7 @@
       "NBA Defensive Player of the Year (2020)",
       "NBA Most Improved Player (2017)"
     ],
-    "bio": "Giannis Sina Ougko Antetokounmpo is a Greek-Nigerian professional basketball player in the National Basketball Association (NBA). His size, speed, and strength have earned him the nickname \"Greek Freak\". He is widely regarded as one of the greatest players and power forwards of all time. Antetokounmpo won the NBA championship and Finals MVP with the Milwaukee Bucks in 2021.",
+    "bio": "Giannis Sina Ougko Antetokounmpo is a Greek-Nigerian professional basketball player in the National Basketball Association (NBA). His size, speed, and strength have earned him the nickname \"Greek Freak\". He is widely regarded as one of the greatest players and power forwards of all time. Antetokounmpo won the NBA championship and Finals MVP with the Milwaukee Bucks in 2021. He was traded from the Milwaukee Bucks to the Miami Heat in July 2026.",
     "birthDate": "1994-12-06",
     "birthPlace": "Athens, Greece",
     "category": "athletes",
@@ -271,6 +271,10 @@
       {
         "a": "He won the NBA championship with the Milwaukee Bucks in 2021 and was named Finals MVP.",
         "q": "When did Giannis win the NBA championship?"
+      },
+      {
+        "q": "Which NBA team does Giannis Antetokounmpo play for?",
+        "a": "Giannis Antetokounmpo joined the Miami Heat in a trade from the Milwaukee Bucks that became official on 6 July 2026."
       }
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Giannis_Antetokounmpo_%2851915153421%29_%28cropped%29.jpg",
@@ -290,7 +294,8 @@
     ],
     "slug": "giannis-antetokounmpo",
     "sources": [
-      "https://en.wikipedia.org/wiki/Giannis_Antetokounmpo"
+      "https://en.wikipedia.org/wiki/Giannis_Antetokounmpo",
+      "https://www.reuters.com/sports/giannis-antetokounmpo-trade-heat-becomes-official--flm-2026-07-06/"
     ]
   },
   {
@@ -537,7 +542,7 @@
     "slug": "rafael-nadal",
     "name": "Rafael Nadal",
     "category": "athletes",
-    "profession": "Professional Tennis Player",
+    "profession": "Former Professional Tennis Player",
     "industry": "Tennis",
     "country": "Spain",
     "birthDate": "1986-06-03",
@@ -547,7 +552,7 @@
       "English"
     ],
     "nickname": "Rafa",
-    "bio": "Rafael 'Rafa' Nadal Parera is a Spanish former professional tennis player who was ranked world No. 1 in men's singles for 209 weeks. He won 92 ATP Tour-level singles titles, including 22 major titles with a record 14 French Open titles, as well as two Olympic gold medals. He is one of three men to complete the career Golden Slam in singles, and his 81 consecutive wins on clay are the longest single-surface win streak in the Open Era.",
+    "bio": "Rafael 'Rafa' Nadal Parera is a Spanish former professional tennis player who was ranked world No. 1 in men's singles for 209 weeks. He won 92 ATP Tour-level singles titles, including 22 major titles with a record 14 French Open titles, as well as two Olympic gold medals. He is one of three men to complete the career Golden Slam in singles, and his 81 consecutive wins on clay are the longest single-surface win streak in the Open Era. He retired from professional tennis in November 2024.",
     "famousWorks": [
       {
         "year": 2005,
@@ -869,7 +874,7 @@
     "slug": "katie-taylor",
     "name": "Katie Taylor",
     "category": "athletes",
-    "profession": "Professional Boxer",
+    "profession": "Former Professional Boxer",
     "industry": "Boxing",
     "country": "Ireland",
     "birthDate": "1986-07-02",
@@ -878,7 +883,7 @@
       "English"
     ],
     "nickname": "",
-    "bio": "Katie Taylor is an Irish professional boxer and former footballer. As an amateur she won an Olympic gold medal at London 2012 and five consecutive World Championships. As a professional she became the undisputed lightweight champion and later the undisputed super lightweight champion, headlining major fights in Ireland, Britain and the United States.",
+    "bio": "Katie Taylor is an Irish former professional boxer and former footballer. As an amateur she won an Olympic gold medal at London 2012 and five consecutive World Championships. As a professional she became the undisputed lightweight champion and later the undisputed super lightweight champion, headlining major fights in Ireland, Britain and the United States. She retired on 5 September 2026 after beating Flora Pili at Croke Park to become undisputed super lightweight champion for a third time overall, finishing with a 26-1 professional record.",
     "famousWorks": [
       {
         "year": 2012,
@@ -891,6 +896,10 @@
       {
         "year": 2023,
         "title": "Undisputed super lightweight world champion"
+      },
+      {
+        "year": 2026,
+        "title": "Retired as undisputed super lightweight champion after beating Flora Pili at Croke Park"
       }
     ],
     "awards": [
@@ -905,6 +914,10 @@
       {
         "q": "Where was Katie Taylor born?",
         "a": "She was born on 2 July 1986 in Bray, County Wicklow, Ireland."
+      },
+      {
+        "q": "Has Katie Taylor retired?",
+        "a": "Yes. Katie Taylor retired on 5 September 2026 after beating Flora Pili at Croke Park, finishing 26-1 as a three-time undisputed champion."
       }
     ],
     "related": [
@@ -913,7 +926,8 @@
       "saoirse-ronan"
     ],
     "sources": [
-      "https://en.wikipedia.org/wiki/Katie_Taylor"
+      "https://en.wikipedia.org/wiki/Katie_Taylor",
+      "https://www.espn.ph/boxing/story/_/id/49838362/katie-taylor-beats-flora-pili-sign-illustrious-career-sold-croke-park"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Katie_Taylor_2012_%28cropped%29.jpg",
     "imageCredit": "Wikimedia Commons"

@@ -68,7 +68,7 @@
     "slug": "john-cena",
     "name": "John Cena",
     "category": "wrestlers",
-    "profession": "Professional Wrestler, Actor & Philanthropist",
+    "profession": "Former Professional Wrestler, Actor & Philanthropist",
     "industry": "WWE Sports Entertainment",
     "country": "United States",
     "birthDate": "1977-04-23",
@@ -78,7 +78,7 @@
       "Mandarin Chinese"
     ],
     "nickname": "The Franchise / Big Match John",
-    "bio": "John Felix Anthony Cena is an American professional wrestler, actor, and philanthropist regarded as the face of World Wrestling Entertainment (WWE) for over fifteen years. He shares the historic record for the most world championship reigns in professional wrestling history with 16 world titles. Outside the squared circle, Cena holds the Guinness World Record for the most wishes granted through the Make-A-Wish Foundation (over 650 wishes).",
+    "bio": "John Felix Anthony Cena is an American former professional wrestler, actor, and philanthropist regarded as the face of World Wrestling Entertainment (WWE) for over fifteen years. He holds the WWE record with 17 world championship reigns, winning the record 17th title at WrestleMania 41 in April 2025 and completing the Grand Slam in November 2025. He retired from in-ring competition on 13 December 2025 after losing his final match to Gunther. Outside the squared circle, Cena holds the Guinness World Record for the most wishes granted through the Make-A-Wish Foundation (over 650 wishes).",
     "famousWorks": [
       {
         "year": 2005,
@@ -95,17 +95,22 @@
       {
         "year": 2021,
         "title": "Starring role as Peacemaker in DC's The Suicide Squad"
+      },
+      {
+        "year": 2025,
+        "title": "Won record 17th world championship at WrestleMania 41; retired 13 December 2025 vs Gunther"
       }
     ],
     "awards": [
-      "16-time World Champion in WWE (Tied record with Ric Flair)",
+      "17-time World Champion in WWE (record)",
+      "Grand Slam Champion (completed 2025)",
       "2-time Royal Rumble Winner (2008, 2013)",
       "Guinness World Record for Most Wishes Granted for Make-A-Wish (650+)"
     ],
     "faq": [
       {
         "q": "How many world championship titles has John Cena won?",
-        "a": "John Cena has won 16 world championships (13 WWE Championships and 3 World Heavyweight Championships)."
+        "a": "John Cena won 17 world championships, a WWE record. He won the 17th at WrestleMania 41 in April 2025 and retired on 13 December 2025."
       },
       {
         "q": "What is John Cena's wrestling motto?",
@@ -119,7 +124,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/John_Cena",
-      "https://www.wwe.com/superstars/john-cena"
+      "https://www.wwe.com/superstars/john-cena",
+      "https://www.espn.ph/wwe/story/_/id/47299812/wwe-star-john-cena-retires-wrestling-submission-loss"
     ],
     "image": "/avatars/john-cena.jpg",
     "imageCredit": "Wikimedia Commons / John Cena"

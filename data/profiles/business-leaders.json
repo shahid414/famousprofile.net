@@ -67,7 +67,7 @@
     "slug": "warren-buffett",
     "name": "Warren Buffett",
     "category": "business-leaders",
-    "profession": "Investor, CEO of Berkshire Hathaway & Philanthropist",
+    "profession": "Investor, Former Chairman & CEO of Berkshire Hathaway & Philanthropist",
     "industry": "Value Investing & Conglomerates",
     "country": "United States",
     "birthDate": "1930-08-30",
@@ -76,7 +76,7 @@
       "English"
     ],
     "nickname": "Oracle of Omaha",
-    "bio": "Warren Buffett is an American investor, business tycoon, and philanthropist who serves as the chairman and CEO of Berkshire Hathaway. Widely considered one of the most successful investors in human history, his disciplined value-investing philosophy principles and folksy wisdom have made his annual shareholder letters global reading for financiers. Buffett has pledged to donate over 99% of his fortune to philanthropic foundations.",
+    "bio": "Warren Buffett was an American investor, business tycoon, and philanthropist who led Berkshire Hathaway for six decades. He stepped down as CEO at the end of 2025, when Greg Abel succeeded him, and as chairman in September 2026, when his son Howard Buffett became chairman and Warren Buffett became chairman emeritus. He died on 1 December 2026 at the age of 96. Widely considered one of the most successful investors in human history, his disciplined value-investing philosophy principles and folksy wisdom have made his annual shareholder letters global reading for financiers. Buffett has pledged to donate over 99% of his fortune to philanthropic foundations.",
     "famousWorks": [
       {
         "year": 1965,
@@ -93,11 +93,14 @@
       {
         "year": 2010,
         "title": "Co-founded The Giving Pledge with Bill & Melinda Gates"
+      },
+      {
+        "year": 2026,
+        "title": "Died on 1 December 2026 aged 96; Greg Abel CEO and Howard Buffett chairman"
       }
     ],
     "awards": [
       "Presidential Medal of Freedom (2011)",
-      "Consistently listed among Forbes World's Top 10 Billionaires",
       "Inducted into American Academy of Arts and Sciences"
     ],
     "faq": [
@@ -108,6 +111,14 @@
       {
         "q": "What is The Giving Pledge?",
         "a": "A campaign started in 2010 by Buffett and Bill Gates encouraging billionaires to commit at least half of their wealth to philanthropy."
+      },
+      {
+        "q": "When did Warren Buffett die?",
+        "a": "Warren Buffett died on 1 December 2026 at the age of 96."
+      },
+      {
+        "q": "Who leads Berkshire Hathaway now?",
+        "a": "Greg Abel became CEO on 1 January 2026 and Howard Buffett became chairman on 18 September 2026."
       }
     ],
     "related": [
@@ -117,10 +128,12 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Warren_Buffett",
-      "https://www.berkshirehathaway.com"
+      "https://www.berkshirehathaway.com",
+      "https://www.cnn.com/2026/12/14/business/warren-buffett-will-charity-employees?cid=external-feeds_iluminar_meta"
     ],
     "image": "/avatars/warren-buffett.jpg",
-    "imageCredit": "Wikimedia Commons / Warren Buffett"
+    "imageCredit": "Wikimedia Commons / Warren Buffett",
+    "deathDate": "2026-12-01"
   },
   {
     "awards": [

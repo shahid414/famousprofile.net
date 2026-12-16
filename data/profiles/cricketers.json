@@ -80,7 +80,7 @@
       "Punjabi"
     ],
     "nickname": "King Kohli / Run Machine",
-    "bio": "Virat Kohli is an Indian international cricketer regarded as one of the greatest batsmen in the history of the sport and the supreme chase master in white-ball cricket. He holds the world record for the most centuries in One Day Internationals (50 centuries), surpassing Sachin Tendulkar during the 2023 World Cup. Under his captaincy, India rose to become the undisputed number one Test team in the world.",
+    "bio": "Virat Kohli is an Indian international cricketer regarded as one of the greatest batsmen in the history of the sport and the supreme chase master in white-ball cricket. He holds the world record for the most centuries in One Day Internationals (50 centuries), surpassing Sachin Tendulkar during the 2023 World Cup. Under his captaincy, India rose to become the undisputed number one Test team in the world. He retired from T20 internationals in June 2024 and Test cricket in May 2025 and now plays ODI cricket for India.",
     "famousWorks": [
       {
         "year": 2011,
@@ -121,6 +121,10 @@
       {
         "q": "What IPL franchise has Virat Kohli represented exclusively?",
         "a": "Royal Challengers Bengaluru (RCB), playing for the team continuously since the tournament's inaugural 2008 season."
+      },
+      {
+        "q": "Which formats does Virat Kohli still play?",
+        "a": "Virat Kohli retired from T20 internationals in June 2024 and Test cricket in May 2025. He continues to play ODI cricket for India."
       }
     ],
     "related": [
@@ -275,7 +279,7 @@
     "slug": "babar-azam",
     "name": "Babar Azam",
     "category": "cricketers",
-    "profession": "Top-Order Batsman",
+    "profession": "Top-Order Batsman & Pakistan Test Captain",
     "industry": "International Cricket",
     "country": "Pakistan",
     "birthDate": "1994-10-15",
@@ -286,7 +290,7 @@
       "English"
     ],
     "nickname": "King Babar / Bobby",
-    "bio": "Mohammad Babar Azam is a Pakistani international cricketer and former captain celebrated for his textbook classical batting technique and majestic cover drive. Holding multiple world records for speed to ODI centuries and ranking as the number one ODI batsman for over two consecutive years, he led Pakistan to the final of the 2022 ICC Men's T20 World Cup. He was awarded Pakistan's Sitara-e-Imtiaz at age 28.",
+    "bio": "Mohammad Babar Azam is a Pakistani international cricketer and Pakistan Test captain celebrated for his textbook classical batting technique and majestic cover drive. Holding multiple world records for speed to ODI centuries and ranking as the number one ODI batsman for over two consecutive years, he led Pakistan to the final of the 2022 ICC Men's T20 World Cup. He was awarded Pakistan's Sitara-e-Imtiaz at age 28. He was reappointed Pakistan Test captain on 5 July 2026, replacing Shan Masood.",
     "famousWorks": [
       {
         "year": 2019,
@@ -323,16 +327,20 @@
       {
         "q": "What national honor did Babar Azam receive in 2023?",
         "a": "He was conferred the Sitara-e-Imtiaz, becoming the youngest cricketer ever to receive Pakistan's third-highest civilian honor."
+      },
+      {
+        "q": "Is Babar Azam Pakistan captain again?",
+        "a": "Yes. Babar Azam was reappointed Pakistan Test captain on 5 July 2026."
       }
     ],
     "related": [
       "virat-kohli",
-      "inzamam-ul-haq",
-      "shaheen-afridi"
+      "inzamam-ul-haq"
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Babar_Azam",
-      "https://www.espncricinfo.com/player/babar-azam-348144"
+      "https://www.espncricinfo.com/player/babar-azam-348144",
+      "https://www.icc-cricket.com/news/babar-back-as-captain-as-pakistan-name-upcoming-test-squads"
     ],
     "image": "/avatars/babar-azam.jpg",
     "imageCredit": "Wikimedia Commons / Babar Azam"
@@ -471,7 +479,7 @@
     "slug": "rohit-sharma",
     "name": "Rohit Sharma",
     "category": "cricketers",
-    "profession": "Opening Batsman & Captain",
+    "profession": "Opening Batsman (ODI)",
     "industry": "International Cricket & IPL",
     "country": "India",
     "birthDate": "1987-04-30",
@@ -483,7 +491,7 @@
       "English"
     ],
     "nickname": "Hitman",
-    "bio": "Rohit Gurunath Sharma is an Indian international cricketer and captain who holds the record for the highest individual score in One Day International history (264 against Sri Lanka). The only player in cricket history to score three double centuries in ODIs, he is renowned for his effortless pull shot and destructive power-hitting. He captained India to victory in the 2024 ICC Men's T20 World Cup.",
+    "bio": "Rohit Gurunath Sharma is an Indian ODI cricketer and former captain who holds the record for the highest individual score in One Day International history (264 against Sri Lanka). The only player in cricket history to score three double centuries in ODIs, he is renowned for his effortless pull shot and destructive power-hitting. He captained India to victory in the 2024 ICC Men's T20 World Cup. He retired from T20 internationals in June 2024 and Test cricket in May 2025, and Shubman Gill replaced him as India ODI captain in October 2025; he now plays ODI cricket only.",
     "famousWorks": [
       {
         "year": 2014,
@@ -520,6 +528,10 @@
       {
         "q": "What major international tournament did he win as captain in 2024?",
         "a": "He captained India to an undefeated campaign to win the 2024 ICC Men's T20 World Cup in Barbados."
+      },
+      {
+        "q": "Is Rohit Sharma still India captain?",
+        "a": "No. Shubman Gill replaced Rohit Sharma as India ODI captain in October 2025. Rohit retired from T20Is in 2024 and Tests in May 2025 and now plays ODI cricket only."
       }
     ],
     "related": [
@@ -529,7 +541,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Rohit_Sharma",
-      "https://www.espncricinfo.com/player/rohit-sharma-34102"
+      "https://www.espncricinfo.com/player/rohit-sharma-34102",
+      "https://www.icc-cricket.com/news/india-captain-rohit-sharma-announces-test-retirement"
     ],
     "image": "/avatars/rohit-sharma.jpg",
     "imageCredit": "Wikimedia Commons / Rohit Sharma"
@@ -1522,7 +1535,7 @@
       "English"
     ],
     "nickname": "Smudge",
-    "bio": "Steven Peter Devereux Smith is an Australian international cricketer regarded as the best Test batsman since Sir Donald Bradman, possessing an extraordinary Test batting average above 57. Originally selected as a leg-spinner, he revolutionized his game with idiosyncratic twitches, shuffling footwork, and superhuman hand-eye coordination. His 2019 Ashes tour in England, scoring 774 runs in four Tests, is legendary.",
+    "bio": "Steven Peter Devereux Smith is an Australian international cricketer regarded as the best Test batsman since Sir Donald Bradman, possessing an extraordinary Test batting average above 57. Originally selected as a leg-spinner, he revolutionized his game with idiosyncratic twitches, shuffling footwork, and superhuman hand-eye coordination. His 2019 Ashes tour in England, scoring 774 runs in four Tests, is legendary. He retired from ODI cricket in March 2025 and continues in Test cricket for Australia.",
     "famousWorks": [
       {
         "year": 2015,
@@ -1559,6 +1572,10 @@
       {
         "q": "How did Steve Smith start his international cricket career?",
         "a": "He debuted in 2010 primarily as a leg-spinner batting at number eight before reinventing himself into a generational number four batsman."
+      },
+      {
+        "q": "Has Steve Smith retired from ODI cricket?",
+        "a": "Yes. Steve Smith retired from ODI cricket in March 2025 and continues in Test cricket."
       }
     ],
     "related": [
@@ -1577,7 +1594,7 @@
     "slug": "ben-stokes",
     "name": "Ben Stokes",
     "category": "cricketers",
-    "profession": "All-Rounder & Test Captain",
+    "profession": "Former England All-Rounder & Test Captain",
     "industry": "International Cricket",
     "country": "England",
     "birthDate": "1991-06-04",
@@ -1586,7 +1603,7 @@
       "English"
     ],
     "nickname": "Stokesy",
-    "bio": "Benjamin Andrew Stokes is an English international cricketer and current Test captain renowned for his heroic match-winning performances in high-pressure finals. He was the Player of the Match in the dramatic 2019 ICC Cricket World Cup Final at Lord's and hit an unforgettable 135 not out at Headingley in the 2019 Ashes. Alongside coach Brendon McCullum, he pioneered the revolutionary aggressive 'Bazball' style of Test cricket.",
+    "bio": "Benjamin Andrew Stokes is an former English international cricketer and Test captain renowned for his heroic match-winning performances in high-pressure finals. He was the Player of the Match in the dramatic 2019 ICC Cricket World Cup Final at Lord's and hit an unforgettable 135 not out at Headingley in the 2019 Ashes. Alongside coach Brendon McCullum, he pioneered the revolutionary aggressive 'Bazball' style of Test cricket. He retired from international cricket in June 2026, announcing the decision during the third Test against New Zealand at Trent Bridge.",
     "famousWorks": [
       {
         "year": 2016,
@@ -1623,6 +1640,10 @@
       {
         "q": "What did Stokes achieve in the 2019 World Cup Final?",
         "a": "He scored an unbeaten 84 to force a historic Super Over against New Zealand, earning Player of the Match honors."
+      },
+      {
+        "q": "Has Ben Stokes retired?",
+        "a": "Yes. Ben Stokes retired from international cricket in June 2026."
       }
     ],
     "related": [
@@ -1632,7 +1653,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Ben_Stokes",
-      "https://www.espncricinfo.com/player/ben-stokes-311158"
+      "https://www.espncricinfo.com/player/ben-stokes-311158",
+      "https://khelnow.com/cricket/international-cricketers-who-retired-in-202601"
     ],
     "image": "/avatars/ben-stokes.jpg",
     "imageCredit": "Wikimedia Commons / Ben Stokes"
@@ -1705,7 +1727,7 @@
     "slug": "kane-williamson",
     "name": "Kane Williamson",
     "category": "cricketers",
-    "profession": "Top-Order Batsman & Captain",
+    "profession": "Former New Zealand Top-Order Batsman & Captain",
     "industry": "International Cricket",
     "country": "New Zealand",
     "birthDate": "1990-08-08",
@@ -1714,7 +1736,7 @@
       "English"
     ],
     "nickname": "Kane",
-    "bio": "Kane Stuart Williamson is a New Zealand international cricketer and former captain widely regarded as New Zealand's greatest batsman and one of the finest sportsman ambassadors in cricket. Renowned for his composure, soft hands, and immaculate technique against elite bowling, he captained New Zealand to victory in the inaugural ICC World Test Championship in 2021 and was Player of the Tournament at the 2019 World Cup.",
+    "bio": "Kane Stuart Williamson is a former New Zealand international cricketer and captain widely regarded as New Zealand's greatest batsman and one of the finest sportsman ambassadors in cricket. Renowned for his composure, soft hands, and immaculate technique against elite bowling, he captained New Zealand to victory in the inaugural ICC World Test Championship in 2021 and was Player of the Tournament at the 2019 World Cup. He retired from T20 internationals in November 2025 and from all international cricket on 12 June 2026.",
     "famousWorks": [
       {
         "year": 2010,
@@ -1751,6 +1773,10 @@
       {
         "q": "Who are the modern 'Fab Four' batsmen?",
         "a": "Kane Williamson, Virat Kohli, Steve Smith, and Joe Root, considered the four pre-eminent Test batsmen of their era."
+      },
+      {
+        "q": "Has Kane Williamson retired?",
+        "a": "Yes. Kane Williamson retired from all international cricket on 12 June 2026."
       }
     ],
     "related": [
@@ -1760,7 +1786,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Kane_Williamson",
-      "https://www.espncricinfo.com/player/kane-williamson-277906"
+      "https://www.espncricinfo.com/player/kane-williamson-277906",
+      "https://khelnow.com/cricket/international-cricketers-who-retired-in-202601"
     ],
     "image": "/avatars/kane-williamson.jpg",
     "imageCredit": "Wikimedia Commons / Kane Williamson"
@@ -1835,7 +1862,7 @@
     "slug": "saqlain-mushtaq",
     "name": "Saqlain Mushtaq",
     "category": "cricketers",
-    "profession": "Off-Spin Bowler & Head Coach",
+    "profession": "Former Off-Spin Bowler & Cricket Coach",
     "industry": "International Cricket",
     "country": "Pakistan",
     "birthDate": "1976-12-29",
@@ -1846,7 +1873,7 @@
       "English"
     ],
     "nickname": "Inventor of the Doosra",
-    "bio": "Saqlain Mushtaq is a Pakistani cricket coach and former international cricketer celebrated as a pioneer who revolutionized spin bowling by inventing the 'doosra'—an off-spinner delivery that turns away from the right-handed batsman. Taking 208 Test wickets and 288 ODI wickets, he was the fastest bowler to reach 100, 150, 200, and 250 ODI wickets. His match-winning spells against India in Chennai and Delhi in 1999 are legendary.",
+    "bio": "Saqlain Mushtaq is a Pakistani cricket coach and former international cricketer celebrated as a pioneer who revolutionized spin bowling by inventing the 'doosra'—an off-spinner delivery that turns away from the right-handed batsman. Taking 208 Test wickets and 288 ODI wickets, he was the fastest bowler to reach 100, 150, 200, and 250 ODI wickets. His match-winning spells against India in Chennai and Delhi in 1999 are legendary. He was Pakistan head coach from 2021 to 2022 and no longer holds that role.",
     "famousWorks": [
       {
         "year": 1996,
@@ -1886,8 +1913,7 @@
     ],
     "related": [
       "wasim-akram",
-      "muttiah-muralitharan",
-      "shaeen-afridi"
+      "muttiah-muralitharan"
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Saqlain_Mushtaq",
