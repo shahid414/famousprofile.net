@@ -465,6 +465,112 @@ const DEMONYMS: Record<string, string> = {
   barbuda: "Antigua and Barbuda",
 };
 
+/**
+ * German country names + demonym adjectives (added 2026-12-10).
+ *
+ * German broad queries ("berühmte Menschen aus Deutschland",
+ * "deutsche Schauspieler", "berühmte Schauspieler aus Mexiko") used to
+ * fail: the leftover German words became a person name and the raw
+ * German phrase was sent to English Wikipedia. These aliases map the
+ * German forms onto the SAME canonical countries the English table
+ * already supports (no new countries invented), so a German query
+ * derives the identical intent and English Wikipedia queries as its
+ * English equivalent.
+ *
+ * Keys are stored in normalize() form: umlauts folded (ö -> o) AND the
+ * ASCII-expanded spelling (ö -> oe) where German typists use it, ß
+ * already expanded to ss by normalize(). Adjective stems are expanded
+ * through the common declensions (deutsch / deutsche / deutscher /
+ * deutschem / deutschen / deutsches).
+ *
+ * These aliases are for QUERY parsing only: they are excluded from
+ * findDemonymMentions (see DEMONYM_SCAN_EXCLUDE), because scanning
+ * English Wikipedia text for them would false-positive ("island" is
+ * German for Iceland, "Deutsche Bank" is not a nationality).
+ * Nouns spelled identically in English (China, Japan, Iran, ...) are
+ * NOT repeated here, so their existing scan behaviour is preserved.
+ */
+const GERMAN_COUNTRY_ALIASES: Record<string, string> = {};
+function addGermanCountry(
+  canonical: string,
+  nouns: string[],
+  adjectiveStems: string[] = []
+): void {
+  for (const noun of nouns) GERMAN_COUNTRY_ALIASES[noun] = canonical;
+  for (const stem of adjectiveStems) {
+    for (const suffix of ["", "e", "er", "em", "en", "es"]) {
+      GERMAN_COUNTRY_ALIASES[stem + suffix] = canonical;
+    }
+  }
+}
+addGermanCountry("Germany", ["deutschland", "munchen", "muenchen", "hamburg", "koln", "koeln"], ["deutsch"]);
+addGermanCountry("Austria", ["oesterreich", "wien"], ["osterreichisch", "oesterreichisch"]);
+addGermanCountry("Mexico", ["mexiko", "mexiko stadt"], ["mexikanisch"]);
+addGermanCountry("France", ["frankreich"], ["franzosisch", "franzoesisch"]);
+addGermanCountry("Spain", [], ["spanisch"]);
+addGermanCountry("Italy", ["italien"], ["italienisch"]);
+addGermanCountry("United Kingdom", ["grossbritannien", "vereinigtes konigreich", "vereinigtes koenigreich"], ["britisch"]);
+addGermanCountry("England", [], ["englisch"]);
+addGermanCountry("Scotland", ["schottland"], ["schottisch"]);
+addGermanCountry("Wales", [], ["walisisch"]);
+addGermanCountry("Ireland", ["irland"], ["irisch"]);
+addGermanCountry("United States", ["amerika", "vereinigte staaten"], ["amerikanisch"]);
+addGermanCountry("Canada", ["kanada"], ["kanadisch"]);
+addGermanCountry("India", ["indien"], ["indisch"]);
+addGermanCountry("Pakistan", [], ["pakistanisch"]);
+addGermanCountry("Australia", ["australien"], ["australisch"]);
+addGermanCountry("New Zealand", ["neuseeland"], ["neuseelandisch", "neuseelaendisch"]);
+addGermanCountry("Brazil", ["brasilien"], ["brasilianisch"]);
+addGermanCountry("Argentina", ["argentinien"], ["argentinisch"]);
+addGermanCountry("Portugal", [], ["portugiesisch"]);
+addGermanCountry("Netherlands", ["niederlande"], ["niederlandisch", "niederlaendisch"]);
+addGermanCountry("Switzerland", ["schweiz", "zurich", "zuerich", "genf"], ["schweizerisch"]);
+GERMAN_COUNTRY_ALIASES["schweizer"] = "Switzerland";
+addGermanCountry("Belgium", ["belgien"], ["belgisch"]);
+addGermanCountry("Russia", ["russland"], ["russisch"]);
+addGermanCountry("China", [], ["chinesisch"]);
+addGermanCountry("Japan", [], ["japanisch"]);
+addGermanCountry("South Korea", ["sudkorea", "suedkorea", "korea"], ["koreanisch"]);
+addGermanCountry("Turkey", ["turkei", "tuerkei"], ["turkisch", "tuerkisch"]);
+addGermanCountry("Egypt", ["agypten", "aegypten"], ["agyptisch", "aegyptisch"]);
+addGermanCountry("Nigeria", [], ["nigerianisch"]);
+addGermanCountry("Kenya", ["kenia"], ["kenianisch"]);
+addGermanCountry("South Africa", ["sudafrika", "suedafrika"], ["sudafrikanisch", "suedafrikanisch"]);
+addGermanCountry("Sweden", ["schweden"], ["schwedisch"]);
+addGermanCountry("Norway", ["norwegen"], ["norwegisch"]);
+addGermanCountry("Denmark", ["danemark", "daenemark"], ["danisch", "daenisch"]);
+addGermanCountry("Finland", ["finnland"], ["finnisch"]);
+addGermanCountry("Poland", ["polen"], ["polnisch"]);
+addGermanCountry("Greece", ["griechenland"], ["griechisch"]);
+addGermanCountry("Ukraine", [], ["ukrainisch"]);
+addGermanCountry("Israel", [], ["israelisch"]);
+addGermanCountry("Iran", [], ["iranisch"]);
+addGermanCountry("Iraq", ["irak"], ["irakisch"]);
+addGermanCountry("Afghanistan", [], ["afghanisch"]);
+addGermanCountry("Bangladesh", ["bangladesch"], ["bangladeschisch"]);
+addGermanCountry("Thailand", [], ["thailandisch", "thailaendisch"]);
+addGermanCountry("Vietnam", [], ["vietnamesisch"]);
+addGermanCountry("Indonesia", ["indonesien"], ["indonesisch"]);
+addGermanCountry("Malaysia", [], ["malaysisch"]);
+addGermanCountry("Philippines", ["philippinen"], ["philippinisch"]);
+addGermanCountry("Cuba", ["kuba"], ["kubanisch"]);
+addGermanCountry("Colombia", ["kolumbien"], ["kolumbianisch"]);
+addGermanCountry("Chile", [], ["chilenisch"]);
+addGermanCountry("Peru", [], ["peruanisch"]);
+addGermanCountry("Venezuela", [], ["venezolanisch"]);
+addGermanCountry("Jamaica", ["jamaika"], ["jamaikanisch"]);
+addGermanCountry("Hungary", ["ungarn"], ["ungarisch"]);
+addGermanCountry("Romania", ["rumanien", "rumaenien"], ["rumanisch", "rumaenisch"]);
+addGermanCountry("Czech Republic", ["tschechien"], ["tschechisch"]);
+addGermanCountry("Croatia", ["kroatien"], ["kroatisch"]);
+addGermanCountry("Serbia", ["serbien"], ["serbisch"]);
+addGermanCountry("Bulgaria", ["bulgarien"], ["bulgarisch"]);
+addGermanCountry("Albania", ["albanien"], ["albanisch"]);
+addGermanCountry("Iceland", ["island"], ["islandisch", "islaendisch"]);
+addGermanCountry("Nepal", [], ["nepalesisch"]);
+addGermanCountry("Sri Lanka", [], ["srilankisch"]);
+Object.assign(DEMONYMS, GERMAN_COUNTRY_ALIASES);
+
 /** Canonical country name -> demonym (adjective for Wikipedia queries). */
 const COUNTRY_TO_DEMONYM: Record<string, string> = {
   "United States": "American",
@@ -548,38 +654,46 @@ interface ProfessionEntry {
   wikiWord: string;
 }
 
+// German profession words (schauspieler, sanger/saenger, fussballer,
+// wissenschaftler, politiker, ...) are listed alongside the English
+// ones in normalize() form, incl. feminine (-in/-innen), plural and
+// ASCII-expanded umlaut variants (added 2026-12-10). "model" needs no
+// German entry: the spelling is identical.
 const PROFESSIONS: ProfessionEntry[] = [
-  { words: ["actor", "actors", "actress", "actresses", "film actor", "movie actor"], category: "actors", wikiWord: "actor" },
-  { words: ["singer", "singers", "vocalist", "vocalists", "pop star", "pop stars"], category: "singers", wikiWord: "singer" },
-  { words: ["footballer", "footballers", "soccer player", "soccer players", "football player", "football players"], category: "footballers", wikiWord: "footballer" },
-  { words: ["cricketer", "cricketers", "cricket player"], category: "cricketers", wikiWord: "cricketer" },
-  { words: ["scientist", "scientists", "physicist", "physicists", "chemist", "chemists", "biologist", "biologists", "astronomer", "mathematician"], category: "scientists", wikiWord: "scientist" },
-  { words: ["doctor", "doctors", "physician", "physicians", "surgeon", "surgeons"], category: "doctors", wikiWord: "doctor" },
-  { words: ["writer", "writers", "author", "authors", "novelist", "novelists", "poet", "poets"], category: "writers", wikiWord: "writer" },
-  { words: ["founder", "founders", "startup founder", "startup founders"], category: "startup-founders", wikiWord: "entrepreneur" },
-  { words: ["entrepreneur", "entrepreneurs", "businessman", "businesswoman", "business leader", "business leaders", "ceo", "ceos", "tycoon"], category: "business-leaders", wikiWord: "businessman" },
-  { words: ["athlete", "athletes", "olympian", "olympians", "sprinter", "sprinters", "swimmer", "swimmers", "runner", "runners", "jumper", "jumpers", "thrower", "throwers", "diver", "divers", "gymnast", "gymnasts", "golfer", "golfers", "cyclist", "cyclists", "skater", "skaters", "skier", "skiers", "hurdler", "hurdlers", "marathoner", "marathoners"], category: "athletes", wikiWord: "athlete" },
-  { words: ["boxer", "boxers"], category: "boxers", wikiWord: "boxer" },
-  { words: ["director", "directors", "filmmaker", "filmmakers"], category: "directors", wikiWord: "director" },
-  { words: ["comedian", "comedians", "stand-up comic"], category: "comedians", wikiWord: "comedian" },
+  { words: ["actor", "actors", "actress", "actresses", "film actor", "movie actor", "schauspieler", "schauspielerin", "schauspielerinnen", "filmschauspieler", "filmschauspielerin", "filmschauspielerinnen"], category: "actors", wikiWord: "actor" },
+  { words: ["singer", "singers", "vocalist", "vocalists", "pop star", "pop stars", "sanger", "saenger", "sangerin", "saengerin", "sangerinnen", "saengerinnen", "musiker", "musikerin", "musikerinnen", "rapper", "rapperin", "rapperinnen", "popstar", "popstars"], category: "singers", wikiWord: "singer" },
+  { words: ["footballer", "footballers", "soccer player", "soccer players", "football player", "football players", "fussballer", "fussballerin", "fussballerinnen", "fussballspieler", "fussballspielerin", "fussballspielerinnen"], category: "footballers", wikiWord: "footballer" },
+  { words: ["cricketer", "cricketers", "cricket player", "cricketspieler", "cricketspielerin", "cricketspielerinnen"], category: "cricketers", wikiWord: "cricketer" },
+  { words: ["scientist", "scientists", "physicist", "physicists", "chemist", "chemists", "biologist", "biologists", "astronomer", "mathematician", "wissenschaftler", "wissenschaftlerin", "wissenschaftlerinnen", "physiker", "physikerin", "physikerinnen", "chemiker", "chemikerin", "chemikerinnen", "biologe", "biologen", "biologin", "biologinnen", "mathematiker", "mathematikerin", "mathematikerinnen", "astronom", "astronomen", "astronomin", "astronominnen"], category: "scientists", wikiWord: "scientist" },
+  { words: ["doctor", "doctors", "physician", "physicians", "surgeon", "surgeons", "arzt", "arzte", "aerzte", "arztin", "aerztin", "arztinnen", "aerztinnen", "chirurg", "chirurgen", "chirurgin", "chirurginnen"], category: "doctors", wikiWord: "doctor" },
+  { words: ["writer", "writers", "author", "authors", "novelist", "novelists", "poet", "poets", "schriftsteller", "schriftstellerin", "schriftstellerinnen", "autor", "autoren", "autorin", "autorinnen", "dichter", "dichterin", "dichterinnen", "romanautor", "romanautorin", "romanautorinnen"], category: "writers", wikiWord: "writer" },
+  { words: ["founder", "founders", "startup founder", "startup founders", "grunder", "gruender", "grunderin", "gruenderin", "grunderinnen", "gruenderinnen", "firmengrunder", "firmengruender", "startup-grunder", "startup-gruender"], category: "startup-founders", wikiWord: "entrepreneur" },
+  { words: ["entrepreneur", "entrepreneurs", "businessman", "businesswoman", "business leader", "business leaders", "ceo", "ceos", "tycoon", "unternehmer", "unternehmerin", "unternehmerinnen", "geschaftsmann", "geschaeftsmann", "geschaftsfrau", "geschaeftsfrau", "geschaftsleute", "geschaeftsleute"], category: "business-leaders", wikiWord: "businessman" },
+  { words: ["athlete", "athletes", "olympian", "olympians", "sprinter", "sprinters", "swimmer", "swimmers", "runner", "runners", "jumper", "jumpers", "thrower", "throwers", "diver", "divers", "gymnast", "gymnasts", "golfer", "golfers", "cyclist", "cyclists", "skater", "skaters", "skier", "skiers", "hurdler", "hurdlers", "marathoner", "marathoners", "sportler", "sportlerin", "sportlerinnen", "athlet", "athleten", "athletin", "athletinnen", "olympionike", "olympioniken", "olympionikin", "schwimmer", "schwimmerin", "schwimmerinnen", "laufer", "laeufer", "lauferin", "laeuferin", "sprinterin", "sprinterinnen", "golferin", "golferinnen", "radfahrer", "radfahrerin", "radfahrerinnen"], category: "athletes", wikiWord: "athlete" },
+  { words: ["boxer", "boxers", "boxerin", "boxerinnen"], category: "boxers", wikiWord: "boxer" },
+  { words: ["director", "directors", "filmmaker", "filmmakers", "regisseur", "regisseure", "regisseurin", "regisseurinnen", "filmregisseur", "filmregisseurin", "filmemacher", "filmemacherin", "filmemacherinnen"], category: "directors", wikiWord: "director" },
+  { words: ["comedian", "comedians", "stand-up comic", "komiker", "komikerin", "komikerinnen", "humorist", "humoristen", "humoristin", "kabarettist", "kabarettisten", "kabarettistin"], category: "comedians", wikiWord: "comedian" },
   { words: ["model", "models", "supermodel", "supermodels"], category: "models", wikiWord: "model" },
-  { words: ["politician", "politicians", "president", "presidents", "prime minister", "prime ministers", "leader", "leaders", "statesman", "statesmen"], category: "politicians", wikiWord: "politician" },
-  { words: ["youtuber", "youtubers", "youtube star", "youtubeur", "youtubeurs"], category: "youtubers", wikiWord: "YouTuber" },
-  { words: ["influencer", "influencers", "tiktoker", "tiktokers", "instagram star"], category: "social-media-influencers", wikiWord: "influencer" },
-  { words: ["gamer", "gamers", "esports player"], category: "gamers", wikiWord: "gamer" },
-  { words: ["journalist", "journalists", "reporter", "reporters", "news anchor"], category: "journalists", wikiWord: "journalist" },
-  { words: ["lawyer", "lawyers", "judge", "judges", "attorney", "attorneys"], category: "lawyers", wikiWord: "lawyer" },
-  { words: ["inventor", "inventors"], category: "inventors", wikiWord: "inventor" },
-  { words: ["economist", "economists"], category: "economists", wikiWord: "economist" },
-  { words: ["architect", "architects"], category: "architects", wikiWord: "architect" },
-  { words: ["wrestler", "wrestlers"], category: "wrestlers", wikiWord: "wrestler" },
-  { words: ["tv host", "tv hosts", "television host", "television hosts", "talk show host"], category: "tv-hosts", wikiWord: "television host" },
+  { words: ["politician", "politicians", "president", "presidents", "prime minister", "prime ministers", "leader", "leaders", "statesman", "statesmen", "politiker", "politikerin", "politikerinnen", "prasident", "praesident", "prasidenten", "praesidenten", "prasidentin", "praesidentin", "bundesprasident", "bundespraesident", "bundeskanzler", "bundeskanzlerin", "bundeskanzlerinnen", "kanzler", "kanzlerin", "kanzlerinnen", "ministerprasident", "ministerpraesident", "bundesminister", "bundesministerin"], category: "politicians", wikiWord: "politician" },
+  { words: ["youtuber", "youtubers", "youtube star", "youtubeur", "youtubeurs", "youtuberin", "youtuberinnen"], category: "youtubers", wikiWord: "YouTuber" },
+  { words: ["influencer", "influencers", "tiktoker", "tiktokers", "instagram star", "influencerin", "influencerinnen", "tiktokerin", "tiktokerinnen"], category: "social-media-influencers", wikiWord: "influencer" },
+  { words: ["gamer", "gamers", "esports player", "gamerin", "gamerinnen", "esportler", "esportlerin"], category: "gamers", wikiWord: "gamer" },
+  { words: ["journalist", "journalists", "reporter", "reporters", "news anchor", "journalistin", "journalistinnen", "journalisten", "nachrichtensprecher", "nachrichtensprecherin", "nachrichtensprecherinnen"], category: "journalists", wikiWord: "journalist" },
+  { words: ["lawyer", "lawyers", "judge", "judges", "attorney", "attorneys", "anwalt", "anwalte", "anwaelte", "anwaltin", "anwaeltin", "anwaltinnen", "anwaeltinnen", "richter", "richterin", "richterinnen"], category: "lawyers", wikiWord: "lawyer" },
+  { words: ["inventor", "inventors", "erfinder", "erfinderin", "erfinderinnen"], category: "inventors", wikiWord: "inventor" },
+  { words: ["economist", "economists", "okonom", "oekonom", "okonomen", "oekonomen", "okonomin", "oekonomin", "wirtschaftswissenschaftler", "wirtschaftswissenschaftlerin"], category: "economists", wikiWord: "economist" },
+  { words: ["architect", "architects", "architekt", "architekten", "architektin", "architektinnen"], category: "architects", wikiWord: "architect" },
+  { words: ["wrestler", "wrestlers", "ringer", "ringerin", "ringerinnen"], category: "wrestlers", wikiWord: "wrestler" },
+  { words: ["tv host", "tv hosts", "television host", "television hosts", "talk show host", "moderator", "moderatoren", "moderatorin", "moderatorinnen", "fernsehmoderator", "fernsehmoderatoren", "fernsehmoderatorin", "talkshowmoderator", "talkshowmoderatorin"], category: "tv-hosts", wikiWord: "television host" },
 ];
 
 /** Words that mean NEW GENERATION (strict: born 2000 or later, living). */
 const NEW_WORDS = [
   "new", "newer", "newest", "latest", "emerging", "rising",
   "gen z", "gen-z", "genz",
+  // German (2026-12-10): declined forms only, bare "neu" is a surname.
+  "neue", "neuer", "neuen", "neues", "neueste", "neuesten",
+  "aufstrebende", "aufstrebenden", "aufstrebender",
 ];
 
 /** Words that mean MODERN (born 1990 or later, living preferred). */
@@ -587,12 +701,21 @@ const MODERN_WORDS = [
   "modern", "young", "younger", "youngest",
   "recent", "recently", "contemporary", "current",
   "trending", "youth", "millennial", "today",
+  // German (2026-12-10): "modern" is spelled the same in German.
+  "moderne", "moderner", "modernen", "modernes",
+  "junge", "jungen", "junger", "jungste", "juengste",
+  "aktuelle", "aktuellen", "heutige", "heutigen",
+  "zeitgenossische", "zeitgenoessische", "zeitgenossischen",
 ];
 
 const HISTORICAL_WORDS = [
   "historical", "historic", "old", "older", "oldest", "classic", "classical",
   "legend", "legends", "legendary", "deceased", "past", "ancient", "vintage",
   "pioneer", "pioneers",
+  // German (2026-12-10).
+  "historisch", "historische", "historischer", "historischen", "historisches",
+  "geschichtliche", "geschichtlichen",
+  "legende", "legenden", "legendare", "legendaere", "legendaren",
 ];
 
 /** Filler words that carry no intent; stripped before name detection. */
@@ -621,11 +744,42 @@ const FILLER = new Set([
   // (the era comes from "new"); without this it leaked into the person
   // name and the query searched for a person called "generation".
   "generation",
+  // German broad/question/filler words (added 2026-12-10), in
+  // normalize() form plus ASCII-expanded umlaut variants:
+  // "berühmte Menschen aus Deutschland", "wer ist der berühmteste
+  // Mensch aus Deutschland", "bekannte Persönlichkeiten aus Berlin".
+  // Deliberately NOT "mann"/"frau": Mann is a common surname
+  // (Thomas Mann) and must stay part of a bare person name.
+  "beruhmt", "beruhmte", "beruhmter", "beruhmtem", "beruhmten", "beruhmtes",
+  "beruehmt", "beruehmte", "beruehmter", "beruehmtem", "beruehmten", "beruehmtes",
+  "beruhmteste", "beruhmtester", "beruhmtesten", "beruhmtestem", "beruhmtestes",
+  "beruehmteste", "beruehmtester", "beruehmtesten", "beruehmtestes",
+  "bekannt", "bekannte", "bekannter", "bekanntem", "bekannten", "bekanntes",
+  "bekannteste", "bekanntester", "bekanntesten", "bekanntestes",
+  "prominent", "prominente", "prominenter", "prominenten", "prominentes",
+  "promi", "promis",
+  "menschen", "mensch", "leute", "welt",
+  "personlichkeiten", "persoenlichkeiten", "personlichkeit", "persoenlichkeit",
+  "wer", "ist", "sind", "war", "waren",
+  "der", "die", "das", "den", "dem", "des",
+  "ein", "eine", "einen", "einem", "einer", "eines",
+  "von", "vom", "im", "am", "und", "oder", "mit",
+  "fur", "fuer", "uber", "ueber",
+  "liste", "alle", "einige", "bitte",
+  "zeig", "zeige", "zeigen", "suche", "finde", "nenne", "mir",
+  "beste", "bester", "besten", "bestes",
+  "grosste", "groesste", "grosster", "groesster", "grossten", "groessten",
+  "wichtigste", "wichtigsten", "bedeutendste", "bedeutendsten",
+  "beliebteste", "beliebtesten", "popularste", "populaerste",
+  "weltweit",
 ]);
 
 function normalize(raw: string): string {
   return raw
     .toLowerCase()
+    // ß has no NFD decomposition; without this it fell through to the
+    // punctuation strip and split "Fußballer" into "fu baller".
+    .replace(/ß/g, "ss")
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
     .replace(/[’‘]/g, "'")
@@ -705,6 +859,13 @@ const BROAD_CONTEXT = new Set([
   "wellknown", "renowned", "notable", "people", "person", "persons",
   "personalities", "personality", "celebrities", "celebrity", "figures",
   "figure", "stars", "star", "from", "list", "iconic", "icons", "icon",
+  // German broad context (2026-12-10), so typo'd German intent words
+  // ("Menshen", "Deutschand", "Schauspiler") get the same typo
+  // tolerance as English ones, while bare names stay untouched.
+  "beruhmte", "beruehmte", "beruhmteste", "beruehmteste",
+  "bekannte", "bekannteste", "prominente", "promis",
+  "menschen", "mensch", "leute", "personlichkeiten", "persoenlichkeiten",
+  "personen", "aus", "von", "wer", "liste",
 ]);
 
 /** Remove a matched phrase (word-boundary aware) from the working string. */
@@ -890,6 +1051,16 @@ export function parseSearchIntent(rawQuery: string, vocab: IntentVocabulary): Se
           }
         }
       }
+      if (!consumed) {
+        // Typo'd filler/broad word ("menshen" ~ "menschen",
+        // "personlichketen" ~ "personlichkeiten"): consume it so it
+        // cannot leak into the person name. Runs last, after
+        // country/profession/era, and only inside this broad-context
+        // block, so bare names are never reinterpreted.
+        FILLER.forEach((w) => {
+          if (!consumed && isIntentTypo(token, w)) consumed = true;
+        });
+      }
       if (!consumed) remaining.push(token);
     }
     leftoverTokens = remaining;
@@ -955,7 +1126,13 @@ export function parseSearchIntent(rawQuery: string, vocab: IntentVocabulary): Se
  * Mexican. Single-letter-ish aliases ("us", "sri") are excluded: "us"
  * is an English pronoun and would false-positive on ordinary prose.
  */
-const DEMONYM_SCAN_EXCLUDE = new Set(["us", "sri"]);
+const DEMONYM_SCAN_EXCLUDE = new Set([
+  "us",
+  "sri",
+  // German query aliases are not nationality evidence in English
+  // Wikipedia text ("island" = Iceland, "Deutsche Bank", ...).
+  ...Object.keys(GERMAN_COUNTRY_ALIASES),
+]);
 
 export interface DemonymMention {
   /** The matched alias as written in the table, e.g. "mexican". */
