@@ -13,7 +13,7 @@
       "Samoan"
     ],
     "nickname": "The Rock / The People's Champion",
-    "bio": "Dwayne Douglas Johnson, widely known by his ring name The Rock, is an American actor, businessman, and former professional wrestler. Widely regarded as one of the greatest professional wrestlers of all time, he was a pivotal figure in the development and success of WWE's Attitude Era in the late 1990s. Johnson later transitioned into Hollywood to become one of the highest-grossing and highest-paid box office stars globally.",
+    "bio": "Dwayne Douglas Johnson, widely known by his ring name The Rock, is an American actor, businessman, and part-time professional wrestler who has not announced his retirement from wrestling. Widely regarded as one of the greatest professional wrestlers of all time, he was a pivotal figure in the development and success of WWE's Attitude Era in the late 1990s. Johnson later transitioned into Hollywood to become one of the highest-grossing and highest-paid box office stars globally. He earned his first Golden Globe nomination, for Best Actor in a Motion Picture – Drama, for playing Mark Kerr in The Smashing Machine (2025), at the 2026 Golden Globes.",
     "famousWorks": [
       {
         "year": 1998,
@@ -34,13 +34,18 @@
       {
         "year": 2024,
         "title": "WrestleMania XL main event as 'The Final Boss'"
+      },
+      {
+        "year": 2025,
+        "title": "The Smashing Machine (played Mark Kerr)"
       }
     ],
     "awards": [
       "10-time World Champion in Professional Wrestling",
       "Royal Rumble Winner (2000)",
       "Hollywood Walk of Fame Star (2017)",
-      "Time 100 Most Influential People (2016, 2019)"
+      "Time 100 Most Influential People (2016, 2019)",
+      "Golden Globe nomination, Best Actor – Drama, The Smashing Machine (2026)"
     ],
     "faq": [
       {
@@ -50,6 +55,10 @@
       {
         "q": "What board of directors did Dwayne Johnson join in 2024?",
         "a": "In January 2024, Johnson was appointed to the Board of Directors of TKO Group Holdings, the parent company of WWE and UFC."
+      },
+      {
+        "q": "Has Dwayne Johnson retired from wrestling?",
+        "a": "No. Johnson has not announced his retirement; his most recent WWE match was at WrestleMania XL in April 2024 and he sits on the board of TKO Group Holdings, WWE’s parent company."
       }
     ],
     "related": [
@@ -59,7 +68,9 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Dwayne_Johnson",
-      "https://www.wwe.com/superstars/the-rock"
+      "https://www.wwe.com/superstars/the-rock",
+      "https://www.wwe.com/article/the-rock-golden-globe-nom",
+      "https://www.postwrestling.com/2026/12/15/dwayne-the-rock-johnson-says-he-didnt-announce-his-retirement-at-wwe-survivor-series-war-games/"
     ],
     "image": "/avatars/dwayne-johnson.jpg",
     "imageCredit": "Wikimedia Commons / Dwayne Johnson"

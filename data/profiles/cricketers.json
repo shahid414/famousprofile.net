@@ -14,14 +14,14 @@
       "Punjabi"
     ],
     "nickname": "Kaptaan",
-    "bio": "Imran Khan Niazi is a Pakistani former cricketer and philanthropist who captained Pakistan to its historic first Cricket World Cup victory in 1992. Regarded as one of cricket's greatest all-rounders alongside Kapil Dev, Ian Botham, and Richard Hadlee, he took 362 Test wickets and scored 3,807 runs. Following retirement, he founded Shaukat Khanum Memorial Cancer Hospital and later served as the 22nd Prime Minister of Pakistan.",
+    "bio": "Imran Khan Niazi is a Pakistani former cricketer and philanthropist who captained Pakistan to its historic first Cricket World Cup victory in 1992. Regarded as one of cricket's greatest all-rounders alongside Kapil Dev, Ian Botham, and Richard Hadlee, he took 362 Test wickets and scored 3,807 runs. Following retirement, he founded Shaukat Khanum Memorial Cancer Hospital and later served as Prime Minister of Pakistan.",
     "famousWorks": [
       {
         "year": 1982,
         "title": "Taking 40 wickets in 6 Tests vs India"
       },
       {
-        "year": 1987,
+        "year": 1983,
         "title": "Wisden Cricketer of the Year"
       },
       {
@@ -35,7 +35,7 @@
     ],
     "awards": [
       "Hilal-e-Imtiaz (Pakistan, 1992)",
-      "ICC Cricket Hall of Fame Inductee (2010)",
+      "ICC Cricket Hall of Fame Inductee (2009 inaugural class)",
       "Wisden Cricketer of the Year (1983)",
       "Pride of Performance Award (1983)"
     ],
@@ -60,7 +60,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Imran_Khan",
-      "https://www.espncricinfo.com/player/imran-khan-40560"
+      "https://www.espncricinfo.com/player/imran-khan-40560",
+      "https://www.icc-cricket.com/hall-of-fame/hall-of-famers"
     ],
     "image": "/avatars/imran-khan.jpg",
     "imageCredit": "Wikimedia Commons / Imran Khan"
@@ -80,7 +81,7 @@
       "Punjabi"
     ],
     "nickname": "King Kohli / Run Machine",
-    "bio": "Virat Kohli is an Indian international cricketer regarded as one of the greatest batsmen in the history of the sport and the supreme chase master in white-ball cricket. He holds the world record for the most centuries in One Day Internationals (50 centuries), surpassing Sachin Tendulkar during the 2023 World Cup. Under his captaincy, India rose to become the undisputed number one Test team in the world. He retired from T20 internationals in June 2024 and Test cricket in May 2025 and now plays ODI cricket for India.",
+    "bio": "Virat Kohli is an Indian international cricketer regarded as one of the greatest batsmen in the history of the sport and the supreme chase master in white-ball cricket. He holds the world record for the most centuries in One Day Internationals (56 centuries), having surpassed Sachin Tendulkar during the 2023 World Cup. Under his captaincy, India rose to become the undisputed number one Test team in the world. He retired from T20 internationals in June 2024 and Test cricket in May 2025 and now plays ODI cricket for India.",
     "famousWorks": [
       {
         "year": 2011,
@@ -101,6 +102,14 @@
       {
         "year": 2024,
         "title": "ICC Men's T20 World Cup Champion"
+      },
+      {
+        "year": 2025,
+        "title": "ICC Champions Trophy Champion"
+      },
+      {
+        "year": 2026,
+        "title": "Back-to-back IPL titles with Royal Challengers Bengaluru (2025 and 2026)"
       }
     ],
     "awards": [
@@ -112,11 +121,11 @@
     "faq": [
       {
         "q": "How many international centuries has Virat Kohli scored?",
-        "a": "He has scored 80 international centuries across Tests, ODIs, and T20Is, ranking second only to Sachin Tendulkar."
+        "a": "He has scored 87 international centuries (56 in ODIs, 30 in Tests and 1 in T20Is), ranking second only to Sachin Tendulkar."
       },
       {
         "q": "Who holds the record for most ODI centuries in history?",
-        "a": "Virat Kohli holds the world record with 50 ODI centuries, achieving the milestone in the 2023 World Cup."
+        "a": "Virat Kohli holds the world record with 56 ODI centuries; he passed Sachin Tendulkar with his 50th in the 2023 World Cup semi-final."
       },
       {
         "q": "What IPL franchise has Virat Kohli represented exclusively?",
@@ -134,7 +143,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Virat_Kohli",
-      "https://www.espncricinfo.com/player/virat-kohli-253802"
+      "https://www.espncricinfo.com/player/virat-kohli-253802",
+      "https://indiawest.com/kohli-surpasses-tendulkar-with-record-61st-list-a-century/"
     ],
     "image": "/avatars/virat-kohli.jpg",
     "imageCredit": "Wikimedia Commons (CC BY-SA / Public Domain)"
@@ -143,7 +153,7 @@
     "slug": "sachin-tendulkar",
     "name": "Sachin Tendulkar",
     "category": "cricketers",
-    "profession": "Batsman",
+    "profession": "Former Batsman",
     "industry": "International Cricket",
     "country": "India",
     "birthDate": "1973-04-24",
@@ -181,12 +191,12 @@
       "Bharat Ratna (India's Highest Civilian Award, 2014)",
       "Padma Vibhushan (2008) & Padma Shri (1999)",
       "ICC Cricket Hall of Fame Inductee (2019)",
-      "Wisden Leading Cricketer in the World"
+      "Wisden Leading Cricketer in the World (2010)"
     ],
     "faq": [
       {
         "q": "How many international runs did Sachin Tendulkar score?",
-        "a": "He scored a record 34,357 international runs: 15,921 in Tests and 18,426 in ODIs."
+        "a": "He scored a record 34,357 international runs: 15,921 in Tests, 18,426 in ODIs and 10 in T20Is."
       },
       {
         "q": "Who scored the first double century in Men's ODI history?",
@@ -204,7 +214,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
-      "https://www.espncricinfo.com/player/sachin-tendulkar-35320"
+      "https://www.espncricinfo.com/player/sachin-tendulkar-35320",
+      "https://www.icc-cricket.com/news/tendulkar-named-wisden-cricketer-of-the-year"
     ],
     "image": "/avatars/sachin-tendulkar.jpg",
     "imageCredit": "Wikimedia Commons (CC BY-SA / Public Domain)"
@@ -290,7 +301,7 @@
       "English"
     ],
     "nickname": "King Babar / Bobby",
-    "bio": "Mohammad Babar Azam is a Pakistani international cricketer and Pakistan Test captain celebrated for his textbook classical batting technique and majestic cover drive. Holding multiple world records for speed to ODI centuries and ranking as the number one ODI batsman for over two consecutive years, he led Pakistan to the final of the 2022 ICC Men's T20 World Cup. He was awarded Pakistan's Sitara-e-Imtiaz at age 28. He was reappointed Pakistan Test captain on 5 July 2026, replacing Shan Masood.",
+    "bio": "Mohammad Babar Azam is a Pakistani international cricketer and Pakistan Test captain celebrated for his textbook classical batting technique and majestic cover drive. Holding multiple world records for speed to ODI centuries and ranking as the number one ODI batsman for over two consecutive years, he led Pakistan to the final of the 2022 ICC Men's T20 World Cup. He was awarded Pakistan's Sitara-e-Imtiaz at age 28 and in October 2025 became the leading run-scorer in men's T20 internationals, passing Rohit Sharma. He was reappointed Pakistan Test captain on 5 July 2026, replacing Shan Masood.",
     "famousWorks": [
       {
         "year": 2019,
@@ -307,10 +318,14 @@
       {
         "year": 2022,
         "title": "Leading Pakistan to Final of ICC Men's T20 World Cup"
+      },
+      {
+        "year": 2025,
+        "title": "Became leading run-scorer in men's T20 internationals"
       }
     ],
     "awards": [
-      "Sitara-e-Imtiaz (Youngest recipient in cricket history, 2023)",
+      "Sitara-e-Imtiaz (youngest Pakistani cricketer to receive it, 2023)",
       "ICC Men's Cricketer of the Year (Sir Garfield Sobers Trophy, 2022)",
       "ICC Men's ODI Cricketer of the Year (2021, 2022)",
       "ICC Men's ODI Team of the Year Captain"
@@ -326,7 +341,7 @@
       },
       {
         "q": "What national honor did Babar Azam receive in 2023?",
-        "a": "He was conferred the Sitara-e-Imtiaz, becoming the youngest cricketer ever to receive Pakistan's third-highest civilian honor."
+        "a": "He was conferred the Sitara-e-Imtiaz in 2023, becoming the youngest Pakistani cricketer to receive Pakistan's third-highest civilian honour."
       },
       {
         "q": "Is Babar Azam Pakistan captain again?",
@@ -340,7 +355,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Babar_Azam",
       "https://www.espncricinfo.com/player/babar-azam-348144",
-      "https://www.icc-cricket.com/news/babar-back-as-captain-as-pakistan-name-upcoming-test-squads"
+      "https://www.icc-cricket.com/news/babar-back-as-captain-as-pakistan-name-upcoming-test-squads",
+      "https://www.icc-cricket.com/news/babar-achieves-historic-landmark-in-men-s-t20i-cricket"
     ],
     "image": "/avatars/babar-azam.jpg",
     "imageCredit": "Wikimedia Commons / Babar Azam"
@@ -359,7 +375,7 @@
       "English"
     ],
     "nickname": "Captain Cool / Thala / Mahi",
-    "bio": "Mahendra Singh Dhoni is an Indian former international cricketer who captained the Indian national team in limited-overs formats from 2007 to 2017 and in Test cricket from 2008 to 2014. He is the only captain in cricket history to win all three major ICC white-ball trophies: the 2007 T20 World Cup, 2011 Cricket World Cup, and 2013 Champions Trophy. Celebrated for his lightning-fast stumpings and ice-cool finishing, he also led Chennai Super Kings to five IPL titles.",
+    "bio": "Mahendra Singh Dhoni is an Indian former international cricketer who captained the Indian national team in limited-overs formats from 2007 to 2017 and in Test cricket from 2008 to 2014. He is the only captain in cricket history to win all three major ICC white-ball trophies: the 2007 T20 World Cup, 2011 Cricket World Cup, and 2013 Champions Trophy. Celebrated for his lightning-fast stumpings and ice-cool finishing, he also led Chennai Super Kings to five IPL titles. He was inducted into the ICC Cricket Hall of Fame in 2025, retired as an IPL player in November 2026 and became Chennai Super Kings mentor from IPL 2027.",
     "famousWorks": [
       {
         "year": 2007,
@@ -376,13 +392,22 @@
       {
         "year": 2023,
         "title": "Leading Chennai Super Kings to Record-Equaling 5th IPL Title"
+      },
+      {
+        "year": 2025,
+        "title": "Inducted into the ICC Cricket Hall of Fame"
+      },
+      {
+        "year": 2026,
+        "title": "Retired as an IPL player; Chennai Super Kings mentor from IPL 2027"
       }
     ],
     "awards": [
       "Padma Bhushan (2018) & Padma Shri (2009)",
       "Major Dhyan Chand Khel Ratna Award (2007–08)",
       "ICC ODI Player of the Year (2008, 2009)",
-      "Honorary Lieutenant Colonel in the Indian Territorial Army"
+      "Honorary Lieutenant Colonel in the Indian Territorial Army (2011)",
+      "ICC Cricket Hall of Fame Inductee (2025)"
     ],
     "faq": [
       {
@@ -395,7 +420,7 @@
       },
       {
         "q": "Which IPL team did Dhoni captain to five titles?",
-        "a": "Chennai Super Kings (CSK), winning championships in 2010, 2011, 2018, 2021, and 2023."
+        "a": "Chennai Super Kings (CSK), winning championships in 2010, 2011, 2018, 2021, and 2023. After retiring as a player in November 2026 he became CSK mentor from IPL 2027."
       }
     ],
     "related": [
@@ -425,7 +450,7 @@
       "English"
     ],
     "nickname": "Rawalpindi Express",
-    "bio": "Shoaib Akhtar is a Pakistani former cricketer and television commentator who holds the official world record for bowling the fastest recorded delivery in cricket history at 161.3 km/h (100.2 mph). Known for his long thunderous run-up, fierce bouncers, and charismatic flair, he claimed 444 international wickets across formats. In 1999, his double-wicket maiden at Eden Gardens dismissing Rahul Dravid and Sachin Tendulkar in consecutive balls became legendary.",
+    "bio": "Shoaib Akhtar is a Pakistani former cricketer and television commentator who holds the Guinness-recognised record for bowling the fastest recorded delivery in cricket history at 161.3 km/h (100.2 mph). Known for his long thunderous run-up, fierce bouncers, and charismatic flair, he claimed 444 international wickets across formats. In 1999, his double-wicket maiden at Eden Gardens dismissing Rahul Dravid and Sachin Tendulkar in consecutive balls became legendary.",
     "famousWorks": [
       {
         "year": 1999,
@@ -433,7 +458,7 @@
       },
       {
         "year": 2002,
-        "title": "First bowler to officially break the 100 mph barrier"
+        "title": "First bowler clocked above 100 mph (161 km/h vs New Zealand; not ICC-ratified)"
       },
       {
         "year": 2003,
@@ -445,14 +470,13 @@
       }
     ],
     "awards": [
-      "Sitara-e-Imtiaz (Government of Pakistan, 2019)",
-      "Guinness World Record for Fastest Delivery in Cricket History",
-      "Wisden Best Spell of the Year (2000)"
+      "Pride of Performance Award (Government of Pakistan)",
+      "Guinness World Record for Fastest Delivery in Cricket History (161.3 km/h, 2003)"
     ],
     "faq": [
       {
         "q": "What was the speed of the fastest delivery ever bowled in cricket?",
-        "a": "Shoaib Akhtar bowled at 161.3 km/h (100.23 mph) against Nick Knight of England during the 2003 World Cup in Cape Town."
+        "a": "Shoaib Akhtar bowled at 161.3 km/h (100.23 mph) against Nick Knight of England during the 2003 World Cup in Cape Town, the fastest delivery recognised by Guinness World Records. The ICC does not certify bowling-speed records because speed guns vary."
       },
       {
         "q": "Why was Shoaib Akhtar nicknamed the Rawalpindi Express?",
@@ -491,7 +515,7 @@
       "English"
     ],
     "nickname": "Hitman",
-    "bio": "Rohit Gurunath Sharma is an Indian ODI cricketer and former captain who holds the record for the highest individual score in One Day International history (264 against Sri Lanka). The only player in cricket history to score three double centuries in ODIs, he is renowned for his effortless pull shot and destructive power-hitting. He captained India to victory in the 2024 ICC Men's T20 World Cup. He retired from T20 internationals in June 2024 and Test cricket in May 2025, and Shubman Gill replaced him as India ODI captain in October 2025; he now plays ODI cricket only.",
+    "bio": "Rohit Gurunath Sharma is an Indian ODI cricketer and former captain who holds the record for the highest individual score in One Day International history (264 against Sri Lanka). The only player in cricket history to score three double centuries in ODIs, he is renowned for his effortless pull shot and destructive power-hitting. He captained India to victory in the 2024 ICC Men's T20 World Cup and the 2025 ICC Champions Trophy, and in November 2025 passed Shahid Afridi's record for most sixes in ODI cricket. He retired from T20 internationals in June 2024 and Test cricket in May 2025, and Shubman Gill replaced him as India ODI captain in October 2025; he now plays ODI cricket only.",
     "famousWorks": [
       {
         "year": 2014,
@@ -508,13 +532,18 @@
       {
         "year": 2024,
         "title": "Captaining India to ICC Men's T20 World Cup Championship"
+      },
+      {
+        "year": 2025,
+        "title": "Captaining India to ICC Champions Trophy Championship"
       }
     ],
     "awards": [
       "Major Dhyan Chand Khel Ratna Award (2020)",
       "Arjuna Award (2015)",
       "ICC Men's ODI Cricketer of the Year (2019)",
-      "Record 5-time IPL Championship Captain"
+      "Joint-record 5-time IPL Championship Captain (shared with MS Dhoni)",
+      "Padma Shri (Government of India, 2026)"
     ],
     "faq": [
       {
@@ -532,6 +561,10 @@
       {
         "q": "Is Rohit Sharma still India captain?",
         "a": "No. Shubman Gill replaced Rohit Sharma as India ODI captain in October 2025. Rohit retired from T20Is in 2024 and Tests in May 2025 and now plays ODI cricket only."
+      },
+      {
+        "q": "Who has hit the most sixes in ODI cricket?",
+        "a": "Rohit Sharma. On 30 November 2025 he passed Shahid Afridi's long-standing record of 351 ODI sixes."
       }
     ],
     "related": [
@@ -542,7 +575,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Rohit_Sharma",
       "https://www.espncricinfo.com/player/rohit-sharma-34102",
-      "https://www.icc-cricket.com/news/india-captain-rohit-sharma-announces-test-retirement"
+      "https://www.icc-cricket.com/news/india-captain-rohit-sharma-announces-test-retirement",
+      "https://www.insidesport.in/cricket/rohit-sharma-conferred-with-padma-shri-award-joins-kohli-tendulkar-elite-company/"
     ],
     "image": "/avatars/rohit-sharma.jpg",
     "imageCredit": "Wikimedia Commons / Rohit Sharma"
@@ -560,7 +594,7 @@
       "English"
     ],
     "nickname": "The Prince of Trinidad",
-    "bio": "Brian Charles Lara is a Trinidadian former international cricketer widely regarded as one of the greatest batsmen to ever grace the game. He holds two of the most daunting batting records in history: the highest individual score in first-class cricket (501 not out for Warwickshire in 1994) and the highest individual score in a Test innings (400 not out against England in 2004). His high backlift and flourishing strokeplay captivated generations.",
+    "bio": "Brian Charles Lara is a Trinidadian former West Indies international cricketer widely regarded as one of the greatest batsmen to ever grace the game. He holds two of the most daunting batting records in history: the highest individual score in first-class cricket (501 not out for Warwickshire in 1994) and the highest individual score in a Test innings (400 not out against England in 2004). His high backlift and flourishing strokeplay captivated generations.",
     "famousWorks": [
       {
         "year": 1994,
@@ -581,9 +615,9 @@
     ],
     "awards": [
       "ICC Cricket Hall of Fame Inductee (2012)",
-      "Honorary Member of the Order of Australia (AM)",
+      "Honorary Member of the Order of Australia (AM, 2009)",
       "Wisden Leading Cricketer in the World (1994, 1995)",
-      "Trinity Cross (Trinidad and Tobago's Highest Honour)"
+      "Trinity Cross (Trinidad and Tobago's Highest Honour, 1994)"
     ],
     "faq": [
       {
@@ -709,7 +743,7 @@
       }
     ],
     "awards": [
-      "Knight Commander of the Most Distinguished Order of the Nation (Antigua, 1999)",
+      "Knight of the Order of the National Hero (Antigua and Barbuda, 2006; Knight Commander of the Order of the Nation, 1999)",
       "ICC Cricket Hall of Fame Inductee (2009)",
       "Wisden Cricketer of the Century (One of five chosen)",
       "Officer of the Order of the British Empire (OBE, 1994)"
@@ -842,7 +876,7 @@
     "awards": [
       "ICC Cricket Hall of Fame Inductee (2017)",
       "Wisden Leading Cricketer in the World (2000, 2006)",
-      "All-time record holder for most Test (800) and ODI (534) wickets"
+      "Ada Derana Sri Lankan of the Year (2017)"
     ],
     "faq": [
       {
@@ -919,7 +953,7 @@
       },
       {
         "q": "How many international runs did Ricky Ponting score?",
-        "a": "He scored 27,483 international runs, ranking third in all-time cricket history behind Tendulkar and Sangakkara."
+        "a": "He scored 27,483 international runs, ranking fourth in all-time cricket history behind Sachin Tendulkar, Virat Kohli and Kumar Sangakkara."
       }
     ],
     "related": [
@@ -929,7 +963,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Ricky_Ponting",
-      "https://www.espncricinfo.com/player/ricky-ponting-7133"
+      "https://www.espncricinfo.com/player/ricky-ponting-7133",
+      "https://www.wisden.com/series/icc-champions-trophy-2025/cricket-news/most-runs-in-international-cricket-full-list-virat-kohli-goes-past-ponting-enters-all-time-top-three"
     ],
     "image": "/avatars/ricky-ponting.jpg",
     "imageCredit": "Wikimedia Commons / Ricky Ponting"
@@ -952,7 +987,7 @@
     "famousWorks": [
       {
         "year": 1998,
-        "title": "ICC KnockOut Trophy Champion (South Africa's only ICC title)"
+        "title": "ICC KnockOut Trophy Champion (South Africa's first ICC title; the second came at the 2025 World Test Championship)"
       },
       {
         "year": 2004,
@@ -971,7 +1006,7 @@
       "ICC Cricket Hall of Fame Inductee (2020)",
       "ICC Player of the Year (2005)",
       "Wisden Leading Cricketer in the World (2007)",
-      "Order of Ikhamanga in Silver (South Africa)"
+      "Order of Ikhamanga in Silver (South Africa, 2019)"
     ],
     "faq": [
       {
@@ -994,7 +1029,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Jacques_Kallis",
-      "https://www.espncricinfo.com/player/jacques-kallis-45789"
+      "https://www.espncricinfo.com/player/jacques-kallis-45789",
+      "https://www.icc-cricket.com/news/ex-south-africa-all-rounder-jacques-kallis-receives-ikhamanga-award"
     ],
     "image": "/avatars/jacques-kallis.jpg",
     "imageCredit": "Wikimedia Commons / Jacques Kallis"
@@ -1030,14 +1066,14 @@
       },
       {
         "year": 1994,
-        "title": "Breaking Richard Hadlee's world record with 434 Test wickets"
+        "title": "Breaking Richard Hadlee's world record with his 432nd Test wicket (finished on 434)"
       }
     ],
     "awards": [
       "Padma Bhushan (1991) & Padma Shri (1982)",
       "Wisden Indian Cricketer of the Century (2002)",
       "ICC Cricket Hall of Fame Inductee (2010)",
-      "Honorary Lieutenant Colonel in Indian Territorial Army"
+      "Honorary Lieutenant Colonel in Indian Territorial Army (2008)"
     ],
     "faq": [
       {
@@ -1069,7 +1105,7 @@
     "slug": "javed-miandad",
     "name": "Javed Miandad",
     "category": "cricketers",
-    "profession": "Middle-Order Batsman & Coach",
+    "profession": "Middle-Order Batsman & Former Coach",
     "industry": "International Cricket",
     "country": "Pakistan",
     "birthDate": "1957-06-12",
@@ -1145,7 +1181,7 @@
       "English"
     ],
     "nickname": "Inzi",
-    "bio": "Inzamam-ul-Haq is a Pakistani cricket coach and former international cricketer who is the leading run-scorer for Pakistan in One Day Internationals (11,739 runs). Gifted with seemingly lazy elegance and extra split-seconds against extreme fast bowling, he burst into international consciousness during the 1992 World Cup semifinals. As captain from 2003 to 2007, his calm authority led Pakistan to numerous landmark victories.",
+    "bio": "Inzamam-ul-Haq is a Pakistani cricket coach and former international cricketer who is the leading run-scorer for Pakistan in One Day Internationals (11,701 runs for Pakistan; 11,739 ODI runs in all). Gifted with seemingly lazy elegance and extra split-seconds against extreme fast bowling, he burst into international consciousness during the 1992 World Cup semifinals. As captain from 2003 to 2007, his calm authority led Pakistan to numerous landmark victories.",
     "famousWorks": [
       {
         "year": 1992,
@@ -1168,7 +1204,7 @@
       "Sitara-e-Imtiaz (Government of Pakistan, 2005)",
       "Pride of Performance Award (1992)",
       "Leading ODI run-scorer in Pakistan cricket history",
-      "Pakistan Cricket Board Hall of Fame"
+      "Pakistan Cricket Board Hall of Fame (2024 class)"
     ],
     "faq": [
       {
@@ -1191,7 +1227,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Inzamam-ul-Haq",
-      "https://www.espncricinfo.com/player/inzamam-ul-haq-40570"
+      "https://www.espncricinfo.com/player/inzamam-ul-haq-40570",
+      "https://en.wikipedia.org/wiki/PCB_Hall_of_Fame"
     ],
     "image": "/avatars/inzamam-ul-haq.jpg",
     "imageCredit": "Wikimedia Commons / Inzamam-ul-Haq"
@@ -1211,7 +1248,7 @@
       "English"
     ],
     "nickname": "The Burewala Express / The King of Reverse Swing",
-    "bio": "Waqar Younis Maitla is a Pakistani cricket coach and former international cricketer who formed one of the most lethal and feared fast bowling partnerships in cricket history alongside Wasim Akram (the 'Two Ws'). Famous for his toe-crushing reverse-swinging yorkers bowled at over 90 mph, he possesses the best strike rate among any bowler with more than 350 Test wickets (43.4 balls per wicket).",
+    "bio": "Waqar Younis Maitla is a Pakistani cricket coach and former international cricketer who formed one of the most lethal and feared fast bowling partnerships in cricket history alongside Wasim Akram (the 'Two Ws'). Famous for his toe-crushing reverse-swinging yorkers bowled at over 90 mph, his strike rate of 43.4 balls per wicket is the second-best, after Dale Steyn, among bowlers with more than 350 Test wickets.",
     "famousWorks": [
       {
         "year": 1989,
@@ -1222,8 +1259,8 @@
         "title": "Taking 7 for 76 vs New Zealand in Lahore"
       },
       {
-        "year": 1992,
-        "title": "Leading Surrey to English county championship with deadly reverse swing"
+        "year": 1997,
+        "title": "Winning the English County Championship with Glamorgan (68 wickets in the season)"
       },
       {
         "year": 2001,
@@ -1234,7 +1271,7 @@
       "Hilal-e-Imtiaz (Government of Pakistan, 2019)",
       "ICC Cricket Hall of Fame Inductee (2013)",
       "Wisden Cricketer of the Year (1992)",
-      "Pride of Performance Award"
+      "Pride of Performance Award (1995)"
     ],
     "faq": [
       {
@@ -1247,7 +1284,7 @@
       },
       {
         "q": "What historic bowling strike rate does Waqar hold?",
-        "a": "He holds a career strike rate of 43.4 balls per wicket, the fastest of any bowler with over 350 Test wickets."
+        "a": "He holds a career strike rate of 43.4 balls per wicket, the second-best after Dale Steyn among bowlers with over 350 Test wickets."
       }
     ],
     "related": [
@@ -1257,7 +1294,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Waqar_Younis",
-      "https://www.espncricinfo.com/player/waqar-younis-43577"
+      "https://www.espncricinfo.com/player/waqar-younis-43577",
+      "https://www.pcb.com.pk/press-release-detail/pcb-congratulates-wasim-waqar-and-yasir.html"
     ],
     "image": "/avatars/waqar-younis.jpg",
     "imageCredit": "Wikimedia Commons / Waqar Younis"
@@ -1277,7 +1315,7 @@
       "English"
     ],
     "nickname": "Boom Boom / Lala",
-    "bio": "Sahibzada Mohammad Shahid Khan Afridi is a Pakistani former cricketer and captain known globally for his explosive, fearless batting style and sharp leg-spin bowling. In his maiden international innings in 1996, at age 16, he struck a 37-ball ODI century that remained a world record for 17 years. He captained Pakistan to the semifinals of the 2011 World Cup and won the Player of the Tournament at the inaugural 2007 T20 World Cup.",
+    "bio": "Sahibzada Mohammad Shahid Khan Afridi is a Pakistani former cricketer and captain known globally for his explosive, fearless batting style and sharp leg-spin bowling. In his maiden international innings in 1996 (his birth year is disputed), he struck a 37-ball ODI century that remained a world record for 17 years. He captained Pakistan to the semifinals of the 2011 World Cup and won the Player of the Tournament at the inaugural 2007 T20 World Cup.",
     "famousWorks": [
       {
         "year": 1996,
@@ -1300,12 +1338,12 @@
       "Sitara-e-Imtiaz (Government of Pakistan, 2018)",
       "Pride of Performance Award (2010)",
       "Player of the Tournament (Inaugural ICC World Twenty20, 2007)",
-      "351 Sixes in ODI cricket (Long-standing world record)"
+      "351 ODI sixes (former world record, passed by Rohit Sharma in November 2025)"
     ],
     "faq": [
       {
         "q": "How fast was Shahid Afridi's record 1996 century?",
-        "a": "He reached his century in just 37 balls against Sri Lanka in Nairobi, playing with a bat borrowed from Waqar Younis."
+        "a": "He reached his century in just 37 balls against Sri Lanka in Nairobi, using a bat borrowed from Sachin Tendulkar via Waqar Younis. His 351 ODI sixes were a world record until Rohit Sharma passed him in November 2025."
       },
       {
         "q": "Why was he nicknamed Boom Boom?",
@@ -1364,7 +1402,7 @@
     "awards": [
       "ICC Cricket Hall of Fame Inductee (2021)",
       "First non-British President of Marylebone Cricket Club (MCC, 2019)",
-      "Wisden Leading Cricketer in the World (2012, 2015)",
+      "Wisden Leading Cricketer in the World (2011, 2014)",
       "ICC Cricketer of the Year (Sir Garfield Sobers Trophy, 2012)"
     ],
     "faq": [
@@ -1388,7 +1426,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Kumar_Sangakkara",
-      "https://www.espncricinfo.com/player/kumar-sangakkara-50710"
+      "https://www.espncricinfo.com/player/kumar-sangakkara-50710",
+      "https://en.wikipedia.org/wiki/Wisden_Leading_Cricketer_in_the_World"
     ],
     "image": "/avatars/kumar-sangakkara.jpg",
     "imageCredit": "Wikimedia Commons / Kumar Sangakkara"
@@ -1535,7 +1574,7 @@
       "English"
     ],
     "nickname": "Smudge",
-    "bio": "Steven Peter Devereux Smith is an Australian international cricketer regarded as the best Test batsman since Sir Donald Bradman, possessing an extraordinary Test batting average above 57. Originally selected as a leg-spinner, he revolutionized his game with idiosyncratic twitches, shuffling footwork, and superhuman hand-eye coordination. His 2019 Ashes tour in England, scoring 774 runs in four Tests, is legendary. He retired from ODI cricket in March 2025 and continues in Test cricket for Australia.",
+    "bio": "Steven Peter Devereux Smith is an Australian international cricketer regarded as the best Test batsman since Sir Donald Bradman, possessing an extraordinary Test batting average above 55. He passed 10,000 Test runs in January 2025 and 11,000 Test runs in 2026. Originally selected as a leg-spinner, he revolutionized his game with idiosyncratic twitches, shuffling footwork, and superhuman hand-eye coordination. His 2019 Ashes tour in England, scoring 774 runs in four Tests, is legendary. He retired from ODI cricket in March 2025 and continues in Test cricket for Australia.",
     "famousWorks": [
       {
         "year": 2015,
@@ -1552,6 +1591,10 @@
       {
         "year": 2023,
         "title": "ICC World Test Championship & World Cup Champion"
+      },
+      {
+        "year": 2025,
+        "title": "Passed 10,000 Test runs (15th player to reach the mark)"
       }
     ],
     "awards": [
@@ -1576,6 +1619,10 @@
       {
         "q": "Has Steve Smith retired from ODI cricket?",
         "a": "Yes. Steve Smith retired from ODI cricket in March 2025 and continues in Test cricket."
+      },
+      {
+        "q": "When did Steve Smith reach 10,000 Test runs?",
+        "a": "On 29 January 2025 against Sri Lanka at Galle. He passed 11,000 Test runs in 2026."
       }
     ],
     "related": [
@@ -1585,7 +1632,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Steve_Smith_(cricketer)",
-      "https://www.espncricinfo.com/player/steve-smith-267504"
+      "https://www.espncricinfo.com/player/steve-smith-267504",
+      "https://www.icc-cricket.com/news/steve-smith-joins-10-000-club-in-sri-lanka"
     ],
     "image": "/avatars/steve-smith.jpg",
     "imageCredit": "Wikimedia Commons / Steve Smith (cricketer)"
@@ -1607,7 +1655,7 @@
     "famousWorks": [
       {
         "year": 2016,
-        "title": "Fastest 250 in Test cricket history (198 balls vs South Africa)"
+        "title": "258 off 198 balls vs South Africa (fastest 250 in Test history, reached in 196 balls; fastest England Test double-century)"
       },
       {
         "year": 2019,
@@ -1626,7 +1674,8 @@
       "Officer of the Order of the British Empire (OBE, 2020)",
       "BBC Sports Personality of the Year (2019)",
       "Wisden Leading Cricketer in the World (2020, 2021, 2023)",
-      "ICC Player of the Year (Sir Garfield Sobers Trophy, 2019)"
+      "ICC Player of the Year (Sir Garfield Sobers Trophy, 2019)",
+      "ICC Test Player of the Year (2022)"
     ],
     "faq": [
       {
@@ -1672,7 +1721,7 @@
       "English"
     ],
     "nickname": "Jimmy / The King of Swing",
-    "bio": "James Michael Anderson is an English former international cricketer who is the most successful fast bowler in Test cricket history with 704 wickets in 188 Test matches. Acclaimed for his mastery of swing and seam bowling in all conditions, he bowled with pristine bowling mechanics over a remarkable 22-year international career. He is the only fast bowler in cricket history to reach 700 Test wickets.",
+    "bio": "Sir James Michael Anderson is an English former international cricketer, knighted in 2025 for services to cricket, who is the most successful fast bowler in Test cricket history with 704 wickets in 188 Test matches. Acclaimed for his mastery of swing and seam bowling in all conditions, he bowled with pristine bowling mechanics over a remarkable 22-year international career. He is the only fast bowler in cricket history to reach 700 Test wickets.",
     "famousWorks": [
       {
         "year": 2010,
@@ -1689,13 +1738,17 @@
       {
         "year": 2024,
         "title": "700th Test wicket (dismissing Kuldeep Yadav in Dharamshala)"
+      },
+      {
+        "year": 2025,
+        "title": "Knighted for services to cricket (Sir James Anderson)"
       }
     ],
     "awards": [
       "Officer of the Order of the British Empire (OBE, 2015)",
       "Wisden Cricketer of the Year (2009)",
       "All-time record holder for most Test wickets by a fast bowler (704)",
-      "BBC Sports Personality of the Year nomination"
+      "Knight Bachelor (2025)"
     ],
     "faq": [
       {
@@ -1709,6 +1762,10 @@
       {
         "q": "What made Anderson's bowling so lethal?",
         "a": "His unmatched skill in swinging the Duke cricket ball late in both directions combined with relentless accuracy on off stump."
+      },
+      {
+        "q": "Has James Anderson been knighted?",
+        "a": "Yes. He was knighted in 2025 for services to cricket and is now Sir James Anderson. He had earlier been appointed OBE in 2015."
       }
     ],
     "related": [
@@ -1718,7 +1775,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/James_Anderson_(cricketer)",
-      "https://www.espncricinfo.com/player/james-anderson-8608"
+      "https://www.espncricinfo.com/player/james-anderson-8608",
+      "https://www.wisden.com/cricket-news/arise-sir-jimmy-england-fast-bowling-great-given-knighthood-in-sunaks-resignation-honours"
     ],
     "image": "/avatars/james-anderson.jpg",
     "imageCredit": "Wikimedia Commons / James Anderson (cricketer)"
@@ -1830,7 +1888,7 @@
       "Padma Shri (Government of India, 2014)",
       "Arjuna Award (2012)",
       "Player of the Tournament (ICC Cricket World Cup 2011)",
-      "FICCI Most Inspiring Sportsperson of the Year"
+      "FICCI Most Inspiring Sportsperson of the Year (2014)"
     ],
     "faq": [
       {
@@ -1873,7 +1931,7 @@
       "English"
     ],
     "nickname": "Inventor of the Doosra",
-    "bio": "Saqlain Mushtaq is a Pakistani cricket coach and former international cricketer celebrated as a pioneer who revolutionized spin bowling by inventing the 'doosra'—an off-spinner delivery that turns away from the right-handed batsman. Taking 208 Test wickets and 288 ODI wickets, he was the fastest bowler to reach 100, 150, 200, and 250 ODI wickets. His match-winning spells against India in Chennai and Delhi in 1999 are legendary. He was Pakistan head coach from 2021 to 2022 and no longer holds that role.",
+    "bio": "Saqlain Mushtaq is a Pakistani cricket coach and former international cricketer celebrated as a pioneer who revolutionized spin bowling by inventing the 'doosra'—an off-spinner delivery that turns away from the right-handed batsman. Taking 208 Test wickets and 288 ODI wickets, he was the fastest bowler to reach 100, 150, 200, and 250 ODI wickets at the time and remains the fastest to 200 and 250. His match-winning spells against India in Chennai and Delhi in 1999 are legendary. He was Pakistan head coach from 2021 to 2022 and no longer holds that role.",
     "famousWorks": [
       {
         "year": 1996,
@@ -1894,8 +1952,8 @@
     ],
     "awards": [
       "Wisden Cricketer of the Year (2000)",
-      "Fastest bowler to reach 100, 150, 200, and 250 ODI wickets in history",
-      "Two World Cup hat-tricks (1999 vs Zimbabwe and 2003 vs Namibia)"
+      "Fastest bowler to reach 200 and 250 ODI wickets",
+      "Two ODI hat-tricks, both against Zimbabwe (1996 and at the 1999 World Cup)"
     ],
     "faq": [
       {
@@ -1908,7 +1966,7 @@
       },
       {
         "q": "How many World Cup hat-tricks did Saqlain take?",
-        "a": "He is one of only two bowlers in cricket history (with Lasith Malinga) to take two hat-tricks in World Cup tournaments (1999 and 2003)."
+        "a": "One: against Zimbabwe at the 1999 World Cup, making him the first Pakistani to take a World Cup hat-trick. His other ODI hat-trick was also against Zimbabwe, in 1996."
       }
     ],
     "related": [
@@ -1958,7 +2016,7 @@
     "awards": [
       "Wisden Cricketer of the Year (2006)",
       "Allan Border Medal (2008)",
-      "Australian Cricket Hall of Fame",
+      "Australian Cricket Hall of Fame (inducted 28 December 2025)",
       "First hat-trick in ICC Men's T20 World Cup history"
     ],
     "faq": [
@@ -1982,7 +2040,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Brett_Lee",
-      "https://www.espncricinfo.com/player/brett-lee-6298"
+      "https://www.espncricinfo.com/player/brett-lee-6298",
+      "https://en.wikipedia.org/wiki/Australian_Cricket_Hall_of_Fame"
     ],
     "image": "/avatars/brett-lee.jpg",
     "imageCredit": "Wikimedia Commons / Brett Lee"

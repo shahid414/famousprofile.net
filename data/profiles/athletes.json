@@ -29,7 +29,7 @@
       },
       {
         "year": 2016,
-        "title": "Completing the Olympic 'Triple-Triple' Sprint Sweep in Rio"
+        "title": "Olympic 100m and 200m sprint double for the third consecutive Games in Rio"
       }
     ],
     "awards": [
@@ -54,7 +54,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Usain_Bolt",
-      "https://worldathletics.org/athletes/jamaica/usain-bolt-14201847"
+      "https://worldathletics.org/athletes/jamaica/usain-bolt-14201847",
+      "https://www.nbcsports.com/olympics/news/usain-bolt-nesta-carter-olympic-medals-stripped"
     ],
     "image": "/avatars/usain-bolt.jpg",
     "imageCredit": "Wikimedia Commons / Usain Bolt"
@@ -63,7 +64,7 @@
     "slug": "michael-phelps",
     "name": "Michael Phelps",
     "category": "athletes",
-    "profession": "Competitive Swimmer",
+    "profession": "Former Competitive Swimmer",
     "industry": "Swimming & Olympic Sports",
     "country": "United States",
     "birthDate": "1985-06-30",
@@ -99,7 +100,7 @@
     "faq": [
       {
         "q": "How many total Olympic medals did Michael Phelps win?",
-        "a": "Phelps won 28 Olympic medals: 23 gold, 3 silver, and 2 bronze across five Olympic Games (2000–2016)."
+        "a": "Phelps won 28 Olympic medals: 23 gold, 3 silver, and 2 bronze. He competed at five Olympic Games (2000–2016) and won medals at four of them (2004–2016); he did not medal at Sydney 2000."
       },
       {
         "q": "What record did Michael Phelps break at the 2008 Beijing Olympics?",
@@ -113,7 +114,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Michael_Phelps",
-      "https://www.worldaquatics.com/athletes/1010377/michael-phelps"
+      "https://www.worldaquatics.com/athletes/1010377/michael-phelps",
+      "https://www.teamusa.com/profiles/michael-phelps"
     ],
     "image": "/avatars/michael-phelps.jpg",
     "imageCredit": "Wikimedia Commons / Michael Phelps"
@@ -238,7 +240,8 @@
       "NBA Finals MVP (2021)",
       "2× NBA Most Valuable Player (2019, 2020)",
       "NBA Defensive Player of the Year (2020)",
-      "NBA Most Improved Player (2017)"
+      "NBA Most Improved Player (2017)",
+      "10× NBA All-Star (2017–2026)"
     ],
     "bio": "Giannis Sina Ougko Antetokounmpo is a Greek-Nigerian professional basketball player in the National Basketball Association (NBA). His size, speed, and strength have earned him the nickname \"Greek Freak\". He is widely regarded as one of the greatest players and power forwards of all time. Antetokounmpo won the NBA championship and Finals MVP with the Milwaukee Bucks in 2021. He was traded from the Milwaukee Bucks to the Miami Heat in July 2026.",
     "birthDate": "1994-12-06",
@@ -275,6 +278,10 @@
       {
         "q": "Which NBA team does Giannis Antetokounmpo play for?",
         "a": "Giannis Antetokounmpo joined the Miami Heat in a trade from the Milwaukee Bucks that became official on 6 July 2026."
+      },
+      {
+        "q": "How many NBA All-Star selections does Giannis Antetokounmpo have?",
+        "a": "He has ten NBA All-Star selections, from 2017 to 2026."
       }
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Giannis_Antetokounmpo_%2851915153421%29_%28cropped%29.jpg",
@@ -311,7 +318,7 @@
       "English"
     ],
     "nickname": "The Notorious",
-    "bio": "Conor Anthony McGregor is an Irish professional mixed martial artist and a former UFC Featherweight and Lightweight Champion. He became the first fighter to hold UFC championships in two weight classes simultaneously, winning the Featherweight title at UFC 194 by knocking out José Aldo in 13 seconds and the Lightweight title at UFC 205 in 2016. Before joining the UFC in 2013, he won the Cage Warriors Featherweight and Lightweight Championships in 2012. He is the biggest pay-per-view draw in MMA history.",
+    "bio": "Conor Anthony McGregor is an Irish professional mixed martial artist and a former UFC Featherweight and Lightweight Champion. He became the first fighter to hold UFC championships in two weight classes simultaneously, winning the Featherweight title at UFC 194 by knocking out José Aldo in 13 seconds and the Lightweight title at UFC 205 in 2016. Before joining the UFC in 2013, he won the Cage Warriors Featherweight and Lightweight Championships in 2012. He is the biggest pay-per-view draw in MMA history, headlining the five highest-selling UFC pay-per-view events; his UFC 229 bout drew 2.4 million buys, the most ever for an MMA event. He returned at UFC 329 on 11 July 2026 and lost to Max Holloway by first-round TKO (knee injury) after 69 seconds, taking his professional record to 22-7.",
     "famousWorks": [
       {
         "year": 2012,
@@ -328,6 +335,10 @@
       {
         "year": 2017,
         "title": "Boxing match against Floyd Mayweather Jr."
+      },
+      {
+        "year": 2026,
+        "title": "UFC 329 comeback vs Max Holloway — lost by first-round TKO (knee injury)"
       }
     ],
     "awards": [
@@ -347,6 +358,10 @@
       {
         "q": "Did Conor McGregor fight Floyd Mayweather?",
         "a": "Yes. McGregor briefly transitioned to professional boxing and faced Floyd Mayweather Jr. in 2017, losing via TKO in the 10th round."
+      },
+      {
+        "q": "What happened in Conor McGregor’s UFC comeback in 2026?",
+        "a": "At UFC 329 on 11 July 2026, McGregor lost to Max Holloway by first-round TKO due to a knee injury after 69 seconds, taking his professional record to 22-7."
       }
     ],
     "related": [
@@ -354,7 +369,8 @@
       "jackie-chan"
     ],
     "sources": [
-      "https://en.wikipedia.org/wiki/Conor_McGregor"
+      "https://en.wikipedia.org/wiki/Conor_McGregor",
+      "https://www.reuters.com/sports/conor-mcgregor-final-ufc-fight-has-be-max-holloway--flm-2026-11-09/"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Conor_McGregor_2025.jpeg",
     "imageCredit": "Wikimedia Commons"
@@ -552,7 +568,7 @@
       "English"
     ],
     "nickname": "Rafa",
-    "bio": "Rafael 'Rafa' Nadal Parera is a Spanish former professional tennis player who was ranked world No. 1 in men's singles for 209 weeks. He won 92 ATP Tour-level singles titles, including 22 major titles with a record 14 French Open titles, as well as two Olympic gold medals. He is one of three men to complete the career Golden Slam in singles, and his 81 consecutive wins on clay are the longest single-surface win streak in the Open Era. He retired from professional tennis in November 2024.",
+    "bio": "Rafael 'Rafa' Nadal Parera is a Spanish former professional tennis player who was ranked world No. 1 in men's singles for 209 weeks. He won 92 ATP Tour-level singles titles, including 22 major titles with a record 14 French Open titles, as well as two Olympic gold medals. He is one of three men to complete the career Golden Slam in singles, and his 81 consecutive wins on clay are the longest single-surface win streak in the Open Era. He retired from professional tennis in November 2024. In June 2025, King Felipe VI created him Marquess of Llevant de Mallorca.",
     "famousWorks": [
       {
         "year": 2005,
@@ -575,7 +591,8 @@
       "Princess of Asturias Award for Sports",
       "Laureus World Sports Award for Sportsman of the Year",
       "BBC World Sport Star of the Year",
-      "Best Male Tennis Player ESPY Award"
+      "Best Male Tennis Player ESPY Award",
+      "Marquess of Llevant de Mallorca (created by King Felipe VI, 2025)"
     ],
     "faq": [
       {
@@ -589,6 +606,10 @@
       {
         "q": "How many Olympic gold medals did Nadal win?",
         "a": "He won two Olympic gold medals: singles in Beijing 2008 and doubles in Rio 2016."
+      },
+      {
+        "q": "What noble title does Rafael Nadal hold?",
+        "a": "In June 2025, King Felipe VI created Nadal Marquess of Llevant de Mallorca."
       }
     ],
     "related": [
@@ -597,7 +618,8 @@
       "luka-modric"
     ],
     "sources": [
-      "https://en.wikipedia.org/wiki/Rafael_Nadal"
+      "https://en.wikipedia.org/wiki/Rafael_Nadal",
+      "http://www.atptour.com/en/news/nadal-marquess-june-2025"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Rafael_Nadal_en_2024_%28cropped%29.jpg",
     "imageCredit": "Wikimedia Commons"
@@ -723,7 +745,7 @@
       "English"
     ],
     "nickname": "",
-    "bio": "Carlos Alcaraz Garfia is a Spanish professional tennis player. He has been ranked world No. 1 in men's singles by the ATP and finished as the year-end No. 1 in 2022. He won his first Grand Slam title at the 2022 US Open as a teenager and went on to win Wimbledon and the French Open, becoming one of the leading players of his generation.",
+    "bio": "Carlos Alcaraz Garfia is a Spanish professional tennis player. He has been ranked world No. 1 in men's singles by the ATP for 66 weeks and finished as the year-end No. 1 in 2022 and 2025. He has won 30 ATP Tour-level singles titles, including seven majors — the US Open (2022, 2025), Wimbledon (2023, 2024), the French Open (2024, 2025) and the Australian Open (2026) — and the 2026 ATP Finals. His 2026 Australian Open title made him the youngest man to complete the career Grand Slam, at 22.",
     "famousWorks": [
       {
         "year": 2022,
@@ -740,10 +762,29 @@
       {
         "year": 2024,
         "title": "Wimbledon men's singles title"
+      },
+      {
+        "year": 2025,
+        "title": "French Open men's singles title"
+      },
+      {
+        "year": 2025,
+        "title": "US Open men's singles title"
+      },
+      {
+        "year": 2026,
+        "title": "Australian Open title — youngest man to complete the career Grand Slam"
+      },
+      {
+        "year": 2026,
+        "title": "ATP Finals champion"
       }
     ],
     "awards": [
-      "ATP Year-End World No. 1 (2022)",
+      "7 Grand Slam singles titles (2022–2026)",
+      "30 ATP Tour singles titles",
+      "ATP Year-End World No. 1 (2022, 2025)",
+      "ATP Finals champion (2026)",
       "Laureus World Breakthrough of the Year (2023)"
     ],
     "faq": [
@@ -754,6 +795,10 @@
       {
         "q": "Where was Carlos Alcaraz born?",
         "a": "He was born on 5 May 2003 in El Palmar, Murcia, Spain."
+      },
+      {
+        "q": "How many Grand Slam titles has Carlos Alcaraz won?",
+        "a": "Seven: the US Open in 2022 and 2025, Wimbledon in 2023 and 2024, the French Open in 2024 and 2025, and the Australian Open in 2026, which completed his career Grand Slam."
       }
     ],
     "related": [
@@ -762,7 +807,8 @@
       "penelope-cruz"
     ],
     "sources": [
-      "https://en.wikipedia.org/wiki/Carlos_Alcaraz"
+      "https://en.wikipedia.org/wiki/Carlos_Alcaraz",
+      "https://lavercup.com/player/carlos-alcaraz"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_%28cropped%29.jpg",
     "imageCredit": "Wikimedia Commons"
@@ -781,7 +827,7 @@
       "Xhosa"
     ],
     "nickname": "",
-    "bio": "Siyamthanda 'Siya' Kolisi is a South African professional rugby union player who captains the South Africa national team, the Springboks. He became the first black captain of the Springboks in 2018 and led South Africa to Rugby World Cup victories in 2019 and 2023. He grew up in the township of Zwide near Gqeberha and rose through the Stormers and Western Province.",
+    "bio": "Siyamthanda 'Siya' Kolisi is a South African professional rugby union player who captains the South Africa national team, the Springboks. He became the first black captain of the Springboks in 2018 and led South Africa to Rugby World Cup victories in 2019 and 2023. He grew up in the township of Zwide near Gqeberha and rose through the Stormers and Western Province. He won his 100th Test cap against France in November 2025, becoming the ninth South African to reach that mark.",
     "famousWorks": [
       {
         "year": 2019,
@@ -790,10 +836,20 @@
       {
         "year": 2023,
         "title": "Rugby World Cup winner as South Africa captain"
+      },
+      {
+        "year": 2021,
+        "title": "British & Irish Lions series winner as South Africa captain"
+      },
+      {
+        "year": 2025,
+        "title": "Won 100th Test cap against France"
       }
     ],
     "awards": [
-      "Rugby World Cup winner (2019, 2023)"
+      "Rugby World Cup winner (2019, 2023)",
+      "Rugby Championship winner (2019, 2024, 2025)",
+      "British & Irish Lions series winner as captain (2021)"
     ],
     "faq": [
       {
@@ -803,6 +859,10 @@
       {
         "q": "Where was Siya Kolisi born?",
         "a": "He was born on 16 June 1991 in Zwide, Eastern Cape, South Africa."
+      },
+      {
+        "q": "When did Siya Kolisi win his 100th Test cap?",
+        "a": "He won his 100th Test cap against France in November 2025, becoming the ninth South African player to reach 100 Tests."
       }
     ],
     "related": [
@@ -811,7 +871,8 @@
       "jacques-kallis"
     ],
     "sources": [
-      "https://en.wikipedia.org/wiki/Siya_Kolisi"
+      "https://en.wikipedia.org/wiki/Siya_Kolisi",
+      "https://springboks.rugby/sa-teams-players/springboks/siya-kolisi"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Siya_Kolisi_2022.jpg",
     "imageCredit": "Wikimedia Commons"
@@ -947,7 +1008,7 @@
       "English"
     ],
     "nickname": "",
-    "bio": "Jannik Sinner is an Italian professional tennis player who reached world No. 1 in the ATP rankings in 2024, the first Italian to do so. He won his first Grand Slam title at the 2024 Australian Open and added the US Open title the same year.",
+    "bio": "Jannik Sinner is an Italian professional tennis player who has been ranked world No. 1 in men's singles by the ATP for 95 weeks, finishing as year-end No. 1 in 2024, the first Italian to reach No. 1. He has won 30 ATP Tour-level singles titles, including five majors — the Australian Open (2024, 2025), the US Open (2024) and Wimbledon (2025, 2026) — ten Masters 1000 titles and two ATP Finals titles. In 2026 he completed the career Golden Masters, becoming only the second man, after Novak Djokovic, and the youngest to win all nine Masters 1000 tournaments.",
     "famousWorks": [
       {
         "year": 2024,
@@ -960,22 +1021,42 @@
       {
         "year": 2025,
         "title": "Australian Open title"
+      },
+      {
+        "year": 2025,
+        "title": "Wimbledon singles title"
+      },
+      {
+        "year": 2026,
+        "title": "Completed the career Golden Masters (all nine Masters 1000 titles)"
+      },
+      {
+        "year": 2026,
+        "title": "Defended Wimbledon title — fifth Grand Slam title"
       }
     ],
     "awards": [
+      "5 Grand Slam singles titles (2024–2026)",
+      "30 ATP Tour singles titles",
+      "Career Golden Masters completed (2026)",
       "ATP Year-End No. 1 (2024)"
     ],
     "faq": [
       {
         "q": "When did Jannik Sinner become world No. 1?",
         "a": "In June 2024, the first Italian tennis player to reach No. 1."
+      },
+      {
+        "q": "How many Grand Slam titles has Jannik Sinner won?",
+        "a": "Five: the Australian Open in 2024 and 2025, the US Open in 2024, and Wimbledon in 2025 and 2026."
       }
     ],
     "related": [
       "carlos-alcaraz"
     ],
     "sources": [
-      "https://en.wikipedia.org/wiki/Jannik_Sinner"
+      "https://en.wikipedia.org/wiki/Jannik_Sinner",
+      "https://www.atptour.com/en/news/sinner-2026-season-recap"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Jannik_Sinner_2025_US_Open.jpg",
     "imageCredit": "Wikimedia Commons"
@@ -984,7 +1065,7 @@
     "slug": "michael-schumacher",
     "name": "Michael Schumacher",
     "category": "athletes",
-    "profession": "Formula One Racing Driver",
+    "profession": "Former Formula One Racing Driver",
     "industry": "Motorsport",
     "country": "Germany",
     "birthDate": "1969-01-03",
@@ -994,7 +1075,7 @@
       "English"
     ],
     "nickname": "",
-    "bio": "Michael Schumacher is a German former Formula One driver, a seven-time World Champion widely regarded as one of the greatest drivers in the sport's history. He won two titles with Benetton and five consecutive titles with Ferrari between 2000 and 2004, holding records for wins and championships for many years.",
+    "bio": "Michael Schumacher is a German former Formula One driver, a seven-time World Champion widely regarded as one of the greatest drivers in the sport's history. He won two titles with Benetton and five consecutive titles with Ferrari between 2000 and 2004, His seven championships are the joint Formula One record, shared with Lewis Hamilton, who tied the mark in 2020.",
     "famousWorks": [
       {
         "year": 1994,
@@ -1010,12 +1091,12 @@
       }
     ],
     "awards": [
-      "Formula One World Champion (7 times)"
+      "Formula One World Champion (7 times — joint record with Lewis Hamilton)"
     ],
     "faq": [
       {
         "q": "How many Formula One titles did Michael Schumacher win?",
-        "a": "Seven World Championships."
+        "a": "Seven World Championships, a joint Formula One record shared with Lewis Hamilton, who tied it in 2020."
       }
     ],
     "related": [
@@ -1023,7 +1104,8 @@
       "toni-kroos"
     ],
     "sources": [
-      "https://en.wikipedia.org/wiki/Michael_Schumacher"
+      "https://en.wikipedia.org/wiki/Michael_Schumacher",
+      "https://www.formula1.com/en/latest/article/in-numbers-the-incredible-records-hamilton-holds-ahead-of-his-400th-grand-prix.1yNnQ8vuefRFhQj4AprTh0"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Michael_Schumacher%2C_September_2005.jpg",
     "imageCredit": "Wikimedia Commons"
@@ -1032,7 +1114,7 @@
     "slug": "steffi-graf",
     "name": "Steffi Graf",
     "category": "athletes",
-    "profession": "Professional Tennis Player",
+    "profession": "Former Professional Tennis Player",
     "industry": "Tennis",
     "country": "Germany",
     "birthDate": "1969-06-14",
@@ -1042,7 +1124,7 @@
       "English"
     ],
     "nickname": "",
-    "bio": "Steffi Graf is a German former professional tennis player who won 22 Grand Slam singles titles. In 1988 she achieved the Golden Slam, winning all four Grand Slam tournaments and the Olympic gold medal in the same year, a feat no other player has matched.",
+    "bio": "Steffi Graf is a German former professional tennis player who won 22 Grand Slam singles titles. In 1988 she achieved the Golden Slam, winning all four Grand Slam tournaments and the Olympic gold medal in the same year, a feat no other player has matched. She was ranked world No. 1 for a record 377 weeks and won 107 WTA Tour-level singles titles.",
     "famousWorks": [
       {
         "year": 1988,
@@ -1059,19 +1141,26 @@
     ],
     "awards": [
       "22 Grand Slam singles titles",
-      "Olympic gold medal (1988)"
+      "Olympic gold medal (1988)",
+      "Record 377 weeks as WTA world No. 1",
+      "107 WTA Tour singles titles"
     ],
     "faq": [
       {
         "q": "What is Steffi Graf's Golden Slam?",
         "a": "Winning all four Grand Slams and Olympic gold in 1988."
+      },
+      {
+        "q": "How long was Steffi Graf ranked world No. 1?",
+        "a": "Graf spent a record 377 weeks as WTA world No. 1 and won 107 WTA Tour-level singles titles."
       }
     ],
     "related": [
       "michael-schumacher"
     ],
     "sources": [
-      "https://en.wikipedia.org/wiki/Steffi_Graf"
+      "https://en.wikipedia.org/wiki/Steffi_Graf",
+      "https://www.wtatennis.com/news/4487574/legend-bio-steffi-graf"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Steffi_Graf_in_Hamburg_2010_%28cropped%29.jpg",
     "imageCredit": "Wikimedia Commons"

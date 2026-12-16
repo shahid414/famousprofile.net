@@ -150,7 +150,7 @@
       "English"
     ],
     "nickname": "Queen of Pop",
-    "bio": "Madonna Louise Ciccone is an American singer, songwriter, and cultural icon recognized as the best-selling female recording artist of all time. Noted for continuous reinvention and provocative visual imagery, she revolutionized music videos and pushed boundaries of lyrical content in mainstream popular music. Masterpieces like 'Like a Virgin', 'Like a Prayer', and 'Ray of Light' defined generations of pop music.",
+    "bio": "Madonna Louise Ciccone is an American singer, songwriter, and cultural icon recognized as the best-selling female recording artist of all time. Noted for continuous reinvention and provocative visual imagery, she revolutionized music videos and pushed boundaries of lyrical content in mainstream popular music. Masterpieces like 'Like a Virgin', 'Like a Prayer', and 'Ray of Light' defined generations of pop music. Her Celebration Tour ended with a free Copacabana Beach concert in Rio de Janeiro on 4 May 2024, and she released her fifteenth studio album, 'Confessions II', in 2026.",
     "famousWorks": [
       {
         "year": 1984,
@@ -171,6 +171,14 @@
       {
         "year": 2005,
         "title": "Confessions on a Dance Floor"
+      },
+      {
+        "year": 2025,
+        "title": "Veronica Electronica"
+      },
+      {
+        "year": 2026,
+        "title": "Confessions II"
       }
     ],
     "awards": [
@@ -200,7 +208,9 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Madonna",
-      "https://www.madonna.com"
+      "https://www.madonna.com",
+      "https://www.britannica.com/biography/Madonna-American-singer-and-actress",
+      "https://www.madonna.com/blogs/news?page=2"
     ],
     "image": "/avatars/madonna.jpg",
     "imageCredit": "Wikimedia Commons / Madonna"
@@ -218,7 +228,7 @@
       "English"
     ],
     "nickname": "TayTay",
-    "bio": "Taylor Swift is an American singer-songwriter whose narrative songwriting and genre transitions have made her one of the most culturally influential artists of the 21st century. She transitioned seamlessly from country music prodigy to international pop phenomenon with chart-dominating albums such as '1989', 'Folklore', and 'Midnights'. Her record-breaking Eras Tour became the highest-grossing concert tour of all time.",
+    "bio": "Taylor Swift is an American singer-songwriter whose narrative songwriting and genre transitions have made her one of the most culturally influential artists of the 21st century. She transitioned seamlessly from country music prodigy to international pop phenomenon with chart-dominating albums such as '1989', 'Folklore', and 'Midnights'. Her record-breaking Eras Tour became the highest-grossing concert tour of all time. The Eras Tour ended in Vancouver on 8 December 2024; in May 2025 she bought back the master recordings of her first six albums, and her twelfth studio album, 'The Life of a Showgirl', followed in October 2025.",
     "famousWorks": [
       {
         "year": 2008,
@@ -243,6 +253,10 @@
       {
         "year": 2024,
         "title": "The Tortured Poets Department"
+      },
+      {
+        "year": 2025,
+        "title": "The Life of a Showgirl"
       }
     ],
     "awards": [
@@ -272,7 +286,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Taylor_Swift",
-      "https://www.taylorswift.com"
+      "https://www.taylorswift.com",
+      "https://easytimelines.com/library/taylor-swift-timeline"
     ],
     "image": "/avatars/taylor-swift.jpg",
     "imageCredit": "Wikimedia Commons (CC BY-SA / Public Domain)"
@@ -358,7 +373,7 @@
       "English"
     ],
     "nickname": "Adele",
-    "bio": "Adele Laurie Blue Adkins is an English singer and songwriter acclaimed for her powerful mezzo-soprano vocals and emotionally resonant ballads. Graduating from the BRIT School, her studio albums '19', '21', '25', and '30' achieved monumental commercial and critical acclaim worldwide. Her single 'Rolling in the Deep' and Bond theme 'Skyfall' earned her global admiration and multiple industry accolades.",
+    "bio": "Adele Laurie Blue Adkins is an English singer and songwriter acclaimed for her powerful mezzo-soprano vocals and emotionally resonant ballads. Graduating from the BRIT School, her studio albums '19', '21', '25', and '30' achieved monumental commercial and critical acclaim worldwide. Her single 'Rolling in the Deep' and Bond theme 'Skyfall' earned her global admiration and multiple industry accolades. In August 2024 she played a ten-show Munich residency, and her Las Vegas residency 'Weekends with Adele' ended on 23 November 2024, after which she announced an extended break from performing with no plans for new music at that time.",
     "famousWorks": [
       {
         "year": 2008,
@@ -408,7 +423,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Adele",
-      "https://www.adele.com"
+      "https://www.adele.com",
+      "https://www.nme.com/news/music/adele-thanks-fans-for-phenomenal-experience-on-munich-residency-i-am-truly-touched-3790352"
     ],
     "image": "/avatars/adele.jpg",
     "imageCredit": "Wikimedia Commons / Adele"
@@ -426,7 +442,7 @@
       "English"
     ],
     "nickname": "Queen Bey",
-    "bio": "Beyoncé Giselle Knowles-Carter is an American singer, songwriter, and businesswoman hailed as one of the greatest performers of her generation. Rising to fame as the lead singer of Destiny's Child, her solo career produced defining cultural albums including 'Dangerously in Love', 'Lemonade', and 'Renaissance'. She holds the record as the most-awarded artist in Grammy history.",
+    "bio": "Beyoncé Giselle Knowles-Carter is an American singer, songwriter, and businesswoman hailed as one of the greatest performers of her generation. Rising to fame as the lead singer of Destiny's Child, her solo career produced defining cultural albums including 'Dangerously in Love', 'Lemonade', and 'Renaissance'. She holds the record as the most-awarded artist in Grammy history. 'Cowboy Carter' (2024) won Album of the Year at the 2025 Grammy Awards, taking her career total to a record 35 Grammys.",
     "famousWorks": [
       {
         "year": 2003,
@@ -454,7 +470,7 @@
       }
     ],
     "awards": [
-      "32 Grammy Awards (All-time most awarded artist in Grammy history)",
+      "35 Grammy Awards (All-time most awarded artist in Grammy history)",
       "29 MTV Video Music Awards",
       "Billboard Millennium Award (2011)",
       "NAACP Image Award for Entertainer of the Year"
@@ -462,7 +478,7 @@
     "faq": [
       {
         "q": "Who holds the record for most Grammy wins in history?",
-        "a": "Beyoncé holds the all-time record with 32 Grammy Awards won across solo work, collaborations, and Destiny's Child."
+        "a": "Beyoncé holds the all-time record with 35 Grammy Awards, after 'Cowboy Carter' won Album of the Year and Best Country Album at the 2025 Grammys."
       },
       {
         "q": "What was Beyoncé's breakthrough girl group?",
@@ -480,7 +496,9 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Beyonc%C3%A9",
-      "https://www.beyonce.com"
+      "https://www.beyonce.com",
+      "https://www.grammy.com/albums/cowboy-carter/",
+      "https://www.capitalfm.com/news/music/who-has-won-the-most-grammys-all-time-top-winners/"
     ],
     "image": "/avatars/beyonce.jpg",
     "imageCredit": "Wikimedia Commons / Beyoncé"
@@ -739,7 +757,8 @@
       "6 Grammy Awards & 2 Emmy Awards",
       "22 American Music Awards",
       "Rock and Roll Hall of Fame Inductee (2020)",
-      "Guinness World Record for Most Awarded Female Artist of All Time"
+      "Most awarded female artist of the 20th century",
+      "Grammy Lifetime Achievement Award (2026, posthumous)"
     ],
     "faq": [
       {
@@ -761,7 +780,9 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Whitney_Houston",
-      "https://www.whitneyhouston.com"
+      "https://www.whitneyhouston.com",
+      "https://www.grammy.com/news/special-merit-awards-2026-grammys-honorees-recording-academy/",
+      "https://en.wikipedia.org/wiki/List_of_accolades_received_by_Whitney_Houston"
     ],
     "image": "/avatars/whitney-houston.jpg",
     "imageCredit": "Wikimedia Commons / Whitney Houston"
@@ -847,7 +868,7 @@
       "English"
     ],
     "nickname": "Macca",
-    "bio": "Sir James Paul McCartney is an English singer, songwriter, and musician who gained worldwide fame as bassist and co-lead vocalist of the Beatles. Known for his melodic basslines, versatile vocal delivery, and prolific songwriting, he composed the immortal classic 'Yesterday', one of the most covered songs in history. Following the Beatles, he formed Wings and continued an extraordinary solo career spanning six decades.",
+    "bio": "Sir James Paul McCartney is an English singer, songwriter, and musician who gained worldwide fame as bassist and co-lead vocalist of the Beatles. Known for his melodic basslines, versatile vocal delivery, and prolific songwriting, he composed the immortal classic 'Yesterday', one of the most covered songs in history. Following the Beatles, he formed Wings and continued an extraordinary solo career spanning six decades. In 2025 the Beatles' 'Now and Then' won the Grammy for Best Rock Performance, taking his career total to 19 Grammy Awards.",
     "famousWorks": [
       {
         "year": 1965,
@@ -872,7 +893,7 @@
     ],
     "awards": [
       "Knight Bachelor conferred by Queen Elizabeth II (1997)",
-      "18 Grammy Awards",
+      "19 Grammy Awards",
       "Kennedy Center Honors (2010)",
       "Rock and Roll Hall of Fame Double Inductee (The Beatles 1988, Solo 1999)"
     ],
@@ -897,7 +918,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Paul_McCartney",
-      "https://www.paulmccartney.com"
+      "https://www.paulmccartney.com",
+      "https://www.grammy.com/artists/paul-mccartney/4678/"
     ],
     "image": "/avatars/paul-mccartney.jpg",
     "imageCredit": "Wikimedia Commons / Paul McCartney"
@@ -984,7 +1006,7 @@
       "English"
     ],
     "nickname": "Slim Shady",
-    "bio": "Marshall Bruce Mathers III, known professionally as Eminem, is an American rapper, songwriter, and record producer recognized as one of the greatest rappers of all time. Credited with popularizing hip-hop in Middle America and breaking racial barriers in the genre, his rapid-fire lyrical complexity and dark humor dominated the 2000s. He was the best-selling music artist in the United States of the 2000s.",
+    "bio": "Marshall Bruce Mathers III, known professionally as Eminem, is an American rapper, songwriter, and record producer recognized as one of the greatest rappers of all time. Credited with popularizing hip-hop in Middle America and breaking racial barriers in the genre, his rapid-fire lyrical complexity and dark humor dominated the 2000s. He was the best-selling music artist in the United States of the 2000s. His twelfth studio album, 'The Death of Slim Shady (Coup de Grâce)' (2024), became his eleventh US number-one album.",
     "famousWorks": [
       {
         "year": 1999,
@@ -1005,6 +1027,10 @@
       {
         "year": 2010,
         "title": "Recovery"
+      },
+      {
+        "year": 2024,
+        "title": "The Death of Slim Shady (Coup de Grâce)"
       }
     ],
     "awards": [
@@ -1034,7 +1060,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Eminem",
-      "https://www.eminem.com"
+      "https://www.eminem.com",
+      "https://www.officialcharts.com/albums/eminem-the-death-of-slim-shady-coup-de-grace/"
     ],
     "image": "/avatars/eminem.jpg",
     "imageCredit": "Wikimedia Commons / Eminem"
@@ -1052,7 +1079,7 @@
       "English"
     ],
     "nickname": "RiRi",
-    "bio": "Robyn Rihanna Fenty is a Barbadian singer, businesswoman, and actress who is the second-best-selling female music artist of all time. Known for embracing versatile musical styles and reinventing her image, hits like 'Umbrella', 'Diamonds', and 'Work' earned her 14 Billboard Hot 100 number-one singles. She also founded the globally transformative beauty and fashion empires Fenty Beauty and Savage X Fenty.",
+    "bio": "Robyn Rihanna Fenty is a Barbadian singer, businesswoman, and actress who is the second-best-selling female music artist of all time. Known for embracing versatile musical styles and reinventing her image, hits like 'Umbrella', 'Diamonds', and 'Work' earned her 14 Billboard Hot 100 number-one singles. She also founded the globally transformative beauty and fashion empires Fenty Beauty and Savage X Fenty. In 2025 she voiced Smurfette in the animated film 'Smurfs' and released the soundtrack song 'Friend of Mine'.",
     "famousWorks": [
       {
         "year": 2007,
@@ -1073,6 +1100,10 @@
       {
         "year": 2023,
         "title": "Super Bowl LVII Halftime Show"
+      },
+      {
+        "year": 2025,
+        "title": "Friend of Mine (from 'Smurfs', voice of Smurfette)"
       }
     ],
     "awards": [
@@ -1102,7 +1133,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Rihanna",
-      "https://www.rihanna.com"
+      "https://www.rihanna.com",
+      "https://en.wikipedia.org/wiki/Friend_of_Mine_(Rihanna_song)"
     ],
     "image": "/avatars/rihanna.jpg",
     "imageCredit": "Wikimedia Commons / Rihanna"
@@ -1120,7 +1152,7 @@
       "English"
     ],
     "nickname": "Teddy",
-    "bio": "Edward Christopher Sheeran is an English singer-songwriter who rose from busking and independent club gigs to selling over 150 million records worldwide. Armed with an acoustic guitar and a custom loop pedal, he crafts irresistible pop-folk anthems including 'Thinking Out Loud' and 'Shape of You'. His mathematically titled albums have broken global streaming and concert attendance records.",
+    "bio": "Edward Christopher Sheeran is an English singer-songwriter who rose from busking and independent club gigs to selling over 150 million records worldwide. Armed with an acoustic guitar and a custom loop pedal, he crafts irresistible pop-folk anthems including 'Thinking Out Loud' and 'Shape of You'. His mathematically titled albums have broken global streaming and concert attendance records. After completing his mathematics-symbol album series, he began a new media-control-symbol era with 'Play' (2025) and the Loop Tour.",
     "famousWorks": [
       {
         "year": 2011,
@@ -1141,6 +1173,10 @@
       {
         "year": 2023,
         "title": "- (Subtract)"
+      },
+      {
+        "year": 2025,
+        "title": "Play"
       }
     ],
     "awards": [
@@ -1160,7 +1196,7 @@
       },
       {
         "q": "Why are his albums named after math symbols?",
-        "a": "He envisioned a five-album math-themed series (+, x, ÷, =, -) to create a unified thematic body of work."
+        "a": "He completed a five-album math-themed series (+, x, ÷, =, -), then started a new series named after media control symbols with 'Play' (2025)."
       }
     ],
     "related": [
@@ -1170,7 +1206,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Ed_Sheeran",
-      "https://www.edsheeran.com"
+      "https://www.edsheeran.com",
+      "https://en.wikipedia.org/wiki/Play_(Ed_Sheeran_album)"
     ],
     "image": "/avatars/ed-sheeran.jpg",
     "imageCredit": "Wikimedia Commons / Ed Sheeran"
@@ -1189,7 +1226,7 @@
       "English"
     ],
     "nickname": "Queen of Power Ballads",
-    "bio": "Céline Marie Claudette Dion is a Canadian singer acclaimed for her powerful, technically skilled vocals and soaring soprano range. Having emerged as a teen star in the francophone world, she achieved universal stardom with titanic anthems like 'The Power of Love', 'Because You Loved Me', and the Titanic theme 'My Heart Will Go On'. She is the best-selling Canadian recording artist of all time.",
+    "bio": "Céline Marie Claudette Dion is a Canadian singer acclaimed for her powerful, technically skilled vocals and soaring soprano range. Having emerged as a teen star in the francophone world, she achieved universal stardom with titanic anthems like 'The Power of Love', 'Because You Loved Me', and the Titanic theme 'My Heart Will Go On'. She is the best-selling Canadian recording artist of all time. After disclosing a stiff-person syndrome diagnosis in 2022, she performed 'Hymne à l'amour' at the Paris 2024 Olympics opening ceremony and returned to full concerts with a Paris residency in September-October 2026, her first full shows since 2020.",
     "famousWorks": [
       {
         "year": 1993,
@@ -1214,14 +1251,14 @@
     ],
     "awards": [
       "5 Grammy Awards",
-      "Academy Award (Oscar) for Best Original Song ('My Heart Will Go On')",
+      "Performer of 'My Heart Will Go On', Academy Award winner for Best Original Song (award to songwriters James Horner and Will Jennings)",
       "Companion of the Order of Canada (2008)",
-      "Chavalier of the French Legion of Honour"
+      "Chevalier of the French Legion of Honour"
     ],
     "faq": [
       {
         "q": "Which song is Celine Dion most famous for?",
-        "a": "'My Heart Will Go On', the love theme from James Cameron's 1997 blockbuster movie Titanic, which won both an Oscar and four Grammys."
+        "a": "'My Heart Will Go On', the love theme from James Cameron's 1997 blockbuster movie Titanic; the song won the Academy Award for Best Original Song (presented to its songwriters) and four Grammy Awards."
       },
       {
         "q": "In which languages does Celine Dion primarily sing?",
@@ -1239,7 +1276,9 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Celine_Dion",
-      "https://www.celinedion.com"
+      "https://www.celinedion.com",
+      "https://www.celinedion.com/about/awards/",
+      "https://www.justjared.com/2026/09/12/celine-dion-paris-concert-setlist-2026/"
     ],
     "image": "/avatars/celine-dion.jpg",
     "imageCredit": "Wikimedia Commons / Celine Dion"
@@ -1464,7 +1503,7 @@
       "English"
     ],
     "nickname": "Billie",
-    "bio": "Billie Eilish Pirate Baird O'Connell is an American singer-songwriter who revolutionized modern pop with her whisper-soft vocal intimacy and dark, minimalist production created alongside her brother Finneas. In 2020, she became the youngest artist in history to sweep all four main Grammy categories in a single year. She is also a two-time Academy Award winner for Best Original Song.",
+    "bio": "Billie Eilish Pirate Baird O'Connell is an American singer-songwriter who revolutionized modern pop with her whisper-soft vocal intimacy and dark, minimalist production created alongside her brother Finneas. In 2020, she became the youngest artist in history to sweep all four main Grammy categories in a single year. She is also a two-time Academy Award winner for Best Original Song. Her third album 'Hit Me Hard and Soft' arrived in 2024, and 'Wildflower' won Song of the Year at the 2026 Grammys, her tenth Grammy and a record third win in that category.",
     "famousWorks": [
       {
         "year": 2016,
@@ -1492,7 +1531,7 @@
       }
     ],
     "awards": [
-      "9 Grammy Awards (swept Big Four categories in 2020)",
+      "10 Grammy Awards (swept Big Four categories in 2020; record three Song of the Year wins)",
       "2 Academy Awards (Oscars) for Best Original Song ('No Time to Die' & 'What Was I Made For?')",
       "2 Golden Globe Awards",
       "Youngest two-time Oscar winner in history at age 22"
@@ -1518,7 +1557,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Billie_Eilish",
-      "https://www.billieeilish.com"
+      "https://www.billieeilish.com",
+      "https://www.grammy.com/artists/billie-eilish/251741/"
     ],
     "image": "/avatars/billie-eilish.jpg",
     "imageCredit": "Wikimedia Commons / Billie Eilish"
@@ -1540,7 +1580,7 @@
       "Arabic"
     ],
     "nickname": "Queen of Latin Music",
-    "bio": "Shakira Isabel Mebarak Ripoll is a Colombian singer, songwriter, and dancer recognized as the undisputed 'Queen of Latin Music'. Blending Middle Eastern belly dance, Latin rhythms, and rock sensibility, she achieved monumental crossover success with multi-platinum albums like 'Laundry Service' and 'Fijación Oral'. Her anthems 'Hips Don't Lie' and 'Waka Waka' became global cultural milestones.",
+    "bio": "Shakira Isabel Mebarak Ripoll is a Colombian singer, songwriter, and dancer recognized as the undisputed 'Queen of Latin Music'. Blending Middle Eastern belly dance, Latin rhythms, and rock sensibility, she achieved monumental crossover success with multi-platinum albums like 'Laundry Service' and 'Fijación Oral'. Her anthems 'Hips Don't Lie' and 'Waka Waka' became global cultural milestones. Her album 'Las Mujeres Ya No Lloran' (2024) won Best Latin Pop Album at the 2025 Grammy Awards, her fourth Grammy win.",
     "famousWorks": [
       {
         "year": 1998,
@@ -1561,10 +1601,14 @@
       {
         "year": 2023,
         "title": "Bzrp Music Sessions, Vol. 53"
+      },
+      {
+        "year": 2024,
+        "title": "Las Mujeres Ya No Lloran"
       }
     ],
     "awards": [
-      "3 Grammy Awards & 15 Latin Grammy Awards",
+      "4 Grammy Awards & 15 Latin Grammy Awards",
       "Billboard Latin Woman of the Year (2023 inaugural)",
       "Hollywood Walk of Fame Star (First Colombian artist)",
       "7 Billboard Music Awards"
@@ -1590,7 +1634,9 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Shakira",
-      "https://www.shakira.com"
+      "https://www.shakira.com",
+      "https://www.grammy.com/artists/shakira/17393/",
+      "https://en.wikipedia.org/wiki/Las_Mujeres_Ya_No_Lloran"
     ],
     "image": "/avatars/shakira.jpg",
     "imageCredit": "Wikimedia Commons / Shakira"
@@ -1626,7 +1672,7 @@
         "title": "Tere Mere Sapne Ab Ek Rang Hain (Guide)"
       },
       {
-        "year": 1968,
+        "year": 1977,
         "title": "Kya Hua Tera Wada (Hum Kisise Kum Naheen)"
       },
       {
@@ -1661,7 +1707,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Mohammed_Rafi",
-      "https://www.britannica.com/biography/Mohammad-Rafi"
+      "https://www.britannica.com/biography/Mohammad-Rafi",
+      "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Mohammed_Rafi"
     ],
     "image": "/avatars/mohammad-rafi.jpg",
     "imageCredit": "Wikimedia Commons / Mohammed Rafi"
@@ -1683,7 +1730,7 @@
       "Urdu"
     ],
     "nickname": "Kishore Da",
-    "bio": "Kishore Kumar was an extraordinary Indian playback singer, actor, lyricist, and film director renowned for his unmatched versatility, comic genius, and soul-stirring baritone voice. Famous for introducing yodeling into Indian film music, he gave voice to Rajesh Khanna and Amitabh Bachchan during the golden eras of Bollywood. He holds the record for winning eight Filmfare Awards for Best Male Playback Singer.",
+    "bio": "Kishore Kumar was an extraordinary Indian playback singer, actor, lyricist, and film director renowned for his unmatched versatility, comic genius, and soul-stirring baritone voice. Famous for introducing yodeling into Indian film music, he gave voice to Rajesh Khanna and Amitabh Bachchan during the golden eras of Bollywood. He won eight Filmfare Awards for Best Male Playback Singer, a record later tied by Arijit Singh.",
     "famousWorks": [
       {
         "year": 1969,
@@ -1698,7 +1745,7 @@
         "title": "Pal Pal Dil Ke Paas (Blackmail)"
       },
       {
-        "year": 1975,
+        "year": 1978,
         "title": "O Saathi Re Tere Bina Bhi Kya Jeena (Muqaddar Ka Sikandar)"
       },
       {
@@ -1707,9 +1754,8 @@
       }
     ],
     "awards": [
-      "Record 8 Filmfare Awards for Best Male Playback Singer",
-      "Lata Mangeshkar Award (Government of Madhya Pradesh)",
-      "Conferred posthumous national cultural honors across India"
+      "8 Filmfare Awards for Best Male Playback Singer (record, tied by Arijit Singh)",
+      "Lata Mangeshkar Award (Government of Madhya Pradesh)"
     ],
     "faq": [
       {
@@ -1722,7 +1768,7 @@
       },
       {
         "q": "How many Filmfare awards did Kishore Kumar win?",
-        "a": "He won a record eight Filmfare Awards for Best Male Playback Singer, the most in Bollywood history."
+        "a": "He won eight Filmfare Awards for Best Male Playback Singer, a record later tied by Arijit Singh."
       }
     ],
     "related": [
@@ -1732,7 +1778,9 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Kishore_Kumar",
-      "https://www.britannica.com/biography/Kishore-Kumar"
+      "https://www.britannica.com/biography/Kishore-Kumar",
+      "https://en.wikipedia.org/wiki/Filmfare_Best_Male_Playback_Award",
+      "https://en.wikipedia.org/wiki/Muqaddar_Ka_Sikandar_(1978_film)"
     ],
     "image": "/avatars/kishore-kumar.jpg",
     "imageCredit": "Wikimedia Commons / Kishore Kumar"
@@ -1768,7 +1816,7 @@
         "title": "Pehli Nazar Mein (Race)"
       },
       {
-        "year": 2013,
+        "year": 2015,
         "title": "Jeena Jeena (Badlapur)"
       },
       {
@@ -1782,7 +1830,6 @@
     ],
     "awards": [
       "Tamgha-e-Imtiaz (Medal of Excellence, Government of Pakistan, 2008)",
-      "Hilal-e-Imtiaz (Crescent of Excellence, Government of Pakistan, 2024)",
       "Multiple Lux Style Awards for Best Male Singer",
       "Filmfare Award nominations for Best Male Playback"
     ],
@@ -1796,8 +1843,8 @@
         "a": "His soulful rendition of the Sabri Brothers' Qawwali 'Tajdar-e-Haram' on Coke Studio, exceeding 400 million views on YouTube."
       },
       {
-        "q": "What high civilian honors has Atif Aslam received from Pakistan?",
-        "a": "He received the Tamgha-e-Imtiaz in 2008 and Pakistan's second-highest civilian honor, the Hilal-e-Imtiaz, in 2024."
+        "q": "What civilian honor has Atif Aslam received from Pakistan?",
+        "a": "He received the Tamgha-e-Imtiaz, the fourth-highest civilian honour of Pakistan, in 2008."
       }
     ],
     "related": [
@@ -1807,7 +1854,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Atif_Aslam",
-      "https://www.aadeez.com"
+      "https://www.aadeez.com",
+      "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Atif_Aslam"
     ],
     "image": "/avatars/atif-aslam.jpg",
     "imageCredit": "Wikimedia Commons / Atif Aslam"
@@ -1825,7 +1873,7 @@
       "English"
     ],
     "nickname": "Rocket Man",
-    "bio": "Sir Elton Hercules John is an English singer, pianist, and composer acclaimed as one of the most successful solo artists in music history, having sold more than 300 million records. In collaboration with lyricist Bernie Taupin, he composed enduring masterpieces including 'Your Song', 'Rocket Man', and 'Tiny Dancer'. His tribute 'Candle in the Wind 1997' is the best-selling chart single of all time.",
+    "bio": "Sir Elton Hercules John is an English singer, pianist, and composer acclaimed as one of the most successful solo artists in music history, having sold more than 300 million records. In collaboration with lyricist Bernie Taupin, he composed enduring masterpieces including 'Your Song', 'Rocket Man', and 'Tiny Dancer'. His tribute 'Candle in the Wind 1997' is the best-selling chart single of all time. He completed the EGOT in January 2024 and released the collaborative album 'Who Believes in Angels?' with Brandi Carlile in April 2025.",
     "famousWorks": [
       {
         "year": 1970,
@@ -1846,6 +1894,10 @@
       {
         "year": 1997,
         "title": "Candle in the Wind 1997 (Princess Diana Tribute)"
+      },
+      {
+        "year": 2025,
+        "title": "Who Believes in Angels? (with Brandi Carlile)"
       }
     ],
     "awards": [
@@ -1875,7 +1927,9 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Elton_John",
-      "https://www.eltonjohn.com"
+      "https://www.eltonjohn.com",
+      "https://www.eltonjohn.com/stories/the-new-album-who-believes-in-angels-with-brandi-carlile",
+      "https://www.cnn.com/world/elton-john-fast-facts?cid=external-feeds_iluminar_meta"
     ],
     "image": "/avatars/elton-john.jpg",
     "imageCredit": "Wikimedia Commons / Elton John"
@@ -1914,10 +1968,14 @@
       {
         "year": 1984,
         "title": "I Just Called to Say I Love You"
+      },
+      {
+        "year": 2024,
+        "title": "Can We Fix Our Nation's Broken Heart"
       }
     ],
     "awards": [
-      "25 Grammy Awards (most won by any male solo artist)",
+      "25 Grammy Awards",
       "Academy Award (Oscar) for Best Original Song ('I Just Called to Say I Love You', 1985)",
       "Presidential Medal of Freedom (2014)",
       "Rock and Roll Hall of Fame Inductee (1989)"
@@ -1925,7 +1983,7 @@
     "faq": [
       {
         "q": "How many Grammy Awards has Stevie Wonder won?",
-        "a": "He has won 25 Grammy Awards, making him the most-awarded male solo artist in Grammy history."
+        "a": "He has won 25 Grammy Awards."
       },
       {
         "q": "What was Stevie Wonder's role in making Martin Luther King Jr. Day a holiday?",
@@ -1943,7 +2001,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Stevie_Wonder",
-      "https://www.britannica.com/biography/Stevie-Wonder"
+      "https://www.britannica.com/biography/Stevie-Wonder",
+      "https://www.grammy.com/artists/stevie-wonder/8257/"
     ],
     "image": "/avatars/stevie-wonder.jpg",
     "imageCredit": "Wikimedia Commons / Stevie Wonder"
@@ -1962,7 +2021,7 @@
       "Italian"
     ],
     "nickname": "Mother Monster",
-    "bio": "Stefani Joanne Angelina Germanotta, known professionally as Lady Gaga, is an American singer, songwriter, and actress known for her image reinventions and versatile musical versatility. Rising to prominence with synth-pop anthems 'Just Dance' and 'Bad Romance', she proved her vocal virtuosity with jazz standards alongside Tony Bennett and dramatic acting in 'A Star Is Born'.",
+    "bio": "Stefani Joanne Angelina Germanotta, known professionally as Lady Gaga, is an American singer, songwriter, and actress known for her image reinventions and versatile musical versatility. Rising to prominence with synth-pop anthems 'Just Dance' and 'Bad Romance', she proved her vocal virtuosity with jazz standards alongside Tony Bennett and dramatic acting in 'A Star Is Born'. She released the companion album 'Harlequin' in 2024 and 'Mayhem' in 2025; wins for 'Die With a Smile' (2025) and 'Mayhem' and 'Abracadabra' (2026) took her to 16 Grammy Awards.",
     "famousWorks": [
       {
         "year": 2008,
@@ -1983,10 +2042,18 @@
       {
         "year": 2020,
         "title": "Chromatica (including 'Rain on Me')"
+      },
+      {
+        "year": 2024,
+        "title": "Harlequin"
+      },
+      {
+        "year": 2025,
+        "title": "Mayhem (including 'Die With a Smile' with Bruno Mars)"
       }
     ],
     "awards": [
-      "13 Grammy Awards",
+      "16 Grammy Awards",
       "Academy Award (Oscar) for Best Original Song ('Shallow', 2019)",
       "2 Golden Globe Awards & BAFTA Award",
       "Billboard Woman of the Year (2015)"
@@ -2012,7 +2079,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Lady_Gaga",
-      "https://www.ladygaga.com"
+      "https://www.ladygaga.com",
+      "https://www.grammy.com/artists/lady-gaga/3611/"
     ],
     "image": "/avatars/lady-gaga.jpg",
     "imageCredit": "Wikimedia Commons / Lady Gaga"
@@ -2051,13 +2119,22 @@
       {
         "year": 1993,
         "title": "Streets of Philadelphia (from 'Philadelphia')"
+      },
+      {
+        "year": 2025,
+        "title": "Tracks II: The Lost Albums"
+      },
+      {
+        "year": 2026,
+        "title": "Streets of Minneapolis"
       }
     ],
     "awards": [
       "20 Grammy Awards",
       "Academy Award (Oscar) for Best Original Song ('Streets of Philadelphia', 1994)",
       "Presidential Medal of Freedom (2016)",
-      "Rock and Roll Hall of Fame Inductee (1999)"
+      "Rock and Roll Hall of Fame Inductee (1999)",
+      "National Medal of Arts (2023)"
     ],
     "faq": [
       {
@@ -2080,7 +2157,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Bruce_Springsteen",
-      "https://www.brucespringsteen.net"
+      "https://www.brucespringsteen.net",
+      "https://public.earthlibraries.com/encyclopedia/ga60192"
     ],
     "image": "/avatars/bruce-springsteen.jpg",
     "imageCredit": "Wikimedia Commons / Bruce Springsteen"
@@ -2149,9 +2227,10 @@
     "awards": [
       "UNICEF Goodwill Ambassador (1993)",
       "Commander of the Legion of Honour, France",
-      "Officer of the National Order of Quebec, Canada"
+      "Officer of the National Order of Quebec, Canada",
+      "Victoire d'honneur, Victoires de la Musique (2026)"
     ],
-    "bio": "Ioanna Mouschouri, known professionally as Nana Mouskouri, is a Greek singer and politician. Over the span of her career, she has released an estimated 450 albums in at least thirteen languages. In 1963, she represented Luxembourg at the Eurovision Song Contest with the song \"À force de prier\". From 1968 to 1976, she hosted her own BBC television show, Presenting Nana Mouskouri.",
+    "bio": "Ioanna Mouschouri, known professionally as Nana Mouskouri, is a Greek singer and politician. Over the span of her career, she has released an estimated 450 albums in at least thirteen languages. In 1963, she represented Luxembourg at the Eurovision Song Contest with the song \"À force de prier\". From 1968 to 1976, she hosted her own BBC television show, Presenting Nana Mouskouri. She announced her retirement from performing in October 2024 and received the honorary Victoire d'honneur at France's Victoires de la Musique in February 2026.",
     "birthDate": "1934-10-13",
     "birthPlace": "Chania, Crete, Greece",
     "category": "singers",
@@ -2221,7 +2300,7 @@
       "English"
     ],
     "nickname": "Bono",
-    "bio": "Paul David Hewson, known by the nickname Bono, is an Irish singer-songwriter and activist. He is a founding member, the lead vocalist and primary lyricist of the rock band U2, which he formed with schoolmates in Dublin in 1976. As a member of U2, Bono has received 22 Grammy Awards and has been inducted into the Rock and Roll Hall of Fame. He is also an activist for social justice causes, co-founding DATA, EDUN, the ONE Campaign and Product Red to fight extreme poverty and HIV/AIDS in Africa.",
+    "bio": "Paul David Hewson, known by the nickname Bono, is an Irish singer-songwriter and activist. He is a founding member, the lead vocalist and primary lyricist of the rock band U2, which he formed with schoolmates in Dublin in 1976. As a member of U2, Bono has received 22 Grammy Awards and has been inducted into the Rock and Roll Hall of Fame. He is also an activist for social justice causes, co-founding DATA, EDUN, the ONE Campaign and Product Red to fight extreme poverty and HIV/AIDS in Africa. U2 played the 'U2:UV Achtung Baby Live at Sphere' residency in Las Vegas from September 2023 to March 2024, and his film 'Bono: Stories of Surrender' premiered at Cannes in May 2025.",
     "famousWorks": [
       {
         "year": 1983,
@@ -2238,6 +2317,10 @@
       {
         "year": 2000,
         "title": "All That You Can't Leave Behind (album with U2)"
+      },
+      {
+        "year": 2025,
+        "title": "Bono: Stories of Surrender (documentary film)"
       }
     ],
     "awards": [
@@ -2265,7 +2348,9 @@
       "elon-musk"
     ],
     "sources": [
-      "https://en.wikipedia.org/wiki/Bono"
+      "https://en.wikipedia.org/wiki/Bono",
+      "https://en.wikipedia.org/wiki/Bono%3A_Stories_of_Surrender",
+      "https://www.u2.com/blogs/news/bono-stories-of-surrender-from-may-30-on-apple-tv"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Bono_singing_in_Indianapolis_on_Joshua_Tree_Tour_2017_9-10-17.jpg",
     "imageCredit": "Wikimedia Commons"
@@ -2283,7 +2368,7 @@
       "English"
     ],
     "nickname": "",
-    "bio": "Aubrey Drake Graham is a Canadian rapper, singer and actor who first gained recognition as Jimmy Brooks in the teen drama series Degrassi: The Next Generation (2001-2008). His debut album Thank Me Later (2010) topped the Billboard 200, and albums such as Take Care (2011), Views (2016) and Scorpion (2018) made him one of the best-selling music artists in the world. He is credited with popularizing R&B sensibilities in hip-hop and founded the record label OVO Sound.",
+    "bio": "Aubrey Drake Graham is a Canadian rapper, singer and actor who first gained recognition as Jimmy Brooks in the teen drama series Degrassi: The Next Generation (2001-2008). His debut album Thank Me Later (2010) topped the Billboard 200, and albums such as Take Care (2011), Views (2016) and Scorpion (2018) made him one of the best-selling music artists in the world. He is credited with popularizing R&B sensibilities in hip-hop and founded the record label OVO Sound. His collaborative album '$ome $exy $ongs 4 U' with PartyNextDoor (2025) debuted at number one on the Billboard 200.",
     "famousWorks": [
       {
         "year": 2010,
@@ -2304,12 +2389,14 @@
       {
         "year": 2021,
         "title": "Certified Lover Boy"
+      },
+      {
+        "year": 2025,
+        "title": "$ome $exy $ongs 4 U (with PartyNextDoor)"
       }
     ],
     "awards": [
-      "Grammy Award for Best Rap Album",
-      "Grammy Award for Best Rap Song",
-      "Grammy Award for Best Melodic Rap Performance",
+      "5 Grammy Awards",
       "Canada's Walk of Fame"
     ],
     "faq": [
@@ -2331,7 +2418,9 @@
       "cristiano-ronaldo"
     ],
     "sources": [
-      "https://en.wikipedia.org/wiki/Drake_(musician)"
+      "https://en.wikipedia.org/wiki/Drake_(musician)",
+      "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Drake",
+      "https://en.wikipedia.org/wiki/PartyNextDoor"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg",
     "imageCredit": "Wikimedia Commons"
@@ -2349,7 +2438,7 @@
       "English"
     ],
     "nickname": "",
-    "bio": "Justin Drew Bieber is a Canadian singer who rose to fame in the late 2000s after being discovered by talent manager Scooter Braun. His debut album My World 2.0 (2010) topped the US Billboard 200, and its lead single 'Baby' became one of the best-selling singles in the United States. With estimated sales of over 150 million records, he is one of the best-selling music artists of all time, with later hits including 'Sorry', 'Love Yourself' and 'Despacito'.",
+    "bio": "Justin Drew Bieber is a Canadian singer who rose to fame in the late 2000s after being discovered by talent manager Scooter Braun. His debut album My World 2.0 (2010) topped the US Billboard 200, and its lead single 'Baby' became one of the best-selling singles in the United States. With estimated sales of over 150 million records, he is one of the best-selling music artists of all time, with later hits including 'Sorry', 'Love Yourself' and 'Despacito'. He returned with the albums 'Swag' and 'Swag II' in 2025; 'Swag' was nominated for Album of the Year at the 2026 Grammy Awards.",
     "famousWorks": [
       {
         "year": 2010,
@@ -2370,10 +2459,18 @@
       {
         "year": 2021,
         "title": "Justice"
+      },
+      {
+        "year": 2025,
+        "title": "Swag"
+      },
+      {
+        "year": 2025,
+        "title": "Swag II"
       }
     ],
     "awards": [
-      "Grammy Award for Best Dance/Electronic Recording",
+      "2 Grammy Awards",
       "American Music Award for Artist of the Year",
       "MTV Video Music Award for Best Pop Video",
       "Queen Elizabeth II Diamond Jubilee Medal"
@@ -2397,7 +2494,9 @@
       "cristiano-ronaldo"
     ],
     "sources": [
-      "https://en.wikipedia.org/wiki/Justin_Bieber"
+      "https://en.wikipedia.org/wiki/Justin_Bieber",
+      "https://www.grammy.com/artists/justin-bieber/10220/",
+      "https://www.grammy.com/news/listen-justin-bieber-swag-new-album"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_%28cropped_2%29.jpg",
     "imageCredit": "Wikimedia Commons"
@@ -2434,15 +2533,19 @@
         "title": "Sacred Arias"
       },
       {
-        "year": 2019,
+        "year": 2018,
         "title": "Sì"
+      },
+      {
+        "year": 2024,
+        "title": "Andrea Bocelli 30: The Celebration (concerts and film)"
       }
     ],
     "awards": [
       "Grand Officer of the Order of Merit of the Italian Republic",
       "star on Hollywood Walk of Fame",
       "Billboard Latin Music Lifetime Achievement Award",
-      "Golden Globe Award for Best Original Song"
+      "Performer (with Céline Dion) of 'The Prayer', Golden Globe winner for Best Original Song (award to its songwriters)"
     ],
     "faq": [
       {
@@ -2463,7 +2566,9 @@
       "omar-sharif"
     ],
     "sources": [
-      "https://en.wikipedia.org/wiki/Andrea_Bocelli"
+      "https://en.wikipedia.org/wiki/Andrea_Bocelli",
+      "https://en.wikipedia.org/wiki/Sì_(Andrea_Bocelli_album)",
+      "https://en.wikipedia.org/wiki/Andrea_Bocelli_30:_The_Celebration"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/2025_Andrea_Bocelli_in_the_White_House_Oval_Office_on_October_17_%28cropped%29.jpg",
     "imageCredit": "Wikimedia Commons"
@@ -2481,7 +2586,7 @@
       "Spanish"
     ],
     "nickname": "Jorge Drexler",
-    "bio": "Jorge Abner Drexler Prada is a Uruguayan musician, actor and medical doctor born in Montevideo in 1964. He studied medicine at the University of the Republic and specialised in otorhinolaryngology while developing a music career. In 1995 he was invited to Madrid by Joaquín Sabina and recorded Vaivén in Spain in 1996. He won the Academy Award for Best Original Song for “Al Otro Lado del Río” from The Motorcycle Diaries, becoming the first Uruguayan to win an Oscar.",
+    "bio": "Jorge Abner Drexler Prada is a Uruguayan musician, actor and medical doctor born in Montevideo in 1964. He studied medicine at the University of the Republic and specialised in otorhinolaryngology while developing a music career. In 1995 he was invited to Madrid by Joaquín Sabina and recorded Vaivén in Spain in 1996. He won the Academy Award for Best Original Song for “Al Otro Lado del Río” from The Motorcycle Diaries, becoming the first Uruguayan to win an Oscar. His 2026 album 'Taracá' won Best Singer-Songwriter Album at the Latin Grammy Awards, where he won three awards in total.",
     "famousWorks": [
       {
         "year": 1996,
@@ -2498,11 +2603,15 @@
       {
         "year": 2022,
         "title": "Tinta y tiempo"
+      },
+      {
+        "year": 2026,
+        "title": "Taracá"
       }
     ],
     "awards": [
       "Academy Award for Best Original Song (2005)",
-      "Latin Grammy Awards"
+      "16 Latin Grammy Awards"
     ],
     "faq": [
       {
@@ -2516,7 +2625,8 @@
       "luis-suarez"
     ],
     "sources": [
-      "https://en.wikipedia.org/wiki/Jorge_Drexler"
+      "https://en.wikipedia.org/wiki/Jorge_Drexler",
+      "https://www.latingrammy.com/en/artists/jorge-drexler-20041/"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/27th_Latin_GRAMMY_Awards_-_Red_Carpet_0127_-Jorge_Drexler.jpg",
     "imageCredit": "Wikimedia Commons"
@@ -2716,7 +2826,9 @@
       }
     ],
     "awards": [
-      "Filmfare Award for Best Male Playback Singer (2011)"
+      "Filmfare Award for Best Male Playback Singer (2011)",
+      "Sitara-i-Imtiaz (Government of Pakistan, 2018)",
+      "Hilal-e-Imtiaz (Government of Pakistan, 2024)"
     ],
     "faq": [
       {
@@ -2730,7 +2842,8 @@
       "imran-khan"
     ],
     "sources": [
-      "https://en.wikipedia.org/wiki/Rahat_Fateh_Ali_Khan"
+      "https://en.wikipedia.org/wiki/Rahat_Fateh_Ali_Khan",
+      "https://dailybalochistantimes.com/ustad-rahat-fateh-ali-khan-honored-with-hilal-e-imtiaz-for-musical-excellence/"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Rahat_Fateh_Ali_Khan_in_2024.jpg",
     "imageCredit": "Wikimedia Commons"
@@ -2867,7 +2980,8 @@
     ],
     "awards": [
       "Four Grammy Awards for Best New Age Album",
-      "Academy Award nomination for Best Original Song (May It Be, 2001)"
+      "Academy Award nomination for Best Original Song (May It Be, 2001)",
+      "RTÉ Choice Music Prize Classic Irish Album for 'Watermark' (2025)"
     ],
     "faq": [
       {
@@ -2885,7 +2999,8 @@
       "saoirse-ronan"
     ],
     "sources": [
-      "https://en.wikipedia.org/wiki/Enya"
+      "https://en.wikipedia.org/wiki/Enya",
+      "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Enya"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Enya_-_The_Orlando_Sentinel_%281989%29_%28cropped%29.jpg",
     "imageCredit": "Wikimedia Commons"
@@ -3064,7 +3179,11 @@
         "title": "Alf Leila wa Leila"
       }
     ],
-    "awards": [],
+    "awards": [
+      "Order of the Nile (Egypt)",
+      "Order of the Virtues (Egypt, 1944)",
+      "National Order of the Cedar (Lebanon)"
+    ],
     "faq": [
       {
         "q": "What was Umm Kulthum's nickname?",
@@ -3075,7 +3194,9 @@
       "amr-diab"
     ],
     "sources": [
-      "https://en.wikipedia.org/wiki/Umm_Kulthum"
+      "https://en.wikipedia.org/wiki/Umm_Kulthum",
+      "http://africa.sis.gov.eg/english/figures/art/oum-kulthoum",
+      "https://en.wikipedia.org/wiki/Umm_Kulthum_Museum"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Umm_Kulthum_as_Fatimah.jpg",
     "imageCredit": "Wikimedia Commons",
@@ -3094,7 +3215,7 @@
       "Arabic"
     ],
     "nickname": "",
-    "bio": "Amr Diab is an Egyptian singer known as the father of Mediterranean music, blending Arabic pop with western rhythms. His song Nour El Ain became a worldwide hit in 1996, and he has won multiple World Music Awards as the best-selling Middle Eastern artist.",
+    "bio": "Amr Diab is an Egyptian singer known as the father of Mediterranean music, blending Arabic pop with western rhythms. His song Nour El Ain became a worldwide hit in 1996, and he has won multiple World Music Awards as the best-selling Middle Eastern artist. He released the albums 'Ebtadena' in 2025 and 'Habeitek' in 2026.",
     "famousWorks": [
       {
         "year": 1996,
@@ -3103,10 +3224,18 @@
       {
         "year": 2000,
         "title": "Tamally Maak"
+      },
+      {
+        "year": 2025,
+        "title": "Ebtadena"
+      },
+      {
+        "year": 2026,
+        "title": "Habeitek"
       }
     ],
     "awards": [
-      "World Music Award for Best-Selling Middle Eastern Artist (multiple times)"
+      "7 World Music Awards"
     ],
     "faq": [
       {
@@ -3119,7 +3248,9 @@
       "mohamed-salah"
     ],
     "sources": [
-      "https://en.wikipedia.org/wiki/Amr_Diab"
+      "https://en.wikipedia.org/wiki/Amr_Diab",
+      "https://amrdiab.net/biography/",
+      "https://amrdiab.net/tag/music/"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/Amr_Abdul_Baset_Diab.jpg",
     "imageCredit": "Wikimedia Commons"

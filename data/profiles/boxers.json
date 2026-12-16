@@ -63,7 +63,7 @@
     "slug": "mike-tyson",
     "name": "Mike Tyson",
     "category": "boxers",
-    "profession": "Professional Heavyweight Boxer",
+    "profession": "Former Professional Heavyweight Boxer",
     "industry": "Professional Boxing",
     "country": "United States",
     "birthDate": "1966-06-30",
@@ -72,7 +72,7 @@
       "English"
     ],
     "nickname": "Iron Mike / The Baddest Man on the Planet",
-    "bio": "Michael Gerard Tyson is an American former professional boxer who reigned as the undisputed world heavyweight champion from 1987 to 1990. He holds the record as the youngest boxer in history to win a heavyweight title, claiming the WBC belt at just 20 years, 4 months, and 22 days old. Famous for his ferociously intimidating knockout power and peek-a-boo defense, Tyson won his first 19 professional fights by knockout, 12 in the first round.",
+    "bio": "Michael Gerard Tyson is an American former professional boxer who reigned as the undisputed world heavyweight champion from 1987 to 1990. He holds the record as the youngest boxer in history to win a heavyweight title, claiming the WBC belt at just 20 years, 4 months, and 22 days old. Famous for his ferociously intimidating knockout power and peek-a-boo defense, Tyson won his first 19 professional fights by knockout, 12 in the first round. In a sanctioned professional comeback on 15 November 2024, he lost to Jake Paul by unanimous decision over eight rounds, taking his professional record to 50-7.",
     "famousWorks": [
       {
         "year": 1986,
@@ -89,6 +89,10 @@
       {
         "year": 2020,
         "title": "Exhibition comeback fight vs Roy Jones Jr."
+      },
+      {
+        "year": 2024,
+        "title": "Sanctioned professional comeback vs Jake Paul — lost by unanimous decision"
       }
     ],
     "awards": [
@@ -104,6 +108,10 @@
       {
         "q": "Who was Tyson's legendary trainer and mentor?",
         "a": "Tyson was trained and mentored by legendary Hall of Fame boxing coach Cus D'Amato."
+      },
+      {
+        "q": "Did Mike Tyson fight Jake Paul?",
+        "a": "Yes. In a sanctioned professional bout on 15 November 2024, Jake Paul beat Tyson by unanimous decision over eight rounds (80–72, 79–73, 79–73)."
       }
     ],
     "related": [
@@ -113,7 +121,8 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Mike_Tyson",
-      "https://miketyson.com"
+      "https://miketyson.com",
+      "https://en.wikipedia.org/wiki/Jake_Paul_vs._Mike_Tyson"
     ],
     "image": "/avatars/mike-tyson.jpg",
     "imageCredit": "Wikimedia Commons / Mike Tyson"
