@@ -294,5 +294,54 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/George_Soros%2C_Founder_and_Chairman_of_the_Open_Society_Foundations%2C_visits_the_EC_%283x4_cropped%29.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "tony-fernandes",
+    "name": "Tony Fernandes",
+    "category": "business-leaders",
+    "profession": "Entrepreneur",
+    "industry": "Aviation and Business",
+    "country": "Malaysia",
+    "birthDate": "1964-04-30",
+    "birthPlace": "Kuala Lumpur, Malaysia",
+    "languages": [
+      "English"
+    ],
+    "nickname": "Tony Fernandes",
+    "bio": "Anthony Francis Fernandes, known as Tony Fernandes, is a Malaysian entrepreneur born in Kuala Lumpur on 30 April 1964. He founded Tune Air Sdn. Bhd., which took over AirAsia, then a failing government-linked airline, and turned it into a successful publicly listed budget airline. He has since founded the Tune Group of companies. He was also formerly the owner of Caterham Group and majority shareholder of Queens Park Rangers F.C. until July 2023.",
+    "famousWorks": [
+      {
+        "year": 2001,
+        "title": "AirAsia takeover through Tune Air"
+      },
+      {
+        "year": 2007,
+        "title": "Tune Hotels"
+      },
+      {
+        "year": 2017,
+        "title": "Flying High (memoir)"
+      }
+    ],
+    "awards": [
+      "Forbes Asia Businessman of the Year (2010)",
+      "Commander of the Order of the British Empire (2011)"
+    ],
+    "faq": [
+      {
+        "q": "Which airline did Tony Fernandes take over?",
+        "a": "His company Tune Air took over AirAsia."
+      }
+    ],
+    "related": [
+      "jimmy-choo",
+      "michelle-yeoh",
+      "nicol-david"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tony_Fernandes"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Tony_Fernandes_at_the_ASEAN_Business_Advisory_Council_Ceremonial_Handover_of_the_Chairship_from_2025_to_2026.png",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

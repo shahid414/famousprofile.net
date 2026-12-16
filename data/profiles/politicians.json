@@ -297,5 +297,164 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/Evita_%28cropped%29.JPG",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "mahathir-mohamad",
+    "name": "Mahathir Mohamad",
+    "category": "politicians",
+    "profession": "Politician, Physician and Author",
+    "industry": "Politics",
+    "country": "Malaysia",
+    "birthDate": "1925-07-10",
+    "birthPlace": "Alor Setar, Kedah, Malaysia",
+    "languages": [
+      "Malay",
+      "English"
+    ],
+    "nickname": "Father of Modernisation",
+    "bio": "Mahathir bin Mohamad is a Malaysian politician, physician and author born in Alor Setar, Kedah, on 10 July 1925. He served as the fourth prime minister of Malaysia from 1981 to 2003 and again as the seventh prime minister from 2018 to 2020. With a cumulative total of 24 years in office, he is the country’s longest-serving prime minister. During his premiership he was granted the title Father of Modernisation for his role in transforming Malaysia’s economy and infrastructure.",
+    "famousWorks": [
+      {
+        "year": 1970,
+        "title": "The Malay Dilemma"
+      },
+      {
+        "year": 1986,
+        "title": "The Challenge"
+      },
+      {
+        "year": 2011,
+        "title": "A Doctor in the House"
+      }
+    ],
+    "awards": [
+      "King Faisal Prize in Service to Islam (1997)",
+      "Nishan-e-Pakistan (2019)"
+    ],
+    "faq": [
+      {
+        "q": "When did Mahathir Mohamad serve as prime minister?",
+        "a": "From 1981 to 2003 and again from 2018 to 2020."
+      }
+    ],
+    "related": [
+      "michelle-yeoh",
+      "nicol-david",
+      "jimmy-choo"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mahathir_Mohamad"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Mahathir_Mohamad_13112018_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "muhammad-ali-jinnah",
+    "name": "Muhammad Ali Jinnah",
+    "category": "politicians",
+    "profession": "Barrister and Politician",
+    "industry": "Politics",
+    "country": "Pakistan",
+    "birthDate": "1876-12-25",
+    "birthPlace": "Karachi, British India",
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "nickname": "Quaid-e-Azam",
+    "bio": "Muhammad Ali Jinnah was a barrister and statesman who founded Pakistan. Trained at Lincoln’s Inn in London, he first rose to prominence in the Indian National Congress and advocated Hindu-Muslim unity, including through the 1916 Lucknow Pact. He later led the All-India Muslim League, which passed the Lahore Resolution in 1940. After Pakistan became independent on 14 August 1947, he served as its first governor-general until his death in 1948.",
+    "famousWorks": [
+      {
+        "year": 1916,
+        "title": "Lucknow Pact"
+      },
+      {
+        "year": 1929,
+        "title": "Fourteen Points of Jinnah"
+      },
+      {
+        "year": 1940,
+        "title": "Lahore Resolution"
+      },
+      {
+        "year": 1947,
+        "title": "Address to the First Constituent Assembly of Pakistan"
+      }
+    ],
+    "awards": [
+      "Title of Quaid-e-Azam (Great Leader)",
+      "Title of Baba-e-Qaum (Father of the Nation)"
+    ],
+    "faq": [
+      {
+        "q": "What role did Muhammad Ali Jinnah hold after independence?",
+        "a": "He served as Pakistan’s first governor-general from 14 August 1947 until his death in 1948."
+      }
+    ],
+    "related": [
+      "benazir-bhutto",
+      "imran-khan",
+      "wasim-akram"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mohammed_Ali_Jinnah"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Jinnah1945c.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "deathDate": "1948-09-11"
+  },
+  {
+    "slug": "benazir-bhutto",
+    "name": "Benazir Bhutto",
+    "category": "politicians",
+    "profession": "Politician and Stateswoman",
+    "industry": "Politics",
+    "country": "Pakistan",
+    "birthDate": "1953-06-21",
+    "birthPlace": "Karachi, Sindh, Pakistan",
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "nickname": "Mohtarma",
+    "bio": "Benazir Bhutto was a Pakistani stateswoman who served twice as prime minister, from 1988 to 1990 and again from 1993 to 1996. She was the first woman elected to head a democratic government in a Muslim-majority country and chaired the Pakistan People’s Party from 1982 until her assassination in 2007. Born in Karachi and educated at Harvard University and the University of Oxford, she returned to Pakistan in 2007 to run in the 2008 elections. She was assassinated after a political rally in Rawalpindi on 27 December 2007.",
+    "famousWorks": [
+      {
+        "year": 1988,
+        "title": "First term as Prime Minister of Pakistan"
+      },
+      {
+        "year": 1989,
+        "title": "Daughter of Destiny: An Autobiography"
+      },
+      {
+        "year": 1993,
+        "title": "Second term as Prime Minister of Pakistan"
+      },
+      {
+        "year": 2008,
+        "title": "Reconciliation: Islam, Democracy, and the West"
+      }
+    ],
+    "awards": [
+      "UN Human Rights Award (2008)"
+    ],
+    "faq": [
+      {
+        "q": "Why is Benazir Bhutto historically significant?",
+        "a": "She was the first woman elected to head a democratic government in a Muslim-majority country."
+      }
+    ],
+    "related": [
+      "muhammad-ali-jinnah",
+      "imran-khan",
+      "wasim-akram"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Benazir_Bhutto"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Oliver_Mark_-_Benazir_Bhutto%2C_Dubai_2006_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "deathDate": "2007-12-27"
   }
 ]

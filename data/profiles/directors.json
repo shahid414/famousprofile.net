@@ -314,5 +314,163 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Kiarostami_Boroujerdi_%283%29%28Cropped%29.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "stephen-chow",
+    "name": "Stephen Chow",
+    "category": "directors",
+    "profession": "Filmmaker, Actor and Comedian",
+    "industry": "Hong Kong Cinema",
+    "country": "Hong Kong",
+    "birthDate": "1962-06-22",
+    "birthPlace": "British Hong Kong",
+    "languages": [
+      "Cantonese"
+    ],
+    "nickname": "King of Comedy",
+    "bio": "Stephen Chow Sing-chi is a Hong Kong filmmaker and former actor known for mo lei tau comedy. He first gained recognition in television before breaking through in films in 1989. He later directed and starred in internationally recognised comedies including Shaolin Soccer and Kung Fu Hustle. After his final on-screen performance in CJ7 in 2008, he focused on directing films such as The Mermaid.",
+    "famousWorks": [
+      {
+        "year": 1990,
+        "title": "All for the Winner"
+      },
+      {
+        "year": 2001,
+        "title": "Shaolin Soccer"
+      },
+      {
+        "year": 2004,
+        "title": "Kung Fu Hustle"
+      },
+      {
+        "year": 2016,
+        "title": "The Mermaid"
+      }
+    ],
+    "awards": [
+      "Hong Kong Film Awards Best Director and Best Actor for Shaolin Soccer (2002)",
+      "Golden Horse Award for Best Director for Kung Fu Hustle"
+    ],
+    "faq": [
+      {
+        "q": "What comedy style is Stephen Chow known for?",
+        "a": "He is known for mo lei tau comedy."
+      }
+    ],
+    "related": [
+      "wong-kar-wai",
+      "john-woo",
+      "jackie-chan"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stephen_Chow"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/ChowKL2.JPG",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "wong-kar-wai",
+    "name": "Wong Kar-wai",
+    "category": "directors",
+    "profession": "Film Director, Screenwriter and Producer",
+    "industry": "Hong Kong Cinema",
+    "country": "Hong Kong",
+    "birthDate": "1958-07-17",
+    "birthPlace": "Shanghai, China",
+    "languages": [
+      "Cantonese",
+      "English"
+    ],
+    "nickname": "Wong Kar-wai",
+    "bio": "Wong Kar-wai is a Hong Kong filmmaker born in Shanghai who emigrated to Hong Kong as a child. His films are characterised by nonlinear narratives, atmospheric music and vivid cinematography. After directing As Tears Go By in 1988, he gained wider recognition with Days of Being Wild and Chungking Express. In the Mood for Love and The Grandmaster are among his later acclaimed works.",
+    "famousWorks": [
+      {
+        "year": 1994,
+        "title": "Chungking Express"
+      },
+      {
+        "year": 1997,
+        "title": "Happy Together"
+      },
+      {
+        "year": 2000,
+        "title": "In the Mood for Love"
+      },
+      {
+        "year": 2013,
+        "title": "The Grandmaster"
+      }
+    ],
+    "awards": [
+      "Cannes Film Festival Best Director for Happy Together"
+    ],
+    "faq": [
+      {
+        "q": "What was Wong Kar-wai’s directorial debut?",
+        "a": "The crime drama As Tears Go By in 1988."
+      }
+    ],
+    "related": [
+      "stephen-chow",
+      "john-woo",
+      "jackie-chan"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wong_Kar-wai"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Wong_Kar-wai_Berlin_cropped.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "john-woo",
+    "name": "John Woo",
+    "category": "directors",
+    "profession": "Film Director, Screenwriter and Producer",
+    "industry": "Hong Kong and Hollywood Action Cinema",
+    "country": "Hong Kong",
+    "birthDate": "1946-05-01",
+    "birthPlace": "Guangzhou, China",
+    "languages": [
+      "Cantonese"
+    ],
+    "nickname": "John Woo",
+    "bio": "John Woo Yu-sen is a Hong Kong filmmaker born in Guangzhou who fled to Hong Kong with his family at the age of five. He became a major figure in Hong Kong action cinema through films such as A Better Tomorrow, The Killer and Hard Boiled. He later directed Hollywood films including Face/Off and Mission: Impossible 2. He is regarded as a pioneer of heroic bloodshed and gun fu films.",
+    "famousWorks": [
+      {
+        "year": 1986,
+        "title": "A Better Tomorrow"
+      },
+      {
+        "year": 1989,
+        "title": "The Killer"
+      },
+      {
+        "year": 1992,
+        "title": "Hard Boiled"
+      },
+      {
+        "year": 1997,
+        "title": "Face/Off"
+      }
+    ],
+    "awards": [
+      "Golden Lion for Lifetime Achievement at Venice (2010)"
+    ],
+    "faq": [
+      {
+        "q": "What was John Woo’s American directorial debut?",
+        "a": "Hard Target in 1993."
+      }
+    ],
+    "related": [
+      "stephen-chow",
+      "wong-kar-wai",
+      "jackie-chan"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Woo"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/John_Woo_Cannes_2005.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

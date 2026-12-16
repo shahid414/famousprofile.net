@@ -169,7 +169,7 @@ function sample(slug) {
 check("Shah Rukh Khan bottom = 8 India", sample("shah-rukh-khan").length === 8);
 check("Leonardo DiCaprio bottom = 8 United States", sample("leonardo-dicaprio").length === 8);
 check("Imran Khan bottom = 8 Pakistan", sample("imran-khan").length === 8);
-check("Jackie Chan bottom = 3 Hong Kong (thin)", sample("jackie-chan").length === 3);
+check("Jackie Chan bottom = 8 Hong Kong", sample("jackie-chan").length === 8);
 check("David Beckham bottom = 5 England (thin, no UK fill)", sample("david-beckham").length === 5);
 check("James Clerk Maxwell bottom = 8 United Kingdom", sample("james-clerk-maxwell").length === 8);
 const singleton = unique.find((p) => countryCounts.get(normalizeCountry(p.country)) === 1);

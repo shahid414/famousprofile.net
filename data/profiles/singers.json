@@ -2468,5 +2468,272 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/2025_Andrea_Bocelli_in_the_White_House_Oval_Office_on_October_17_%28cropped%29.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "jorge-drexler",
+    "name": "Jorge Drexler",
+    "category": "singers",
+    "profession": "Musician, Singer and Composer",
+    "industry": "Music",
+    "country": "Uruguay",
+    "birthDate": "1964-09-21",
+    "birthPlace": "Montevideo, Uruguay",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Jorge Drexler",
+    "bio": "Jorge Abner Drexler Prada is a Uruguayan musician, actor and medical doctor born in Montevideo in 1964. He studied medicine at the University of the Republic and specialised in otorhinolaryngology while developing a music career. In 1995 he was invited to Madrid by Joaquín Sabina and recorded Vaivén in Spain in 1996. He won the Academy Award for Best Original Song for “Al Otro Lado del Río” from The Motorcycle Diaries, becoming the first Uruguayan to win an Oscar.",
+    "famousWorks": [
+      {
+        "year": 1996,
+        "title": "Vaivén"
+      },
+      {
+        "year": 2004,
+        "title": "Eco"
+      },
+      {
+        "year": 2014,
+        "title": "Bailar en la Cueva"
+      },
+      {
+        "year": 2022,
+        "title": "Tinta y tiempo"
+      }
+    ],
+    "awards": [
+      "Academy Award for Best Original Song (2005)",
+      "Latin Grammy Awards"
+    ],
+    "faq": [
+      {
+        "q": "For which song did Jorge Drexler win an Oscar?",
+        "a": "“Al Otro Lado del Río” from The Motorcycle Diaries."
+      }
+    ],
+    "related": [
+      "china-zorrilla",
+      "pablo-cuevas",
+      "luis-suarez"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jorge_Drexler"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/27th_Latin_GRAMMY_Awards_-_Red_Carpet_0127_-Jorge_Drexler.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "anita-mui",
+    "name": "Anita Mui",
+    "category": "singers",
+    "profession": "Singer and Actress",
+    "industry": "Cantopop and Hong Kong Cinema",
+    "country": "Hong Kong",
+    "birthDate": "1963-10-10",
+    "birthPlace": "Mong Kok, British Hong Kong",
+    "languages": [
+      "Cantonese",
+      "Mandarin"
+    ],
+    "nickname": "Madonna of the East",
+    "bio": "Anita Mui Yim-fong was a Hong Kong singer and actress who made major contributions to Cantopop. She won the first New Talent Singing Awards in 1982 and achieved major success with her 1985 album Bad Girl. She also starred in more than 40 films, including Rouge and The Heroic Trio. She died of cervical cancer in 2003 at the age of 40.",
+    "famousWorks": [
+      {
+        "year": 1985,
+        "title": "Bad Girl"
+      },
+      {
+        "year": 1988,
+        "title": "Rouge"
+      },
+      {
+        "year": 1993,
+        "title": "The Heroic Trio"
+      },
+      {
+        "year": 2002,
+        "title": "July Rhapsody"
+      }
+    ],
+    "awards": [
+      "Hong Kong Film Award for Best Actress for Rouge (1989)",
+      "RTHK Golden Needle Award (1998)"
+    ],
+    "faq": [
+      {
+        "q": "What was Anita Mui’s best-selling album?",
+        "a": "Her 1985 album Bad Girl sold over 400,000 copies in Hong Kong."
+      }
+    ],
+    "related": [
+      "jackie-chan",
+      "bruce-lee",
+      "tony-leung-chiu-wai"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anita_Mui"
+    ],
+    "image": "/avatars/placeholder.svg",
+    "imageCredit": "No free image available",
+    "deathDate": "2003-12-30"
+  },
+  {
+    "slug": "siti-nurhaliza",
+    "name": "Siti Nurhaliza",
+    "category": "singers",
+    "profession": "Singer, Songwriter and Actress",
+    "industry": "Music",
+    "country": "Malaysia",
+    "birthDate": "1979-01-11",
+    "birthPlace": "Kampung Awah, Temerloh, Pahang, Malaysia",
+    "languages": [
+      "Malay",
+      "English"
+    ],
+    "nickname": "Biduanita Negara",
+    "bio": "Siti Nurhaliza binti Tarudin is a Malaysian singer, songwriter and actress who debuted at age 16 after winning the singing competition Bintang HMI in 1995. Her self-titled debut album was released in 1996 and sold over 800,000 copies in Malaysia. She is one of the best-selling recording artists in Malaysian history, with over six million album copies sold. In 2024 she was named Biduanita Negara, or National Songstress, at the National Arts Awards.",
+    "famousWorks": [
+      {
+        "year": 1996,
+        "title": "Siti Nurhaliza I"
+      },
+      {
+        "year": 1997,
+        "title": "Cindai"
+      },
+      {
+        "year": 2006,
+        "title": "Transkripsi"
+      },
+      {
+        "year": 2008,
+        "title": "Lentera Timur"
+      }
+    ],
+    "awards": [
+      "Biduanita Negara (National Songstress) (2024)"
+    ],
+    "faq": [
+      {
+        "q": "How did Siti Nurhaliza debut?",
+        "a": "She won the singing competition Bintang HMI in 1995 at age 16."
+      }
+    ],
+    "related": [
+      "yuna",
+      "michelle-yeoh",
+      "nicol-david"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Siti_Nurhaliza"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Siti_Nurhaliza_at_Siti_Nurhaliza%27s_30th_Anniversary_Event_03_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "yuna",
+    "name": "Yuna",
+    "category": "singers",
+    "profession": "Singer-Songwriter",
+    "industry": "Music",
+    "country": "Malaysia",
+    "birthDate": "1986-11-14",
+    "birthPlace": "Alor Setar, Kedah, Malaysia",
+    "languages": [
+      "Malay",
+      "English"
+    ],
+    "nickname": "Yuna",
+    "bio": "Yuna, born Yunalis binti Mat Zara’ai, is a Malaysian singer-songwriter born in Kedah and raised in Perlis and Selangor. She began writing songs at age 14 and made her recorded debut in Malaysia in 2008 with a self-titled EP. She is best known internationally for her collaboration with Usher on the single Crush, which peaked at number 3 on the US Billboard Adult R&B chart. Her 2016 album Chapters ranked among Billboard’s Best R&B Albums of 2016.",
+    "famousWorks": [
+      {
+        "year": 2010,
+        "title": "Decorate"
+      },
+      {
+        "year": 2012,
+        "title": "Yuna"
+      },
+      {
+        "year": 2013,
+        "title": "Nocturnal"
+      },
+      {
+        "year": 2016,
+        "title": "Chapters"
+      }
+    ],
+    "awards": [
+      "Anugerah Industri Muzik New Artist of the Year (2010)"
+    ],
+    "faq": [
+      {
+        "q": "Which Yuna song features Usher?",
+        "a": "Her breakout single Crush is a collaboration with Usher."
+      }
+    ],
+    "related": [
+      "siti-nurhaliza",
+      "michelle-yeoh",
+      "nicol-david"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yuna_(Malaysian_singer)"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Yuna_%28singer%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "rahat-fateh-ali-khan",
+    "name": "Rahat Fateh Ali Khan",
+    "category": "singers",
+    "profession": "Singer and Musician",
+    "industry": "Music",
+    "country": "Pakistan",
+    "birthDate": "1974-12-09",
+    "birthPlace": "Lyallpur, Punjab, Pakistan",
+    "languages": [
+      "Punjabi",
+      "Urdu"
+    ],
+    "nickname": "Tipu",
+    "bio": "Rahat Fateh Ali Khan is a Pakistani singer, primarily of Qawwali, a form of Sufi devotional music. He is the son of Farrukh Fateh Ali Khan, grandson of Fateh Ali Khan and nephew of Nusrat Fateh Ali Khan, who trained him in Qawwali from age seven. He made his Bollywood playback singing debut with Mann Ki Lagan from the 2003 film Paap and is also known as a playback singer in Hindi cinema and the Pakistan film industry. In 2014 he became the first Pakistani to perform at a Nobel Prize concert.",
+    "famousWorks": [
+      {
+        "year": 2003,
+        "title": "Mann Ki Lagan"
+      },
+      {
+        "year": 2008,
+        "title": "Teri Ore"
+      },
+      {
+        "year": 2010,
+        "title": "Dil To Bachcha Hai Ji"
+      },
+      {
+        "year": 2014,
+        "title": "Zaroori Tha"
+      }
+    ],
+    "awards": [
+      "Filmfare Award for Best Male Playback Singer (2011)"
+    ],
+    "faq": [
+      {
+        "q": "Who trained Rahat Fateh Ali Khan in Qawwali?",
+        "a": "His uncle Nusrat Fateh Ali Khan trained him from age seven."
+      }
+    ],
+    "related": [
+      "nusrat-fateh-ali-khan",
+      "atif-aslam",
+      "imran-khan"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rahat_Fateh_Ali_Khan"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Rahat_Fateh_Ali_Khan_in_2024.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

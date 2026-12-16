@@ -596,5 +596,59 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Rafael_Nadal_en_2024_%28cropped%29.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "lee-chong-wei",
+    "name": "Lee Chong Wei",
+    "category": "athletes",
+    "profession": "Former Professional Badminton Player",
+    "industry": "Badminton",
+    "country": "Malaysia",
+    "birthDate": "1982-10-21",
+    "birthPlace": "Bagan Serai, Perak, Malaysia",
+    "languages": [
+      "Malay",
+      "English"
+    ],
+    "nickname": "Lee Chong Wei",
+    "bio": "Lee Chong Wei is a Malaysian former professional badminton player who competed in men’s singles. He was ranked world number one for a record 349 weeks, including 199 consecutive weeks from 2008 to 2012. He won Olympic silver medals in 2008, 2012 and 2016, becoming Malaysia’s most successful Olympian. He retired on 13 June 2019 after struggling to return to full fitness following a nose cancer diagnosis.",
+    "famousWorks": [
+      {
+        "year": 2008,
+        "title": "Olympic men’s singles silver medal, Beijing"
+      },
+      {
+        "year": 2010,
+        "title": "All England Open title"
+      },
+      {
+        "year": 2012,
+        "title": "Olympic men’s singles silver medal, London"
+      },
+      {
+        "year": 2016,
+        "title": "Olympic men’s singles silver medal, Rio de Janeiro"
+      }
+    ],
+    "awards": [
+      "Olympic silver medals (2008, 2012, 2016)",
+      "BWF Badminton Hall of Fame inductee (2023)"
+    ],
+    "faq": [
+      {
+        "q": "How many Olympic silver medals did Lee Chong Wei win?",
+        "a": "He won three, in 2008, 2012 and 2016."
+      }
+    ],
+    "related": [
+      "nicol-david",
+      "michelle-yeoh",
+      "jimmy-choo"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lee_Chong_Wei"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Lee_Chong_Wei_in_the_2012_Summer_Olympics_%283to4_portrait%29.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

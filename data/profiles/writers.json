@@ -487,5 +487,163 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Hakim_Omar_Khayam_-_panoramio.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "eduardo-galeano",
+    "name": "Eduardo Galeano",
+    "category": "writers",
+    "profession": "Writer and Journalist",
+    "industry": "Literature and Journalism",
+    "country": "Uruguay",
+    "birthDate": "1940-09-03",
+    "birthPlace": "Montevideo, Uruguay",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Eduardo Galeano",
+    "bio": "Eduardo Germán María Hughes Galeano was a Uruguayan journalist, writer and novelist born in Montevideo in 1940. His best-known works are Open Veins of Latin America (1971) and Memory of Fire (1982–1986). After a military coup in Uruguay in 1973 he was imprisoned and later forced into exile, first in Argentina and then in Spain. He returned to Montevideo in 1985 and died there on 13 April 2015.",
+    "famousWorks": [
+      {
+        "year": 1971,
+        "title": "Open Veins of Latin America"
+      },
+      {
+        "year": 1978,
+        "title": "Days and Nights of Love and War"
+      },
+      {
+        "year": 1982,
+        "title": "Memory of Fire"
+      },
+      {
+        "year": 1995,
+        "title": "Football in Sun and Shadow"
+      }
+    ],
+    "awards": [
+      "Stig Dagerman Prize (2010)"
+    ],
+    "faq": [
+      {
+        "q": "What is Eduardo Galeano’s best-known book?",
+        "a": "Open Veins of Latin America, published in 1971."
+      }
+    ],
+    "related": [
+      "mario-benedetti",
+      "china-zorrilla",
+      "pablo-cuevas"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eduardo_Galeano"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Eduardo_Galeano_ltk_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "deathDate": "2015-04-13"
+  },
+  {
+    "slug": "mario-benedetti",
+    "name": "Mario Benedetti",
+    "category": "writers",
+    "profession": "Journalist, Novelist and Poet",
+    "industry": "Literature and Journalism",
+    "country": "Uruguay",
+    "birthDate": "1920-09-14",
+    "birthPlace": "Paso de los Toros, Uruguay",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Mario Benedetti",
+    "bio": "Mario Benedetti Farrugia was a Uruguayan journalist, novelist and poet and a member of the Generación del 45. He published more than 80 books, and in 1960 published La tregua (The Truce), which became his best-known novel. From 1973 to 1985, during Uruguay’s civic-military dictatorship, he lived in exile before returning to Uruguay in March 1985. He died in Montevideo on 17 May 2009.",
+    "famousWorks": [
+      {
+        "year": 1949,
+        "title": "Esta mañana"
+      },
+      {
+        "year": 1956,
+        "title": "Poemas de oficina"
+      },
+      {
+        "year": 1960,
+        "title": "La tregua (The Truce)"
+      },
+      {
+        "year": 1982,
+        "title": "Primavera con esquina rota"
+      }
+    ],
+    "awards": [
+      "Premio Reina Sofía de Poesía Iberoamericana (1999)",
+      "Menéndez Pelayo International Prize (2005)"
+    ],
+    "faq": [
+      {
+        "q": "What is Mario Benedetti’s best-known novel?",
+        "a": "La tregua (The Truce), published in 1960."
+      }
+    ],
+    "related": [
+      "eduardo-galeano",
+      "china-zorrilla",
+      "pablo-cuevas"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mario_Benedetti"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Mario_Benedetti%2C_1981.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "deathDate": "2009-05-17"
+  },
+  {
+    "slug": "malala-yousafzai",
+    "name": "Malala Yousafzai",
+    "category": "writers",
+    "profession": "Activist for Female Education and Author",
+    "industry": "Education Activism and Publishing",
+    "country": "Pakistan",
+    "birthDate": "1997-07-12",
+    "birthPlace": "Mingora, Pakistan",
+    "languages": [
+      "Pashto",
+      "Urdu",
+      "English"
+    ],
+    "nickname": "Malala",
+    "bio": "Malala Yousafzai is a Pakistani activist for female education who advocates for the education of women and children, beginning in her native Swat district. In early 2009 she wrote a BBC Urdu blog under the pseudonym Gul Makai about life during the Taliban occupation of Swat. She survived being shot by a Taliban gunman on 9 October 2012 and later co-founded the Malala Fund. In 2014, at age 17, she became the youngest Nobel Prize laureate in history when she received the Nobel Peace Prize.",
+    "famousWorks": [
+      {
+        "year": 2013,
+        "title": "I Am Malala"
+      },
+      {
+        "year": 2017,
+        "title": "Malala’s Magic Pencil"
+      },
+      {
+        "year": 2019,
+        "title": "We Are Displaced"
+      }
+    ],
+    "awards": [
+      "Nobel Peace Prize (2014)",
+      "Sakharov Prize (2013)"
+    ],
+    "faq": [
+      {
+        "q": "What pseudonym did Malala Yousafzai use for her BBC blog?",
+        "a": "She wrote under the pseudonym Gul Makai."
+      }
+    ],
+    "related": [
+      "imran-khan",
+      "wasim-akram",
+      "babar-azam"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Malala_Yousafzai"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Malala_Yousafzai.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

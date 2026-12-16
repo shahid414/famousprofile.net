@@ -1832,5 +1832,52 @@
     ],
     "image": "/avatars/subrahmanyan-chandrasekhar.jpg",
     "imageCredit": "Wikimedia Commons / University of Chicago (1983)"
+  },
+  {
+    "slug": "abdus-salam",
+    "name": "Abdus Salam",
+    "category": "scientists",
+    "profession": "Theoretical Physicist",
+    "industry": "Science and Physics",
+    "country": "Pakistan",
+    "birthDate": "1926-01-29",
+    "birthPlace": "Jhang, Punjab, British India",
+    "languages": [
+      "Urdu",
+      "English"
+    ],
+    "nickname": "Abdus Salam",
+    "bio": "Mohammad Abdus Salam was a Pakistani theoretical physicist and Nobel laureate. He shared the 1979 Nobel Prize in Physics with Steven Weinberg and Sheldon Glashow for contributions to the theory of the unified weak and electromagnetic interaction, including prediction of the weak neutral current. He advised Pakistan’s Ministry of Science and Technology from 1960 to 1974 and was the founding director of the Space and Upper Atmosphere Research Commission. His notable work also included the Pati-Salam model, proposed with Jogesh Pati in 1974.",
+    "famousWorks": [
+      {
+        "year": 1964,
+        "title": "Electromagnetic and weak interactions"
+      },
+      {
+        "year": 1974,
+        "title": "Pati-Salam model"
+      }
+    ],
+    "awards": [
+      "Nobel Prize in Physics (1979)",
+      "Copley Medal (1990)"
+    ],
+    "faq": [
+      {
+        "q": "For what did Abdus Salam share the Nobel Prize?",
+        "a": "Contributions to the unified weak and electromagnetic interaction theory, including prediction of the weak neutral current."
+      }
+    ],
+    "related": [
+      "imran-khan",
+      "wasim-akram",
+      "babar-azam"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abdus_Salam"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Abdus_Salam_1987.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "deathDate": "1996-11-21"
   }
 ]

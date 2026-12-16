@@ -2438,5 +2438,121 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Ali_Daei%2C_Saipa_vs._Al-Rayyan_pre-match_conference.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "federico-valverde",
+    "name": "Federico Valverde",
+    "category": "footballers",
+    "profession": "Professional Footballer (Midfielder)",
+    "industry": "Professional Football (Soccer)",
+    "country": "Uruguay",
+    "birthDate": "1998-07-22",
+    "birthPlace": "Montevideo, Uruguay",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Halcón",
+    "bio": "Federico Santiago Valverde Dipetta is a Uruguayan professional footballer who plays as a midfielder for Real Madrid and the Uruguay national team. He began his professional career with Peñarol in 2015, winning the Uruguayan Primera División in his first season, before joining Real Madrid in 2016. He made his senior international debut for Uruguay in 2017 and has represented his country at Copa América tournaments and the FIFA World Cup.",
+    "famousWorks": [
+      {
+        "year": 2016,
+        "title": "Uruguayan Primera División with Peñarol"
+      },
+      {
+        "year": 2020,
+        "title": "La Liga with Real Madrid"
+      },
+      {
+        "year": 2022,
+        "title": "UEFA Champions League with Real Madrid"
+      },
+      {
+        "year": 2024,
+        "title": "UEFA Champions League with Real Madrid"
+      }
+    ],
+    "awards": [
+      "FIFA U-20 World Cup Silver Ball (2017)",
+      "La Liga Player of the Month (September 2022)",
+      "FIFA Club World Cup Silver Ball (2022)"
+    ],
+    "faq": [
+      {
+        "q": "Which clubs has Federico Valverde played for?",
+        "a": "Peñarol, Real Madrid and a loan spell at Deportivo La Coruña."
+      },
+      {
+        "q": "What is Federico Valverde known for at Real Madrid?",
+        "a": "His energy, long-range shooting and versatility in midfield."
+      }
+    ],
+    "related": [
+      "luis-suarez",
+      "edinson-cavani",
+      "diego-forlan"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Federico_Valverde"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Federico_Valverde_2021_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "darwin-nunez",
+    "name": "Darwin Núñez",
+    "category": "footballers",
+    "profession": "Professional Footballer (Striker)",
+    "industry": "Professional Football (Soccer)",
+    "country": "Uruguay",
+    "birthDate": "1999-06-24",
+    "birthPlace": "Artigas, Uruguay",
+    "languages": [
+      "Spanish",
+      "Portuguese"
+    ],
+    "nickname": "La Pantera",
+    "bio": "Darwin Gabriel Núñez Ribeiro is a Uruguayan professional footballer who plays as a striker for the Uruguay national team. He came through Peñarol’s youth academy and was promoted to the first team in 2017, later playing for Almería, Benfica and Liverpool. At Benfica he won the Bola de Prata as Primeira Liga top scorer in 2021–22 with 26 goals in 28 games. He scored on his senior international debut for Uruguay against Peru in 2019.",
+    "famousWorks": [
+      {
+        "year": 2017,
+        "title": "Uruguayan Primera División with Peñarol"
+      },
+      {
+        "year": 2022,
+        "title": "FA Community Shield with Liverpool"
+      },
+      {
+        "year": 2024,
+        "title": "EFL Cup with Liverpool"
+      },
+      {
+        "year": 2025,
+        "title": "Premier League with Liverpool"
+      }
+    ],
+    "awards": [
+      "Primeira Liga Player of the Year (2021–22)",
+      "Primeira Liga Top Scorer (2021–22)"
+    ],
+    "faq": [
+      {
+        "q": "What position does Darwin Núñez play?",
+        "a": "He plays as a striker."
+      },
+      {
+        "q": "Where did Darwin Núñez win the top scorer award?",
+        "a": "At Benfica in Portugal’s Primeira Liga in 2021–22."
+      }
+    ],
+    "related": [
+      "luis-suarez",
+      "edinson-cavani",
+      "diego-forlan"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwin_N%C3%BA%C3%B1ez"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Darwin_N%C3%BA%C3%B1ez_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]
