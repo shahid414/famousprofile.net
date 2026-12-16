@@ -842,5 +842,61 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Angela_Merkel_2019_cropped.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "michael-collins",
+    "name": "Michael Collins",
+    "category": "politicians",
+    "profession": "Revolutionary Leader and Politician",
+    "industry": "Irish Independence and Politics",
+    "country": "Ireland",
+    "birthDate": "1890-10-16",
+    "deathDate": "1922-08-22",
+    "birthPlace": "Woodfield, County Cork, Ireland",
+    "languages": [
+      "English",
+      "Irish"
+    ],
+    "nickname": "The Big Fellow",
+    "bio": "Michael Collins was an Irish revolutionary, soldier and politician who was a leading figure in the early-20th-century struggle for Irish independence. During the War of Independence he was Director of Intelligence of the Irish Republican Army and served as Minister for Finance in the government of the Irish Republic. He was Chairman of the Provisional Government of the Irish Free State from January 1922 and commander-in-chief of the National Army from July 1922 until he was killed in an ambush at Beal na Blath, County Cork, during the Irish Civil War.",
+    "famousWorks": [
+      {
+        "year": 1919,
+        "title": "Minister for Finance of the Irish Republic"
+      },
+      {
+        "year": 1921,
+        "title": "Signatory of the Anglo-Irish Treaty"
+      },
+      {
+        "year": 1922,
+        "title": "Chairman of the Provisional Government of the Irish Free State"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "When was Michael Collins born?",
+        "a": "Michael Collins was born on 16 October 1890 at Woodfield, County Cork, Ireland."
+      },
+      {
+        "q": "How did Michael Collins die?",
+        "a": "He was killed in an ambush at Beal na Blath, County Cork, on 22 August 1922 during the Irish Civil War."
+      },
+      {
+        "q": "What role did Michael Collins play in Irish independence?",
+        "a": "He was Director of Intelligence of the IRA during the War of Independence and later Chairman of the Provisional Government of the Irish Free State."
+      }
+    ],
+    "related": [
+      "w-b-yeats",
+      "oscar-wilde",
+      "james-joyce"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Collins_(Irish_leader)"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Michael_Collins.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

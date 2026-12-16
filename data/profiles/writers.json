@@ -1135,5 +1135,187 @@
     "deathDate": "1321",
     "birthDateDisplay": "c. 1265 (exact date unknown)",
     "deathDateDisplay": "September 1321 (traditionally 14 September)"
+  },
+  {
+    "slug": "samuel-beckett",
+    "name": "Samuel Beckett",
+    "category": "writers",
+    "profession": "Playwright, Novelist and Poet",
+    "industry": "Literature and Theatre",
+    "country": "Ireland",
+    "birthDate": "1906-04-13",
+    "deathDate": "1989-12-22",
+    "birthPlace": "Foxrock, Dublin, Ireland",
+    "languages": [
+      "English",
+      "French"
+    ],
+    "nickname": "",
+    "bio": "Samuel Barclay Beckett was an Irish playwright, novelist and poet who wrote in both English and French. He is best known for the tragicomedy Waiting for Godot and is widely regarded as one of the most influential writers of the 20th century, credited with transforming modern theatre. He received the Nobel Prize in Literature in 1969.",
+    "famousWorks": [
+      {
+        "year": 1938,
+        "title": "Murphy"
+      },
+      {
+        "year": 1951,
+        "title": "Molloy"
+      },
+      {
+        "year": 1953,
+        "title": "Waiting for Godot"
+      },
+      {
+        "year": 1957,
+        "title": "Endgame"
+      },
+      {
+        "year": 1961,
+        "title": "Happy Days"
+      }
+    ],
+    "awards": [
+      "Nobel Prize in Literature (1969)",
+      "Prix International (1961)"
+    ],
+    "faq": [
+      {
+        "q": "What is Samuel Beckett's most famous play?",
+        "a": "His most famous play is Waiting for Godot, first performed in 1953."
+      },
+      {
+        "q": "When did Samuel Beckett win the Nobel Prize?",
+        "a": "He received the Nobel Prize in Literature in 1969."
+      },
+      {
+        "q": "Where was Samuel Beckett born?",
+        "a": "He was born on 13 April 1906 in Foxrock, Dublin, Ireland."
+      }
+    ],
+    "related": [
+      "james-joyce",
+      "w-b-yeats",
+      "oscar-wilde"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Samuel_Beckett",
+      "https://www.nobelprize.org/prizes/literature/1969/beckett/facts/"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Samuel_Beckett%2C_Pic%2C_1_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "bram-stoker",
+    "name": "Bram Stoker",
+    "category": "writers",
+    "profession": "Author and Theatre Manager",
+    "industry": "Literature",
+    "country": "Ireland",
+    "birthDate": "1847-11-08",
+    "deathDate": "1912-04-20",
+    "birthPlace": "Clontarf, Dublin, Ireland",
+    "languages": [
+      "English"
+    ],
+    "nickname": "Bram",
+    "bio": "Abraham Stoker, known as Bram Stoker, was an Irish writer, theatre manager, journalist and barrister. He was the author of the Gothic horror novel Dracula (1897) and the creator of the fictional character Count Dracula, one of the most famous figures in popular culture.",
+    "famousWorks": [
+      {
+        "year": 1890,
+        "title": "The Snake's Pass"
+      },
+      {
+        "year": 1897,
+        "title": "Dracula"
+      },
+      {
+        "year": 1903,
+        "title": "The Jewel of Seven Stars"
+      },
+      {
+        "year": 1911,
+        "title": "The Lair of the White Worm"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "What is Bram Stoker famous for?",
+        "a": "He is famous for the Gothic horror novel Dracula, published in 1897."
+      },
+      {
+        "q": "Where was Bram Stoker born?",
+        "a": "He was born on 8 November 1847 in Clontarf, Dublin, Ireland."
+      }
+    ],
+    "related": [
+      "oscar-wilde",
+      "w-b-yeats",
+      "james-joyce"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bram_Stoker"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Bram_Stoker_1906.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "george-bernard-shaw",
+    "name": "George Bernard Shaw",
+    "category": "writers",
+    "profession": "Playwright and Critic",
+    "industry": "Literature and Theatre",
+    "country": "Ireland",
+    "birthDate": "1856-07-26",
+    "deathDate": "1950-11-02",
+    "birthPlace": "Portobello, Dublin, Ireland",
+    "languages": [
+      "English"
+    ],
+    "nickname": "Bernard Shaw",
+    "bio": "George Bernard Shaw, known at his insistence as Bernard Shaw, was an Irish playwright, critic, polemicist and political activist. He wrote more than sixty plays, including Man and Superman, Pygmalion and Saint Joan, and was the leading dramatist of his generation. He was awarded the Nobel Prize in Literature in 1925 and also won an Academy Award for the screenplay of Pygmalion.",
+    "famousWorks": [
+      {
+        "year": 1902,
+        "title": "Man and Superman"
+      },
+      {
+        "year": 1913,
+        "title": "Pygmalion"
+      },
+      {
+        "year": 1923,
+        "title": "Saint Joan"
+      }
+    ],
+    "awards": [
+      "Nobel Prize in Literature (1925)",
+      "Academy Award for Best Adapted Screenplay (Pygmalion, 1939)"
+    ],
+    "faq": [
+      {
+        "q": "When did George Bernard Shaw win the Nobel Prize?",
+        "a": "He was awarded the Nobel Prize in Literature in 1925."
+      },
+      {
+        "q": "What is George Bernard Shaw's most famous play?",
+        "a": "His most famous play is Pygmalion, first performed in 1913 and later adapted into the musical My Fair Lady."
+      },
+      {
+        "q": "Where was George Bernard Shaw born?",
+        "a": "He was born on 26 July 1856 in Portobello, Dublin, Ireland."
+      }
+    ],
+    "related": [
+      "oscar-wilde",
+      "w-b-yeats",
+      "samuel-beckett"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Bernard_Shaw",
+      "https://www.nobelprize.org/prizes/literature/1925/shaw/facts/"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/George_Bernard_Shaw.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

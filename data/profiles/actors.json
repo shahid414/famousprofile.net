@@ -3723,5 +3723,67 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Monica_Bellucci_at_%22Kettic%C3%A8%22_photocall_during_the_79th_Locarno_Film_Festival_2_%28cropped%29.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "paul-mescal",
+    "name": "Paul Mescal",
+    "category": "actors",
+    "profession": "Actor",
+    "industry": "Film and Television",
+    "country": "Ireland",
+    "birthDate": "1996-02-02",
+    "birthPlace": "Dublin, Ireland",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Paul Colm Michael Mescal is an Irish actor. Born in Dublin and raised in Maynooth, County Kildare, he studied acting at The Lir Academy. His breakthrough came with the leading role of Connell Waldron in the BBC/Hulu miniseries Normal People (2020), which earned him the BAFTA Television Award for Best Actor. His performance in Aftersun (2022) earned him an Academy Award nomination for Best Actor, and he won a Laurence Olivier Award for A Streetcar Named Desire on stage.",
+    "famousWorks": [
+      {
+        "year": 2020,
+        "title": "Normal People"
+      },
+      {
+        "year": 2022,
+        "title": "Aftersun"
+      },
+      {
+        "year": 2023,
+        "title": "All of Us Strangers"
+      },
+      {
+        "year": 2024,
+        "title": "Gladiator II"
+      }
+    ],
+    "awards": [
+      "BAFTA Television Award for Best Actor (Normal People, 2021)",
+      "Laurence Olivier Award for Best Actor (A Streetcar Named Desire, 2023)",
+      "Academy Award nomination for Best Actor (Aftersun)"
+    ],
+    "faq": [
+      {
+        "q": "What made Paul Mescal famous?",
+        "a": "His breakthrough role was Connell Waldron in the 2020 miniseries Normal People, which won him the BAFTA Television Award for Best Actor."
+      },
+      {
+        "q": "When was Paul Mescal born?",
+        "a": "He was born on 2 February 1996 in Dublin, Ireland, and raised in Maynooth, County Kildare."
+      },
+      {
+        "q": "Has Paul Mescal been nominated for an Oscar?",
+        "a": "Yes. He received an Academy Award nomination for Best Actor for Aftersun (2022)."
+      }
+    ],
+    "related": [
+      "saoirse-ronan",
+      "cillian-murphy",
+      "liam-neeson"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paul_Mescal"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Paul_Mescal_at_the_Toronto_International_Film_Festival_in_2025_2_%28cropped_2%29.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]
