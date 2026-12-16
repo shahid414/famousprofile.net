@@ -10,6 +10,9 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import CategoryIcon from "@/components/CategoryIcon";
 import SearchBar from "@/components/SearchBar";
 import { Sparkles } from "lucide-react";
+import Link from "next/link";
+import { categoryContent } from "@/lib/categoryContent";
+import { countryToSlug } from "@/lib/data";
 
 interface Props {
   params: {
@@ -50,6 +53,8 @@ export default function CategoryPage({ params }: Props) {
   }
 
   const profiles = getProfilesByCategory(category.slug);
+  const content = categoryContent[category.slug];
+  const countries = Array.from(new Set(profiles.map((profile) => profile.country).filter(Boolean)));
 
   return (
     <div className="space-y-8">
@@ -106,6 +111,63 @@ export default function CategoryPage({ params }: Props) {
 
       {/* Interactive Profile Filter View */}
       <CategoryFilterView profiles={profiles} />
+      {content && (
+        <section className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 md:p-10 shadow-sm space-y-8">
+          <div className="space-y-4 max-w-3xl">
+            <h2 className="text-2xl font-bold text-slate-900 dark:text-white">About {category.title}</h2>
+            {content.intro.map((paragraph) => (
+              <p key={paragraph} className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">{paragraph}</p>
+            ))}
+          </div>
+
+          <div className="space-y-3 max-w-3xl">
+            <h2 className="text-2xl font-bold text-slate-900 dark:text-white">Notable Profiles in This Category</h2>
+            <ul className="space-y-3">
+              {profiles.map((profile) => (
+                <li key={profile.slug} className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+                  <Link href={`/people/${profile.slug}`} className="font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">{profile.name}</Link>
+                  {" — "}{profile.profession} from {profile.country}.
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-6">
+            <div className="space-y-3">
+              <h2 className="text-xl font-bold text-slate-900 dark:text-white">What This Category Covers</h2>
+              <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">{content.covers}</p>
+            </div>
+            <div className="space-y-3">
+              <h2 className="text-xl font-bold text-slate-900 dark:text-white">How Profiles Are Selected</h2>
+              <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">{content.selection}</p>
+            </div>
+          </div>
+
+          {countries.length > 0 && (
+            <div className="space-y-3">
+              <h2 className="text-xl font-bold text-slate-900 dark:text-white">Explore by Country</h2>
+              <div className="flex flex-wrap gap-2">
+                {countries.map((country) => (
+                  <Link key={country} href={`/countries/${countryToSlug(country)}`} className="px-3 py-1.5 rounded-lg bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-400 text-sm font-semibold hover:underline">
+                    Famous people from {country}
+                  </Link>
+                ))}
+              </div>
+            </div>
+          )}
+
+          <div className="space-y-4 max-w-3xl">
+            <h2 className="text-2xl font-bold text-slate-900 dark:text-white">{category.title} FAQs</h2>
+            {content.faqs.map((faq) => (
+              <div key={faq.question} className="space-y-1">
+                <h3 className="font-semibold text-slate-900 dark:text-white">{faq.question}</h3>
+                <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">{faq.answer}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
     </div>
   );
 }
