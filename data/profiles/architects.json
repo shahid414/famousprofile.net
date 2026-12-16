@@ -127,5 +127,113 @@
     ],
     "image": "/avatars/frank-lloyd-wright.jpg",
     "imageCredit": "Wikimedia Commons / Frank Lloyd Wright"
+  },
+  {
+    "slug": "antoni-gaudi",
+    "name": "Antoni Gaudí",
+    "category": "architects",
+    "profession": "Architect and Designer",
+    "industry": "Architecture",
+    "country": "Spain",
+    "birthDate": "1852-06-25",
+    "deathDate": "1926-06-10",
+    "birthPlace": "Reus, Catalonia, Spain",
+    "languages": [
+      "Catalan",
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Antoni Gaudí i Cornet was a Spanish architect and designer, widely known as the greatest exponent of Catalan Modernisme. Gaudí's works have a highly individual style, with most located in Barcelona, including the Sagrada Família basilica, Park Güell, Casa Batlló and Casa Milà. Several of his works are UNESCO World Heritage Sites, and the Sagrada Família remains under construction more than a century after it began.",
+    "famousWorks": [
+      {
+        "year": 1906,
+        "title": "Casa Batlló, Barcelona"
+      },
+      {
+        "year": 1910,
+        "title": "Casa Milà (La Pedrera), Barcelona"
+      },
+      {
+        "year": 1914,
+        "title": "Park Güell, Barcelona"
+      }
+    ],
+    "awards": [
+      "Works inscribed as UNESCO World Heritage Sites"
+    ],
+    "faq": [
+      {
+        "q": "What is Antoni Gaudí's most famous building?",
+        "a": "His most famous work is the Sagrada Família basilica in Barcelona."
+      },
+      {
+        "q": "Where was Antoni Gaudí born?",
+        "a": "He was born on 25 June 1852 in Reus, Catalonia, Spain."
+      }
+    ],
+    "related": [
+      "penelope-cruz",
+      "rafael-nadal",
+      "pedro-almodovar"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Antoni_Gaudí"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Antoni_Gaudi_1878.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "alvaro-siza",
+    "name": "Álvaro Siza",
+    "category": "architects",
+    "profession": "Architect",
+    "industry": "Architecture",
+    "country": "Portugal",
+    "birthDate": "1933-06-25",
+    "birthPlace": "Matosinhos, Portugal",
+    "languages": [
+      "Portuguese",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Álvaro Joaquim de Melo Siza Vieira is a Portuguese architect and architectural educator, known internationally as Álvaro Siza. His early works, such as the Leça Swimming Pools, responded closely to their coastal landscape. He received the Pritzker Prize in 1992 and designed buildings including the Serralves Museum in Porto and the Portuguese Pavilion for Expo 98 in Lisbon.",
+    "famousWorks": [
+      {
+        "year": 1966,
+        "title": "Leça Swimming Pools"
+      },
+      {
+        "year": 1998,
+        "title": "Portuguese Pavilion, Expo 98, Lisbon"
+      },
+      {
+        "year": 1999,
+        "title": "Serralves Museum, Porto"
+      }
+    ],
+    "awards": [
+      "Pritzker Prize (1992)",
+      "RIBA Royal Gold Medal (2009)"
+    ],
+    "faq": [
+      {
+        "q": "When did Álvaro Siza win the Pritzker Prize?",
+        "a": "He received the Pritzker Prize in 1992."
+      },
+      {
+        "q": "Where was Álvaro Siza born?",
+        "a": "He was born on 25 June 1933 in Matosinhos, Portugal."
+      }
+    ],
+    "related": [
+      "antonio-guterres",
+      "jose-saramago",
+      "fernando-pessoa"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Álvaro_Siza_Vieira"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Siza_Vieira_na_Exponor.JPG",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

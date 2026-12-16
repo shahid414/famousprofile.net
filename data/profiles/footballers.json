@@ -2554,5 +2554,107 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Darwin_N%C3%BA%C3%B1ez_%28cropped%29.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "eusebio",
+    "name": "Eusébio",
+    "category": "footballers",
+    "profession": "Professional Footballer (Striker)",
+    "industry": "Professional Football (Soccer)",
+    "country": "Portugal",
+    "birthDate": "1942-01-25",
+    "deathDate": "2014-01-05",
+    "birthPlace": "Lourenço Marques, Mozambique",
+    "languages": [
+      "Portuguese"
+    ],
+    "nickname": "Black Panther",
+    "bio": "Eusébio da Silva Ferreira, nicknamed the Black Panther, was a Portuguese footballer who played as a striker. He is considered one of the greatest players of all time and spent most of his career at Benfica, winning the European Cup in 1962. He was the top scorer at the 1966 World Cup, where Portugal finished third, and won the Ballon d'Or in 1965.",
+    "famousWorks": [
+      {
+        "year": 1962,
+        "title": "European Cup with Benfica"
+      },
+      {
+        "year": 1966,
+        "title": "World Cup Golden Boot, England"
+      }
+    ],
+    "awards": [
+      "Ballon d'Or (1965)",
+      "European Golden Shoe (1968, 1973)"
+    ],
+    "faq": [
+      {
+        "q": "When did Eusébio win the Ballon d'Or?",
+        "a": "He won the Ballon d'Or in 1965."
+      },
+      {
+        "q": "Which club is Eusébio most associated with?",
+        "a": "He spent most of his career at Benfica in Lisbon."
+      }
+    ],
+    "related": [
+      "cristiano-ronaldo",
+      "luis-figo",
+      "jose-mourinho"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eusébio"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Eusebio_en_1973.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "luis-figo",
+    "name": "Luís Figo",
+    "category": "footballers",
+    "profession": "Former Professional Footballer (Winger)",
+    "industry": "Professional Football (Soccer)",
+    "country": "Portugal",
+    "birthDate": "1972-11-04",
+    "birthPlace": "Lisbon, Portugal",
+    "languages": [
+      "Portuguese",
+      "Spanish",
+      "Italian",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Luís Filipe Madeira Caeiro Figo is a Portuguese former professional footballer who played as a winger for Sporting CP, Barcelona, Real Madrid and Inter Milan. He won 127 caps for Portugal and was part of the country's golden generation. His transfer from Barcelona to Real Madrid in 2000 was a world record at the time, and he won the Ballon d'Or that year.",
+    "famousWorks": [
+      {
+        "year": 2000,
+        "title": "Ballon d'Or"
+      },
+      {
+        "year": 2002,
+        "title": "UEFA Champions League with Real Madrid"
+      }
+    ],
+    "awards": [
+      "Ballon d'Or (2000)",
+      "FIFA World Player of the Year (2001)"
+    ],
+    "faq": [
+      {
+        "q": "When did Luís Figo win the Ballon d'Or?",
+        "a": "He won the Ballon d'Or in 2000."
+      },
+      {
+        "q": "Which clubs did Luís Figo play for?",
+        "a": "He played for Sporting CP, Barcelona, Real Madrid and Inter Milan."
+      }
+    ],
+    "related": [
+      "cristiano-ronaldo",
+      "eusebio",
+      "jose-mourinho"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luís_Figo"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Luis_Figo_2023.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

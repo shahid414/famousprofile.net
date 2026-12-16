@@ -472,5 +472,62 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/John_Woo_Cannes_2005.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "pedro-almodovar",
+    "name": "Pedro Almodóvar",
+    "category": "directors",
+    "profession": "Film Director and Screenwriter",
+    "industry": "Film",
+    "country": "Spain",
+    "birthDate": "1949-09-25",
+    "birthPlace": "Calzada de Calatrava, Spain",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Pedro Almodóvar Caballero is a Spanish film director, screenwriter and author. His films are distinguished by melodrama, irreverent humour, bold colour and glossy décor. He rose to international fame with Women on the Verge of a Nervous Breakdown and won Academy Awards for All About My Mother and Talk to Her, becoming Spain's most internationally recognised filmmaker.",
+    "famousWorks": [
+      {
+        "year": 1988,
+        "title": "Women on the Verge of a Nervous Breakdown"
+      },
+      {
+        "year": 1999,
+        "title": "All About My Mother"
+      },
+      {
+        "year": 2002,
+        "title": "Talk to Her"
+      },
+      {
+        "year": 2019,
+        "title": "Pain and Glory"
+      }
+    ],
+    "awards": [
+      "Academy Award for Best Foreign Language Film (All About My Mother, 1999)",
+      "Academy Award for Best Original Screenplay (Talk to Her, 2002)"
+    ],
+    "faq": [
+      {
+        "q": "How many Academy Awards has Pedro Almodóvar won?",
+        "a": "He has won two Academy Awards, for All About My Mother and Talk to Her."
+      },
+      {
+        "q": "Where was Pedro Almodóvar born?",
+        "a": "He was born on 25 September 1949 in Calzada de Calatrava, Spain."
+      }
+    ],
+    "related": [
+      "penelope-cruz",
+      "javier-bardem",
+      "antoni-gaudi"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pedro_Almodóvar"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Pedro_Almod%C3%B3var-69720_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

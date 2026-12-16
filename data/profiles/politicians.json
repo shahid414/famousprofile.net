@@ -456,5 +456,210 @@
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Oliver_Mark_-_Benazir_Bhutto%2C_Dubai_2006_%28cropped%29.jpg",
     "imageCredit": "Wikimedia Commons",
     "deathDate": "2007-12-27"
+  },
+  {
+    "slug": "pope-francis",
+    "name": "Pope Francis",
+    "category": "politicians",
+    "profession": "Pope and Head of the Catholic Church",
+    "industry": "Religion and Global Leadership",
+    "country": "Argentina",
+    "birthDate": "1936-12-17",
+    "deathDate": "2025-04-21",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish",
+      "Italian",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Pope Francis, born Jorge Mario Bergoglio in Buenos Aires, was head of the Catholic Church and sovereign of Vatican City from his election in 2013 until his death in 2025. He was the first Jesuit pope and the first pope from Latin America. Before his election he served as Archbishop of Buenos Aires, and his papacy emphasised care for the poor, dialogue and protection of the environment.",
+    "famousWorks": [
+      {
+        "year": 2013,
+        "title": "Evangelii Gaudium (apostolic exhortation)"
+      },
+      {
+        "year": 2015,
+        "title": "Laudato Si' (encyclical on the environment)"
+      },
+      {
+        "year": 2020,
+        "title": "Fratelli Tutti (encyclical on fraternity)"
+      }
+    ],
+    "awards": [
+      "Time Person of the Year (2013)"
+    ],
+    "faq": [
+      {
+        "q": "Where was Pope Francis born?",
+        "a": "Pope Francis was born Jorge Mario Bergoglio on 17 December 1936 in Buenos Aires, Argentina."
+      },
+      {
+        "q": "When did Pope Francis become pope?",
+        "a": "He was elected pope in March 2013 and served until his death on 21 April 2025."
+      }
+    ],
+    "related": [
+      "eva-peron",
+      "lionel-messi",
+      "jorge-luis-borges"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pope_Francis"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Pope_Francis_Korea_Haemi_Castle_19_%284x5_cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "che-guevara",
+    "name": "Che Guevara",
+    "category": "politicians",
+    "profession": "Revolutionary and Politician",
+    "industry": "Politics and Revolution",
+    "country": "Argentina",
+    "birthDate": "1928-06-14",
+    "deathDate": "1967-10-09",
+    "birthPlace": "Rosario, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Che",
+    "bio": "Ernesto 'Che' Guevara was an Argentine Marxist revolutionary, author and guerrilla leader. Trained as a physician, he travelled across South America in the early 1950s and later joined Fidel Castro's movement in Mexico. He became a major figure of the Cuban Revolution and held government posts in Cuba before leaving to support revolutionary movements abroad. He was captured and executed in Bolivia in 1967.",
+    "famousWorks": [
+      {
+        "year": 1961,
+        "title": "Guerrilla Warfare (book)"
+      },
+      {
+        "year": 1993,
+        "title": "The Motorcycle Diaries (published memoir)"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "Where was Che Guevara born?",
+        "a": "Che Guevara was born on 14 June 1928 in Rosario, Argentina."
+      },
+      {
+        "q": "What was Che Guevara's profession before the revolution?",
+        "a": "He trained and qualified as a physician."
+      }
+    ],
+    "related": [
+      "eva-peron",
+      "pope-francis",
+      "jorge-luis-borges"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Che_Guevara"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "desmond-tutu",
+    "name": "Desmond Tutu",
+    "category": "politicians",
+    "profession": "Anglican Bishop and Human Rights Activist",
+    "industry": "Religion and Human Rights",
+    "country": "South Africa",
+    "birthDate": "1931-10-07",
+    "deathDate": "2021-12-26",
+    "birthPlace": "Klerksdorp, South Africa",
+    "languages": [
+      "English",
+      "Xhosa",
+      "Afrikaans"
+    ],
+    "nickname": "",
+    "bio": "Desmond Mpilo Tutu was a South African Anglican bishop and theologian known for his work as an anti-apartheid and human rights activist. He served as Bishop of Johannesburg from 1985 to 1986 and Archbishop of Cape Town from 1986 to 1996. After apartheid he chaired South Africa's Truth and Reconciliation Commission, promoting forgiveness and national healing.",
+    "famousWorks": [
+      {
+        "year": 1984,
+        "title": "Nobel Peace Prize"
+      },
+      {
+        "year": 1995,
+        "title": "Chair of the Truth and Reconciliation Commission"
+      }
+    ],
+    "awards": [
+      "Nobel Peace Prize (1984)",
+      "Albert Schweitzer Prize for Humanitarianism (1986)"
+    ],
+    "faq": [
+      {
+        "q": "Why did Desmond Tutu win the Nobel Peace Prize?",
+        "a": "He received the 1984 Nobel Peace Prize for his non-violent opposition to apartheid in South Africa."
+      },
+      {
+        "q": "What commission did Desmond Tutu chair?",
+        "a": "He chaired South Africa's Truth and Reconciliation Commission after the end of apartheid."
+      }
+    ],
+    "related": [
+      "nelson-mandela",
+      "miriam-makeba",
+      "siya-kolisi"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Desmond_Tutu"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Archbishop-Tutu-medium.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "antonio-costa",
+    "name": "António Costa",
+    "category": "politicians",
+    "profession": "Politician",
+    "industry": "Politics",
+    "country": "Portugal",
+    "birthDate": "1961-07-17",
+    "birthPlace": "Lisbon, Portugal",
+    "languages": [
+      "Portuguese",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "António Luís Santos da Costa is a Portuguese lawyer and politician who has served as president of the European Council since 2024. He previously served as prime minister of Portugal from 2015 to 2024 and as secretary-general of the Socialist Party from 2014 to 2024. Earlier in his career he was mayor of Lisbon from 2007 to 2015.",
+    "famousWorks": [
+      {
+        "year": 2007,
+        "title": "Mayor of Lisbon (2007-2015)"
+      },
+      {
+        "year": 2015,
+        "title": "Prime Minister of Portugal (2015-2024)"
+      },
+      {
+        "year": 2024,
+        "title": "President of the European Council"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "When was António Costa prime minister of Portugal?",
+        "a": "He served as prime minister of Portugal from 2015 to 2024."
+      },
+      {
+        "q": "What is António Costa's current role?",
+        "a": "He has served as president of the European Council since 2024."
+      }
+    ],
+    "related": [
+      "antonio-guterres",
+      "jose-saramago",
+      "cristiano-ronaldo"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/António_Costa"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Antonio_Costa_Portrait_2024_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

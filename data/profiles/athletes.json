@@ -650,5 +650,272 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Lee_Chong_Wei_in_the_2012_Summer_Olympics_%283to4_portrait%29.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "juan-manuel-fangio",
+    "name": "Juan Manuel Fangio",
+    "category": "athletes",
+    "profession": "Racing Driver",
+    "industry": "Formula One",
+    "country": "Argentina",
+    "birthDate": "1911-06-24",
+    "deathDate": "1995-07-17",
+    "birthPlace": "Balcarce, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "El Maestro",
+    "bio": "Juan Manuel Fangio was an Argentine racing driver who competed in Formula One from 1950 to 1958. Nicknamed 'El Maestro', he won five Formula One World Drivers' Championships, a record that stood for decades. He won championships with four different teams, Alfa Romeo, Ferrari, Mercedes-Benz and Maserati, and remains one of the most successful drivers in the sport's history.",
+    "famousWorks": [
+      {
+        "year": 1951,
+        "title": "Formula One World Championship with Alfa Romeo"
+      },
+      {
+        "year": 1954,
+        "title": "Formula One World Championship with Mercedes-Benz"
+      },
+      {
+        "year": 1957,
+        "title": "Formula One World Championship with Maserati"
+      }
+    ],
+    "awards": [
+      "Five Formula One World Drivers' Championships (1951, 1954, 1955, 1956, 1957)"
+    ],
+    "faq": [
+      {
+        "q": "How many Formula One titles did Juan Manuel Fangio win?",
+        "a": "He won five Formula One World Drivers' Championships."
+      },
+      {
+        "q": "Where was Juan Manuel Fangio born?",
+        "a": "He was born on 24 June 1911 in Balcarce, Argentina."
+      }
+    ],
+    "related": [
+      "lionel-messi",
+      "diego-maradona",
+      "rene-favaloro"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juan_Manuel_Fangio"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Fangio_in_1955_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "carlos-alcaraz",
+    "name": "Carlos Alcaraz",
+    "category": "athletes",
+    "profession": "Professional Tennis Player",
+    "industry": "Tennis",
+    "country": "Spain",
+    "birthDate": "2003-05-05",
+    "birthPlace": "El Palmar, Murcia, Spain",
+    "languages": [
+      "Spanish",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Carlos Alcaraz Garfia is a Spanish professional tennis player. He has been ranked world No. 1 in men's singles by the ATP and finished as the year-end No. 1 in 2022. He won his first Grand Slam title at the 2022 US Open as a teenager and went on to win Wimbledon and the French Open, becoming one of the leading players of his generation.",
+    "famousWorks": [
+      {
+        "year": 2022,
+        "title": "US Open men's singles title"
+      },
+      {
+        "year": 2023,
+        "title": "Wimbledon men's singles title"
+      },
+      {
+        "year": 2024,
+        "title": "French Open men's singles title"
+      },
+      {
+        "year": 2024,
+        "title": "Wimbledon men's singles title"
+      }
+    ],
+    "awards": [
+      "ATP Year-End World No. 1 (2022)",
+      "Laureus World Breakthrough of the Year (2023)"
+    ],
+    "faq": [
+      {
+        "q": "When did Carlos Alcaraz win his first Grand Slam title?",
+        "a": "He won his first Grand Slam title at the 2022 US Open."
+      },
+      {
+        "q": "Where was Carlos Alcaraz born?",
+        "a": "He was born on 5 May 2003 in El Palmar, Murcia, Spain."
+      }
+    ],
+    "related": [
+      "rafael-nadal",
+      "andres-iniesta",
+      "penelope-cruz"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carlos_Alcaraz"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "siya-kolisi",
+    "name": "Siya Kolisi",
+    "category": "athletes",
+    "profession": "Professional Rugby Union Player",
+    "industry": "Rugby Union",
+    "country": "South Africa",
+    "birthDate": "1991-06-16",
+    "birthPlace": "Zwide, Eastern Cape, South Africa",
+    "languages": [
+      "English",
+      "Xhosa"
+    ],
+    "nickname": "",
+    "bio": "Siyamthanda 'Siya' Kolisi is a South African professional rugby union player who captains the South Africa national team, the Springboks. He became the first black captain of the Springboks in 2018 and led South Africa to Rugby World Cup victories in 2019 and 2023. He grew up in the township of Zwide near Gqeberha and rose through the Stormers and Western Province.",
+    "famousWorks": [
+      {
+        "year": 2019,
+        "title": "Rugby World Cup winner as South Africa captain"
+      },
+      {
+        "year": 2023,
+        "title": "Rugby World Cup winner as South Africa captain"
+      }
+    ],
+    "awards": [
+      "Rugby World Cup winner (2019, 2023)"
+    ],
+    "faq": [
+      {
+        "q": "How many Rugby World Cups has Siya Kolisi won as captain?",
+        "a": "He captained South Africa to Rugby World Cup victories in 2019 and 2023."
+      },
+      {
+        "q": "Where was Siya Kolisi born?",
+        "a": "He was born on 16 June 1991 in Zwide, Eastern Cape, South Africa."
+      }
+    ],
+    "related": [
+      "nelson-mandela",
+      "ab-de-villiers",
+      "jacques-kallis"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Siya_Kolisi"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Siya_Kolisi_2022.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "caster-semenya",
+    "name": "Caster Semenya",
+    "category": "athletes",
+    "profession": "Middle-Distance Runner",
+    "industry": "Athletics",
+    "country": "South Africa",
+    "birthDate": "1991-01-07",
+    "birthPlace": "Ga-Masehlong, Limpopo, South Africa",
+    "languages": [
+      "English",
+      "Northern Sotho"
+    ],
+    "nickname": "",
+    "bio": "Caster Semenya is a South African middle-distance runner and winner of two Olympic gold medals and three World Championships in the women's 800 metres. She first won gold at the 2009 World Championships and later won Olympic titles at London 2012 and Rio 2016. Her career has also been marked by long-running legal disputes over athletics eligibility rules.",
+    "famousWorks": [
+      {
+        "year": 2009,
+        "title": "World Championships 800m gold, Berlin"
+      },
+      {
+        "year": 2012,
+        "title": "Olympic 800m gold, London"
+      },
+      {
+        "year": 2016,
+        "title": "Olympic 800m gold, Rio de Janeiro"
+      }
+    ],
+    "awards": [
+      "Olympic gold medals in the 800m (2012, 2016)",
+      "Three World Championships 800m titles (2009, 2011, 2017)"
+    ],
+    "faq": [
+      {
+        "q": "How many Olympic gold medals has Caster Semenya won?",
+        "a": "She won two Olympic gold medals in the women's 800 metres, in 2012 and 2016."
+      },
+      {
+        "q": "Where was Caster Semenya born?",
+        "a": "She was born on 7 January 1991 in Ga-Masehlong, Limpopo, South Africa."
+      }
+    ],
+    "related": [
+      "siya-kolisi",
+      "nelson-mandela",
+      "charlize-theron"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Caster_Semenya"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Caster_Semenya_of_South_Africa_at_the_2018_African_Athletics_Championships.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "katie-taylor",
+    "name": "Katie Taylor",
+    "category": "athletes",
+    "profession": "Professional Boxer",
+    "industry": "Boxing",
+    "country": "Ireland",
+    "birthDate": "1986-07-02",
+    "birthPlace": "Bray, County Wicklow, Ireland",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Katie Taylor is an Irish professional boxer and former footballer. As an amateur she won an Olympic gold medal at London 2012 and five consecutive World Championships. As a professional she became the undisputed lightweight champion and later the undisputed super lightweight champion, headlining major fights in Ireland, Britain and the United States.",
+    "famousWorks": [
+      {
+        "year": 2012,
+        "title": "Olympic lightweight gold medal, London"
+      },
+      {
+        "year": 2019,
+        "title": "Undisputed lightweight world champion"
+      },
+      {
+        "year": 2023,
+        "title": "Undisputed super lightweight world champion"
+      }
+    ],
+    "awards": [
+      "Olympic gold medal (2012)",
+      "Five amateur World Championship gold medals"
+    ],
+    "faq": [
+      {
+        "q": "When did Katie Taylor win Olympic gold?",
+        "a": "She won the women's lightweight gold medal at the London 2012 Olympics."
+      },
+      {
+        "q": "Where was Katie Taylor born?",
+        "a": "She was born on 2 July 1986 in Bray, County Wicklow, Ireland."
+      }
+    ],
+    "related": [
+      "conor-mcgregor",
+      "cillian-murphy",
+      "saoirse-ronan"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Katie_Taylor"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Katie_Taylor_2012_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

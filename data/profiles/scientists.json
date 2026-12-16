@@ -16,7 +16,7 @@
       "French"
     ],
     "nickname": "Father of Modern Physics",
-    "bio": "Albert Einstein was a German-born theoretical physicist widely acknowledged as one of the greatest and most influential physicists of all time. Best known for developing the theory of relativity, he also made fundamental contributions to the foundation of quantum mechanics and mass-energy equivalence ($E = mc^2$). In 1921, Einstein was awarded the Nobel Prize in Physics for his explanation of the photoelectric effect.",
+    "bio": "Albert Einstein (born 14 March 1879 in Ulm, Germany; died 18 April 1955 in Princeton, New Jersey, United States) was a German-born theoretical physicist widely acknowledged as one of the greatest and most influential physicists of all time. Best known for developing the theory of relativity, he also made fundamental contributions to quantum theory. His mass-energy equivalence formula E = mc², which arises from special relativity, has been called the world's most famous equation. In 1905, his miracle year, he published groundbreaking papers on the photoelectric effect, Brownian motion, special relativity and mass-energy equivalence. His general theory of relativity, published in 1915, reshaped the understanding of gravity, space and time. He received the 1921 Nobel Prize in Physics for his services to theoretical physics, especially his discovery of the law of the photoelectric effect. Einstein emigrated to the United States in 1933 and became an American citizen in 1940.",
     "famousWorks": [
       {
         "year": 1905,
@@ -27,6 +27,14 @@
         "title": "General Theory of Relativity (Gravitational Field Equations)"
       },
       {
+        "year": 1905,
+        "title": "Photoelectric effect paper (basis of the Nobel Prize)"
+      },
+      {
+        "year": 1916,
+        "title": "The Foundation of the General Theory of Relativity"
+      },
+      {
         "year": 1935,
         "title": "EPR Paradox paper on Quantum Mechanics"
       }
@@ -35,7 +43,10 @@
       "Nobel Prize in Physics (1921)",
       "Matteucci Medal (1921)",
       "Copley Medal of the Royal Society (1925)",
-      "Max Planck Medal (1929)"
+      "Gold Medal of the Royal Astronomical Society (1926)",
+      "Max Planck Medal (1929)",
+      "Franklin Medal (1935)",
+      "Time Person of the Century (1999)"
     ],
     "faq": [
       {
@@ -45,6 +56,26 @@
       {
         "q": "What does E = mc² represent?",
         "a": "It expresses mass-energy equivalence, stating that mass and energy are interchangeable manifestations of the same physical property."
+      },
+      {
+        "q": "When and where was Albert Einstein born?",
+        "a": "Albert Einstein was born on 14 March 1879 in Ulm, in the Kingdom of Württemberg, German Empire (now Germany)."
+      },
+      {
+        "q": "What is Albert Einstein's full name?",
+        "a": "His full name is Albert Einstein. He had no middle name."
+      },
+      {
+        "q": "What nationality was Albert Einstein?",
+        "a": "Einstein was born in Germany, later held Swiss citizenship, and became a citizen of the United States in 1940."
+      },
+      {
+        "q": "When did Albert Einstein die?",
+        "a": "Albert Einstein died on 18 April 1955 in Princeton, New Jersey, United States, at the age of 76."
+      },
+      {
+        "q": "What is Albert Einstein best known for?",
+        "a": "He is best known for developing the theory of relativity and for the mass-energy equivalence formula E = mc²."
       }
     ],
     "related": [

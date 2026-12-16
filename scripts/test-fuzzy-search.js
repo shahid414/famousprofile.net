@@ -149,7 +149,7 @@ noLocal("xyzabc qwerty");
 noLocal("Serena Williams"); // not in dataset; surname-only must not match
 noLocal("SRK"); // must not fuzzy-match Sergio Ramos's "SR4" nickname
 noLocal("Mahatma Gandi"); // not in dataset (Wikipedia leg resolves it)
-noLocal("Gandi");
+topIs("Gandi", "Antoni Gaudí"); // one-letter typo of Gaudí, added 16 Dec 2026
 
 // Country / profession / era intent still works, incl. typo'd intent words.
 intentIs("Famous People from Mexico", { kind: "country", country: "Mexico", personQuery: null });
@@ -217,6 +217,115 @@ check("filter accepts Mahatma Gandhi", isFamousPersonality({
   title: "Mahatma Gandhi", description: "Indian independence activist (1869–1948)", excerpt: "" }));
 check("filter accepts Michael Jordan", isFamousPersonality({
   title: "Michael Jordan", description: "American basketball player (born 1963)", excerpt: "" }));
+
+// ---- German broad search (2026-12-10) ----
+// German phrases used to parse as a person name and send the raw
+// German text to English Wikipedia. A German query must now derive
+// the SAME intent, Wikipedia queries and local ranking as its
+// English equivalent.
+function intentEq(german, english) {
+  const g = parseSearchIntent(german, { countries, categories });
+  const e = parseSearchIntent(english, { countries, categories });
+  const sameIntent =
+    g.kind === e.kind && g.country === e.country &&
+    g.profession === e.profession && g.era === e.era &&
+    g.personQuery === e.personQuery &&
+    JSON.stringify(g.wikiQueries) === JSON.stringify(e.wikiQueries);
+  check(`de intent "${german}" = "${english}"`, sameIntent,
+    `got kind=${g.kind} country=${g.country} profession=${g.profession} era=${g.era} pq=${g.personQuery} wiki=${JSON.stringify(g.wikiQueries)}`);
+  const gTop = localTop(german, 100).map((t) => `${t.name}(${t.score})`).join(",");
+  const eTop = localTop(english, 100).map((t) => `${t.name}(${t.score})`).join(",");
+  check(`de local "${german}" = "${english}"`, gTop === eTop,
+    `got ${gTop || "NONE"} want ${eTop || "NONE"}`);
+}
+// The 10 reported failing queries.
+intentEq("berühmte Menschen aus Deutschland", "Famous people from Germany");
+intentEq("beruhmte menschen aus deutschland", "Famous people from Germany");
+intentEq("berühmte deutsche Schauspieler", "Famous German actors");
+intentEq("bekannte Persönlichkeiten aus Berlin", "Famous people from Germany");
+intentEq("berühmte Fußballer aus Deutschland", "Famous footballers from Germany");
+intentEq("deutsche Sänger", "German singers");
+intentEq("wer ist der berühmteste Mensch aus Deutschland", "Famous people from Germany");
+intentEq("berühmte Menshen aus Deutschand", "Famous people from Germany");
+intentEq("berühmte Menschen aus Österreich", "Famous people from Austria");
+intentEq("berühmte Schauspieler aus Mexiko", "Famous actors from Mexico");
+// No-umlaut / ASCII-expanded (ae/oe/ue) spellings.
+intentEq("beruehmte Menschen aus Deutschland", "Famous people from Germany");
+intentEq("berühmte Menschen aus Oesterreich", "Famous people from Austria");
+intentEq("beruhmte Menschen aus Osterreich", "Famous people from Austria");
+intentEq("österreichische Schauspieler", "Austrian actors");
+intentEq("oesterreichische Schauspielerinnen", "Austrian actors");
+intentEq("deutsche Saenger", "German singers");
+intentEq("deutsche Sanger", "German singers");
+intentEq("mexikanische Schauspieler", "Mexican actors");
+// Other German country names / demonyms already supported in English.
+intentEq("berühmte Menschen aus Frankreich", "Famous people from France");
+intentEq("französische Schauspieler", "French actors");
+intentEq("spanische Sänger", "Spanish singers");
+intentEq("italienische Fußballer", "Italian footballers");
+intentEq("britische Schauspieler", "British actors");
+intentEq("amerikanische Schauspieler", "American actors");
+intentEq("berühmte Menschen aus Amerika", "Famous people from United States");
+intentEq("pakistanische Cricketspieler", "Pakistani cricketers");
+intentEq("indische Schauspieler", "Indian actors");
+intentEq("berühmte Menschen aus Wien", "Famous people from Austria");
+intentEq("berühmte Menschen aus München", "Famous people from Germany");
+// German professions: feminine, plural, every existing category.
+intentEq("deutsche Schauspielerin", "German actors");
+intentEq("deutsche Sängerin", "German singers");
+intentEq("deutsche Fußballerin", "German footballers");
+intentEq("deutsche Wissenschaftlerin", "German scientists");
+intentEq("deutsche Politiker", "German politicians");
+intentEq("deutsche Schriftsteller", "German writers");
+intentEq("deutsche Regisseure", "German directors");
+intentEq("deutsche Komiker", "German comedians");
+// ("German business leaders" itself mis-parses as politicians via
+// "leaders" — pre-existing English quirk, out of scope here.)
+intentEq("deutsche Unternehmer", "German businessman");
+intentEq("deutsche Moderatoren", "German tv hosts");
+intentEq("deutsche Boxer", "German boxers");
+intentEq("deutsche Ringer", "German wrestlers");
+intentEq("deutsche Sportler", "German athletes");
+intentEq("deutsche Ärzte", "German doctors");
+intentEq("deutsche Anwälte", "German lawyers");
+intentEq("deutsche Journalisten", "German journalists");
+intentEq("deutsche Erfinder", "German inventors");
+intentEq("deutsche Architekten", "German architects");
+intentEq("deutsche Ökonomen", "German economists");
+intentEq("deutsche Gründer", "German founders");
+intentEq("deutsche YouTuber", "German youtubers");
+intentEq("deutsche Influencer", "German influencers");
+intentEq("deutsche Models", "German models");
+// German typo variants (broad context present).
+intentEq("berühmte Schauspiler aus Deutschland", "Famous German actors");
+intentEq("berühmte Fussbaler aus Deutschland", "Famous footballers from Germany");
+intentEq("berühmte Menschen aus Deustchland", "Famous people from Germany");
+intentEq("bekannte Personlichketen aus Berlin", "Famous people from Germany");
+// German era words.
+intentEq("historische berühmte Menschen aus Deutschland", "Historical famous people from Germany");
+intentEq("neue berühmte Menschen aus Deutschland", "New famous people from Germany");
+// Deterministic local counts/tops for the headline German queries.
+check("de local count Germany = 8", localTop("berühmte Menschen aus Deutschland", 100).length === 8,
+  `got ${localTop("berühmte Menschen aus Deutschland", 100).length}`);
+topIs("berühmte Menschen aus Deutschland", "Albert Einstein");
+topIs("berühmte Menschen aus Österreich", "Arnold Schwarzenegger");
+topIs("berühmte Schauspieler aus Mexiko", "Salma Hayek");
+topIs("berühmte Fußballer aus Deutschland", "Franz Beckenbauer");
+// ß normalizes to ss instead of splitting the word.
+check("personNameCandidate Fußballer -> fussballer",
+  personNameCandidate("Fußballer") === "fussballer",
+  `got "${personNameCandidate("Fußballer")}"`);
+// Regressions: bare names (incl. German ones) stay person searches.
+topIs("Albert Einstein", "Albert Einstein");
+topIs("Einsten", "Albert Einstein");
+intentIs("Angela Merkel", { kind: "person", country: null, profession: null, personQuery: "angela merkel" });
+intentIs("Merkl", { kind: "person", country: null, profession: null, personQuery: "merkl" });
+intentIs("Thomas Mann", { kind: "person", country: null, profession: null, personQuery: "thomas mann" });
+intentIs("Alexander von Humboldt", { kind: "person", country: null, profession: null });
+intentIs("Famous People from Mexico", { kind: "country", country: "Mexico", personQuery: null });
+intentIs("famous acters from Mexico", { kind: "country+profession", country: "Mexico", profession: "actors", personQuery: null });
+noLocal("zxqwkj");
+intentIs("zxqwkj", { kind: "person", country: null, profession: null });
 
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

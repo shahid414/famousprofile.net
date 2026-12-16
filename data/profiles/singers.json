@@ -2735,5 +2735,160 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Rahat_Fateh_Ali_Khan_in_2024.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "miriam-makeba",
+    "name": "Miriam Makeba",
+    "category": "singers",
+    "profession": "Singer and Civil Rights Activist",
+    "industry": "Music",
+    "country": "South Africa",
+    "birthDate": "1932-03-04",
+    "deathDate": "2008-11-09",
+    "birthPlace": "Johannesburg, South Africa",
+    "languages": [
+      "Xhosa",
+      "English",
+      "Zulu"
+    ],
+    "nickname": "Mama Africa",
+    "bio": "Zenzile Miriam Makeba, nicknamed Mama Africa, was a South African singer, songwriter, actress and civil rights activist. Associated with Afropop, jazz and world music, she brought South African music to international audiences with songs such as 'Pata Pata' and 'The Click Song'. She spent decades in exile during apartheid and returned to South Africa in 1990.",
+    "famousWorks": [
+      {
+        "year": 1966,
+        "title": "An Evening with Belafonte/Makeba (album)"
+      },
+      {
+        "year": 1967,
+        "title": "Pata Pata (song)"
+      }
+    ],
+    "awards": [
+      "Grammy Award for Best Folk Recording (1966)"
+    ],
+    "faq": [
+      {
+        "q": "What was Miriam Makeba's nickname?",
+        "a": "She was nicknamed Mama Africa."
+      },
+      {
+        "q": "What is Miriam Makeba's most famous song?",
+        "a": "Her best-known song internationally is 'Pata Pata'."
+      }
+    ],
+    "related": [
+      "nelson-mandela",
+      "desmond-tutu",
+      "trevor-noah"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Miriam_Makeba"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Miriam_makeba_01.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "amalia-rodrigues",
+    "name": "Amália Rodrigues",
+    "category": "singers",
+    "profession": "Fado Singer",
+    "industry": "Music",
+    "country": "Portugal",
+    "birthDate": "1920-07-23",
+    "deathDate": "1999-10-06",
+    "birthPlace": "Lisbon, Portugal",
+    "languages": [
+      "Portuguese"
+    ],
+    "nickname": "Rainha do Fado",
+    "bio": "Amália da Piedade Rodrigues was a Portuguese fado singer, dubbed Rainha do Fado, the Queen of Fado. She was instrumental in popularising fado worldwide and travelled internationally through a career spanning more than five decades. She sang the words of Portugal's great poets and remains one of the most celebrated Portuguese artists of the 20th century.",
+    "famousWorks": [
+      {
+        "year": 1952,
+        "title": "Amália Rodrigues (album)"
+      },
+      {
+        "year": 1970,
+        "title": "Com Que Voz (album)"
+      }
+    ],
+    "awards": [
+      "Grand Cross of the Order of Saint James of the Sword"
+    ],
+    "faq": [
+      {
+        "q": "Why is Amália Rodrigues called the Queen of Fado?",
+        "a": "She popularised fado, Portugal's traditional music, around the world over a career of more than five decades."
+      },
+      {
+        "q": "Where was Amália Rodrigues born?",
+        "a": "She was born on 23 July 1920 in Lisbon, Portugal."
+      }
+    ],
+    "related": [
+      "jose-saramago",
+      "fernando-pessoa",
+      "cristiano-ronaldo"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Amália_Rodrigues"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Am%C3%A1lia_Rodrigues_%28%27Fado_et_Flamenco%27%2C_Columbia%2C_1956%29%2C_cropped.png",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "enya",
+    "name": "Enya",
+    "category": "singers",
+    "profession": "Singer and Composer",
+    "industry": "Music",
+    "country": "Ireland",
+    "birthDate": "1961-05-17",
+    "birthPlace": "Gweedore, County Donegal, Ireland",
+    "languages": [
+      "Irish",
+      "English",
+      "Latin"
+    ],
+    "nickname": "",
+    "bio": "Eithne Pádraigín Ní Bhraonáin, known as Enya, is an Irish singer and composer. With an estimated 80 million albums sold worldwide, she is one of the best-selling music artists of all time and Ireland's best-selling solo artist. Her layered vocal sound, heard on 'Orinoco Flow' and 'Only Time', defined a distinctive style of new-age and Celtic-influenced music.",
+    "famousWorks": [
+      {
+        "year": 1988,
+        "title": "Watermark (album)"
+      },
+      {
+        "year": 1991,
+        "title": "Shepherd Moons (album)"
+      },
+      {
+        "year": 2000,
+        "title": "A Day Without Rain (album)"
+      }
+    ],
+    "awards": [
+      "Four Grammy Awards for Best New Age Album",
+      "Academy Award nomination for Best Original Song (May It Be, 2001)"
+    ],
+    "faq": [
+      {
+        "q": "What is Enya's most famous song?",
+        "a": "Her best-known songs include 'Orinoco Flow' and 'Only Time'."
+      },
+      {
+        "q": "Where was Enya born?",
+        "a": "She was born on 17 May 1961 in Gweedore, County Donegal, Ireland."
+      }
+    ],
+    "related": [
+      "bono",
+      "cillian-murphy",
+      "saoirse-ronan"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Enya"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Enya_-_The_Orlando_Sentinel_%281989%29_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]

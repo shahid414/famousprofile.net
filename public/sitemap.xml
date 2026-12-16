@@ -391,12 +391,37 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://famousprofile-net.vercel.app/people/ricardo-darin</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/javier-bardem</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/liam-neeson</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://famousprofile-net.vercel.app/people/zaha-hadid</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://famousprofile-net.vercel.app/people/frank-lloyd-wright</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/antoni-gaudi</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/alvaro-siza</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -452,6 +477,31 @@
   </url>
   <url>
     <loc>https://famousprofile-net.vercel.app/people/lee-chong-wei</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/juan-manuel-fangio</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/carlos-alcaraz</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/siya-kolisi</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/caster-semenya</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/katie-taylor</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -702,6 +752,11 @@
   </url>
   <url>
     <loc>https://famousprofile-net.vercel.app/people/john-woo</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/pedro-almodovar</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1061,6 +1116,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://famousprofile-net.vercel.app/people/eusebio</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/luis-figo</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://famousprofile-net.vercel.app/people/ninja</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1162,6 +1227,26 @@
   </url>
   <url>
     <loc>https://famousprofile-net.vercel.app/people/benazir-bhutto</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/pope-francis</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/che-guevara</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/desmond-tutu</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/antonio-costa</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1521,6 +1606,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://famousprofile-net.vercel.app/people/miriam-makeba</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/amalia-rodrigues</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/enya</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://famousprofile-net.vercel.app/people/khaby-lame</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1617,6 +1717,41 @@
   </url>
   <url>
     <loc>https://famousprofile-net.vercel.app/people/malala-yousafzai</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/julio-cortazar</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/federico-garcia-lorca</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/nadine-gordimer</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/jose-saramago</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/oscar-wilde</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/w-b-yeats</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/james-joyce</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

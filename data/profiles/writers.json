@@ -645,5 +645,386 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Malala_Yousafzai.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "julio-cortazar",
+    "name": "Julio Cortázar",
+    "category": "writers",
+    "profession": "Novelist and Short Story Writer",
+    "industry": "Literature",
+    "country": "Argentina",
+    "birthDate": "1914-08-26",
+    "deathDate": "1984-02-12",
+    "birthPlace": "Brussels, Belgium",
+    "languages": [
+      "Spanish",
+      "French"
+    ],
+    "nickname": "",
+    "bio": "Julio Florencio Cortázar was an Argentine novelist, short story writer, poet, essayist and translator. Born in Brussels to Argentine parents and raised in Argentina, he later lived in Paris and became a naturalised French citizen. He is known as one of the founders of the Latin American Boom and for the experimental novel Hopscotch and short stories such as 'Blow-Up'.",
+    "famousWorks": [
+      {
+        "year": 1951,
+        "title": "Bestiario (short story collection)"
+      },
+      {
+        "year": 1963,
+        "title": "Hopscotch (Rayuela)"
+      },
+      {
+        "year": 1973,
+        "title": "A Manual for Manuel"
+      }
+    ],
+    "awards": [
+      "Prix Médicis étranger (1974)"
+    ],
+    "faq": [
+      {
+        "q": "What is Julio Cortázar's most famous novel?",
+        "a": "His best-known novel is Hopscotch (Rayuela), published in 1963."
+      },
+      {
+        "q": "Where was Julio Cortázar born?",
+        "a": "He was born on 26 August 1914 in Brussels, Belgium, to Argentine parents."
+      }
+    ],
+    "related": [
+      "jorge-luis-borges",
+      "eva-peron",
+      "lionel-messi"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Julio_Cortázar"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Cort%C3%A1zar.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "federico-garcia-lorca",
+    "name": "Federico García Lorca",
+    "category": "writers",
+    "profession": "Poet and Playwright",
+    "industry": "Literature and Theatre",
+    "country": "Spain",
+    "birthDate": "1898-06-05",
+    "deathDate": "1936-08-19",
+    "birthPlace": "Fuente Vaqueros, Granada, Spain",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Federico García Lorca was a Spanish poet, playwright and theatre director. He achieved international recognition as an emblematic member of the Generation of '27, a group of poets who introduced European avant-garde movements into Spanish literature. His works draw on Andalusian folk traditions and include Gypsy Ballads and the plays Blood Wedding, Yerma and The House of Bernarda Alba. He was killed in 1936 during the Spanish Civil War.",
+    "famousWorks": [
+      {
+        "year": 1928,
+        "title": "Gypsy Ballads (Romancero gitano)"
+      },
+      {
+        "year": 1933,
+        "title": "Blood Wedding (Bodas de sangre)"
+      },
+      {
+        "year": 1934,
+        "title": "Yerma"
+      },
+      {
+        "year": 1936,
+        "title": "The House of Bernarda Alba"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "What is Federico García Lorca known for?",
+        "a": "He is known for poetry such as Gypsy Ballads and plays including Blood Wedding and The House of Bernarda Alba."
+      },
+      {
+        "q": "When did Federico García Lorca die?",
+        "a": "He was killed in August 1936, during the early weeks of the Spanish Civil War."
+      }
+    ],
+    "related": [
+      "penelope-cruz",
+      "rafael-nadal",
+      "santiago-ramon-y-cajal"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Federico_García_Lorca"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Lorca_%281914%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "nadine-gordimer",
+    "name": "Nadine Gordimer",
+    "category": "writers",
+    "profession": "Writer and Political Activist",
+    "industry": "Literature",
+    "country": "South Africa",
+    "birthDate": "1923-11-20",
+    "deathDate": "2014-07-13",
+    "birthPlace": "Springs, Gauteng, South Africa",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Nadine Gordimer was a South African writer and political activist. She received the Nobel Prize in Literature in 1991, recognised as a writer who through her magnificent epic writing benefited humanity. Her novels and short stories explored the moral and racial conflicts of apartheid South Africa, and several of her books were banned by the apartheid government.",
+    "famousWorks": [
+      {
+        "year": 1974,
+        "title": "The Conservationist"
+      },
+      {
+        "year": 1979,
+        "title": "Burger's Daughter"
+      },
+      {
+        "year": 1981,
+        "title": "July's People"
+      }
+    ],
+    "awards": [
+      "Booker Prize (1974)",
+      "Nobel Prize in Literature (1991)"
+    ],
+    "faq": [
+      {
+        "q": "When did Nadine Gordimer win the Nobel Prize?",
+        "a": "She received the Nobel Prize in Literature in 1991."
+      },
+      {
+        "q": "What themes did Nadine Gordimer write about?",
+        "a": "Her work explored race, morality and political conflict in apartheid South Africa."
+      }
+    ],
+    "related": [
+      "nelson-mandela",
+      "desmond-tutu",
+      "trevor-noah"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nadine_Gordimer"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Nadine_Gordimer_01.JPG",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "jose-saramago",
+    "name": "José Saramago",
+    "category": "writers",
+    "profession": "Writer",
+    "industry": "Literature",
+    "country": "Portugal",
+    "birthDate": "1922-11-16",
+    "deathDate": "2010-06-18",
+    "birthPlace": "Azinhaga, Portugal",
+    "languages": [
+      "Portuguese"
+    ],
+    "nickname": "",
+    "bio": "José de Sousa Saramago was a Portuguese writer. He was the recipient of the 1998 Nobel Prize in Literature for his parables sustained by imagination, compassion and irony. His best-known novel, Blindness, imagines a city struck by an epidemic of white blindness. He worked as a journalist and translator before becoming a full-time writer in his fifties.",
+    "famousWorks": [
+      {
+        "year": 1982,
+        "title": "Baltasar and Blimunda"
+      },
+      {
+        "year": 1991,
+        "title": "The Gospel According to Jesus Christ"
+      },
+      {
+        "year": 1995,
+        "title": "Blindness"
+      }
+    ],
+    "awards": [
+      "Camões Prize (1995)",
+      "Nobel Prize in Literature (1998)"
+    ],
+    "faq": [
+      {
+        "q": "When did José Saramago win the Nobel Prize?",
+        "a": "He received the Nobel Prize in Literature in 1998."
+      },
+      {
+        "q": "What is José Saramago's most famous novel?",
+        "a": "His best-known novel is Blindness, published in 1995."
+      }
+    ],
+    "related": [
+      "fernando-pessoa",
+      "antonio-guterres",
+      "amalia-rodrigues"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/José_Saramago"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/1999-Saramago_a_Siena.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "oscar-wilde",
+    "name": "Oscar Wilde",
+    "category": "writers",
+    "profession": "Author, Poet and Playwright",
+    "industry": "Literature and Theatre",
+    "country": "Ireland",
+    "birthDate": "1854-10-16",
+    "deathDate": "1900-11-30",
+    "birthPlace": "Dublin, Ireland",
+    "languages": [
+      "English",
+      "French"
+    ],
+    "nickname": "",
+    "bio": "Oscar Fingal O'Fflahertie Wills Wilde was an Irish author, poet and playwright. After writing in different literary styles throughout the 1880s, he became one of the most popular playwrights in London in the early 1890s. His works include the novel The Picture of Dorian Gray and the plays The Importance of Being Earnest and An Ideal Husband. He was imprisoned in 1895 and spent his last years in exile in France.",
+    "famousWorks": [
+      {
+        "year": 1890,
+        "title": "The Picture of Dorian Gray"
+      },
+      {
+        "year": 1893,
+        "title": "A Woman of No Importance"
+      },
+      {
+        "year": 1895,
+        "title": "The Importance of Being Earnest"
+      }
+    ],
+    "awards": [
+      "Newdigate Prize for Poetry (1878)"
+    ],
+    "faq": [
+      {
+        "q": "What is Oscar Wilde's most famous play?",
+        "a": "His most famous play is The Importance of Being Earnest, first performed in 1895."
+      },
+      {
+        "q": "Where was Oscar Wilde born?",
+        "a": "He was born on 16 October 1854 in Dublin, Ireland."
+      }
+    ],
+    "related": [
+      "w-b-yeats",
+      "james-joyce",
+      "cillian-murphy"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oscar_Wilde"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph%2C_seated_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "w-b-yeats",
+    "name": "W. B. Yeats",
+    "category": "writers",
+    "profession": "Poet and Dramatist",
+    "industry": "Literature",
+    "country": "Ireland",
+    "birthDate": "1865-06-13",
+    "deathDate": "1939-01-28",
+    "birthPlace": "Sandymount, Dublin, Ireland",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "William Butler Yeats was an Irish poet, dramatist, writer and literary critic, and one of the foremost figures of 20th-century literature. He was a driving force behind the Irish Literary Revival and co-founded the Abbey Theatre in Dublin. He received the Nobel Prize in Literature in 1923 and later served as a senator of the Irish Free State.",
+    "famousWorks": [
+      {
+        "year": 1916,
+        "title": "Easter, 1916 (poem)"
+      },
+      {
+        "year": 1919,
+        "title": "The Second Coming (poem)"
+      },
+      {
+        "year": 1928,
+        "title": "Sailing to Byzantium (poem)"
+      }
+    ],
+    "awards": [
+      "Nobel Prize in Literature (1923)"
+    ],
+    "faq": [
+      {
+        "q": "When did W. B. Yeats win the Nobel Prize?",
+        "a": "He received the Nobel Prize in Literature in 1923."
+      },
+      {
+        "q": "What theatre did W. B. Yeats co-found?",
+        "a": "He co-founded the Abbey Theatre in Dublin."
+      }
+    ],
+    "related": [
+      "oscar-wilde",
+      "james-joyce",
+      "saoirse-ronan"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/W._B._Yeats"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/William_Butler_Yeats_by_George_Charles_Beresford.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "james-joyce",
+    "name": "James Joyce",
+    "category": "writers",
+    "profession": "Novelist and Poet",
+    "industry": "Literature",
+    "country": "Ireland",
+    "birthDate": "1882-02-02",
+    "deathDate": "1941-01-13",
+    "birthPlace": "Rathgar, Dublin, Ireland",
+    "languages": [
+      "English",
+      "Italian",
+      "French"
+    ],
+    "nickname": "",
+    "bio": "James Augustine Aloysius Joyce was an Irish novelist, poet and literary critic. He contributed to the modernist movement and is regarded as one of the most influential and important writers of the 20th century. His best-known work is the novel Ulysses, set in Dublin on a single day, 16 June 1904, now celebrated as Bloomsday. He spent most of his adult life in continental Europe.",
+    "famousWorks": [
+      {
+        "year": 1914,
+        "title": "Dubliners"
+      },
+      {
+        "year": 1916,
+        "title": "A Portrait of the Artist as a Young Man"
+      },
+      {
+        "year": 1922,
+        "title": "Ulysses"
+      },
+      {
+        "year": 1939,
+        "title": "Finnegans Wake"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "What is James Joyce's most famous novel?",
+        "a": "His most famous novel is Ulysses, published in 1922."
+      },
+      {
+        "q": "What is Bloomsday?",
+        "a": "Bloomsday, held on 16 June, celebrates the day on which Joyce's novel Ulysses is set."
+      }
+    ],
+    "related": [
+      "oscar-wilde",
+      "w-b-yeats",
+      "cillian-murphy"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Joyce"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Revolutionary_Joyce_Better_Contrast.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]
