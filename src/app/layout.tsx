@@ -39,6 +39,7 @@ export const metadata: Metadata = {
     title: "ProfileBook - Famous People Directory Worldwide",
     description:
       "Explore curated profiles, biographies, and career highlights of iconic figures from arts, science, sports, and business.",
+    images: [{ url: "/logo-main-dark.png", width: 1200, height: 360, alt: "ProfileBook logo" }],
   },
   twitter: {
     card: "summary_large_image",
@@ -51,9 +52,13 @@ export const metadata: Metadata = {
     follow: true,
   },
   icons: {
-    icon: "/icon.png",
+    icon: [
+      { url: "/icon.png", sizes: "64x64", type: "image/png" },
+      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
     shortcut: "/icon.png",
-    apple: "/icon.png",
+    apple: "/apple-touch-icon.png",
   },
   verification: {
     google: "googlef5c0a094e987a3bb",
@@ -82,6 +87,35 @@ export default function RootLayout({
                 } catch (e) {}
               })();
             `,
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@graph": [
+                {
+                  "@type": "Organization",
+                  "@id": `${SITE_URL}/#organization`,
+                  name: "ProfileBook",
+                  url: SITE_URL,
+                  logo: {
+                    "@type": "ImageObject",
+                    url: `${SITE_URL}/logo-main-dark.png`,
+                    width: 1200,
+                    height: 360,
+                  },
+                },
+                {
+                  "@type": "WebSite",
+                  "@id": `${SITE_URL}/#website`,
+                  name: "ProfileBook",
+                  url: SITE_URL,
+                  publisher: { "@id": `${SITE_URL}/#organization` },
+                },
+              ],
+            }),
           }}
         />
       </head>
