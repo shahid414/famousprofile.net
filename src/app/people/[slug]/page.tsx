@@ -1076,7 +1076,7 @@ export default async function UniversalPersonPage({ params }: Props) {
                 href="https://creativecommons.org/licenses/by-sa/4.0/"
                 target="_blank"
                 rel="noopener noreferrer"
-                style={{ color: "#4691e3", textDecoration: "underline" }}
+                style={{ color: "#e63946", textDecoration: "underline" }}
               >
                 Creative Commons Attribution-ShareAlike 4.0 International License
                 (CC BY-SA 4.0)
