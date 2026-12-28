@@ -362,7 +362,7 @@
       "Urdu"
     ],
     "nickname": "Quaid-e-Azam",
-    "bio": "Muhammad Ali Jinnah was a barrister and statesman who founded Pakistan. Trained at Lincoln’s Inn in London, he first rose to prominence in the Indian National Congress and advocated Hindu-Muslim unity, including through the 1916 Lucknow Pact. He later led the All-India Muslim League, which passed the Lahore Resolution in 1940. After Pakistan became independent on 14 August 1947, he served as its first governor-general until his death in 1948.",
+    "bio": "Muhammad Ali Jinnah (25 December 1876 – 11 September 1948) was a barrister and statesman who founded Pakistan and served as its first governor-general. Born in Karachi, then part of British India, he trained as a barrister at Lincoln's Inn in London and built a successful legal career in Bombay. He entered politics through the Indian National Congress and for years worked for Hindu-Muslim unity, helping shape the 1916 Lucknow Pact. He later led the All-India Muslim League, which adopted the Lahore Resolution in 1940, calling for independent states in the Muslim-majority regions of British India. After Pakistan became independent on 14 August 1947, Jinnah became its first governor-general and worked to establish the new government and help millions of Muslim migrants who had moved to Pakistan. He died in Karachi on 11 September 1948, just over a year after independence. In Pakistan he is honoured as Quaid-e-Azam, meaning Great Leader, and Baba-e-Qaum, meaning Father of the Nation.",
     "famousWorks": [
       {
         "year": 1916,
@@ -389,6 +389,18 @@
       {
         "q": "What role did Muhammad Ali Jinnah hold after independence?",
         "a": "He served as Pakistan’s first governor-general from 14 August 1947 until his death in 1948."
+      },
+      {
+        "q": "Why is 25 December celebrated in Pakistan?",
+        "a": "25 December is Quaid-e-Azam Day, a public holiday in Pakistan marking the birthday of Muhammad Ali Jinnah, the founder of Pakistan. In 2026 it is his 150th birth anniversary."
+      },
+      {
+        "q": "When did Muhammad Ali Jinnah become governor-general of Pakistan?",
+        "a": "He became Pakistan's first governor-general on 14 August 1947, the day Pakistan became independent, and served until his death on 11 September 1948."
+      },
+      {
+        "q": "What was the Lahore Resolution?",
+        "a": "The Lahore Resolution was adopted by the All-India Muslim League on 23 March 1940. It called for independent states in the Muslim-majority regions of British India and became the foundation of the Pakistan Movement."
       }
     ],
     "related": [
@@ -397,7 +409,8 @@
       "wasim-akram"
     ],
     "sources": [
-      "https://en.wikipedia.org/wiki/Mohammed_Ali_Jinnah"
+      "https://en.wikipedia.org/wiki/Mohammed_Ali_Jinnah",
+      "https://www.britannica.com/biography/Mohammed-Ali-Jinnah"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Jinnah1945c.jpg",
     "imageCredit": "Wikimedia Commons",
