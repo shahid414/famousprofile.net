@@ -50,6 +50,54 @@ function joinList(items: string[]): string {
   return `${items.slice(0, -1).join(", ")}, and ${items[items.length - 1]}`;
 }
 
+
+/** Age only for full ISO dates; null for partial/circa/ancient. */
+export function profileAge(profile: Profile, now = new Date()): number | null {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(profile.birthDate || "");
+  if (!m || profile.birthDateDisplay) return null;
+  const birth = new Date(+m[1], +m[2] - 1, +m[3]);
+  let end = now;
+  if (profile.deathDate) {
+    const d = /^(\d{4})-(\d{2})-(\d{2})$/.exec(profile.deathDate);
+    if (!d) return null;
+    end = new Date(+d[1], +d[2] - 1, +d[3]);
+  }
+  let age = end.getFullYear() - birth.getFullYear();
+  const md = end.getMonth() - birth.getMonth();
+  if (md < 0 || (md === 0 && end.getDate() < birth.getDate())) age--;
+  return age >= 0 && age < 130 ? age : null;
+}
+
+export function zodiacSign(profile: Profile): string | null {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(profile.birthDate || "");
+  if (!m || profile.birthDateDisplay) return null;
+  const md = +m[2] * 100 + +m[3];
+  const signs: [number, string][] = [[120,"Capricorn"],[219,"Aquarius"],[321,"Pisces"],[420,"Aries"],[521,"Taurus"],[621,"Gemini"],[723,"Cancer"],[823,"Leo"],[923,"Virgo"],[1023,"Libra"],[1122,"Scorpio"],[1222,"Sagittarius"],[1232,"Capricorn"]];
+  for (const [limit, sign] of signs) if (md < limit) return sign;
+  return "Capricorn";
+}
+
+/** Direct-answer opening line from verified fields only. */
+export function buildQuickAnswer(profile: Profile): string {
+  const age = profileAge(profile);
+  const born = profile.birthDateDisplay || formatProfileDate(profile.birthDate);
+  const died = profile.deathDateDisplay || formatProfileDate(profile.deathDate);
+  const parts: string[] = [];
+  if (profile.deathDate) {
+    parts.push(`${profile.name} was ${article(profile.profession || "personality")} ${profile.profession || ""}`.trim());
+    if (born) parts.push(`born ${profile.birthDateDisplay ? born : "on " + born}${profile.birthPlace ? " in " + profile.birthPlace : ""}`);
+    if (died) parts.push(`who died ${profile.deathDateDisplay ? died : "on " + died}${age !== null ? ` at the age of ${age}` : ""}`);
+  } else {
+    parts.push(age !== null ? `${profile.name} is ${age} years old` : profile.name);
+    if (born) parts.push(`born ${profile.birthDateDisplay ? born : "on " + born}${profile.birthPlace ? " in " + profile.birthPlace : ""}`);
+    if (profile.profession) parts.push(`${article(profile.profession)} ${profile.profession}${profile.country ? " from " + profile.country : ""}`);
+  }
+  let s = parts.join(", ") + ".";
+  const work = profile.famousWorks?.[0];
+  if (work) s += ` Known for ${work.title}${work.year ? ` (${work.year})` : ""}.`;
+  return s;
+}
+
 /** Facts panel rows for a curated local profile (verified fields only). */
 export function buildLocalFacts(
   profile: Profile,
@@ -69,7 +117,11 @@ export function buildLocalFacts(
       ? [{ label: "Died", value: profile.deathDateDisplay || formatProfileDate(profile.deathDate) || "" }]
       : []),
     { label: "Birthplace", value: profile.birthPlace || "" },
-    { label: "Country", value: profile.country || "" },
+    { label: isDeceased ? "Age at Death" : "Age", value: profileAge(profile) !== null ? `${profileAge(profile)} years` : "" },
+    { label: "Birthday", value: (() => { const d = formatProfileDate(profile.birthDate); return !profile.birthDateDisplay && d ? d.replace(/, \d{4}$/, "") : ""; })() },
+    { label: "Zodiac Sign", value: zodiacSign(profile) || "" },
+    { label: "Nationality / Country", value: profile.country || "" },
+    { label: "Known For", value: profile.famousWorks?.[0] ? `${profile.famousWorks[0].title}${profile.famousWorks[0].year ? ` (${profile.famousWorks[0].year})` : ""}` : "" },
     {
       label: "Languages",
       value:
@@ -151,6 +203,13 @@ export function buildLocalFaq(profile: Profile, awards: string[]): FAQItem[] {
       q: `When and where was ${name} born?`,
       a,
     });
+  }
+
+  const age = profileAge(profile);
+  if (age !== null && !profile.deathDate) {
+    generated.push({ q: `How old is ${name}?`, a: `${name} is ${age} years old. The birthday falls on ${(formatProfileDate(profile.birthDate) || "").replace(/, \d{4}$/, "")} each year.` });
+  } else if (age !== null && profile.deathDate) {
+    generated.push({ q: `How old was ${name} when ${name.split(" ")[0]} died?`, a: `${name} died at the age of ${age}.` });
   }
 
   if (profile.famousWorks && profile.famousWorks.length > 0) {
