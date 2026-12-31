@@ -1332,6 +1332,7 @@
     "industry": "Literature",
     "country": "Uruguay",
     "birthDate": "1909-07-01",
+    "deathDate": "1994-05-30",
     "birthPlace": "Montevideo, Uruguay",
     "languages": [
       "Spanish"
@@ -1369,8 +1370,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Juan_Carlos_Onetti"
     ],
-    "image": "",
-    "imageCredit": ""
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Juan_Carlos_Onetti_1981.jpg/500px-Juan_Carlos_Onetti_1981.jpg",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "slug": "horacio-quiroga",
@@ -1380,6 +1381,7 @@
     "industry": "Literature",
     "country": "Uruguay",
     "birthDate": "1878-12-31",
+    "deathDate": "1937-02-19",
     "birthPlace": "Salto, Uruguay",
     "languages": [
       "Spanish"
@@ -1415,8 +1417,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Horacio_Quiroga"
     ],
-    "image": "",
-    "imageCredit": ""
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Horacio_Quiroga.jpg",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "slug": "delmira-agustini",
@@ -1426,6 +1428,7 @@
     "industry": "Literature & Poetry",
     "country": "Uruguay",
     "birthDate": "1886-10-24",
+    "deathDate": "1914-07-06",
     "birthPlace": "Montevideo, Uruguay",
     "languages": [
       "Spanish"
@@ -1461,8 +1464,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Delmira_Agustini"
     ],
-    "image": "",
-    "imageCredit": ""
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Delmira_Agustini.jpg",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "slug": "juana-de-ibarbourou",
@@ -1472,6 +1475,7 @@
     "industry": "Literature & Poetry",
     "country": "Uruguay",
     "birthDate": "1892-03-08",
+    "deathDate": "1979-07-15",
     "birthPlace": "Melo, Uruguay",
     "languages": [
       "Spanish"
@@ -1509,8 +1513,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Juana_de_Ibarbourou"
     ],
-    "image": "",
-    "imageCredit": ""
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Juana_de_Ibarbourou_from_Estampas_de_la_Biblia.jpg/500px-Juana_de_Ibarbourou_from_Estampas_de_la_Biblia.jpg",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "slug": "felisberto-hernandez",
@@ -1520,6 +1524,7 @@
     "industry": "Literature & Music",
     "country": "Uruguay",
     "birthDate": "1902-10-20",
+    "deathDate": "1964-01-13",
     "birthPlace": "Montevideo, Uruguay",
     "languages": [
       "Spanish"
@@ -1555,8 +1560,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Felisberto_Hern%C3%A1ndez"
     ],
-    "image": "",
-    "imageCredit": ""
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Felisberto_Hernandez.jpg/500px-Felisberto_Hernandez.jpg",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "slug": "idea-vilarino",
@@ -1566,6 +1571,7 @@
     "industry": "Literature & Poetry",
     "country": "Uruguay",
     "birthDate": "1920-08-18",
+    "deathDate": "2009-04-28",
     "birthPlace": "Montevideo, Uruguay",
     "languages": [
       "Spanish"
@@ -1603,8 +1609,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Idea_Vilari%C3%B1o"
     ],
-    "image": "",
-    "imageCredit": ""
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Idea_Vilari%C3%B1o.jpg/500px-Idea_Vilari%C3%B1o.jpg",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "slug": "cristina-peri-rossi",
@@ -1648,8 +1654,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Cristina_Peri_Rossi"
     ],
-    "image": "",
-    "imageCredit": ""
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Cristina_Peri_%28cropped%29.jpg/500px-Cristina_Peri_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "slug": "mario-levrero",
@@ -1659,6 +1665,7 @@
     "industry": "Literature",
     "country": "Uruguay",
     "birthDate": "1940-01-23",
+    "deathDate": "2004-08-30",
     "birthPlace": "Montevideo, Uruguay",
     "languages": [
       "Spanish"
@@ -1698,7 +1705,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Mario_Levrero"
     ],
-    "image": "",
-    "imageCredit": ""
+    "image": "https://latinamericanliteraturetoday.org/wp-content/uploads/2021/05/levrerocopyrighteduardoabelgimenez1.jpg",
+    "imageCredit": "Latin American Literature Today / Eduardo Abel Giménez"
   }
 ]

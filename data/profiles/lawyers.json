@@ -1,222 +1,224 @@
 [
- {
-  "slug": "ruth-bader-ginsburg",
-  "name": "Ruth Bader Ginsburg",
-  "category": "lawyers",
-  "profession": "Associate Justice of the US Supreme Court",
-  "industry": "Constitutional Law & Civil Rights",
-  "country": "United States",
-  "birthDate": "1933-03-15",
-  "deathDate": "2020-09-18",
-  "birthPlace": "Brooklyn, New York, USA",
-  "languages": [
-   "English",
-   "French"
-  ],
-  "nickname": "Notorious R.B.G.",
-  "bio": "Ruth Bader Ginsburg was an American lawyer and jurist who served as an associate justice of the Supreme Court of the United States from 1993 until her death in 2020. As director of the ACLU Women's Rights Project in the 1970s, she successfully argued six landmark gender discrimination cases before the Supreme Court, establishing that equal protection applies to women. In her later years, her searing dissents transformed her into a revered pop culture feminist icon.",
-  "famousWorks": [
-   {
-    "year": 1971,
-    "title": "Brief in Reed v. Reed establishing 14th Amendment gender equality"
-   },
-   {
-    "year": 1993,
-    "title": "Confirmation to the US Supreme Court (96–3 Senate vote)"
-   },
-   {
-    "year": 1996,
-    "title": "Landmark majority opinion in United States v. Virginia (VMI admission)"
-   },
-   {
-    "year": 2013,
-    "title": "Fierce dissent in Shelby County v. Holder voting rights case"
-   }
-  ],
-  "awards": [
-   "American Bar Association Medal (2010)",
-   "World Peace & Liberty Award (2020)",
-   "First woman to lie in state at the United States Capitol"
-  ],
-  "faq": [
-   {
-    "q": "How many cases did Ruth Bader Ginsburg argue before the Supreme Court as an attorney?",
-    "a": "She argued six gender equality cases before the Supreme Court between 1973 and 1978, winning five of them."
-   },
-   {
-    "q": "What nickname did she earn from legal fans in later years?",
-    "a": "She was dubbed 'The Notorious R.B.G.', playful homage to rapper The Notorious B.I.G., which she warmly embraced."
-   }
-  ],
-  "related": [
-   "amal-clooney",
-   "nelson-mandela",
-   "barack-obama"
-  ],
-  "sources": [
-   "https://en.wikipedia.org/wiki/Ruth_Bader_Ginsburg",
-   "https://www.oyez.org/justices/ruth_bader_ginsburg"
-  ],
-  "image": "/avatars/ruth-bader-ginsburg.jpg",
-  "imageCredit": "Wikimedia Commons / Ruth Bader Ginsburg"
- },
- {
-  "slug": "amal-clooney",
-  "name": "Amal Clooney",
-  "category": "lawyers",
-  "profession": "International Human Rights Barrister",
-  "industry": "International Law & Human Rights",
-  "country": "United Kingdom",
-  "birthDate": "1978-02-03",
-  "birthPlace": "Beirut, Lebanon",
-  "languages": [
-   "English",
-   "Arabic",
-   "French"
-  ],
-  "nickname": "Amal",
-  "bio": "Amal Clooney (née Alamuddin) is a British-Lebanese barrister at Doughty Street Chambers specializing in international law and human rights. She has represented high-profile political prisoners, journalists, and victims of genocide before the International Criminal Court, the International Court of Justice, and the European Court of Human Rights. Clooney is also an adjunct professor of law at Columbia Law School and co-founder of the Clooney Foundation for Justice.",
-  "famousWorks": [
-   {
-    "year": 2015,
-    "title": "Defense of former Maldives President Mohamed Nasheed"
-   },
-   {
-    "year": 2016,
-    "title": "Legal representation of Yazidi genocide survivor and Nobel laureate Nadia Murad"
-   },
-   {
-    "year": 2016,
-    "title": "Co-founded the Clooney Foundation for Justice"
-   },
-   {
-    "year": 2018,
-    "title": "Defense of Reuters journalists Wa Lone and Kyaw Soe Oo in Myanmar"
-   }
-  ],
-  "awards": [
-   "Simon Wiesenthal Center Humanitarian Award (2020)",
-   "Committee to Protect Journalists Gwen Ifill Award (2020)",
-   "Time Woman of the Year (2022)"
-  ],
-  "faq": [
-   {
-    "q": "Where was Amal Clooney legally trained?",
-    "a": "She earned her law degree at St Hugh's College, Oxford, and completed her Master of Laws (LL.M.) at New York University School of Law."
-   },
-   {
-    "q": "What is the TrialWatch initiative launched by Amal Clooney?",
-    "a": "TrialWatch monitors court trials around the world that pose high risks of human rights violations and defends victimized journalists and minority groups."
-   }
-  ],
-  "related": [
-   "ruth-bader-ginsburg",
-   "nelson-mandela",
-   "christiane-amanpour"
-  ],
-  "sources": [
-   "https://en.wikipedia.org/wiki/Amal_Clooney",
-   "https://www.doughtystreet.co.uk/barristers/amal-clooney"
-  ],
-  "image": "/avatars/amal-clooney.jpg",
-  "imageCredit": "Wikimedia Commons / Amal Clooney"
- },
- {
-  "slug": "eduardo-jimenez-de-arechaga",
-  "name": "Eduardo Jiménez de Aréchaga",
-  "category": "lawyers",
-  "profession": "Jurist & Professor of International Law",
-  "industry": "Public International Law",
-  "country": "Uruguay",
-  "birthDate": "1918",
-  "birthPlace": "Montevideo, Uruguay",
-  "languages": [
-   "Spanish"
-  ],
-  "nickname": "",
-  "bio": "Eduardo Jiménez de Aréchaga (1918 – 5 April 1994) was a Uruguayan professor, jurist and President of the International Court of Justice. Born in Montevideo, he received a Doctor of Law degree from the University of Uruguay in 1942 and was professor of Public International Law at the Montevideo Law School from 1946 to 1969. He served on the United Nations International Law Commission from 1960 to 1969, as its President in 1963, and as a judge of the International Court of Justice from 1970 to 1979, including as its President from 1976 to 1979.",
-  "famousWorks": [
-   {
-    "year": 1942,
-    "title": "Doctor of Law, University of Uruguay"
-   },
-   {
-    "year": 1963,
-    "title": "President of the UN International Law Commission"
-   },
-   {
-    "year": 1976,
-    "title": "President of the International Court of Justice (1976–1979)"
-   }
-  ],
-  "awards": [
-   "Manley O. Hudson Award (1978)"
-  ],
-  "faq": [
-   {
-    "q": "What court did Eduardo Jiménez de Aréchaga preside over?",
-    "a": "The International Court of Justice, from 1976 to 1979."
-   },
-   {
-    "q": "Where was Jiménez de Aréchaga born?",
-    "a": "He was born in Montevideo, Uruguay, in 1918."
-   },
-   {
-    "q": "What did he teach?",
-    "a": "Public International Law at the Montevideo Law School, from 1946 to 1969."
-   }
-  ],
-  "related": [],
-  "sources": [
-   "https://en.wikipedia.org/wiki/Eduardo_Jim%C3%A9nez_de_Ar%C3%A9chaga"
-  ],
-  "image": "",
-  "imageCredit": ""
- },
- {
-  "slug": "hector-gros-espiell",
-  "name": "Héctor Gros Espiell",
-  "category": "lawyers",
-  "profession": "Jurist & Diplomat",
-  "industry": "International Human Rights Law",
-  "country": "Uruguay",
-  "birthDate": "1926-09-17",
-  "birthPlace": "Montevideo, Uruguay",
-  "languages": [
-   "Spanish"
-  ],
-  "nickname": "",
-  "bio": "Héctor Gros Espiell (17 September 1926 – 30 November 2009) was a Uruguayan jurist, politician and diplomat. Born in Montevideo, he specialised in international law, particularly international human rights law and international criminal law. He served as a judge of the Inter-American Court of Human Rights, as Uruguay's Minister of Foreign Affairs from 1990 to 1993 during the government of Luis Alberto Lacalle, and as Ambassador to France in 2005. In the United Nations he was a Special Representative of the Secretary-General for Western Sahara.",
-  "famousWorks": [
-   {
-    "year": 1990,
-    "title": "Minister of Foreign Affairs of Uruguay (1990–1993)"
-   },
-   {
-    "year": 2005,
-    "title": "Ambassador of Uruguay to France"
-   }
-  ],
-  "awards": [],
-  "faq": [
-   {
-    "q": "What was Héctor Gros Espiell's speciality?",
-    "a": "International law, particularly international human rights law and international criminal law."
-   },
-   {
-    "q": "Where was Gros Espiell born?",
-    "a": "He was born on 17 September 1926 in Montevideo, Uruguay."
-   },
-   {
-    "q": "Which court did Gros Espiell serve on?",
-    "a": "The Inter-American Court of Human Rights."
-   }
-  ],
-  "related": [],
-  "sources": [
-   "https://en.wikipedia.org/wiki/H%C3%A9ctor_Gros_Espiell"
-  ],
-  "image": "",
-  "imageCredit": ""
- }
+  {
+    "slug": "ruth-bader-ginsburg",
+    "name": "Ruth Bader Ginsburg",
+    "category": "lawyers",
+    "profession": "Associate Justice of the US Supreme Court",
+    "industry": "Constitutional Law & Civil Rights",
+    "country": "United States",
+    "birthDate": "1933-03-15",
+    "deathDate": "2020-09-18",
+    "birthPlace": "Brooklyn, New York, USA",
+    "languages": [
+      "English",
+      "French"
+    ],
+    "nickname": "Notorious R.B.G.",
+    "bio": "Ruth Bader Ginsburg was an American lawyer and jurist who served as an associate justice of the Supreme Court of the United States from 1993 until her death in 2020. As director of the ACLU Women's Rights Project in the 1970s, she successfully argued six landmark gender discrimination cases before the Supreme Court, establishing that equal protection applies to women. In her later years, her searing dissents transformed her into a revered pop culture feminist icon.",
+    "famousWorks": [
+      {
+        "year": 1971,
+        "title": "Brief in Reed v. Reed establishing 14th Amendment gender equality"
+      },
+      {
+        "year": 1993,
+        "title": "Confirmation to the US Supreme Court (96–3 Senate vote)"
+      },
+      {
+        "year": 1996,
+        "title": "Landmark majority opinion in United States v. Virginia (VMI admission)"
+      },
+      {
+        "year": 2013,
+        "title": "Fierce dissent in Shelby County v. Holder voting rights case"
+      }
+    ],
+    "awards": [
+      "American Bar Association Medal (2010)",
+      "World Peace & Liberty Award (2020)",
+      "First woman to lie in state at the United States Capitol"
+    ],
+    "faq": [
+      {
+        "q": "How many cases did Ruth Bader Ginsburg argue before the Supreme Court as an attorney?",
+        "a": "She argued six gender equality cases before the Supreme Court between 1973 and 1978, winning five of them."
+      },
+      {
+        "q": "What nickname did she earn from legal fans in later years?",
+        "a": "She was dubbed 'The Notorious R.B.G.', playful homage to rapper The Notorious B.I.G., which she warmly embraced."
+      }
+    ],
+    "related": [
+      "amal-clooney",
+      "nelson-mandela",
+      "barack-obama"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ruth_Bader_Ginsburg",
+      "https://www.oyez.org/justices/ruth_bader_ginsburg"
+    ],
+    "image": "/avatars/ruth-bader-ginsburg.jpg",
+    "imageCredit": "Wikimedia Commons / Ruth Bader Ginsburg"
+  },
+  {
+    "slug": "amal-clooney",
+    "name": "Amal Clooney",
+    "category": "lawyers",
+    "profession": "International Human Rights Barrister",
+    "industry": "International Law & Human Rights",
+    "country": "United Kingdom",
+    "birthDate": "1978-02-03",
+    "birthPlace": "Beirut, Lebanon",
+    "languages": [
+      "English",
+      "Arabic",
+      "French"
+    ],
+    "nickname": "Amal",
+    "bio": "Amal Clooney (née Alamuddin) is a British-Lebanese barrister at Doughty Street Chambers specializing in international law and human rights. She has represented high-profile political prisoners, journalists, and victims of genocide before the International Criminal Court, the International Court of Justice, and the European Court of Human Rights. Clooney is also an adjunct professor of law at Columbia Law School and co-founder of the Clooney Foundation for Justice.",
+    "famousWorks": [
+      {
+        "year": 2015,
+        "title": "Defense of former Maldives President Mohamed Nasheed"
+      },
+      {
+        "year": 2016,
+        "title": "Legal representation of Yazidi genocide survivor and Nobel laureate Nadia Murad"
+      },
+      {
+        "year": 2016,
+        "title": "Co-founded the Clooney Foundation for Justice"
+      },
+      {
+        "year": 2018,
+        "title": "Defense of Reuters journalists Wa Lone and Kyaw Soe Oo in Myanmar"
+      }
+    ],
+    "awards": [
+      "Simon Wiesenthal Center Humanitarian Award (2020)",
+      "Committee to Protect Journalists Gwen Ifill Award (2020)",
+      "Time Woman of the Year (2022)"
+    ],
+    "faq": [
+      {
+        "q": "Where was Amal Clooney legally trained?",
+        "a": "She earned her law degree at St Hugh's College, Oxford, and completed her Master of Laws (LL.M.) at New York University School of Law."
+      },
+      {
+        "q": "What is the TrialWatch initiative launched by Amal Clooney?",
+        "a": "TrialWatch monitors court trials around the world that pose high risks of human rights violations and defends victimized journalists and minority groups."
+      }
+    ],
+    "related": [
+      "ruth-bader-ginsburg",
+      "nelson-mandela",
+      "christiane-amanpour"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Amal_Clooney",
+      "https://www.doughtystreet.co.uk/barristers/amal-clooney"
+    ],
+    "image": "/avatars/amal-clooney.jpg",
+    "imageCredit": "Wikimedia Commons / Amal Clooney"
+  },
+  {
+    "slug": "eduardo-jimenez-de-arechaga",
+    "name": "Eduardo Jiménez de Aréchaga",
+    "category": "lawyers",
+    "profession": "Jurist & Professor of International Law",
+    "industry": "Public International Law",
+    "country": "Uruguay",
+    "birthDate": "1918",
+    "deathDate": "1994-04-05",
+    "birthPlace": "Montevideo, Uruguay",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Eduardo Jiménez de Aréchaga (1918 – 5 April 1994) was a Uruguayan professor, jurist and President of the International Court of Justice. Born in Montevideo, he received a Doctor of Law degree from the University of Uruguay in 1942 and was professor of Public International Law at the Montevideo Law School from 1946 to 1969. He served on the United Nations International Law Commission from 1960 to 1969, as its President in 1963, and as a judge of the International Court of Justice from 1970 to 1979, including as its President from 1976 to 1979.",
+    "famousWorks": [
+      {
+        "year": 1942,
+        "title": "Doctor of Law, University of Uruguay"
+      },
+      {
+        "year": 1963,
+        "title": "President of the UN International Law Commission"
+      },
+      {
+        "year": 1976,
+        "title": "President of the International Court of Justice (1976–1979)"
+      }
+    ],
+    "awards": [
+      "Manley O. Hudson Award (1978)"
+    ],
+    "faq": [
+      {
+        "q": "What court did Eduardo Jiménez de Aréchaga preside over?",
+        "a": "The International Court of Justice, from 1976 to 1979."
+      },
+      {
+        "q": "Where was Jiménez de Aréchaga born?",
+        "a": "He was born in Montevideo, Uruguay, in 1918."
+      },
+      {
+        "q": "What did he teach?",
+        "a": "Public International Law at the Montevideo Law School, from 1946 to 1969."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eduardo_Jim%C3%A9nez_de_Ar%C3%A9chaga"
+    ],
+    "image": "https://enperspectiva.uy/wp-content/uploads/2016/08/Eduardo-Jimenez-de-Arechaga-portada-16-9-728.jpg",
+    "imageCredit": "En Perspectiva / José Montes portrait"
+  },
+  {
+    "slug": "hector-gros-espiell",
+    "name": "Héctor Gros Espiell",
+    "category": "lawyers",
+    "profession": "Jurist & Diplomat",
+    "industry": "International Human Rights Law",
+    "country": "Uruguay",
+    "birthDate": "1926-09-17",
+    "deathDate": "2009-11-30",
+    "birthPlace": "Montevideo, Uruguay",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Héctor Gros Espiell (17 September 1926 – 30 November 2009) was a Uruguayan jurist, politician and diplomat. Born in Montevideo, he specialised in international law, particularly international human rights law and international criminal law. He served as a judge of the Inter-American Court of Human Rights, as Uruguay's Minister of Foreign Affairs from 1990 to 1993 during the government of Luis Alberto Lacalle, and as Ambassador to France in 2005. In the United Nations he was a Special Representative of the Secretary-General for Western Sahara.",
+    "famousWorks": [
+      {
+        "year": 1990,
+        "title": "Minister of Foreign Affairs of Uruguay (1990–1993)"
+      },
+      {
+        "year": 2005,
+        "title": "Ambassador of Uruguay to France"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "What was Héctor Gros Espiell's speciality?",
+        "a": "International law, particularly international human rights law and international criminal law."
+      },
+      {
+        "q": "Where was Gros Espiell born?",
+        "a": "He was born on 17 September 1926 in Montevideo, Uruguay."
+      },
+      {
+        "q": "Which court did Gros Espiell serve on?",
+        "a": "The Inter-American Court of Human Rights."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/H%C3%A9ctor_Gros_Espiell"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Grossespiell.jpg",
+    "imageCredit": "Wikimedia Commons"
+  }
 ]
