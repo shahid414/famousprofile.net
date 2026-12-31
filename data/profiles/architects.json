@@ -1,239 +1,525 @@
 [
-  {
-    "slug": "zaha-hadid",
-    "name": "Dame Zaha Hadid",
-    "category": "architects",
-    "profession": "Architect & Designer",
-    "industry": "Deconstructivism & Parametric Architecture",
-    "country": "United Kingdom",
-    "birthDate": "1950-10-31",
-    "deathDate": "2016-03-31",
-    "birthPlace": "Baghdad, Kingdom of Iraq",
-    "languages": [
-      "Arabic",
-      "English",
-      "French"
-    ],
-    "nickname": "Queen of the Curve",
-    "bio": "Dame Zaha Mohammad Hadid DBE was an Iraqi-British architect celebrated as a revolutionary figure in late 20th and early 21st-century architecture. Known as the 'Queen of the Curve', she freed architectural geometry, creating fluid, dynamic, and sensuous spatial forms powered by advanced digital parametric design. In 2004, Hadid became the first woman to be awarded the prestigious Pritzker Architecture Prize.",
-    "famousWorks": [
-      {
-        "year": 2003,
-        "title": "Rosenthal Center for Contemporary Art in Cincinnati (First US museum designed by a woman)"
-      },
-      {
-        "year": 2010,
-        "title": "MAXXI National Museum of 21st Century Arts in Rome"
-      },
-      {
-        "year": 2011,
-        "title": "Guangzhou Opera House in China"
-      },
-      {
-        "year": 2012,
-        "title": "Heydar Aliyev Center in Baku, Azerbaijan"
-      },
-      {
-        "year": 2012,
-        "title": "London Aquatics Centre for the 2012 Summer Olympics"
-      }
-    ],
-    "awards": [
-      "Pritzker Architecture Prize (First female laureate, 2004)",
-      "RIBA Stirling Prize (2010, 2011)",
-      "Royal Gold Medal from RIBA (First woman awarded in her own right, 2016)",
-      "Dame Commander of the Order of the British Empire (DBE, 2012)"
-    ],
-    "faq": [
-      {
-        "q": "Why was Zaha Hadid known as the 'Queen of the Curve'?",
-        "a": "Because her visionary structures rejected rigid 90-degree angles in favor of soaring parametric curves, flowing surfaces, and expressive organic geometries."
-      },
-      {
-        "q": "What historical distinction did Zaha Hadid achieve in 2004?",
-        "a": "She became the first woman ever to win the Pritzker Architecture Prize, the world's most prestigious honor in architecture."
-      }
-    ],
-    "related": [
-      "frank-lloyd-wright",
-      "steve-jobs",
-      "christopher-nolan"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Zaha_Hadid",
-      "https://www.zaha-hadid.com",
-      "https://www.pritzkerprize.com/laureates/2004"
-    ],
-    "image": "/avatars/zaha-hadid.jpg",
-    "imageCredit": "Wikimedia Commons / Zaha Hadid"
-  },
-  {
-    "slug": "frank-lloyd-wright",
-    "name": "Frank Lloyd Wright",
-    "category": "architects",
-    "profession": "Architect, Interior Designer & Writer",
-    "industry": "Organic Architecture & Prairie School",
-    "country": "United States",
-    "birthDate": "1867-06-08",
-    "deathDate": "1959-04-09",
-    "birthPlace": "Richland Center, Wisconsin, USA",
-    "languages": [
-      "English"
-    ],
-    "nickname": "America's Greatest Architect",
-    "bio": "Frank Lloyd Wright was an American architect, designer, and educator whose creative career spanned more than 70 years and produced over 1,000 structures. He pioneered 'organic architecture', a design philosophy maintaining that buildings should develop in seamless harmony with humanity and the natural environment. In 1991, the American Institute of Architects recognized Wright as 'the greatest American architect of all time', with eight of his masterworks designated as UNESCO World Heritage sites.",
-    "famousWorks": [
-      {
-        "year": 1909,
-        "title": "Robie House in Chicago (Prairie School masterpiece)"
-      },
-      {
-        "year": 1935,
-        "title": "Fallingwater in Mill Run, Pennsylvania (Organic architecture icon)"
-      },
-      {
-        "year": 1937,
-        "title": "Taliesin West winter home and desert laboratory in Scottsdale, Arizona"
-      },
-      {
-        "year": 1959,
-        "title": "Solomon R. Guggenheim Museum in New York City"
-      }
-    ],
-    "awards": [
-      "RIBA Royal Gold Medal (1941)",
-      "AIA Gold Medal (1949)",
-      "Eight works designated as UNESCO World Heritage Sites (2019)"
-    ],
-    "faq": [
-      {
-        "q": "What is Fallingwater and why is it so famous?",
-        "a": "Fallingwater is a house built directly over a natural 30-foot waterfall in Pennsylvania, renowned worldwide for its dramatic cantilevered concrete terraces that blend completely with the rocky mountain cascade."
-      },
-      {
-        "q": "What spiral museum did Frank Lloyd Wright design in Manhattan?",
-        "a": "He designed the landmark Solomon R. Guggenheim Museum, featuring a continuous spiraling ramp gallery."
-      }
-    ],
-    "related": [
-      "zaha-hadid",
-      "thomas-edison",
-      "albert-einstein"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Frank_Lloyd_Wright",
-      "https://franklloydwright.org",
-      "https://whc.unesco.org/en/list/1496"
-    ],
-    "image": "/avatars/frank-lloyd-wright.jpg",
-    "imageCredit": "Wikimedia Commons / Frank Lloyd Wright"
-  },
-  {
-    "slug": "antoni-gaudi",
-    "name": "Antoni Gaudí",
-    "category": "architects",
-    "profession": "Architect and Designer",
-    "industry": "Architecture",
-    "country": "Spain",
-    "birthDate": "1852-06-25",
-    "deathDate": "1926-06-10",
-    "birthPlace": "Reus, Catalonia, Spain",
-    "languages": [
-      "Catalan",
-      "Spanish"
-    ],
-    "nickname": "",
-    "bio": "Antoni Gaudí i Cornet was a Spanish architect and designer, widely known as the greatest exponent of Catalan Modernisme. Gaudí's works have a highly individual style, with most located in Barcelona, including the Sagrada Família basilica, Park Güell, Casa Batlló and Casa Milà. Several of his works are UNESCO World Heritage Sites, and the Sagrada Família remains under construction more than a century after it began.",
-    "famousWorks": [
-      {
-        "year": 1906,
-        "title": "Casa Batlló, Barcelona"
-      },
-      {
-        "year": 1910,
-        "title": "Casa Milà (La Pedrera), Barcelona"
-      },
-      {
-        "year": 1914,
-        "title": "Park Güell, Barcelona"
-      }
-    ],
-    "awards": [
-      "Works inscribed as UNESCO World Heritage Sites"
-    ],
-    "faq": [
-      {
-        "q": "What is Antoni Gaudí's most famous building?",
-        "a": "His most famous work is the Sagrada Família basilica in Barcelona."
-      },
-      {
-        "q": "Where was Antoni Gaudí born?",
-        "a": "He was born on 25 June 1852 in Reus, Catalonia, Spain."
-      }
-    ],
-    "related": [
-      "penelope-cruz",
-      "rafael-nadal",
-      "pedro-almodovar"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Antoni_Gaudí"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Antoni_Gaudi_1878.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "alvaro-siza",
-    "name": "Álvaro Siza",
-    "category": "architects",
-    "profession": "Architect",
-    "industry": "Architecture",
-    "country": "Portugal",
-    "birthDate": "1933-06-25",
-    "birthPlace": "Matosinhos, Portugal",
-    "languages": [
-      "Portuguese",
-      "English"
-    ],
-    "nickname": "",
-    "bio": "Álvaro Joaquim de Melo Siza Vieira is a Portuguese architect and architectural educator, known internationally as Álvaro Siza. His early works, such as the Leça Swimming Pools, responded closely to their coastal landscape. He received the Pritzker Prize in 1992 and designed buildings including the Serralves Museum in Porto and the Portuguese Pavilion for Expo 98 in Lisbon.",
-    "famousWorks": [
-      {
-        "year": 1966,
-        "title": "Leça Swimming Pools"
-      },
-      {
-        "year": 1998,
-        "title": "Portuguese Pavilion, Expo 98, Lisbon"
-      },
-      {
-        "year": 1999,
-        "title": "Serralves Museum, Porto"
-      }
-    ],
-    "awards": [
-      "Pritzker Prize (1992)",
-      "RIBA Royal Gold Medal (2009)"
-    ],
-    "faq": [
-      {
-        "q": "When did Álvaro Siza win the Pritzker Prize?",
-        "a": "He received the Pritzker Prize in 1992."
-      },
-      {
-        "q": "Where was Álvaro Siza born?",
-        "a": "He was born on 25 June 1933 in Matosinhos, Portugal."
-      }
-    ],
-    "related": [
-      "antonio-guterres",
-      "jose-saramago",
-      "fernando-pessoa"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Álvaro_Siza_Vieira"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Siza_Vieira_na_Exponor.JPG",
-    "imageCredit": "Wikimedia Commons"
-  }
+ {
+  "slug": "zaha-hadid",
+  "name": "Dame Zaha Hadid",
+  "category": "architects",
+  "profession": "Architect & Designer",
+  "industry": "Deconstructivism & Parametric Architecture",
+  "country": "United Kingdom",
+  "birthDate": "1950-10-31",
+  "deathDate": "2016-03-31",
+  "birthPlace": "Baghdad, Kingdom of Iraq",
+  "languages": [
+   "Arabic",
+   "English",
+   "French"
+  ],
+  "nickname": "Queen of the Curve",
+  "bio": "Dame Zaha Mohammad Hadid DBE was an Iraqi-British architect celebrated as a revolutionary figure in late 20th and early 21st-century architecture. Known as the 'Queen of the Curve', she freed architectural geometry, creating fluid, dynamic, and sensuous spatial forms powered by advanced digital parametric design. In 2004, Hadid became the first woman to be awarded the prestigious Pritzker Architecture Prize.",
+  "famousWorks": [
+   {
+    "year": 2003,
+    "title": "Rosenthal Center for Contemporary Art in Cincinnati (First US museum designed by a woman)"
+   },
+   {
+    "year": 2010,
+    "title": "MAXXI National Museum of 21st Century Arts in Rome"
+   },
+   {
+    "year": 2011,
+    "title": "Guangzhou Opera House in China"
+   },
+   {
+    "year": 2012,
+    "title": "Heydar Aliyev Center in Baku, Azerbaijan"
+   },
+   {
+    "year": 2012,
+    "title": "London Aquatics Centre for the 2012 Summer Olympics"
+   }
+  ],
+  "awards": [
+   "Pritzker Architecture Prize (First female laureate, 2004)",
+   "RIBA Stirling Prize (2010, 2011)",
+   "Royal Gold Medal from RIBA (First woman awarded in her own right, 2016)",
+   "Dame Commander of the Order of the British Empire (DBE, 2012)"
+  ],
+  "faq": [
+   {
+    "q": "Why was Zaha Hadid known as the 'Queen of the Curve'?",
+    "a": "Because her visionary structures rejected rigid 90-degree angles in favor of soaring parametric curves, flowing surfaces, and expressive organic geometries."
+   },
+   {
+    "q": "What historical distinction did Zaha Hadid achieve in 2004?",
+    "a": "She became the first woman ever to win the Pritzker Architecture Prize, the world's most prestigious honor in architecture."
+   }
+  ],
+  "related": [
+   "frank-lloyd-wright",
+   "steve-jobs",
+   "christopher-nolan"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zaha_Hadid",
+   "https://www.zaha-hadid.com",
+   "https://www.pritzkerprize.com/laureates/2004"
+  ],
+  "image": "/avatars/zaha-hadid.jpg",
+  "imageCredit": "Wikimedia Commons / Zaha Hadid"
+ },
+ {
+  "slug": "frank-lloyd-wright",
+  "name": "Frank Lloyd Wright",
+  "category": "architects",
+  "profession": "Architect, Interior Designer & Writer",
+  "industry": "Organic Architecture & Prairie School",
+  "country": "United States",
+  "birthDate": "1867-06-08",
+  "deathDate": "1959-04-09",
+  "birthPlace": "Richland Center, Wisconsin, USA",
+  "languages": [
+   "English"
+  ],
+  "nickname": "America's Greatest Architect",
+  "bio": "Frank Lloyd Wright was an American architect, designer, and educator whose creative career spanned more than 70 years and produced over 1,000 structures. He pioneered 'organic architecture', a design philosophy maintaining that buildings should develop in seamless harmony with humanity and the natural environment. In 1991, the American Institute of Architects recognized Wright as 'the greatest American architect of all time', with eight of his masterworks designated as UNESCO World Heritage sites.",
+  "famousWorks": [
+   {
+    "year": 1909,
+    "title": "Robie House in Chicago (Prairie School masterpiece)"
+   },
+   {
+    "year": 1935,
+    "title": "Fallingwater in Mill Run, Pennsylvania (Organic architecture icon)"
+   },
+   {
+    "year": 1937,
+    "title": "Taliesin West winter home and desert laboratory in Scottsdale, Arizona"
+   },
+   {
+    "year": 1959,
+    "title": "Solomon R. Guggenheim Museum in New York City"
+   }
+  ],
+  "awards": [
+   "RIBA Royal Gold Medal (1941)",
+   "AIA Gold Medal (1949)",
+   "Eight works designated as UNESCO World Heritage Sites (2019)"
+  ],
+  "faq": [
+   {
+    "q": "What is Fallingwater and why is it so famous?",
+    "a": "Fallingwater is a house built directly over a natural 30-foot waterfall in Pennsylvania, renowned worldwide for its dramatic cantilevered concrete terraces that blend completely with the rocky mountain cascade."
+   },
+   {
+    "q": "What spiral museum did Frank Lloyd Wright design in Manhattan?",
+    "a": "He designed the landmark Solomon R. Guggenheim Museum, featuring a continuous spiraling ramp gallery."
+   }
+  ],
+  "related": [
+   "zaha-hadid",
+   "thomas-edison",
+   "albert-einstein"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frank_Lloyd_Wright",
+   "https://franklloydwright.org",
+   "https://whc.unesco.org/en/list/1496"
+  ],
+  "image": "/avatars/frank-lloyd-wright.jpg",
+  "imageCredit": "Wikimedia Commons / Frank Lloyd Wright"
+ },
+ {
+  "slug": "antoni-gaudi",
+  "name": "Antoni Gaudí",
+  "category": "architects",
+  "profession": "Architect and Designer",
+  "industry": "Architecture",
+  "country": "Spain",
+  "birthDate": "1852-06-25",
+  "deathDate": "1926-06-10",
+  "birthPlace": "Reus, Catalonia, Spain",
+  "languages": [
+   "Catalan",
+   "Spanish"
+  ],
+  "nickname": "",
+  "bio": "Antoni Gaudí i Cornet was a Spanish architect and designer, widely known as the greatest exponent of Catalan Modernisme. Gaudí's works have a highly individual style, with most located in Barcelona, including the Sagrada Família basilica, Park Güell, Casa Batlló and Casa Milà. Several of his works are UNESCO World Heritage Sites, and the Sagrada Família remains under construction more than a century after it began.",
+  "famousWorks": [
+   {
+    "year": 1906,
+    "title": "Casa Batlló, Barcelona"
+   },
+   {
+    "year": 1910,
+    "title": "Casa Milà (La Pedrera), Barcelona"
+   },
+   {
+    "year": 1914,
+    "title": "Park Güell, Barcelona"
+   }
+  ],
+  "awards": [
+   "Works inscribed as UNESCO World Heritage Sites"
+  ],
+  "faq": [
+   {
+    "q": "What is Antoni Gaudí's most famous building?",
+    "a": "His most famous work is the Sagrada Família basilica in Barcelona."
+   },
+   {
+    "q": "Where was Antoni Gaudí born?",
+    "a": "He was born on 25 June 1852 in Reus, Catalonia, Spain."
+   }
+  ],
+  "related": [
+   "penelope-cruz",
+   "rafael-nadal",
+   "pedro-almodovar"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Antoni_Gaudí"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Antoni_Gaudi_1878.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "alvaro-siza",
+  "name": "Álvaro Siza",
+  "category": "architects",
+  "profession": "Architect",
+  "industry": "Architecture",
+  "country": "Portugal",
+  "birthDate": "1933-06-25",
+  "birthPlace": "Matosinhos, Portugal",
+  "languages": [
+   "Portuguese",
+   "English"
+  ],
+  "nickname": "",
+  "bio": "Álvaro Joaquim de Melo Siza Vieira is a Portuguese architect and architectural educator, known internationally as Álvaro Siza. His early works, such as the Leça Swimming Pools, responded closely to their coastal landscape. He received the Pritzker Prize in 1992 and designed buildings including the Serralves Museum in Porto and the Portuguese Pavilion for Expo 98 in Lisbon.",
+  "famousWorks": [
+   {
+    "year": 1966,
+    "title": "Leça Swimming Pools"
+   },
+   {
+    "year": 1998,
+    "title": "Portuguese Pavilion, Expo 98, Lisbon"
+   },
+   {
+    "year": 1999,
+    "title": "Serralves Museum, Porto"
+   }
+  ],
+  "awards": [
+   "Pritzker Prize (1992)",
+   "RIBA Royal Gold Medal (2009)"
+  ],
+  "faq": [
+   {
+    "q": "When did Álvaro Siza win the Pritzker Prize?",
+    "a": "He received the Pritzker Prize in 1992."
+   },
+   {
+    "q": "Where was Álvaro Siza born?",
+    "a": "He was born on 25 June 1933 in Matosinhos, Portugal."
+   }
+  ],
+  "related": [
+   "antonio-guterres",
+   "jose-saramago",
+   "fernando-pessoa"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Álvaro_Siza_Vieira"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Siza_Vieira_na_Exponor.JPG",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "eladio-dieste",
+  "name": "Eladio Dieste",
+  "category": "architects",
+  "profession": "Civil Engineer & Architect",
+  "industry": "Reinforced Brick Architecture",
+  "country": "Uruguay",
+  "birthDate": "1917-12-01",
+  "birthPlace": "Artigas, Uruguay",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "",
+  "bio": "Eladio Dieste (1 December 1917 – 29 July 2000) was a Uruguayan civil engineer and inventor of the construction technique of reinforced brick masonry, known as reinforced ceramics. His signature Gaussian vaults used steel reinforcement in brick joints to create thin, double-curved shells that gained strength from their form rather than mass. In 1956 he co-founded Dieste y Montañez S.A., which built more than 1.5 million square metres of vaulted structures, including grain silos, markets, factories and churches. His Christ the Worker Church in Estación Atlántida is his most celebrated work.",
+  "famousWorks": [
+   {
+    "year": 1943,
+    "title": "Graduated as a civil engineer, Universidad de la República"
+   },
+   {
+    "year": 1956,
+    "title": "Co-founded Dieste y Montañez S.A."
+   },
+   {
+    "year": 1960,
+    "title": "Christ the Worker Church, Estación Atlántida"
+   },
+   {
+    "year": 1985,
+    "title": "Montevideo Shopping structure, first stage"
+   }
+  ],
+  "awards": [],
+  "faq": [
+   {
+    "q": "What did Eladio Dieste invent?",
+    "a": "He invented reinforced brick masonry, or reinforced ceramics, including thin Gaussian vault shells."
+   },
+   {
+    "q": "What is Dieste's most famous building?",
+    "a": "The Christ the Worker Church in Estación Atlántida, Uruguay."
+   },
+   {
+    "q": "Where was Eladio Dieste born?",
+    "a": "He was born on 1 December 1917 in Artigas, Uruguay."
+   }
+  ],
+  "related": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eladio_Dieste"
+  ],
+  "image": "",
+  "imageCredit": ""
+ },
+ {
+  "slug": "rafael-vinoly",
+  "name": "Rafael Viñoly",
+  "category": "architects",
+  "profession": "Architect",
+  "industry": "Modern Architecture",
+  "country": "Uruguay",
+  "birthDate": "1944-06-01",
+  "birthPlace": "Montevideo, Uruguay",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "",
+  "bio": "Rafael Viñoly Beceiro (1 June 1944 – 2 March 2023) was a Uruguayan-born architect based in New York and principal of Rafael Viñoly Architects, which he founded in 1983. Born in Montevideo, he studied architecture at the University of Buenos Aires and settled in New York in 1979. He rose to international prominence with the Tokyo International Forum, completed in 1996 after winning the 1989 competition. His landmark buildings include 432 Park Avenue in New York, 20 Fenchurch Street in London, the Carrasco International Airport terminal in Uruguay and the Laguna Garzón Bridge.",
+  "famousWorks": [
+   {
+    "year": 1983,
+    "title": "Founded Rafael Viñoly Architects"
+   },
+   {
+    "year": 1988,
+    "title": "John Jay College of Criminal Justice, New York"
+   },
+   {
+    "year": 1996,
+    "title": "Tokyo International Forum"
+   },
+   {
+    "year": 2009,
+    "title": "Carrasco International Airport terminal, Uruguay"
+   }
+  ],
+  "awards": [
+   "International Fellow, Royal Institute of British Architects (2007)",
+   "Medal of Honor, American Institute of Architects, New York Chapter (1995)",
+   "National Academician, The National Academy (1994)"
+  ],
+  "faq": [
+   {
+    "q": "What building made Rafael Viñoly famous?",
+    "a": "The Tokyo International Forum in Japan, completed in 1996."
+   },
+   {
+    "q": "Where was Rafael Viñoly born?",
+    "a": "He was born on 1 June 1944 in Montevideo, Uruguay."
+   },
+   {
+    "q": "What famous New York tower did Viñoly design?",
+    "a": "432 Park Avenue in Manhattan."
+   }
+  ],
+  "related": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rafael_Vi%C3%B1oly"
+  ],
+  "image": "",
+  "imageCredit": ""
+ },
+ {
+  "slug": "julio-vilamajo",
+  "name": "Julio Vilamajó",
+  "category": "architects",
+  "profession": "Architect & Painter",
+  "industry": "Modern Architecture",
+  "country": "Uruguay",
+  "birthDate": "1894-07-01",
+  "birthPlace": "Montevideo, Uruguay",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "",
+  "bio": "Julio Agustín Vilamajó Echaniz (1 July 1894 – 12 April 1948) was a Uruguayan architect considered one of the most outstanding in his country. He graduated from the Faculty of Architecture of the University of the Republic in 1915, aged 20, trained in the classical guidelines of the École des Beaux-Arts. His works include his own house in Montevideo, now the Museo Casa Vilamajó, the Faculty of Engineering building, and Villa Serrana. In 1947 he joined the team of consulting architects for the United Nations headquarters in New York, alongside Le Corbusier and Oscar Niemeyer.",
+  "famousWorks": [
+   {
+    "year": 1930,
+    "title": "Casa Vilamajó, Montevideo (now Museo Casa Vilamajó)"
+   },
+   {
+    "year": 1936,
+    "title": "Faculty of Engineering project, University of the Republic"
+   },
+   {
+    "year": 1946,
+    "title": "Ventorrillo de la Buena Vista, Villa Serrana"
+   },
+   {
+    "year": 1947,
+    "title": "Consulting architect for the United Nations headquarters, New York"
+   }
+  ],
+  "awards": [
+   "Gran Premio, Faculty of Architecture, UdelaR (1920)",
+   "First Prize, Banco de la República General Flores branch competition (1929)",
+   "First Prize, Monument to the Confraternity of the Peoples, Buenos Aires (1936)"
+  ],
+  "faq": [
+   {
+    "q": "Why is Julio Vilamajó important?",
+    "a": "He is considered one of Uruguay's most outstanding architects and was a consulting architect for the UN headquarters in New York."
+   },
+   {
+    "q": "What is the Museo Casa Vilamajó?",
+    "a": "It is Vilamajó's own 1930 Montevideo house, opened as a museum in 2012."
+   },
+   {
+    "q": "When was Julio Vilamajó born?",
+    "a": "He was born on 1 July 1894 in Montevideo, Uruguay."
+   }
+  ],
+  "related": [],
+  "sources": [
+   "https://es.wikipedia.org/wiki/Julio_Vilamaj%C3%B3"
+  ],
+  "image": "",
+  "imageCredit": ""
+ },
+ {
+  "slug": "roman-fresnedo-siri",
+  "name": "Román Fresnedo Siri",
+  "category": "architects",
+  "profession": "Architect",
+  "industry": "Modernist Architecture",
+  "country": "Uruguay",
+  "birthDate": "1903-02-04",
+  "birthPlace": "Salto, Uruguay",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "",
+  "bio": "Román Fresnedo Siri (4 February 1903 – 26 June 1975) was a Uruguayan architect best known for major civic buildings in South America and the United States. Trained at the University of the Republic in Montevideo, he won the 1938 competition for its School of Architecture building. His Palacio de la Luz in Montevideo won a gold medal at the 1948 Pan American Congress of Architecture. In 1961 he won the international competition for the Pan American Health Organization headquarters in Washington, D.C., opened in 1965, and he also designed the Hipódromo do Cristal in Porto Alegre, Brazil.",
+  "famousWorks": [
+   {
+    "year": 1938,
+    "title": "School of Architecture building competition, Montevideo"
+   },
+   {
+    "year": 1946,
+    "title": "Sanatorio Americano, Montevideo"
+   },
+   {
+    "year": 1948,
+    "title": "Palacio de la Luz, Montevideo"
+   },
+   {
+    "year": 1965,
+    "title": "Pan American Health Organization headquarters, Washington, D.C."
+   }
+  ],
+  "awards": [
+   "Gold medal, VI Pan American Congress of Architecture, Lima (1948)",
+   "Winner, MoMA Organic Design in Home Furnishings competition (1940)"
+  ],
+  "faq": [
+   {
+    "q": "What is Román Fresnedo Siri's most famous building abroad?",
+    "a": "The Pan American Health Organization headquarters in Washington, D.C., opened in 1965."
+   },
+   {
+    "q": "Where was Fresnedo Siri born?",
+    "a": "He was born on 4 February 1903 in Salto, Uruguay."
+   },
+   {
+    "q": "What is the Palacio de la Luz?",
+    "a": "It is Fresnedo Siri's Montevideo headquarters building for the national power utility UTE."
+   }
+  ],
+  "related": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rom%C3%A1n_Fresnedo_Siri"
+  ],
+  "image": "",
+  "imageCredit": ""
+ },
+ {
+  "slug": "carlos-ott",
+  "name": "Carlos Ott",
+  "category": "architects",
+  "profession": "Architect",
+  "industry": "Contemporary Architecture",
+  "country": "Uruguay",
+  "birthDate": "1946-10-16",
+  "birthPlace": "Montevideo, Uruguay",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "",
+  "bio": "Carlos Adolfo Ott Buenafama (born 16 October 1946 in Montevideo) is a Uruguayan-Canadian architect. He graduated from the School of Architecture at the University of the Republic in 1971 and earned a master's degree from Washington University in St. Louis in 1972. He became famous in 1983 when he won the international competition for the Opéra Bastille in Paris, inaugurated on 14 July 1989 for the bicentennial of the French Revolution. His practice, headquartered in Montevideo, has designed buildings including Torre Antel in Montevideo and the Calgary Courts Centre in Canada.",
+  "famousWorks": [
+   {
+    "year": 1989,
+    "title": "Opéra Bastille, Paris"
+   },
+   {
+    "year": 1995,
+    "title": "Simcoe Place, Toronto"
+   },
+   {
+    "year": 2002,
+    "title": "Torre Antel, Montevideo"
+   },
+   {
+    "year": 2007,
+    "title": "Calgary Courts Centre, Canada"
+   }
+  ],
+  "awards": [
+   "Legion of Honour, France (1988)",
+   "Award of Merit, Ontario Association of Architects (1989)",
+   "Gold Medal, Faculty of Architecture, Uruguay (1990)",
+   "Vitruvio Award, Museo de Bellas Artes, Buenos Aires (1997)"
+  ],
+  "faq": [
+   {
+    "q": "What made Carlos Ott famous?",
+    "a": "Winning the 1983 international competition to design the Opéra Bastille in Paris."
+   },
+   {
+    "q": "Where was Carlos Ott born?",
+    "a": "He was born on 16 October 1946 in Montevideo, Uruguay."
+   },
+   {
+    "q": "What landmark did Ott design in Montevideo?",
+    "a": "Torre Antel, headquarters of the state telecommunications company ANTEL."
+   }
+  ],
+  "related": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carlos_Ott"
+  ],
+  "image": "",
+  "imageCredit": ""
+ }
 ]

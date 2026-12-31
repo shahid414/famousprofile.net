@@ -1,1321 +1,1698 @@
 [
-  {
-    "slug": "william-shakespeare",
-    "name": "William Shakespeare",
-    "category": "writers",
-    "profession": "Playwright, Poet & Actor",
-    "industry": "Classical Literature & Theater",
-    "country": "United Kingdom",
-    "birthDate": "1564",
-    "deathDate": "1616-04-23",
-    "birthPlace": "Stratford-upon-Avon, Warwickshire, England",
-    "languages": [
-      "English"
-    ],
-    "nickname": "The Bard of Avon",
-    "bio": "William Shakespeare was an English playwright, poet, and actor widely regarded as the greatest writer in the English language and the world's pre-eminent dramatist. His extant works consist of some 39 plays, 154 sonnets, and three long narrative poems, which have been translated into every major living language and performed continuously worldwide. His mastery of poetic rhythm, psychological depth, and tragic human conflict continues to shape global culture.",
-    "famousWorks": [
-      {
-        "year": 1597,
-        "title": "Romeo and Juliet"
-      },
-      {
-        "year": 1601,
-        "title": "Hamlet"
-      },
-      {
-        "year": 1606,
-        "title": "Macbeth"
-      },
-      {
-        "year": 1609,
-        "title": "The Sonnets (including Sonnet 18)"
-      },
-      {
-        "year": 1623,
-        "title": "The First Folio publication"
-      }
-    ],
-    "awards": [
-      "Universally recognized as the cornerstone of Western literature",
-      "Over 1,700 words contributed to the English vocabulary"
-    ],
-    "faq": [
-      {
-        "q": "What theater in London is most famous for Shakespeare's plays?",
-        "a": "The Globe Theatre on the south bank of the River Thames, constructed in 1599 by Shakespeare's playing company, the Lord Chamberlain's Men."
-      },
-      {
-        "q": "How many sonnets did Shakespeare publish?",
-        "a": "He published a collection of 154 sonnets in 1609 dealing with themes of love, beauty, morality, and time."
-      },
-      {
-        "q": "When was William Shakespeare born?",
-        "a": "His exact birth date is unknown. He was baptised on 26 April 1564, and 23 April is traditionally given as his birthday."
-      }
-    ],
-    "related": [
-      "jk-rowling",
-      "christopher-nolan",
-      "freddie-mercury"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/William_Shakespeare",
-      "https://www.shakespeare.org.uk"
-    ],
-    "image": "/avatars/william-shakespeare.jpg",
-    "imageCredit": "Wikimedia Commons / William Shakespeare",
-    "birthDateDisplay": "1564 (baptised 26 April 1564; exact birth date unknown, traditionally 23 April)"
-  },
-  {
-    "slug": "jk-rowling",
-    "name": "J.K. Rowling",
-    "category": "writers",
-    "profession": "Author & Philanthropist",
-    "industry": "Fantasy & Children's Fiction",
-    "country": "United Kingdom",
-    "birthDate": "1965-07-31",
-    "birthPlace": "Yate, Gloucestershire, England",
-    "languages": [
-      "English",
-      "French"
-    ],
-    "nickname": "Jo",
-    "bio": "Joanne Rowling, better known by her pen name J.K. Rowling, is a British author and philanthropist best known for writing the seven-book Harry Potter fantasy series. The books have sold over 600 million copies worldwide, been translated into more than 80 languages, and spawned a multibillion-dollar global media franchise including films and theme parks. Rowling is also the founder of the Lumos international children's charity.",
-    "famousWorks": [
-      {
-        "year": 1997,
-        "title": "Harry Potter and the Philosopher's Stone"
-      },
-      {
-        "year": 1999,
-        "title": "Harry Potter and the Prisoner of Azkaban"
-      },
-      {
-        "year": 2007,
-        "title": "Harry Potter and the Deathly Hallows"
-      },
-      {
-        "year": 2013,
-        "title": "The Cuckoo's Calling (as Robert Galbraith)"
-      }
-    ],
-    "awards": [
-      "Officer of the Order of the British Empire (OBE, 2000)",
-      "Legion of Honour - France (2009)",
-      "Hans Christian Andersen Literature Award (2010)"
-    ],
-    "faq": [
-      {
-        "q": "Where did J.K. Rowling first conceive the idea for Harry Potter?",
-        "a": "She conceived the idea in 1990 while on a delayed train journey from Manchester to London King's Cross."
-      },
-      {
-        "q": "What pseudonym does J.K. Rowling use for her crime fiction books?",
-        "a": "She writes the Cormoran Strike detective series under the pseudonym Robert Galbraith."
-      }
-    ],
-    "related": [
-      "william-shakespeare",
-      "steven-spielberg",
-      "christopher-nolan"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/J._K._Rowling",
-      "https://www.jkrowling.com"
-    ],
-    "image": "/avatars/jk-rowling.jpg",
-    "imageCredit": "Wikimedia Commons / J. K. Rowling"
-  },
-  {
-    "slug": "fernando-pessoa",
-    "name": "Fernando Pessoa",
-    "category": "writers",
-    "profession": "Poet & Writer",
-    "industry": "Literature",
-    "country": "Portugal",
-    "birthDate": "1888-06-13",
-    "deathDate": "1935-11-30",
-    "birthPlace": "Lisbon, Kingdom of Portugal",
-    "languages": [
-      "Portuguese",
-      "English",
-      "French"
-    ],
-    "nickname": "",
-    "bio": "Fernando António Nogueira de Seabra Pessoa was a Portuguese poet, writer, literary critic, translator and publisher, described as one of the most significant literary figures of the 20th century and one of the greatest poets in Portuguese literature. He wrote both in his own name and under approximately seventy-five other names, which he called heteronyms — a term he invented — of which Alberto Caeiro, Álvaro de Campos and Ricardo Reis stand out. During his lifetime he published only one book in Portuguese, Mensagem (1934), while The Book of Disquiet was published posthumously in 1982. He also wrote in and translated from English and French.",
-    "famousWorks": [
-      {
-        "year": 1915,
-        "title": "Ode Marítima (as Álvaro de Campos, in Orpheu magazine)"
-      },
-      {
-        "year": 1934,
-        "title": "Mensagem"
-      },
-      {
-        "year": 1982,
-        "title": "The Book of Disquiet (published posthumously)"
-      }
-    ],
-    "awards": [
-      "Queen Victoria Prize (1903)",
-      "Antero de Quental Award (1934)"
-    ],
-    "faq": [
-      {
-        "q": "When was Fernando Pessoa born?",
-        "a": "Fernando Pessoa was born on 13 June 1888 in Lisbon, Portugal, and died on 30 November 1935 in Lisbon."
-      },
-      {
-        "q": "What are Fernando Pessoa's heteronyms?",
-        "a": "Pessoa wrote under approximately seventy-five other names, which he called heteronyms; the three best known are Alberto Caeiro, Álvaro de Campos and Ricardo Reis."
-      },
-      {
-        "q": "What is Fernando Pessoa's most famous work?",
-        "a": "His best-known works are Mensagem (1934), the only Portuguese book he published in his lifetime, and The Book of Disquiet, published posthumously in 1982."
-      }
-    ],
-    "related": [
-      "sigmund-freud",
-      "albert-einstein"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Fernando_Pessoa"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Pessoa_chapeu.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "anne-frank",
-    "name": "Anne Frank",
-    "category": "writers",
-    "profession": "Diarist",
-    "industry": "Literature",
-    "country": "Netherlands",
-    "birthDate": "1929-06-12",
-    "deathDate": "1945",
-    "birthPlace": "Frankfurt, Germany",
-    "languages": [
-      "German",
-      "Dutch"
-    ],
-    "nickname": "",
-    "bio": "Annelies Marie Frank was a German-born Jewish diarist and Holocaust victim who gained worldwide notability posthumously for keeping a diary documenting her life in hiding during the German occupation of the Netherlands. Born in Frankfurt, Germany, she moved with her family to Amsterdam in 1934, and from July 1942 the family hid in a secret annex behind a bookcase in the building where her father Otto Frank worked. The family were arrested on 4 August 1944, and Anne died at the Bergen-Belsen concentration camp in February or March 1945. Her father published her diary in 1947, and it has since been translated from its original Dutch into many languages.",
-    "famousWorks": [
-      {
-        "year": 1947,
-        "title": "The Diary of a Young Girl (first published)"
-      },
-      {
-        "year": 1955,
-        "title": "The Diary of Anne Frank (stage play, won Pulitzer Prize for Drama)"
-      },
-      {
-        "year": 1959,
-        "title": "The Diary of Anne Frank (film)"
-      },
-      {
-        "year": 1960,
-        "title": "Anne Frank House museum opened in Amsterdam"
-      }
-    ],
-    "awards": [
-      "Time 100: The Most Important People of the Century (1999)",
-      "Diary inscribed in UNESCO Memory of the World International Register (2009)"
-    ],
-    "faq": [
-      {
-        "q": "When was Anne Frank born?",
-        "a": "Anne Frank was born on 12 June 1929 in Frankfurt, Germany. She died at Bergen-Belsen concentration camp in February or March 1945; the exact date is not known."
-      },
-      {
-        "q": "What is Anne Frank famous for?",
-        "a": "She is famous for the diary she kept while hiding with her family in a secret annex in Amsterdam from 1942 to 1944, published by her father Otto Frank in 1947 as The Diary of a Young Girl."
-      },
-      {
-        "q": "Where did Anne Frank hide?",
-        "a": "She hid in a secret annex concealed behind a bookcase in the building where her father worked in Amsterdam, from July 1942 until the family's arrest on 4 August 1944."
-      }
-    ],
-    "related": [
-      "sigmund-freud",
-      "albert-einstein"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Anne_Frank"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Anne_Frank_passport_photo%2C_May_1942_%28cropped%29.jpg",
-    "imageCredit": "Wikimedia Commons",
-    "deathDateDisplay": "February or March 1945 (exact date unrecorded)"
-  },
-  {
-    "slug": "naguib-mahfouz",
-    "name": "Naguib Mahfouz",
-    "category": "writers",
-    "profession": "Novelist, Screenwriter and Playwright",
-    "industry": "Literature",
-    "country": "Egypt",
-    "birthDate": "1911-12-11",
-    "deathDate": "2006-08-30",
-    "birthPlace": "Cairo, Egypt",
-    "languages": [
-      "Arabic"
-    ],
-    "nickname": "",
-    "bio": "Naguib Mahfouz was an Egyptian writer who won the 1988 Nobel Prize in Literature, with the Swedish Academy praising him for forming an Egyptian narrative art that applies to all mankind. Many of his novels were first published in serialized form, including Children of Gebelawi and Midaq Alley. His best-known works include the Cairo Trilogy, beginning with Palace Walk in 1956.",
-    "famousWorks": [
-      {
-        "year": 1947,
-        "title": "Midaq Alley"
-      },
-      {
-        "year": 1956,
-        "title": "Palace Walk (The Cairo Trilogy)"
-      },
-      {
-        "year": 1959,
-        "title": "Children of Gebelawi"
-      },
-      {
-        "year": 1977,
-        "title": "The Harafish"
-      }
-    ],
-    "awards": [
-      "Nobel Prize in Literature (1988)",
-      "Order of the Nile"
-    ],
-    "faq": [
-      {
-        "q": "When did Naguib Mahfouz win the Nobel Prize?",
-        "a": "He won the Nobel Prize in Literature in 1988."
-      },
-      {
-        "q": "What is Naguib Mahfouz's most famous work?",
-        "a": "His best-known works include the Cairo Trilogy, Children of Gebelawi, and Midaq Alley."
-      },
-      {
-        "q": "When was Naguib Mahfouz born and when did he die?",
-        "a": "He was born on 11 December 1911 in Cairo, Egypt, and died on 30 August 2006."
-      }
-    ],
-    "related": [
-      "omar-sharif",
-      "salma-hayek"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Naguib_Mahfouz"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Naguib_Mahfouz_HR.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "hans-christian-andersen",
-    "name": "Hans Christian Andersen",
-    "category": "writers",
-    "profession": "Writer and Poet",
-    "industry": "Literature",
-    "country": "Denmark",
-    "birthDate": "1805-04-02",
-    "deathDate": "1875-08-04",
-    "birthPlace": "Odense, Denmark",
-    "languages": [
-      "Danish"
-    ],
-    "nickname": "",
-    "bio": "Hans Christian Andersen was a Danish writer best remembered for his literary fairy tales, including The Little Mermaid, The Ugly Duckling, The Snow Queen, and The Emperor's New Clothes. A prolific writer of plays, travelogues, novels, and poems, his first novel The Improvisatore was published in 1835 to instant acclaim. His tales have been translated into languages all over the world.",
-    "famousWorks": [
-      {
-        "year": 1835,
-        "title": "The Princess and the Pea"
-      },
-      {
-        "year": 1837,
-        "title": "The Little Mermaid"
-      },
-      {
-        "year": 1837,
-        "title": "The Emperor's New Clothes"
-      },
-      {
-        "year": 1843,
-        "title": "The Ugly Duckling"
-      },
-      {
-        "year": 1844,
-        "title": "The Snow Queen"
-      }
-    ],
-    "awards": [
-      "Hans Christian Andersen Award Established in His Honour (1956)",
-      "The Little Mermaid Statue Unveiled in Copenhagen in Honour of His Tale (1913)"
-    ],
-    "faq": [
-      {
-        "q": "What are Hans Christian Andersen's most famous fairy tales?",
-        "a": "His best-known tales include The Little Mermaid, The Ugly Duckling, The Snow Queen, The Emperor's New Clothes, and The Princess and the Pea."
-      },
-      {
-        "q": "When was Hans Christian Andersen born?",
-        "a": "He was born on 2 April 1805 in Odense, Denmark, and died on 4 August 1875 in Copenhagen."
-      },
-      {
-        "q": "What is the Hans Christian Andersen Award?",
-        "a": "It is a pair of literary awards given by the International Board on Books for Young People (IBBY) for lasting contribution to children's literature; the writing award was first given in 1956."
-      }
-    ],
-    "related": [
-      "mads-mikkelsen",
-      "sigmund-freud"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Hans_Christian_Andersen"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/HCA_by_Thora_Hallager_1869_crop.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "jorge-luis-borges",
-    "name": "Jorge Luis Borges",
-    "category": "writers",
-    "profession": "Writer, Poet and Translator",
-    "industry": "Literature",
-    "country": "Argentina",
-    "birthDate": "1899-08-24",
-    "deathDate": "1986-06-14",
-    "birthPlace": "Buenos Aires, Argentina",
-    "languages": [
-      "Spanish",
-      "English"
-    ],
-    "nickname": "",
-    "bio": "Jorge Luis Borges was an Argentine short-story writer, essayist, poet, and translator regarded as a key figure in Spanish-language and international literature. His best-known works, Ficciones and El Aleph, are collections of short stories exploring dreams, labyrinths, infinity, mirrors, and mythology. His writing contributed to philosophical literature and fantasy and had a major influence on the magical realist movement in 20th-century Latin American literature.",
-    "famousWorks": [
-      {
-        "year": 1935,
-        "title": "A Universal History of Infamy"
-      },
-      {
-        "year": 1944,
-        "title": "Ficciones"
-      },
-      {
-        "year": 1949,
-        "title": "El Aleph"
-      },
-      {
-        "year": 1975,
-        "title": "The Book of Sand"
-      }
-    ],
-    "awards": [
-      "International Formentor Prize (1961)",
-      "Commandeur de l'Ordre des Arts et des Lettres (1962)",
-      "Miguel de Cervantes Prize (1979)"
-    ],
-    "faq": [
-      {
-        "q": "What are Jorge Luis Borges's most famous works?",
-        "a": "His best-known works are the short-story collections Ficciones (1944) and El Aleph (1949)."
-      },
-      {
-        "q": "Did Jorge Luis Borges win the Nobel Prize?",
-        "a": "No. His major honours include the International Formentor Prize in 1961, shared with Samuel Beckett, and the Miguel de Cervantes Prize in 1979."
-      },
-      {
-        "q": "When was Jorge Luis Borges born and when did he die?",
-        "a": "He was born on 24 August 1899 in Buenos Aires, Argentina, and died on 14 June 1986 in Geneva, Switzerland."
-      }
-    ],
-    "related": [
-      "lionel-messi",
-      "diego-maradona"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Jorge_Luis_Borges"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Jorge_Luis_Borges_1951%2C_by_Grete_Stern_%28full%29.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "omar-khayyam",
-    "name": "Omar Khayyam",
-    "category": "writers",
-    "profession": "Poet & Polymath",
-    "industry": "Literature & Science",
-    "country": "Iran",
-    "birthDate": "1048",
-    "deathDate": "1131",
-    "birthPlace": "Nishapur, Iran",
-    "languages": [
-      "Persian",
-      "Arabic"
-    ],
-    "nickname": "",
-    "bio": "Omar Khayyam (1048–1131) was a Persian poet and polymath known for his contributions to mathematics, astronomy, philosophy and Persian literature. He was born in Nishapur, Iran, and lived during the Seljuk era. His Rubaiyat, a collection of quatrains, became world-famous through Edward FitzGerald's English translation.",
-    "famousWorks": [
-      {
-        "year": 1077,
-        "title": "Treatise on Demonstration of Problems of Algebra"
-      },
-      {
-        "year": 1079,
-        "title": "Jalali calendar reform"
-      },
-      {
-        "year": 1859,
-        "title": "Rubaiyat of Omar Khayyam (FitzGerald translation)"
-      }
-    ],
-    "awards": [],
-    "faq": [
-      {
-        "q": "Who was Omar Khayyam?",
-        "a": "He was a Persian poet and polymath known for contributions to mathematics, astronomy, philosophy and Persian literature."
-      },
-      {
-        "q": "When was Omar Khayyam born?",
-        "a": "He was born in Nishapur in 1048. The exact day is not certain; 18 May is the conventional date."
-      },
-      {
-        "q": "What is Omar Khayyam famous for?",
-        "a": "He is famous for the Rubaiyat quatrains and for major work in algebra and astronomy, including the Jalali calendar."
-      }
-    ],
-    "related": [
-      "albert-einstein",
-      "leonardo-dicaprio",
-      "michelle-yeoh"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Omar_Khayyam"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Hakim_Omar_Khayam_-_panoramio.jpg",
-    "imageCredit": "Wikimedia Commons",
-    "birthDateDisplay": "1048 (18 May is conventional, not certain)",
-    "deathDateDisplay": "1131 (4 December is conventional, not certain)"
-  },
-  {
-    "slug": "eduardo-galeano",
-    "name": "Eduardo Galeano",
-    "category": "writers",
-    "profession": "Writer and Journalist",
-    "industry": "Literature and Journalism",
-    "country": "Uruguay",
-    "birthDate": "1940-09-03",
-    "birthPlace": "Montevideo, Uruguay",
-    "languages": [
-      "Spanish"
-    ],
-    "nickname": "Eduardo Galeano",
-    "bio": "Eduardo Germán María Hughes Galeano was a Uruguayan journalist, writer and novelist born in Montevideo in 1940. His best-known works are Open Veins of Latin America (1971) and Memory of Fire (1982–1986). After a military coup in Uruguay in 1973 he was imprisoned and later forced into exile, first in Argentina and then in Spain. He returned to Montevideo in 1985 and died there on 13 April 2015.",
-    "famousWorks": [
-      {
-        "year": 1971,
-        "title": "Open Veins of Latin America"
-      },
-      {
-        "year": 1978,
-        "title": "Days and Nights of Love and War"
-      },
-      {
-        "year": 1982,
-        "title": "Memory of Fire"
-      },
-      {
-        "year": 1995,
-        "title": "Football in Sun and Shadow"
-      }
-    ],
-    "awards": [
-      "Stig Dagerman Prize (2010)"
-    ],
-    "faq": [
-      {
-        "q": "What is Eduardo Galeano’s best-known book?",
-        "a": "Open Veins of Latin America, published in 1971."
-      }
-    ],
-    "related": [
-      "mario-benedetti",
-      "china-zorrilla",
-      "pablo-cuevas"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Eduardo_Galeano"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Eduardo_Galeano_ltk_%28cropped%29.jpg",
-    "imageCredit": "Wikimedia Commons",
-    "deathDate": "2015-04-13"
-  },
-  {
-    "slug": "mario-benedetti",
-    "name": "Mario Benedetti",
-    "category": "writers",
-    "profession": "Journalist, Novelist and Poet",
-    "industry": "Literature and Journalism",
-    "country": "Uruguay",
-    "birthDate": "1920-09-14",
-    "birthPlace": "Paso de los Toros, Uruguay",
-    "languages": [
-      "Spanish"
-    ],
-    "nickname": "Mario Benedetti",
-    "bio": "Mario Benedetti Farrugia was a Uruguayan journalist, novelist and poet and a member of the Generación del 45. He published more than 80 books, and in 1960 published La tregua (The Truce), which became his best-known novel. From 1973 to 1985, during Uruguay’s civic-military dictatorship, he lived in exile before returning to Uruguay in March 1985. He died in Montevideo on 17 May 2009.",
-    "famousWorks": [
-      {
-        "year": 1949,
-        "title": "Esta mañana"
-      },
-      {
-        "year": 1956,
-        "title": "Poemas de oficina"
-      },
-      {
-        "year": 1960,
-        "title": "La tregua (The Truce)"
-      },
-      {
-        "year": 1982,
-        "title": "Primavera con esquina rota"
-      }
-    ],
-    "awards": [
-      "Premio Reina Sofía de Poesía Iberoamericana (1999)",
-      "Menéndez Pelayo International Prize (2005)"
-    ],
-    "faq": [
-      {
-        "q": "What is Mario Benedetti’s best-known novel?",
-        "a": "La tregua (The Truce), published in 1960."
-      }
-    ],
-    "related": [
-      "eduardo-galeano",
-      "china-zorrilla",
-      "pablo-cuevas"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Mario_Benedetti"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Mario_Benedetti%2C_1981.jpg",
-    "imageCredit": "Wikimedia Commons",
-    "deathDate": "2009-05-17"
-  },
-  {
-    "slug": "malala-yousafzai",
-    "name": "Malala Yousafzai",
-    "category": "writers",
-    "profession": "Activist for Female Education and Author",
-    "industry": "Education Activism and Publishing",
-    "country": "Pakistan",
-    "birthDate": "1997-07-12",
-    "birthPlace": "Mingora, Pakistan",
-    "languages": [
-      "Pashto",
-      "Urdu",
-      "English"
-    ],
-    "nickname": "Malala",
-    "bio": "Malala Yousafzai is a Pakistani activist for female education who advocates for the education of women and children, beginning in her native Swat district. In early 2009 she wrote a BBC Urdu blog under the pseudonym Gul Makai about life during the Taliban occupation of Swat. She survived being shot by a Taliban gunman on 9 October 2012 and later co-founded the Malala Fund. In 2014, at age 17, she became the youngest Nobel Prize laureate in history when she received the Nobel Peace Prize.",
-    "famousWorks": [
-      {
-        "year": 2013,
-        "title": "I Am Malala"
-      },
-      {
-        "year": 2017,
-        "title": "Malala’s Magic Pencil"
-      },
-      {
-        "year": 2019,
-        "title": "We Are Displaced"
-      }
-    ],
-    "awards": [
-      "Nobel Peace Prize (2014)",
-      "Sakharov Prize (2013)"
-    ],
-    "faq": [
-      {
-        "q": "What pseudonym did Malala Yousafzai use for her BBC blog?",
-        "a": "She wrote under the pseudonym Gul Makai."
-      }
-    ],
-    "related": [
-      "imran-khan",
-      "wasim-akram",
-      "babar-azam"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Malala_Yousafzai"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Malala_Yousafzai.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "julio-cortazar",
-    "name": "Julio Cortázar",
-    "category": "writers",
-    "profession": "Novelist and Short Story Writer",
-    "industry": "Literature",
-    "country": "Argentina",
-    "birthDate": "1914-08-26",
-    "deathDate": "1984-02-12",
-    "birthPlace": "Brussels, Belgium",
-    "languages": [
-      "Spanish",
-      "French"
-    ],
-    "nickname": "",
-    "bio": "Julio Florencio Cortázar was an Argentine novelist, short story writer, poet, essayist and translator. Born in Brussels to Argentine parents and raised in Argentina, he later lived in Paris and became a naturalised French citizen. He is known as one of the founders of the Latin American Boom and for the experimental novel Hopscotch and short stories such as 'Blow-Up'.",
-    "famousWorks": [
-      {
-        "year": 1951,
-        "title": "Bestiario (short story collection)"
-      },
-      {
-        "year": 1963,
-        "title": "Hopscotch (Rayuela)"
-      },
-      {
-        "year": 1973,
-        "title": "A Manual for Manuel"
-      }
-    ],
-    "awards": [
-      "Prix Médicis étranger (1974)"
-    ],
-    "faq": [
-      {
-        "q": "What is Julio Cortázar's most famous novel?",
-        "a": "His best-known novel is Hopscotch (Rayuela), published in 1963."
-      },
-      {
-        "q": "Where was Julio Cortázar born?",
-        "a": "He was born on 26 August 1914 in Brussels, Belgium, to Argentine parents."
-      }
-    ],
-    "related": [
-      "jorge-luis-borges",
-      "eva-peron",
-      "lionel-messi"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Julio_Cortázar"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Cort%C3%A1zar.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "federico-garcia-lorca",
-    "name": "Federico García Lorca",
-    "category": "writers",
-    "profession": "Poet and Playwright",
-    "industry": "Literature and Theatre",
-    "country": "Spain",
-    "birthDate": "1898-06-05",
-    "deathDate": "1936-08-19",
-    "birthPlace": "Fuente Vaqueros, Granada, Spain",
-    "languages": [
-      "Spanish"
-    ],
-    "nickname": "",
-    "bio": "Federico García Lorca was a Spanish poet, playwright and theatre director. He achieved international recognition as an emblematic member of the Generation of '27, a group of poets who introduced European avant-garde movements into Spanish literature. His works draw on Andalusian folk traditions and include Gypsy Ballads and the plays Blood Wedding, Yerma and The House of Bernarda Alba. He was killed in 1936 during the Spanish Civil War.",
-    "famousWorks": [
-      {
-        "year": 1928,
-        "title": "Gypsy Ballads (Romancero gitano)"
-      },
-      {
-        "year": 1933,
-        "title": "Blood Wedding (Bodas de sangre)"
-      },
-      {
-        "year": 1934,
-        "title": "Yerma"
-      },
-      {
-        "year": 1936,
-        "title": "The House of Bernarda Alba"
-      }
-    ],
-    "awards": [],
-    "faq": [
-      {
-        "q": "What is Federico García Lorca known for?",
-        "a": "He is known for poetry such as Gypsy Ballads and plays including Blood Wedding and The House of Bernarda Alba."
-      },
-      {
-        "q": "When did Federico García Lorca die?",
-        "a": "He was killed in August 1936, during the early weeks of the Spanish Civil War."
-      }
-    ],
-    "related": [
-      "penelope-cruz",
-      "rafael-nadal",
-      "santiago-ramon-y-cajal"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Federico_García_Lorca"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Lorca_%281914%29.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "nadine-gordimer",
-    "name": "Nadine Gordimer",
-    "category": "writers",
-    "profession": "Writer and Political Activist",
-    "industry": "Literature",
-    "country": "South Africa",
-    "birthDate": "1923-11-20",
-    "deathDate": "2014-07-13",
-    "birthPlace": "Springs, Gauteng, South Africa",
-    "languages": [
-      "English"
-    ],
-    "nickname": "",
-    "bio": "Nadine Gordimer was a South African writer and political activist. She received the Nobel Prize in Literature in 1991, recognised as a writer who through her magnificent epic writing benefited humanity. Her novels and short stories explored the moral and racial conflicts of apartheid South Africa, and several of her books were banned by the apartheid government.",
-    "famousWorks": [
-      {
-        "year": 1974,
-        "title": "The Conservationist"
-      },
-      {
-        "year": 1979,
-        "title": "Burger's Daughter"
-      },
-      {
-        "year": 1981,
-        "title": "July's People"
-      }
-    ],
-    "awards": [
-      "Booker Prize (1974)",
-      "Nobel Prize in Literature (1991)"
-    ],
-    "faq": [
-      {
-        "q": "When did Nadine Gordimer win the Nobel Prize?",
-        "a": "She received the Nobel Prize in Literature in 1991."
-      },
-      {
-        "q": "What themes did Nadine Gordimer write about?",
-        "a": "Her work explored race, morality and political conflict in apartheid South Africa."
-      }
-    ],
-    "related": [
-      "nelson-mandela",
-      "desmond-tutu",
-      "trevor-noah"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Nadine_Gordimer"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Nadine_Gordimer_01.JPG",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "jose-saramago",
-    "name": "José Saramago",
-    "category": "writers",
-    "profession": "Writer",
-    "industry": "Literature",
-    "country": "Portugal",
-    "birthDate": "1922-11-16",
-    "deathDate": "2010-06-18",
-    "birthPlace": "Azinhaga, Portugal",
-    "languages": [
-      "Portuguese"
-    ],
-    "nickname": "",
-    "bio": "José de Sousa Saramago was a Portuguese writer. He was the recipient of the 1998 Nobel Prize in Literature for his parables sustained by imagination, compassion and irony. His best-known novel, Blindness, imagines a city struck by an epidemic of white blindness. He worked as a journalist and translator before becoming a full-time writer in his fifties.",
-    "famousWorks": [
-      {
-        "year": 1982,
-        "title": "Baltasar and Blimunda"
-      },
-      {
-        "year": 1991,
-        "title": "The Gospel According to Jesus Christ"
-      },
-      {
-        "year": 1995,
-        "title": "Blindness"
-      }
-    ],
-    "awards": [
-      "Camões Prize (1995)",
-      "Nobel Prize in Literature (1998)"
-    ],
-    "faq": [
-      {
-        "q": "When did José Saramago win the Nobel Prize?",
-        "a": "He received the Nobel Prize in Literature in 1998."
-      },
-      {
-        "q": "What is José Saramago's most famous novel?",
-        "a": "His best-known novel is Blindness, published in 1995."
-      }
-    ],
-    "related": [
-      "fernando-pessoa",
-      "antonio-guterres",
-      "amalia-rodrigues"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/José_Saramago"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/1999-Saramago_a_Siena.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "oscar-wilde",
-    "name": "Oscar Wilde",
-    "category": "writers",
-    "profession": "Author, Poet and Playwright",
-    "industry": "Literature and Theatre",
-    "country": "Ireland",
-    "birthDate": "1854-10-16",
-    "deathDate": "1900-11-30",
-    "birthPlace": "Dublin, Ireland",
-    "languages": [
-      "English",
-      "French"
-    ],
-    "nickname": "",
-    "bio": "Oscar Fingal O'Fflahertie Wills Wilde was an Irish author, poet and playwright. After writing in different literary styles throughout the 1880s, he became one of the most popular playwrights in London in the early 1890s. His works include the novel The Picture of Dorian Gray and the plays The Importance of Being Earnest and An Ideal Husband. He was imprisoned in 1895 and spent his last years in exile in France.",
-    "famousWorks": [
-      {
-        "year": 1890,
-        "title": "The Picture of Dorian Gray"
-      },
-      {
-        "year": 1893,
-        "title": "A Woman of No Importance"
-      },
-      {
-        "year": 1895,
-        "title": "The Importance of Being Earnest"
-      }
-    ],
-    "awards": [
-      "Newdigate Prize for Poetry (1878)"
-    ],
-    "faq": [
-      {
-        "q": "What is Oscar Wilde's most famous play?",
-        "a": "His most famous play is The Importance of Being Earnest, first performed in 1895."
-      },
-      {
-        "q": "Where was Oscar Wilde born?",
-        "a": "He was born on 16 October 1854 in Dublin, Ireland."
-      }
-    ],
-    "related": [
-      "w-b-yeats",
-      "james-joyce",
-      "cillian-murphy"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Oscar_Wilde"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph%2C_seated_%28cropped%29.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "w-b-yeats",
-    "name": "W. B. Yeats",
-    "category": "writers",
-    "profession": "Poet and Dramatist",
-    "industry": "Literature",
-    "country": "Ireland",
-    "birthDate": "1865-06-13",
-    "deathDate": "1939-01-28",
-    "birthPlace": "Sandymount, Dublin, Ireland",
-    "languages": [
-      "English"
-    ],
-    "nickname": "",
-    "bio": "William Butler Yeats was an Irish poet, dramatist, writer and literary critic, and one of the foremost figures of 20th-century literature. He was a driving force behind the Irish Literary Revival and co-founded the Abbey Theatre in Dublin. He received the Nobel Prize in Literature in 1923 and later served as a senator of the Irish Free State.",
-    "famousWorks": [
-      {
-        "year": 1916,
-        "title": "Easter, 1916 (poem)"
-      },
-      {
-        "year": 1919,
-        "title": "The Second Coming (poem)"
-      },
-      {
-        "year": 1928,
-        "title": "Sailing to Byzantium (poem)"
-      }
-    ],
-    "awards": [
-      "Nobel Prize in Literature (1923)"
-    ],
-    "faq": [
-      {
-        "q": "When did W. B. Yeats win the Nobel Prize?",
-        "a": "He received the Nobel Prize in Literature in 1923."
-      },
-      {
-        "q": "What theatre did W. B. Yeats co-found?",
-        "a": "He co-founded the Abbey Theatre in Dublin."
-      }
-    ],
-    "related": [
-      "oscar-wilde",
-      "james-joyce",
-      "saoirse-ronan"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/W._B._Yeats"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/William_Butler_Yeats_by_George_Charles_Beresford.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "james-joyce",
-    "name": "James Joyce",
-    "category": "writers",
-    "profession": "Novelist and Poet",
-    "industry": "Literature",
-    "country": "Ireland",
-    "birthDate": "1882-02-02",
-    "deathDate": "1941-01-13",
-    "birthPlace": "Rathgar, Dublin, Ireland",
-    "languages": [
-      "English",
-      "Italian",
-      "French"
-    ],
-    "nickname": "",
-    "bio": "James Augustine Aloysius Joyce was an Irish novelist, poet and literary critic. He contributed to the modernist movement and is regarded as one of the most influential and important writers of the 20th century. His best-known work is the novel Ulysses, set in Dublin on a single day, 16 June 1904, now celebrated as Bloomsday. He spent most of his adult life in continental Europe.",
-    "famousWorks": [
-      {
-        "year": 1914,
-        "title": "Dubliners"
-      },
-      {
-        "year": 1916,
-        "title": "A Portrait of the Artist as a Young Man"
-      },
-      {
-        "year": 1922,
-        "title": "Ulysses"
-      },
-      {
-        "year": 1939,
-        "title": "Finnegans Wake"
-      }
-    ],
-    "awards": [],
-    "faq": [
-      {
-        "q": "What is James Joyce's most famous novel?",
-        "a": "His most famous novel is Ulysses, published in 1922."
-      },
-      {
-        "q": "What is Bloomsday?",
-        "a": "Bloomsday, held on 16 June, celebrates the day on which Joyce's novel Ulysses is set."
-      }
-    ],
-    "related": [
-      "oscar-wilde",
-      "w-b-yeats",
-      "cillian-murphy"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/James_Joyce"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Revolutionary_Joyce_Better_Contrast.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "octavio-paz",
-    "name": "Octavio Paz",
-    "category": "writers",
-    "profession": "Poet, Writer and Diplomat",
-    "industry": "Literature",
-    "country": "Mexico",
-    "birthDate": "1914-03-31",
-    "birthPlace": "Mexico City, Mexico",
-    "languages": [
-      "Spanish"
-    ],
-    "nickname": "",
-    "bio": "Octavio Paz was a Mexican poet, writer and diplomat, regarded as one of the most influential writers of the 20th century. His best-known work, The Labyrinth of Solitude, examined Mexican identity. He won the Nobel Prize in Literature in 1990 and also served as Mexico's ambassador to India.",
-    "famousWorks": [
-      {
-        "year": 1950,
-        "title": "The Labyrinth of Solitude"
-      },
-      {
-        "year": 1957,
-        "title": "Sunstone"
-      },
-      {
-        "year": 1968,
-        "title": "Configurations"
-      }
-    ],
-    "awards": [
-      "Nobel Prize in Literature (1990)",
-      "Miguel de Cervantes Prize (1981)"
-    ],
-    "faq": [
-      {
-        "q": "What is Octavio Paz best known for?",
-        "a": "His poetry and The Labyrinth of Solitude, his study of Mexican identity."
-      },
-      {
-        "q": "When did Octavio Paz win the Nobel Prize?",
-        "a": "He won the Nobel Prize in Literature in 1990."
-      }
-    ],
-    "related": [
-      "naguib-mahfouz"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Octavio_Paz"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Octavio_Paz_-_1988_Malm%C3%B6.jpg",
-    "imageCredit": "Wikimedia Commons",
-    "deathDate": "1998-04-19"
-  },
-  {
-    "slug": "dante-alighieri",
-    "name": "Dante Alighieri",
-    "category": "writers",
-    "profession": "Poet and Philosopher",
-    "industry": "Literature",
-    "country": "Italy",
-    "birthDate": "1265",
-    "birthPlace": "Florence, Italy",
-    "languages": [
-      "Italian",
-      "Latin"
-    ],
-    "nickname": "",
-    "bio": "Dante Alighieri was an Italian poet and philosopher best known for the Divine Comedy, widely considered one of the greatest works of world literature. Written in Italian rather than Latin, it helped establish the Italian language. He also wrote the Vita Nuova and political works, and spent his final years in exile from Florence.",
-    "famousWorks": [
-      {
-        "year": 1295,
-        "title": "Vita Nuova"
-      },
-      {
-        "year": 1320,
-        "title": "Divine Comedy"
-      }
-    ],
-    "awards": [],
-    "faq": [
-      {
-        "q": "What is Dante Alighieri's most famous work?",
-        "a": "The Divine Comedy, describing a journey through Hell, Purgatory and Paradise."
-      },
-      {
-        "q": "When was Dante Alighieri born?",
-        "a": "Dante was born in Florence around 1265. His exact birth date is unknown."
-      }
-    ],
-    "related": [
-      "leonardo-da-vinci",
-      "william-shakespeare"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Dante_Alighieri"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Bargello_-_Kapelle_Fresko_2a.jpg",
-    "imageCredit": "Wikimedia Commons",
-    "deathDate": "1321",
-    "birthDateDisplay": "c. 1265 (exact date unknown)",
-    "deathDateDisplay": "September 1321 (traditionally 14 September)"
-  },
-  {
-    "slug": "samuel-beckett",
-    "name": "Samuel Beckett",
-    "category": "writers",
-    "profession": "Playwright, Novelist and Poet",
-    "industry": "Literature and Theatre",
-    "country": "Ireland",
-    "birthDate": "1906-04-13",
-    "deathDate": "1989-12-22",
-    "birthPlace": "Foxrock, Dublin, Ireland",
-    "languages": [
-      "English",
-      "French"
-    ],
-    "nickname": "",
-    "bio": "Samuel Barclay Beckett was an Irish playwright, novelist and poet who wrote in both English and French. He is best known for the tragicomedy Waiting for Godot and is widely regarded as one of the most influential writers of the 20th century, credited with transforming modern theatre. He received the Nobel Prize in Literature in 1969.",
-    "famousWorks": [
-      {
-        "year": 1938,
-        "title": "Murphy"
-      },
-      {
-        "year": 1951,
-        "title": "Molloy"
-      },
-      {
-        "year": 1953,
-        "title": "Waiting for Godot"
-      },
-      {
-        "year": 1957,
-        "title": "Endgame"
-      },
-      {
-        "year": 1961,
-        "title": "Happy Days"
-      }
-    ],
-    "awards": [
-      "Nobel Prize in Literature (1969)",
-      "Prix International (1961)"
-    ],
-    "faq": [
-      {
-        "q": "What is Samuel Beckett's most famous play?",
-        "a": "His most famous play is Waiting for Godot, first performed in 1953."
-      },
-      {
-        "q": "When did Samuel Beckett win the Nobel Prize?",
-        "a": "He received the Nobel Prize in Literature in 1969."
-      },
-      {
-        "q": "Where was Samuel Beckett born?",
-        "a": "He was born on 13 April 1906 in Foxrock, Dublin, Ireland."
-      }
-    ],
-    "related": [
-      "james-joyce",
-      "w-b-yeats",
-      "oscar-wilde"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Samuel_Beckett",
-      "https://www.nobelprize.org/prizes/literature/1969/beckett/facts/"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Samuel_Beckett%2C_Pic%2C_1_%28cropped%29.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "bram-stoker",
-    "name": "Bram Stoker",
-    "category": "writers",
-    "profession": "Author and Theatre Manager",
-    "industry": "Literature",
-    "country": "Ireland",
-    "birthDate": "1847-11-08",
-    "deathDate": "1912-04-20",
-    "birthPlace": "Clontarf, Dublin, Ireland",
-    "languages": [
-      "English"
-    ],
-    "nickname": "Bram",
-    "bio": "Abraham Stoker, known as Bram Stoker, was an Irish writer, theatre manager, journalist and barrister. He was the author of the Gothic horror novel Dracula (1897) and the creator of the fictional character Count Dracula, one of the most famous figures in popular culture.",
-    "famousWorks": [
-      {
-        "year": 1890,
-        "title": "The Snake's Pass"
-      },
-      {
-        "year": 1897,
-        "title": "Dracula"
-      },
-      {
-        "year": 1903,
-        "title": "The Jewel of Seven Stars"
-      },
-      {
-        "year": 1911,
-        "title": "The Lair of the White Worm"
-      }
-    ],
-    "awards": [],
-    "faq": [
-      {
-        "q": "What is Bram Stoker famous for?",
-        "a": "He is famous for the Gothic horror novel Dracula, published in 1897."
-      },
-      {
-        "q": "Where was Bram Stoker born?",
-        "a": "He was born on 8 November 1847 in Clontarf, Dublin, Ireland."
-      }
-    ],
-    "related": [
-      "oscar-wilde",
-      "w-b-yeats",
-      "james-joyce"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Bram_Stoker"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Bram_Stoker_1906.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "george-bernard-shaw",
-    "name": "George Bernard Shaw",
-    "category": "writers",
-    "profession": "Playwright and Critic",
-    "industry": "Literature and Theatre",
-    "country": "Ireland",
-    "birthDate": "1856-07-26",
-    "deathDate": "1950-11-02",
-    "birthPlace": "Portobello, Dublin, Ireland",
-    "languages": [
-      "English"
-    ],
-    "nickname": "Bernard Shaw",
-    "bio": "George Bernard Shaw, known at his insistence as Bernard Shaw, was an Irish playwright, critic, polemicist and political activist. He wrote more than sixty plays, including Man and Superman, Pygmalion and Saint Joan, and was the leading dramatist of his generation. He was awarded the Nobel Prize in Literature in 1925 and also won an Academy Award for the screenplay of Pygmalion.",
-    "famousWorks": [
-      {
-        "year": 1902,
-        "title": "Man and Superman"
-      },
-      {
-        "year": 1913,
-        "title": "Pygmalion"
-      },
-      {
-        "year": 1923,
-        "title": "Saint Joan"
-      }
-    ],
-    "awards": [
-      "Nobel Prize in Literature (1925)",
-      "Academy Award for Best Adapted Screenplay (Pygmalion, 1939)"
-    ],
-    "faq": [
-      {
-        "q": "When did George Bernard Shaw win the Nobel Prize?",
-        "a": "He was awarded the Nobel Prize in Literature in 1925."
-      },
-      {
-        "q": "What is George Bernard Shaw's most famous play?",
-        "a": "His most famous play is Pygmalion, first performed in 1913 and later adapted into the musical My Fair Lady."
-      },
-      {
-        "q": "Where was George Bernard Shaw born?",
-        "a": "He was born on 26 July 1856 in Portobello, Dublin, Ireland."
-      }
-    ],
-    "related": [
-      "oscar-wilde",
-      "w-b-yeats",
-      "samuel-beckett"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/George_Bernard_Shaw",
-      "https://www.nobelprize.org/prizes/literature/1925/shaw/facts/"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/George_Bernard_Shaw.jpg",
-    "imageCredit": "Wikimedia Commons"
-  }
+ {
+  "slug": "william-shakespeare",
+  "name": "William Shakespeare",
+  "category": "writers",
+  "profession": "Playwright, Poet & Actor",
+  "industry": "Classical Literature & Theater",
+  "country": "United Kingdom",
+  "birthDate": "1564",
+  "deathDate": "1616-04-23",
+  "birthPlace": "Stratford-upon-Avon, Warwickshire, England",
+  "languages": [
+   "English"
+  ],
+  "nickname": "The Bard of Avon",
+  "bio": "William Shakespeare was an English playwright, poet, and actor widely regarded as the greatest writer in the English language and the world's pre-eminent dramatist. His extant works consist of some 39 plays, 154 sonnets, and three long narrative poems, which have been translated into every major living language and performed continuously worldwide. His mastery of poetic rhythm, psychological depth, and tragic human conflict continues to shape global culture.",
+  "famousWorks": [
+   {
+    "year": 1597,
+    "title": "Romeo and Juliet"
+   },
+   {
+    "year": 1601,
+    "title": "Hamlet"
+   },
+   {
+    "year": 1606,
+    "title": "Macbeth"
+   },
+   {
+    "year": 1609,
+    "title": "The Sonnets (including Sonnet 18)"
+   },
+   {
+    "year": 1623,
+    "title": "The First Folio publication"
+   }
+  ],
+  "awards": [
+   "Universally recognized as the cornerstone of Western literature",
+   "Over 1,700 words contributed to the English vocabulary"
+  ],
+  "faq": [
+   {
+    "q": "What theater in London is most famous for Shakespeare's plays?",
+    "a": "The Globe Theatre on the south bank of the River Thames, constructed in 1599 by Shakespeare's playing company, the Lord Chamberlain's Men."
+   },
+   {
+    "q": "How many sonnets did Shakespeare publish?",
+    "a": "He published a collection of 154 sonnets in 1609 dealing with themes of love, beauty, morality, and time."
+   },
+   {
+    "q": "When was William Shakespeare born?",
+    "a": "His exact birth date is unknown. He was baptised on 26 April 1564, and 23 April is traditionally given as his birthday."
+   }
+  ],
+  "related": [
+   "jk-rowling",
+   "christopher-nolan",
+   "freddie-mercury"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/William_Shakespeare",
+   "https://www.shakespeare.org.uk"
+  ],
+  "image": "/avatars/william-shakespeare.jpg",
+  "imageCredit": "Wikimedia Commons / William Shakespeare",
+  "birthDateDisplay": "1564 (baptised 26 April 1564; exact birth date unknown, traditionally 23 April)"
+ },
+ {
+  "slug": "jk-rowling",
+  "name": "J.K. Rowling",
+  "category": "writers",
+  "profession": "Author & Philanthropist",
+  "industry": "Fantasy & Children's Fiction",
+  "country": "United Kingdom",
+  "birthDate": "1965-07-31",
+  "birthPlace": "Yate, Gloucestershire, England",
+  "languages": [
+   "English",
+   "French"
+  ],
+  "nickname": "Jo",
+  "bio": "Joanne Rowling, better known by her pen name J.K. Rowling, is a British author and philanthropist best known for writing the seven-book Harry Potter fantasy series. The books have sold over 600 million copies worldwide, been translated into more than 80 languages, and spawned a multibillion-dollar global media franchise including films and theme parks. Rowling is also the founder of the Lumos international children's charity.",
+  "famousWorks": [
+   {
+    "year": 1997,
+    "title": "Harry Potter and the Philosopher's Stone"
+   },
+   {
+    "year": 1999,
+    "title": "Harry Potter and the Prisoner of Azkaban"
+   },
+   {
+    "year": 2007,
+    "title": "Harry Potter and the Deathly Hallows"
+   },
+   {
+    "year": 2013,
+    "title": "The Cuckoo's Calling (as Robert Galbraith)"
+   }
+  ],
+  "awards": [
+   "Officer of the Order of the British Empire (OBE, 2000)",
+   "Legion of Honour - France (2009)",
+   "Hans Christian Andersen Literature Award (2010)"
+  ],
+  "faq": [
+   {
+    "q": "Where did J.K. Rowling first conceive the idea for Harry Potter?",
+    "a": "She conceived the idea in 1990 while on a delayed train journey from Manchester to London King's Cross."
+   },
+   {
+    "q": "What pseudonym does J.K. Rowling use for her crime fiction books?",
+    "a": "She writes the Cormoran Strike detective series under the pseudonym Robert Galbraith."
+   }
+  ],
+  "related": [
+   "william-shakespeare",
+   "steven-spielberg",
+   "christopher-nolan"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/J._K._Rowling",
+   "https://www.jkrowling.com"
+  ],
+  "image": "/avatars/jk-rowling.jpg",
+  "imageCredit": "Wikimedia Commons / J. K. Rowling"
+ },
+ {
+  "slug": "fernando-pessoa",
+  "name": "Fernando Pessoa",
+  "category": "writers",
+  "profession": "Poet & Writer",
+  "industry": "Literature",
+  "country": "Portugal",
+  "birthDate": "1888-06-13",
+  "deathDate": "1935-11-30",
+  "birthPlace": "Lisbon, Kingdom of Portugal",
+  "languages": [
+   "Portuguese",
+   "English",
+   "French"
+  ],
+  "nickname": "",
+  "bio": "Fernando António Nogueira de Seabra Pessoa was a Portuguese poet, writer, literary critic, translator and publisher, described as one of the most significant literary figures of the 20th century and one of the greatest poets in Portuguese literature. He wrote both in his own name and under approximately seventy-five other names, which he called heteronyms — a term he invented — of which Alberto Caeiro, Álvaro de Campos and Ricardo Reis stand out. During his lifetime he published only one book in Portuguese, Mensagem (1934), while The Book of Disquiet was published posthumously in 1982. He also wrote in and translated from English and French.",
+  "famousWorks": [
+   {
+    "year": 1915,
+    "title": "Ode Marítima (as Álvaro de Campos, in Orpheu magazine)"
+   },
+   {
+    "year": 1934,
+    "title": "Mensagem"
+   },
+   {
+    "year": 1982,
+    "title": "The Book of Disquiet (published posthumously)"
+   }
+  ],
+  "awards": [
+   "Queen Victoria Prize (1903)",
+   "Antero de Quental Award (1934)"
+  ],
+  "faq": [
+   {
+    "q": "When was Fernando Pessoa born?",
+    "a": "Fernando Pessoa was born on 13 June 1888 in Lisbon, Portugal, and died on 30 November 1935 in Lisbon."
+   },
+   {
+    "q": "What are Fernando Pessoa's heteronyms?",
+    "a": "Pessoa wrote under approximately seventy-five other names, which he called heteronyms; the three best known are Alberto Caeiro, Álvaro de Campos and Ricardo Reis."
+   },
+   {
+    "q": "What is Fernando Pessoa's most famous work?",
+    "a": "His best-known works are Mensagem (1934), the only Portuguese book he published in his lifetime, and The Book of Disquiet, published posthumously in 1982."
+   }
+  ],
+  "related": [
+   "sigmund-freud",
+   "albert-einstein"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fernando_Pessoa"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Pessoa_chapeu.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "anne-frank",
+  "name": "Anne Frank",
+  "category": "writers",
+  "profession": "Diarist",
+  "industry": "Literature",
+  "country": "Netherlands",
+  "birthDate": "1929-06-12",
+  "deathDate": "1945",
+  "birthPlace": "Frankfurt, Germany",
+  "languages": [
+   "German",
+   "Dutch"
+  ],
+  "nickname": "",
+  "bio": "Annelies Marie Frank was a German-born Jewish diarist and Holocaust victim who gained worldwide notability posthumously for keeping a diary documenting her life in hiding during the German occupation of the Netherlands. Born in Frankfurt, Germany, she moved with her family to Amsterdam in 1934, and from July 1942 the family hid in a secret annex behind a bookcase in the building where her father Otto Frank worked. The family were arrested on 4 August 1944, and Anne died at the Bergen-Belsen concentration camp in February or March 1945. Her father published her diary in 1947, and it has since been translated from its original Dutch into many languages.",
+  "famousWorks": [
+   {
+    "year": 1947,
+    "title": "The Diary of a Young Girl (first published)"
+   },
+   {
+    "year": 1955,
+    "title": "The Diary of Anne Frank (stage play, won Pulitzer Prize for Drama)"
+   },
+   {
+    "year": 1959,
+    "title": "The Diary of Anne Frank (film)"
+   },
+   {
+    "year": 1960,
+    "title": "Anne Frank House museum opened in Amsterdam"
+   }
+  ],
+  "awards": [
+   "Time 100: The Most Important People of the Century (1999)",
+   "Diary inscribed in UNESCO Memory of the World International Register (2009)"
+  ],
+  "faq": [
+   {
+    "q": "When was Anne Frank born?",
+    "a": "Anne Frank was born on 12 June 1929 in Frankfurt, Germany. She died at Bergen-Belsen concentration camp in February or March 1945; the exact date is not known."
+   },
+   {
+    "q": "What is Anne Frank famous for?",
+    "a": "She is famous for the diary she kept while hiding with her family in a secret annex in Amsterdam from 1942 to 1944, published by her father Otto Frank in 1947 as The Diary of a Young Girl."
+   },
+   {
+    "q": "Where did Anne Frank hide?",
+    "a": "She hid in a secret annex concealed behind a bookcase in the building where her father worked in Amsterdam, from July 1942 until the family's arrest on 4 August 1944."
+   }
+  ],
+  "related": [
+   "sigmund-freud",
+   "albert-einstein"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anne_Frank"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Anne_Frank_passport_photo%2C_May_1942_%28cropped%29.jpg",
+  "imageCredit": "Wikimedia Commons",
+  "deathDateDisplay": "February or March 1945 (exact date unrecorded)"
+ },
+ {
+  "slug": "naguib-mahfouz",
+  "name": "Naguib Mahfouz",
+  "category": "writers",
+  "profession": "Novelist, Screenwriter and Playwright",
+  "industry": "Literature",
+  "country": "Egypt",
+  "birthDate": "1911-12-11",
+  "deathDate": "2006-08-30",
+  "birthPlace": "Cairo, Egypt",
+  "languages": [
+   "Arabic"
+  ],
+  "nickname": "",
+  "bio": "Naguib Mahfouz was an Egyptian writer who won the 1988 Nobel Prize in Literature, with the Swedish Academy praising him for forming an Egyptian narrative art that applies to all mankind. Many of his novels were first published in serialized form, including Children of Gebelawi and Midaq Alley. His best-known works include the Cairo Trilogy, beginning with Palace Walk in 1956.",
+  "famousWorks": [
+   {
+    "year": 1947,
+    "title": "Midaq Alley"
+   },
+   {
+    "year": 1956,
+    "title": "Palace Walk (The Cairo Trilogy)"
+   },
+   {
+    "year": 1959,
+    "title": "Children of Gebelawi"
+   },
+   {
+    "year": 1977,
+    "title": "The Harafish"
+   }
+  ],
+  "awards": [
+   "Nobel Prize in Literature (1988)",
+   "Order of the Nile"
+  ],
+  "faq": [
+   {
+    "q": "When did Naguib Mahfouz win the Nobel Prize?",
+    "a": "He won the Nobel Prize in Literature in 1988."
+   },
+   {
+    "q": "What is Naguib Mahfouz's most famous work?",
+    "a": "His best-known works include the Cairo Trilogy, Children of Gebelawi, and Midaq Alley."
+   },
+   {
+    "q": "When was Naguib Mahfouz born and when did he die?",
+    "a": "He was born on 11 December 1911 in Cairo, Egypt, and died on 30 August 2006."
+   }
+  ],
+  "related": [
+   "omar-sharif",
+   "salma-hayek"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Naguib_Mahfouz"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Naguib_Mahfouz_HR.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "hans-christian-andersen",
+  "name": "Hans Christian Andersen",
+  "category": "writers",
+  "profession": "Writer and Poet",
+  "industry": "Literature",
+  "country": "Denmark",
+  "birthDate": "1805-04-02",
+  "deathDate": "1875-08-04",
+  "birthPlace": "Odense, Denmark",
+  "languages": [
+   "Danish"
+  ],
+  "nickname": "",
+  "bio": "Hans Christian Andersen was a Danish writer best remembered for his literary fairy tales, including The Little Mermaid, The Ugly Duckling, The Snow Queen, and The Emperor's New Clothes. A prolific writer of plays, travelogues, novels, and poems, his first novel The Improvisatore was published in 1835 to instant acclaim. His tales have been translated into languages all over the world.",
+  "famousWorks": [
+   {
+    "year": 1835,
+    "title": "The Princess and the Pea"
+   },
+   {
+    "year": 1837,
+    "title": "The Little Mermaid"
+   },
+   {
+    "year": 1837,
+    "title": "The Emperor's New Clothes"
+   },
+   {
+    "year": 1843,
+    "title": "The Ugly Duckling"
+   },
+   {
+    "year": 1844,
+    "title": "The Snow Queen"
+   }
+  ],
+  "awards": [
+   "Hans Christian Andersen Award Established in His Honour (1956)",
+   "The Little Mermaid Statue Unveiled in Copenhagen in Honour of His Tale (1913)"
+  ],
+  "faq": [
+   {
+    "q": "What are Hans Christian Andersen's most famous fairy tales?",
+    "a": "His best-known tales include The Little Mermaid, The Ugly Duckling, The Snow Queen, The Emperor's New Clothes, and The Princess and the Pea."
+   },
+   {
+    "q": "When was Hans Christian Andersen born?",
+    "a": "He was born on 2 April 1805 in Odense, Denmark, and died on 4 August 1875 in Copenhagen."
+   },
+   {
+    "q": "What is the Hans Christian Andersen Award?",
+    "a": "It is a pair of literary awards given by the International Board on Books for Young People (IBBY) for lasting contribution to children's literature; the writing award was first given in 1956."
+   }
+  ],
+  "related": [
+   "mads-mikkelsen",
+   "sigmund-freud"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hans_Christian_Andersen"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/HCA_by_Thora_Hallager_1869_crop.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "jorge-luis-borges",
+  "name": "Jorge Luis Borges",
+  "category": "writers",
+  "profession": "Writer, Poet and Translator",
+  "industry": "Literature",
+  "country": "Argentina",
+  "birthDate": "1899-08-24",
+  "deathDate": "1986-06-14",
+  "birthPlace": "Buenos Aires, Argentina",
+  "languages": [
+   "Spanish",
+   "English"
+  ],
+  "nickname": "",
+  "bio": "Jorge Luis Borges was an Argentine short-story writer, essayist, poet, and translator regarded as a key figure in Spanish-language and international literature. His best-known works, Ficciones and El Aleph, are collections of short stories exploring dreams, labyrinths, infinity, mirrors, and mythology. His writing contributed to philosophical literature and fantasy and had a major influence on the magical realist movement in 20th-century Latin American literature.",
+  "famousWorks": [
+   {
+    "year": 1935,
+    "title": "A Universal History of Infamy"
+   },
+   {
+    "year": 1944,
+    "title": "Ficciones"
+   },
+   {
+    "year": 1949,
+    "title": "El Aleph"
+   },
+   {
+    "year": 1975,
+    "title": "The Book of Sand"
+   }
+  ],
+  "awards": [
+   "International Formentor Prize (1961)",
+   "Commandeur de l'Ordre des Arts et des Lettres (1962)",
+   "Miguel de Cervantes Prize (1979)"
+  ],
+  "faq": [
+   {
+    "q": "What are Jorge Luis Borges's most famous works?",
+    "a": "His best-known works are the short-story collections Ficciones (1944) and El Aleph (1949)."
+   },
+   {
+    "q": "Did Jorge Luis Borges win the Nobel Prize?",
+    "a": "No. His major honours include the International Formentor Prize in 1961, shared with Samuel Beckett, and the Miguel de Cervantes Prize in 1979."
+   },
+   {
+    "q": "When was Jorge Luis Borges born and when did he die?",
+    "a": "He was born on 24 August 1899 in Buenos Aires, Argentina, and died on 14 June 1986 in Geneva, Switzerland."
+   }
+  ],
+  "related": [
+   "lionel-messi",
+   "diego-maradona"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jorge_Luis_Borges"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Jorge_Luis_Borges_1951%2C_by_Grete_Stern_%28full%29.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "omar-khayyam",
+  "name": "Omar Khayyam",
+  "category": "writers",
+  "profession": "Poet & Polymath",
+  "industry": "Literature & Science",
+  "country": "Iran",
+  "birthDate": "1048",
+  "deathDate": "1131",
+  "birthPlace": "Nishapur, Iran",
+  "languages": [
+   "Persian",
+   "Arabic"
+  ],
+  "nickname": "",
+  "bio": "Omar Khayyam (1048–1131) was a Persian poet and polymath known for his contributions to mathematics, astronomy, philosophy and Persian literature. He was born in Nishapur, Iran, and lived during the Seljuk era. His Rubaiyat, a collection of quatrains, became world-famous through Edward FitzGerald's English translation.",
+  "famousWorks": [
+   {
+    "year": 1077,
+    "title": "Treatise on Demonstration of Problems of Algebra"
+   },
+   {
+    "year": 1079,
+    "title": "Jalali calendar reform"
+   },
+   {
+    "year": 1859,
+    "title": "Rubaiyat of Omar Khayyam (FitzGerald translation)"
+   }
+  ],
+  "awards": [],
+  "faq": [
+   {
+    "q": "Who was Omar Khayyam?",
+    "a": "He was a Persian poet and polymath known for contributions to mathematics, astronomy, philosophy and Persian literature."
+   },
+   {
+    "q": "When was Omar Khayyam born?",
+    "a": "He was born in Nishapur in 1048. The exact day is not certain; 18 May is the conventional date."
+   },
+   {
+    "q": "What is Omar Khayyam famous for?",
+    "a": "He is famous for the Rubaiyat quatrains and for major work in algebra and astronomy, including the Jalali calendar."
+   }
+  ],
+  "related": [
+   "albert-einstein",
+   "leonardo-dicaprio",
+   "michelle-yeoh"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Omar_Khayyam"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Hakim_Omar_Khayam_-_panoramio.jpg",
+  "imageCredit": "Wikimedia Commons",
+  "birthDateDisplay": "1048 (18 May is conventional, not certain)",
+  "deathDateDisplay": "1131 (4 December is conventional, not certain)"
+ },
+ {
+  "slug": "eduardo-galeano",
+  "name": "Eduardo Galeano",
+  "category": "writers",
+  "profession": "Writer and Journalist",
+  "industry": "Literature and Journalism",
+  "country": "Uruguay",
+  "birthDate": "1940-09-03",
+  "birthPlace": "Montevideo, Uruguay",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "Eduardo Galeano",
+  "bio": "Eduardo Germán María Hughes Galeano was a Uruguayan journalist, writer and novelist born in Montevideo in 1940. His best-known works are Open Veins of Latin America (1971) and Memory of Fire (1982–1986). After a military coup in Uruguay in 1973 he was imprisoned and later forced into exile, first in Argentina and then in Spain. He returned to Montevideo in 1985 and died there on 13 April 2015.",
+  "famousWorks": [
+   {
+    "year": 1971,
+    "title": "Open Veins of Latin America"
+   },
+   {
+    "year": 1978,
+    "title": "Days and Nights of Love and War"
+   },
+   {
+    "year": 1982,
+    "title": "Memory of Fire"
+   },
+   {
+    "year": 1995,
+    "title": "Football in Sun and Shadow"
+   }
+  ],
+  "awards": [
+   "Stig Dagerman Prize (2010)"
+  ],
+  "faq": [
+   {
+    "q": "What is Eduardo Galeano’s best-known book?",
+    "a": "Open Veins of Latin America, published in 1971."
+   }
+  ],
+  "related": [
+   "mario-benedetti",
+   "china-zorrilla",
+   "pablo-cuevas"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eduardo_Galeano"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Eduardo_Galeano_ltk_%28cropped%29.jpg",
+  "imageCredit": "Wikimedia Commons",
+  "deathDate": "2015-04-13"
+ },
+ {
+  "slug": "mario-benedetti",
+  "name": "Mario Benedetti",
+  "category": "writers",
+  "profession": "Journalist, Novelist and Poet",
+  "industry": "Literature and Journalism",
+  "country": "Uruguay",
+  "birthDate": "1920-09-14",
+  "birthPlace": "Paso de los Toros, Uruguay",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "Mario Benedetti",
+  "bio": "Mario Benedetti Farrugia was a Uruguayan journalist, novelist and poet and a member of the Generación del 45. He published more than 80 books, and in 1960 published La tregua (The Truce), which became his best-known novel. From 1973 to 1985, during Uruguay’s civic-military dictatorship, he lived in exile before returning to Uruguay in March 1985. He died in Montevideo on 17 May 2009.",
+  "famousWorks": [
+   {
+    "year": 1949,
+    "title": "Esta mañana"
+   },
+   {
+    "year": 1956,
+    "title": "Poemas de oficina"
+   },
+   {
+    "year": 1960,
+    "title": "La tregua (The Truce)"
+   },
+   {
+    "year": 1982,
+    "title": "Primavera con esquina rota"
+   }
+  ],
+  "awards": [
+   "Premio Reina Sofía de Poesía Iberoamericana (1999)",
+   "Menéndez Pelayo International Prize (2005)"
+  ],
+  "faq": [
+   {
+    "q": "What is Mario Benedetti’s best-known novel?",
+    "a": "La tregua (The Truce), published in 1960."
+   }
+  ],
+  "related": [
+   "eduardo-galeano",
+   "china-zorrilla",
+   "pablo-cuevas"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mario_Benedetti"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Mario_Benedetti%2C_1981.jpg",
+  "imageCredit": "Wikimedia Commons",
+  "deathDate": "2009-05-17"
+ },
+ {
+  "slug": "malala-yousafzai",
+  "name": "Malala Yousafzai",
+  "category": "writers",
+  "profession": "Activist for Female Education and Author",
+  "industry": "Education Activism and Publishing",
+  "country": "Pakistan",
+  "birthDate": "1997-07-12",
+  "birthPlace": "Mingora, Pakistan",
+  "languages": [
+   "Pashto",
+   "Urdu",
+   "English"
+  ],
+  "nickname": "Malala",
+  "bio": "Malala Yousafzai is a Pakistani activist for female education who advocates for the education of women and children, beginning in her native Swat district. In early 2009 she wrote a BBC Urdu blog under the pseudonym Gul Makai about life during the Taliban occupation of Swat. She survived being shot by a Taliban gunman on 9 October 2012 and later co-founded the Malala Fund. In 2014, at age 17, she became the youngest Nobel Prize laureate in history when she received the Nobel Peace Prize.",
+  "famousWorks": [
+   {
+    "year": 2013,
+    "title": "I Am Malala"
+   },
+   {
+    "year": 2017,
+    "title": "Malala’s Magic Pencil"
+   },
+   {
+    "year": 2019,
+    "title": "We Are Displaced"
+   }
+  ],
+  "awards": [
+   "Nobel Peace Prize (2014)",
+   "Sakharov Prize (2013)"
+  ],
+  "faq": [
+   {
+    "q": "What pseudonym did Malala Yousafzai use for her BBC blog?",
+    "a": "She wrote under the pseudonym Gul Makai."
+   }
+  ],
+  "related": [
+   "imran-khan",
+   "wasim-akram",
+   "babar-azam"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Malala_Yousafzai"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Malala_Yousafzai.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "julio-cortazar",
+  "name": "Julio Cortázar",
+  "category": "writers",
+  "profession": "Novelist and Short Story Writer",
+  "industry": "Literature",
+  "country": "Argentina",
+  "birthDate": "1914-08-26",
+  "deathDate": "1984-02-12",
+  "birthPlace": "Brussels, Belgium",
+  "languages": [
+   "Spanish",
+   "French"
+  ],
+  "nickname": "",
+  "bio": "Julio Florencio Cortázar was an Argentine novelist, short story writer, poet, essayist and translator. Born in Brussels to Argentine parents and raised in Argentina, he later lived in Paris and became a naturalised French citizen. He is known as one of the founders of the Latin American Boom and for the experimental novel Hopscotch and short stories such as 'Blow-Up'.",
+  "famousWorks": [
+   {
+    "year": 1951,
+    "title": "Bestiario (short story collection)"
+   },
+   {
+    "year": 1963,
+    "title": "Hopscotch (Rayuela)"
+   },
+   {
+    "year": 1973,
+    "title": "A Manual for Manuel"
+   }
+  ],
+  "awards": [
+   "Prix Médicis étranger (1974)"
+  ],
+  "faq": [
+   {
+    "q": "What is Julio Cortázar's most famous novel?",
+    "a": "His best-known novel is Hopscotch (Rayuela), published in 1963."
+   },
+   {
+    "q": "Where was Julio Cortázar born?",
+    "a": "He was born on 26 August 1914 in Brussels, Belgium, to Argentine parents."
+   }
+  ],
+  "related": [
+   "jorge-luis-borges",
+   "eva-peron",
+   "lionel-messi"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Julio_Cortázar"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Cort%C3%A1zar.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "federico-garcia-lorca",
+  "name": "Federico García Lorca",
+  "category": "writers",
+  "profession": "Poet and Playwright",
+  "industry": "Literature and Theatre",
+  "country": "Spain",
+  "birthDate": "1898-06-05",
+  "deathDate": "1936-08-19",
+  "birthPlace": "Fuente Vaqueros, Granada, Spain",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "",
+  "bio": "Federico García Lorca was a Spanish poet, playwright and theatre director. He achieved international recognition as an emblematic member of the Generation of '27, a group of poets who introduced European avant-garde movements into Spanish literature. His works draw on Andalusian folk traditions and include Gypsy Ballads and the plays Blood Wedding, Yerma and The House of Bernarda Alba. He was killed in 1936 during the Spanish Civil War.",
+  "famousWorks": [
+   {
+    "year": 1928,
+    "title": "Gypsy Ballads (Romancero gitano)"
+   },
+   {
+    "year": 1933,
+    "title": "Blood Wedding (Bodas de sangre)"
+   },
+   {
+    "year": 1934,
+    "title": "Yerma"
+   },
+   {
+    "year": 1936,
+    "title": "The House of Bernarda Alba"
+   }
+  ],
+  "awards": [],
+  "faq": [
+   {
+    "q": "What is Federico García Lorca known for?",
+    "a": "He is known for poetry such as Gypsy Ballads and plays including Blood Wedding and The House of Bernarda Alba."
+   },
+   {
+    "q": "When did Federico García Lorca die?",
+    "a": "He was killed in August 1936, during the early weeks of the Spanish Civil War."
+   }
+  ],
+  "related": [
+   "penelope-cruz",
+   "rafael-nadal",
+   "santiago-ramon-y-cajal"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Federico_García_Lorca"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Lorca_%281914%29.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "nadine-gordimer",
+  "name": "Nadine Gordimer",
+  "category": "writers",
+  "profession": "Writer and Political Activist",
+  "industry": "Literature",
+  "country": "South Africa",
+  "birthDate": "1923-11-20",
+  "deathDate": "2014-07-13",
+  "birthPlace": "Springs, Gauteng, South Africa",
+  "languages": [
+   "English"
+  ],
+  "nickname": "",
+  "bio": "Nadine Gordimer was a South African writer and political activist. She received the Nobel Prize in Literature in 1991, recognised as a writer who through her magnificent epic writing benefited humanity. Her novels and short stories explored the moral and racial conflicts of apartheid South Africa, and several of her books were banned by the apartheid government.",
+  "famousWorks": [
+   {
+    "year": 1974,
+    "title": "The Conservationist"
+   },
+   {
+    "year": 1979,
+    "title": "Burger's Daughter"
+   },
+   {
+    "year": 1981,
+    "title": "July's People"
+   }
+  ],
+  "awards": [
+   "Booker Prize (1974)",
+   "Nobel Prize in Literature (1991)"
+  ],
+  "faq": [
+   {
+    "q": "When did Nadine Gordimer win the Nobel Prize?",
+    "a": "She received the Nobel Prize in Literature in 1991."
+   },
+   {
+    "q": "What themes did Nadine Gordimer write about?",
+    "a": "Her work explored race, morality and political conflict in apartheid South Africa."
+   }
+  ],
+  "related": [
+   "nelson-mandela",
+   "desmond-tutu",
+   "trevor-noah"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nadine_Gordimer"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Nadine_Gordimer_01.JPG",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "jose-saramago",
+  "name": "José Saramago",
+  "category": "writers",
+  "profession": "Writer",
+  "industry": "Literature",
+  "country": "Portugal",
+  "birthDate": "1922-11-16",
+  "deathDate": "2010-06-18",
+  "birthPlace": "Azinhaga, Portugal",
+  "languages": [
+   "Portuguese"
+  ],
+  "nickname": "",
+  "bio": "José de Sousa Saramago was a Portuguese writer. He was the recipient of the 1998 Nobel Prize in Literature for his parables sustained by imagination, compassion and irony. His best-known novel, Blindness, imagines a city struck by an epidemic of white blindness. He worked as a journalist and translator before becoming a full-time writer in his fifties.",
+  "famousWorks": [
+   {
+    "year": 1982,
+    "title": "Baltasar and Blimunda"
+   },
+   {
+    "year": 1991,
+    "title": "The Gospel According to Jesus Christ"
+   },
+   {
+    "year": 1995,
+    "title": "Blindness"
+   }
+  ],
+  "awards": [
+   "Camões Prize (1995)",
+   "Nobel Prize in Literature (1998)"
+  ],
+  "faq": [
+   {
+    "q": "When did José Saramago win the Nobel Prize?",
+    "a": "He received the Nobel Prize in Literature in 1998."
+   },
+   {
+    "q": "What is José Saramago's most famous novel?",
+    "a": "His best-known novel is Blindness, published in 1995."
+   }
+  ],
+  "related": [
+   "fernando-pessoa",
+   "antonio-guterres",
+   "amalia-rodrigues"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/José_Saramago"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/1999-Saramago_a_Siena.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "oscar-wilde",
+  "name": "Oscar Wilde",
+  "category": "writers",
+  "profession": "Author, Poet and Playwright",
+  "industry": "Literature and Theatre",
+  "country": "Ireland",
+  "birthDate": "1854-10-16",
+  "deathDate": "1900-11-30",
+  "birthPlace": "Dublin, Ireland",
+  "languages": [
+   "English",
+   "French"
+  ],
+  "nickname": "",
+  "bio": "Oscar Fingal O'Fflahertie Wills Wilde was an Irish author, poet and playwright. After writing in different literary styles throughout the 1880s, he became one of the most popular playwrights in London in the early 1890s. His works include the novel The Picture of Dorian Gray and the plays The Importance of Being Earnest and An Ideal Husband. He was imprisoned in 1895 and spent his last years in exile in France.",
+  "famousWorks": [
+   {
+    "year": 1890,
+    "title": "The Picture of Dorian Gray"
+   },
+   {
+    "year": 1893,
+    "title": "A Woman of No Importance"
+   },
+   {
+    "year": 1895,
+    "title": "The Importance of Being Earnest"
+   }
+  ],
+  "awards": [
+   "Newdigate Prize for Poetry (1878)"
+  ],
+  "faq": [
+   {
+    "q": "What is Oscar Wilde's most famous play?",
+    "a": "His most famous play is The Importance of Being Earnest, first performed in 1895."
+   },
+   {
+    "q": "Where was Oscar Wilde born?",
+    "a": "He was born on 16 October 1854 in Dublin, Ireland."
+   }
+  ],
+  "related": [
+   "w-b-yeats",
+   "james-joyce",
+   "cillian-murphy"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oscar_Wilde"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph%2C_seated_%28cropped%29.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "w-b-yeats",
+  "name": "W. B. Yeats",
+  "category": "writers",
+  "profession": "Poet and Dramatist",
+  "industry": "Literature",
+  "country": "Ireland",
+  "birthDate": "1865-06-13",
+  "deathDate": "1939-01-28",
+  "birthPlace": "Sandymount, Dublin, Ireland",
+  "languages": [
+   "English"
+  ],
+  "nickname": "",
+  "bio": "William Butler Yeats was an Irish poet, dramatist, writer and literary critic, and one of the foremost figures of 20th-century literature. He was a driving force behind the Irish Literary Revival and co-founded the Abbey Theatre in Dublin. He received the Nobel Prize in Literature in 1923 and later served as a senator of the Irish Free State.",
+  "famousWorks": [
+   {
+    "year": 1916,
+    "title": "Easter, 1916 (poem)"
+   },
+   {
+    "year": 1919,
+    "title": "The Second Coming (poem)"
+   },
+   {
+    "year": 1928,
+    "title": "Sailing to Byzantium (poem)"
+   }
+  ],
+  "awards": [
+   "Nobel Prize in Literature (1923)"
+  ],
+  "faq": [
+   {
+    "q": "When did W. B. Yeats win the Nobel Prize?",
+    "a": "He received the Nobel Prize in Literature in 1923."
+   },
+   {
+    "q": "What theatre did W. B. Yeats co-found?",
+    "a": "He co-founded the Abbey Theatre in Dublin."
+   }
+  ],
+  "related": [
+   "oscar-wilde",
+   "james-joyce",
+   "saoirse-ronan"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/W._B._Yeats"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/William_Butler_Yeats_by_George_Charles_Beresford.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "james-joyce",
+  "name": "James Joyce",
+  "category": "writers",
+  "profession": "Novelist and Poet",
+  "industry": "Literature",
+  "country": "Ireland",
+  "birthDate": "1882-02-02",
+  "deathDate": "1941-01-13",
+  "birthPlace": "Rathgar, Dublin, Ireland",
+  "languages": [
+   "English",
+   "Italian",
+   "French"
+  ],
+  "nickname": "",
+  "bio": "James Augustine Aloysius Joyce was an Irish novelist, poet and literary critic. He contributed to the modernist movement and is regarded as one of the most influential and important writers of the 20th century. His best-known work is the novel Ulysses, set in Dublin on a single day, 16 June 1904, now celebrated as Bloomsday. He spent most of his adult life in continental Europe.",
+  "famousWorks": [
+   {
+    "year": 1914,
+    "title": "Dubliners"
+   },
+   {
+    "year": 1916,
+    "title": "A Portrait of the Artist as a Young Man"
+   },
+   {
+    "year": 1922,
+    "title": "Ulysses"
+   },
+   {
+    "year": 1939,
+    "title": "Finnegans Wake"
+   }
+  ],
+  "awards": [],
+  "faq": [
+   {
+    "q": "What is James Joyce's most famous novel?",
+    "a": "His most famous novel is Ulysses, published in 1922."
+   },
+   {
+    "q": "What is Bloomsday?",
+    "a": "Bloomsday, held on 16 June, celebrates the day on which Joyce's novel Ulysses is set."
+   }
+  ],
+  "related": [
+   "oscar-wilde",
+   "w-b-yeats",
+   "cillian-murphy"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/James_Joyce"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Revolutionary_Joyce_Better_Contrast.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "octavio-paz",
+  "name": "Octavio Paz",
+  "category": "writers",
+  "profession": "Poet, Writer and Diplomat",
+  "industry": "Literature",
+  "country": "Mexico",
+  "birthDate": "1914-03-31",
+  "birthPlace": "Mexico City, Mexico",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "",
+  "bio": "Octavio Paz was a Mexican poet, writer and diplomat, regarded as one of the most influential writers of the 20th century. His best-known work, The Labyrinth of Solitude, examined Mexican identity. He won the Nobel Prize in Literature in 1990 and also served as Mexico's ambassador to India.",
+  "famousWorks": [
+   {
+    "year": 1950,
+    "title": "The Labyrinth of Solitude"
+   },
+   {
+    "year": 1957,
+    "title": "Sunstone"
+   },
+   {
+    "year": 1968,
+    "title": "Configurations"
+   }
+  ],
+  "awards": [
+   "Nobel Prize in Literature (1990)",
+   "Miguel de Cervantes Prize (1981)"
+  ],
+  "faq": [
+   {
+    "q": "What is Octavio Paz best known for?",
+    "a": "His poetry and The Labyrinth of Solitude, his study of Mexican identity."
+   },
+   {
+    "q": "When did Octavio Paz win the Nobel Prize?",
+    "a": "He won the Nobel Prize in Literature in 1990."
+   }
+  ],
+  "related": [
+   "naguib-mahfouz"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Octavio_Paz"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Octavio_Paz_-_1988_Malm%C3%B6.jpg",
+  "imageCredit": "Wikimedia Commons",
+  "deathDate": "1998-04-19"
+ },
+ {
+  "slug": "dante-alighieri",
+  "name": "Dante Alighieri",
+  "category": "writers",
+  "profession": "Poet and Philosopher",
+  "industry": "Literature",
+  "country": "Italy",
+  "birthDate": "1265",
+  "birthPlace": "Florence, Italy",
+  "languages": [
+   "Italian",
+   "Latin"
+  ],
+  "nickname": "",
+  "bio": "Dante Alighieri was an Italian poet and philosopher best known for the Divine Comedy, widely considered one of the greatest works of world literature. Written in Italian rather than Latin, it helped establish the Italian language. He also wrote the Vita Nuova and political works, and spent his final years in exile from Florence.",
+  "famousWorks": [
+   {
+    "year": 1295,
+    "title": "Vita Nuova"
+   },
+   {
+    "year": 1320,
+    "title": "Divine Comedy"
+   }
+  ],
+  "awards": [],
+  "faq": [
+   {
+    "q": "What is Dante Alighieri's most famous work?",
+    "a": "The Divine Comedy, describing a journey through Hell, Purgatory and Paradise."
+   },
+   {
+    "q": "When was Dante Alighieri born?",
+    "a": "Dante was born in Florence around 1265. His exact birth date is unknown."
+   }
+  ],
+  "related": [
+   "leonardo-da-vinci",
+   "william-shakespeare"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dante_Alighieri"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Bargello_-_Kapelle_Fresko_2a.jpg",
+  "imageCredit": "Wikimedia Commons",
+  "deathDate": "1321",
+  "birthDateDisplay": "c. 1265 (exact date unknown)",
+  "deathDateDisplay": "September 1321 (traditionally 14 September)"
+ },
+ {
+  "slug": "samuel-beckett",
+  "name": "Samuel Beckett",
+  "category": "writers",
+  "profession": "Playwright, Novelist and Poet",
+  "industry": "Literature and Theatre",
+  "country": "Ireland",
+  "birthDate": "1906-04-13",
+  "deathDate": "1989-12-22",
+  "birthPlace": "Foxrock, Dublin, Ireland",
+  "languages": [
+   "English",
+   "French"
+  ],
+  "nickname": "",
+  "bio": "Samuel Barclay Beckett was an Irish playwright, novelist and poet who wrote in both English and French. He is best known for the tragicomedy Waiting for Godot and is widely regarded as one of the most influential writers of the 20th century, credited with transforming modern theatre. He received the Nobel Prize in Literature in 1969.",
+  "famousWorks": [
+   {
+    "year": 1938,
+    "title": "Murphy"
+   },
+   {
+    "year": 1951,
+    "title": "Molloy"
+   },
+   {
+    "year": 1953,
+    "title": "Waiting for Godot"
+   },
+   {
+    "year": 1957,
+    "title": "Endgame"
+   },
+   {
+    "year": 1961,
+    "title": "Happy Days"
+   }
+  ],
+  "awards": [
+   "Nobel Prize in Literature (1969)",
+   "Prix International (1961)"
+  ],
+  "faq": [
+   {
+    "q": "What is Samuel Beckett's most famous play?",
+    "a": "His most famous play is Waiting for Godot, first performed in 1953."
+   },
+   {
+    "q": "When did Samuel Beckett win the Nobel Prize?",
+    "a": "He received the Nobel Prize in Literature in 1969."
+   },
+   {
+    "q": "Where was Samuel Beckett born?",
+    "a": "He was born on 13 April 1906 in Foxrock, Dublin, Ireland."
+   }
+  ],
+  "related": [
+   "james-joyce",
+   "w-b-yeats",
+   "oscar-wilde"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Samuel_Beckett",
+   "https://www.nobelprize.org/prizes/literature/1969/beckett/facts/"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Samuel_Beckett%2C_Pic%2C_1_%28cropped%29.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "bram-stoker",
+  "name": "Bram Stoker",
+  "category": "writers",
+  "profession": "Author and Theatre Manager",
+  "industry": "Literature",
+  "country": "Ireland",
+  "birthDate": "1847-11-08",
+  "deathDate": "1912-04-20",
+  "birthPlace": "Clontarf, Dublin, Ireland",
+  "languages": [
+   "English"
+  ],
+  "nickname": "Bram",
+  "bio": "Abraham Stoker, known as Bram Stoker, was an Irish writer, theatre manager, journalist and barrister. He was the author of the Gothic horror novel Dracula (1897) and the creator of the fictional character Count Dracula, one of the most famous figures in popular culture.",
+  "famousWorks": [
+   {
+    "year": 1890,
+    "title": "The Snake's Pass"
+   },
+   {
+    "year": 1897,
+    "title": "Dracula"
+   },
+   {
+    "year": 1903,
+    "title": "The Jewel of Seven Stars"
+   },
+   {
+    "year": 1911,
+    "title": "The Lair of the White Worm"
+   }
+  ],
+  "awards": [],
+  "faq": [
+   {
+    "q": "What is Bram Stoker famous for?",
+    "a": "He is famous for the Gothic horror novel Dracula, published in 1897."
+   },
+   {
+    "q": "Where was Bram Stoker born?",
+    "a": "He was born on 8 November 1847 in Clontarf, Dublin, Ireland."
+   }
+  ],
+  "related": [
+   "oscar-wilde",
+   "w-b-yeats",
+   "james-joyce"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bram_Stoker"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Bram_Stoker_1906.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "george-bernard-shaw",
+  "name": "George Bernard Shaw",
+  "category": "writers",
+  "profession": "Playwright and Critic",
+  "industry": "Literature and Theatre",
+  "country": "Ireland",
+  "birthDate": "1856-07-26",
+  "deathDate": "1950-11-02",
+  "birthPlace": "Portobello, Dublin, Ireland",
+  "languages": [
+   "English"
+  ],
+  "nickname": "Bernard Shaw",
+  "bio": "George Bernard Shaw, known at his insistence as Bernard Shaw, was an Irish playwright, critic, polemicist and political activist. He wrote more than sixty plays, including Man and Superman, Pygmalion and Saint Joan, and was the leading dramatist of his generation. He was awarded the Nobel Prize in Literature in 1925 and also won an Academy Award for the screenplay of Pygmalion.",
+  "famousWorks": [
+   {
+    "year": 1902,
+    "title": "Man and Superman"
+   },
+   {
+    "year": 1913,
+    "title": "Pygmalion"
+   },
+   {
+    "year": 1923,
+    "title": "Saint Joan"
+   }
+  ],
+  "awards": [
+   "Nobel Prize in Literature (1925)",
+   "Academy Award for Best Adapted Screenplay (Pygmalion, 1939)"
+  ],
+  "faq": [
+   {
+    "q": "When did George Bernard Shaw win the Nobel Prize?",
+    "a": "He was awarded the Nobel Prize in Literature in 1925."
+   },
+   {
+    "q": "What is George Bernard Shaw's most famous play?",
+    "a": "His most famous play is Pygmalion, first performed in 1913 and later adapted into the musical My Fair Lady."
+   },
+   {
+    "q": "Where was George Bernard Shaw born?",
+    "a": "He was born on 26 July 1856 in Portobello, Dublin, Ireland."
+   }
+  ],
+  "related": [
+   "oscar-wilde",
+   "w-b-yeats",
+   "samuel-beckett"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/George_Bernard_Shaw",
+   "https://www.nobelprize.org/prizes/literature/1925/shaw/facts/"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/George_Bernard_Shaw.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "juan-carlos-onetti",
+  "name": "Juan Carlos Onetti",
+  "category": "writers",
+  "profession": "Novelist & Short Story Writer",
+  "industry": "Literature",
+  "country": "Uruguay",
+  "birthDate": "1909-07-01",
+  "birthPlace": "Montevideo, Uruguay",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "",
+  "bio": "Juan Carlos Onetti Borges was a Uruguayan novelist and author of short stories, born in Montevideo. His first novel, El pozo, was published in 1939, and La vida breve (1950) is considered one of his most celebrated works. He received the Premio Cervantes in 1980.",
+  "famousWorks": [
+   {
+    "year": 1939,
+    "title": "El pozo"
+   },
+   {
+    "year": 1950,
+    "title": "La vida breve"
+   },
+   {
+    "year": 1954,
+    "title": "Los adioses"
+   }
+  ],
+  "awards": [
+   "Miguel de Cervantes Prize (1980)"
+  ],
+  "faq": [
+   {
+    "q": "What was Onetti's first novel?",
+    "a": "His first novel was El pozo, published in 1939."
+   },
+   {
+    "q": "Which major prize did Onetti win?",
+    "a": "He won the Premio Cervantes in 1980."
+   }
+  ],
+  "related": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Juan_Carlos_Onetti"
+  ],
+  "image": "",
+  "imageCredit": ""
+ },
+ {
+  "slug": "horacio-quiroga",
+  "name": "Horacio Quiroga",
+  "category": "writers",
+  "profession": "Playwright, Poet & Short Story Writer",
+  "industry": "Literature",
+  "country": "Uruguay",
+  "birthDate": "1878-12-31",
+  "birthPlace": "Salto, Uruguay",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "",
+  "bio": "Horacio Silvestre Quiroga Forteza was a Uruguayan playwright, poet and short story writer born in Salto. He became one of the most influential short story writers in the Spanish language, known for supernatural and jungle-set tales such as those in Cuentos de amor de locura y de muerte.",
+  "famousWorks": [
+   {
+    "year": 1917,
+    "title": "Cuentos de amor de locura y de muerte"
+   },
+   {
+    "year": 1918,
+    "title": "Cuentos de la selva"
+   },
+   {
+    "year": 1926,
+    "title": "Los desterrados"
+   }
+  ],
+  "awards": [],
+  "faq": [
+   {
+    "q": "Where was Horacio Quiroga born?",
+    "a": "He was born in Salto, Uruguay, on 31 December 1878."
+   },
+   {
+    "q": "What is Quiroga's best-known collection?",
+    "a": "Cuentos de amor de locura y de muerte (1917) is among his best-known works."
+   }
+  ],
+  "related": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Horacio_Quiroga"
+  ],
+  "image": "",
+  "imageCredit": ""
+ },
+ {
+  "slug": "delmira-agustini",
+  "name": "Delmira Agustini",
+  "category": "writers",
+  "profession": "Poet",
+  "industry": "Literature & Poetry",
+  "country": "Uruguay",
+  "birthDate": "1886-10-24",
+  "birthPlace": "Montevideo, Uruguay",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "",
+  "bio": "Delmira Agustini was a Uruguayan poet of the early twentieth century, born in Montevideo. She began writing at ten, published her first book of poems as a teenager, and formed part of the Generation of 1900. Her third book, Los cálices vacíos (1913), was acclaimed as her entrance into a new literary phase.",
+  "famousWorks": [
+   {
+    "year": 1907,
+    "title": "El libro blanco"
+   },
+   {
+    "year": 1910,
+    "title": "Cantos de la mañana"
+   },
+   {
+    "year": 1913,
+    "title": "Los cálices vacíos"
+   }
+  ],
+  "awards": [],
+  "faq": [
+   {
+    "q": "When did Delmira Agustini start writing?",
+    "a": "She began writing when she was ten years old."
+   },
+   {
+    "q": "What is Agustini's acclaimed third book?",
+    "a": "Los cálices vacíos, published in 1913."
+   }
+  ],
+  "related": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Delmira_Agustini"
+  ],
+  "image": "",
+  "imageCredit": ""
+ },
+ {
+  "slug": "juana-de-ibarbourou",
+  "name": "Juana de Ibarbourou",
+  "category": "writers",
+  "profession": "Poet",
+  "industry": "Literature & Poetry",
+  "country": "Uruguay",
+  "birthDate": "1892-03-08",
+  "birthPlace": "Melo, Uruguay",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "Juana de América",
+  "bio": "Juana Fernández Morales de Ibarbourou, also known as Juana de América, was a Uruguayan poet and one of the most popular writers of Spanish America. Born in Melo, Cerro Largo, she published Las lenguas de diamante in 1919 and received the title Juana de América in 1929.",
+  "famousWorks": [
+   {
+    "year": 1919,
+    "title": "Las lenguas de diamante"
+   },
+   {
+    "year": 1920,
+    "title": "El cántaro fresco"
+   },
+   {
+    "year": 1922,
+    "title": "Raíz salvaje"
+   }
+  ],
+  "awards": [
+   "Title of Juana de América (1929)"
+  ],
+  "faq": [
+   {
+    "q": "What does Juana de América mean?",
+    "a": "It is the honorific title bestowed on Juana de Ibarbourou in 1929."
+   },
+   {
+    "q": "Where was Juana de Ibarbourou born?",
+    "a": "She was born in Melo, Cerro Largo, Uruguay."
+   }
+  ],
+  "related": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Juana_de_Ibarbourou"
+  ],
+  "image": "",
+  "imageCredit": ""
+ },
+ {
+  "slug": "felisberto-hernandez",
+  "name": "Felisberto Hernández",
+  "category": "writers",
+  "profession": "Writer, Composer & Pianist",
+  "industry": "Literature & Music",
+  "country": "Uruguay",
+  "birthDate": "1902-10-20",
+  "birthPlace": "Montevideo, Uruguay",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "",
+  "bio": "Felisberto Hernández was a Uruguayan writer, composer and pianist born in the Atahualpa neighbourhood of Montevideo. He is considered a forefather of magic realism, cited as an influence by writers such as Gabriel García Márquez, Italo Calvino and Julio Cortázar, and his fiction explores the secret vitality of inanimate objects.",
+  "famousWorks": [
+   {
+    "year": 1942,
+    "title": "Por los tiempos de Clemente Colling"
+   },
+   {
+    "year": 1947,
+    "title": "Nadie encendía las lámparas"
+   },
+   {
+    "year": 1949,
+    "title": "Las Hortensias"
+   }
+  ],
+  "awards": [],
+  "faq": [
+   {
+    "q": "Why is Felisberto Hernández influential?",
+    "a": "He is considered a forefather of magic realism and influenced later writers including García Márquez and Cortázar."
+   },
+   {
+    "q": "What else did Hernández do besides writing?",
+    "a": "He was also a composer and pianist."
+   }
+  ],
+  "related": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Felisberto_Hern%C3%A1ndez"
+  ],
+  "image": "",
+  "imageCredit": ""
+ },
+ {
+  "slug": "idea-vilarino",
+  "name": "Idea Vilariño",
+  "category": "writers",
+  "profession": "Poet, Essayist & Literary Critic",
+  "industry": "Literature & Poetry",
+  "country": "Uruguay",
+  "birthDate": "1920-08-18",
+  "birthPlace": "Montevideo, Uruguay",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "",
+  "bio": "Idea Vilariño Romani was a Uruguayan poet, essayist and literary critic associated with the Generación del 45. Born in Montevideo, her best-known book is Poemas de amor, first published in 1957 and revised and republished many times during her life.",
+  "famousWorks": [
+   {
+    "year": 1955,
+    "title": "Nocturnos"
+   },
+   {
+    "year": 1957,
+    "title": "Poemas de amor"
+   },
+   {
+    "year": 1966,
+    "title": "Pobre mundo"
+   }
+  ],
+  "awards": [
+   "Mercosur Konex Award"
+  ],
+  "faq": [
+   {
+    "q": "What is Idea Vilariño's best-known book?",
+    "a": "Poemas de amor, first published in 1957."
+   },
+   {
+    "q": "Which literary generation did Vilariño belong to?",
+    "a": "She was associated with Uruguay's Generación del 45."
+   }
+  ],
+  "related": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Idea_Vilari%C3%B1o"
+  ],
+  "image": "",
+  "imageCredit": ""
+ },
+ {
+  "slug": "cristina-peri-rossi",
+  "name": "Cristina Peri Rossi",
+  "category": "writers",
+  "profession": "Novelist, Poet & Translator",
+  "industry": "Literature",
+  "country": "Uruguay",
+  "birthDate": "1941-11-12",
+  "birthPlace": "Montevideo, Uruguay",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "",
+  "bio": "Cristina Peri Rossi is a Uruguayan novelist, poet, translator and author of short stories born in Montevideo. Exiled in 1972, she built much of her career in Barcelona. La nave de los locos (1984) is generally regarded as her most important work, and she won the Miguel de Cervantes Prize in 2021.",
+  "famousWorks": [
+   {
+    "year": 1969,
+    "title": "El libro de mis primos"
+   },
+   {
+    "year": 1984,
+    "title": "La nave de los locos"
+   }
+  ],
+  "awards": [
+   "John Simon Guggenheim Fellowship (1994)",
+   "Miguel de Cervantes Prize (2021)"
+  ],
+  "faq": [
+   {
+    "q": "Which prize did Cristina Peri Rossi win in 2021?",
+    "a": "She won the Miguel de Cervantes Prize, the most prestigious literary award in the Spanish-speaking world."
+   },
+   {
+    "q": "What is Peri Rossi's most important novel?",
+    "a": "La nave de los locos (1984) is generally regarded as her most important work."
+   }
+  ],
+  "related": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cristina_Peri_Rossi"
+  ],
+  "image": "",
+  "imageCredit": ""
+ },
+ {
+  "slug": "mario-levrero",
+  "name": "Mario Levrero",
+  "category": "writers",
+  "profession": "Author",
+  "industry": "Literature",
+  "country": "Uruguay",
+  "birthDate": "1940-01-23",
+  "birthPlace": "Montevideo, Uruguay",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "",
+  "bio": "Jorge Mario Varlotta Levrero, better known as Mario Levrero, was a Uruguayan author born in Montevideo to an Italian-Uruguayan family. He authored nearly 20 novels as well as articles, columns, comic books and crosswords, beginning with La ciudad, written in 1966 and published in 1970.",
+  "famousWorks": [
+   {
+    "year": 1970,
+    "title": "La ciudad"
+   },
+   {
+    "year": 1980,
+    "title": "París"
+   },
+   {
+    "year": 1982,
+    "title": "El lugar"
+   },
+   {
+    "year": 2005,
+    "title": "La novela luminosa"
+   }
+  ],
+  "awards": [],
+  "faq": [
+   {
+    "q": "What was Mario Levrero's full name?",
+    "a": "Jorge Mario Varlotta Levrero."
+   },
+   {
+    "q": "How many novels did Levrero write?",
+    "a": "He authored nearly 20 novels."
+   }
+  ],
+  "related": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mario_Levrero"
+  ],
+  "image": "",
+  "imageCredit": ""
+ }
 ]

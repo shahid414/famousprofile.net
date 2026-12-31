@@ -1,124 +1,365 @@
 [
-  {
-    "slug": "christiane-amanpour",
-    "name": "Christiane Amanpour",
-    "category": "journalists",
-    "profession": "Chief International Anchor & War Correspondent",
-    "industry": "Broadcast Journalism & Foreign Affairs",
-    "country": "United Kingdom",
-    "birthDate": "1958-01-12",
-    "birthPlace": "Ealing, London, United Kingdom",
-    "languages": [
-      "English",
-      "Persian",
-      "French"
-    ],
-    "nickname": "Christiane",
-    "bio": "Christiane Amanpour CBE is a British-Iranian journalist and television host who serves as CNN's Chief International Anchor and host of PBS's Amanpour & Company. With fearless reporting from conflict zones including the Gulf War, the Bosnian War, and the Rwandan genocide, she earned international acclaim for holding global warlords and politicians accountable. Her unflinching dedication to factual journalism has garnered virtually every major broadcast journalism honor.",
-    "famousWorks": [
-      {
-        "year": 1991,
-        "title": "Field coverage of the Persian Gulf War for CNN"
-      },
-      {
-        "year": 1992,
-        "title": "Investigative coverage of the Siege of Sarajevo"
-      },
-      {
-        "year": 2009,
-        "title": "Launch of Amanpour on CNN International"
-      },
-      {
-        "year": 2018,
-        "title": "Launch of Amanpour & Company on PBS"
-      }
-    ],
-    "awards": [
-      "11 Emmy Awards for News and Documentary",
-      "4 George Foster Peabody Awards",
-      "Commander of the Order of the British Empire (CBE, 2007)",
-      "Edward R. Murrow Award for Lifetime Achievement (2002)"
-    ],
-    "faq": [
-      {
-        "q": "What war made Christiane Amanpour internationally recognized?",
-        "a": "Her fearless, truthful frontline reporting during the Bosnian War and the Siege of Sarajevo in the early 1990s cemented her global reputation."
-      },
-      {
-        "q": "What is Amanpour's journalistic ethos?",
-        "a": "She famously insists: 'We must be truthful, not neutral. Being neutral between the victim and the aggressor is not being objective; it's complicity.'"
-      }
-    ],
-    "related": [
-      "walter-cronkite",
-      "barack-obama",
-      "oprah-winfrey"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Christiane_Amanpour",
-      "https://edition.cnn.com/profiles/christiane-amanpour"
-    ],
-    "image": "/avatars/christiane-amanpour.jpg",
-    "imageCredit": "Wikimedia Commons / Christiane Amanpour"
-  },
-  {
-    "slug": "walter-cronkite",
-    "name": "Walter Cronkite",
-    "category": "journalists",
-    "profession": "Broadcast Journalist & Anchorman",
-    "industry": "Television News",
-    "country": "United States",
-    "birthDate": "1916-11-04",
-    "deathDate": "2009-07-17",
-    "birthPlace": "Saint Joseph, Missouri, USA",
-    "languages": [
-      "English"
-    ],
-    "nickname": "Uncle Walter / The Most Trusted Man in America",
-    "bio": "Walter Leland Cronkite Jr. was an American broadcast journalist who served as anchorman for the CBS Evening News for 19 years from 1962 to 1981. In an opinion poll during his heyday, he was cited as 'the most trusted man in America' for his steady, authoritative, and impartial delivery. Cronkite anchored historic moments in human history including the assassination of John F. Kennedy, the Apollo 11 Moon landing, and the Vietnam War.",
-    "famousWorks": [
-      {
-        "year": 1944,
-        "title": "Battle of the Bulge reporting as WWII combat correspondent"
-      },
-      {
-        "year": 1963,
-        "title": "Live television broadcast announcing the assassination of President JFK"
-      },
-      {
-        "year": 1968,
-        "title": "Editorial broadcast questioning the Vietnam War following the Tet Offensive"
-      },
-      {
-        "year": 1969,
-        "title": "CBS live broadcast coverage of Apollo 11's Moon landing"
-      }
-    ],
-    "awards": [
-      "Presidential Medal of Freedom (1981)",
-      "2 Peabody Awards",
-      "Television Hall of Fame Inductee (1985)"
-    ],
-    "faq": [
-      {
-        "q": "What was Walter Cronkite's famous sign-off catchphrase?",
-        "a": "He concluded his CBS Evening News broadcasts with: 'And that's the way it is...'"
-      },
-      {
-        "q": "How did Cronkite's 1968 Vietnam commentary affect President Lyndon B. Johnson?",
-        "a": "President Johnson famously remarked: 'If I've lost Cronkite, I've lost Middle America.'"
-      }
-    ],
-    "related": [
-      "christiane-amanpour",
-      "david-letterman",
-      "barack-obama"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Walter_Cronkite",
-      "https://www.cbsnews.com/walter-cronkite/"
-    ],
-    "image": "/avatars/walter-cronkite.jpg",
-    "imageCredit": "Wikimedia Commons / Walter Cronkite"
-  }
+ {
+  "slug": "christiane-amanpour",
+  "name": "Christiane Amanpour",
+  "category": "journalists",
+  "profession": "Chief International Anchor & War Correspondent",
+  "industry": "Broadcast Journalism & Foreign Affairs",
+  "country": "United Kingdom",
+  "birthDate": "1958-01-12",
+  "birthPlace": "Ealing, London, United Kingdom",
+  "languages": [
+   "English",
+   "Persian",
+   "French"
+  ],
+  "nickname": "Christiane",
+  "bio": "Christiane Amanpour CBE is a British-Iranian journalist and television host who serves as CNN's Chief International Anchor and host of PBS's Amanpour & Company. With fearless reporting from conflict zones including the Gulf War, the Bosnian War, and the Rwandan genocide, she earned international acclaim for holding global warlords and politicians accountable. Her unflinching dedication to factual journalism has garnered virtually every major broadcast journalism honor.",
+  "famousWorks": [
+   {
+    "year": 1991,
+    "title": "Field coverage of the Persian Gulf War for CNN"
+   },
+   {
+    "year": 1992,
+    "title": "Investigative coverage of the Siege of Sarajevo"
+   },
+   {
+    "year": 2009,
+    "title": "Launch of Amanpour on CNN International"
+   },
+   {
+    "year": 2018,
+    "title": "Launch of Amanpour & Company on PBS"
+   }
+  ],
+  "awards": [
+   "11 Emmy Awards for News and Documentary",
+   "4 George Foster Peabody Awards",
+   "Commander of the Order of the British Empire (CBE, 2007)",
+   "Edward R. Murrow Award for Lifetime Achievement (2002)"
+  ],
+  "faq": [
+   {
+    "q": "What war made Christiane Amanpour internationally recognized?",
+    "a": "Her fearless, truthful frontline reporting during the Bosnian War and the Siege of Sarajevo in the early 1990s cemented her global reputation."
+   },
+   {
+    "q": "What is Amanpour's journalistic ethos?",
+    "a": "She famously insists: 'We must be truthful, not neutral. Being neutral between the victim and the aggressor is not being objective; it's complicity.'"
+   }
+  ],
+  "related": [
+   "walter-cronkite",
+   "barack-obama",
+   "oprah-winfrey"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christiane_Amanpour",
+   "https://edition.cnn.com/profiles/christiane-amanpour"
+  ],
+  "image": "/avatars/christiane-amanpour.jpg",
+  "imageCredit": "Wikimedia Commons / Christiane Amanpour"
+ },
+ {
+  "slug": "walter-cronkite",
+  "name": "Walter Cronkite",
+  "category": "journalists",
+  "profession": "Broadcast Journalist & Anchorman",
+  "industry": "Television News",
+  "country": "United States",
+  "birthDate": "1916-11-04",
+  "deathDate": "2009-07-17",
+  "birthPlace": "Saint Joseph, Missouri, USA",
+  "languages": [
+   "English"
+  ],
+  "nickname": "Uncle Walter / The Most Trusted Man in America",
+  "bio": "Walter Leland Cronkite Jr. was an American broadcast journalist who served as anchorman for the CBS Evening News for 19 years from 1962 to 1981. In an opinion poll during his heyday, he was cited as 'the most trusted man in America' for his steady, authoritative, and impartial delivery. Cronkite anchored historic moments in human history including the assassination of John F. Kennedy, the Apollo 11 Moon landing, and the Vietnam War.",
+  "famousWorks": [
+   {
+    "year": 1944,
+    "title": "Battle of the Bulge reporting as WWII combat correspondent"
+   },
+   {
+    "year": 1963,
+    "title": "Live television broadcast announcing the assassination of President JFK"
+   },
+   {
+    "year": 1968,
+    "title": "Editorial broadcast questioning the Vietnam War following the Tet Offensive"
+   },
+   {
+    "year": 1969,
+    "title": "CBS live broadcast coverage of Apollo 11's Moon landing"
+   }
+  ],
+  "awards": [
+   "Presidential Medal of Freedom (1981)",
+   "2 Peabody Awards",
+   "Television Hall of Fame Inductee (1985)"
+  ],
+  "faq": [
+   {
+    "q": "What was Walter Cronkite's famous sign-off catchphrase?",
+    "a": "He concluded his CBS Evening News broadcasts with: 'And that's the way it is...'"
+   },
+   {
+    "q": "How did Cronkite's 1968 Vietnam commentary affect President Lyndon B. Johnson?",
+    "a": "President Johnson famously remarked: 'If I've lost Cronkite, I've lost Middle America.'"
+   }
+  ],
+  "related": [
+   "christiane-amanpour",
+   "david-letterman",
+   "barack-obama"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Walter_Cronkite",
+   "https://www.cbsnews.com/walter-cronkite/"
+  ],
+  "image": "/avatars/walter-cronkite.jpg",
+  "imageCredit": "Wikimedia Commons / Walter Cronkite"
+ },
+ {
+  "slug": "carlos-quijano",
+  "name": "Carlos Quijano",
+  "category": "journalists",
+  "profession": "Journalist, Lawyer & Essayist",
+  "industry": "Journalism & Publishing",
+  "country": "Uruguay",
+  "birthDate": "1900-03-21",
+  "birthPlace": "Montevideo, Uruguay",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "",
+  "bio": "Carlos Quijano was a Uruguayan lawyer, politician, essayist and journalist born in Montevideo. He is especially remembered as the founder and editor of the influential weekly newspaper Marcha, first published on 23 June 1939, which shaped Uruguayan and Latin American intellectual life until the dictatorship closed it.",
+  "famousWorks": [
+   {
+    "year": 1939,
+    "title": "Founded the weekly newspaper Marcha"
+   }
+  ],
+  "awards": [],
+  "faq": [
+   {
+    "q": "What newspaper did Carlos Quijano found?",
+    "a": "He founded the weekly newspaper Marcha in 1939."
+   },
+   {
+    "q": "What else was Quijano besides a journalist?",
+    "a": "He was also a lawyer, politician and essayist."
+   }
+  ],
+  "related": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carlos_Quijano"
+  ],
+  "image": "",
+  "imageCredit": ""
+ },
+ {
+  "slug": "hugo-alfaro",
+  "name": "Hugo Alfaro",
+  "category": "journalists",
+  "profession": "Journalist & Film Critic",
+  "industry": "Journalism & Publishing",
+  "country": "Uruguay",
+  "birthDate": "1917-02-20",
+  "birthPlace": "Tala, Uruguay",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "",
+  "bio": "Hugo Alfaro was a Uruguayan journalist, intellectual and film critic born in Tala. In his youth he contributed to the famous weekly newspaper Marcha, and in 1985 he was the main founder of the weekly newspaper Brecha, created by former Marcha journalists after the dictatorship.",
+  "famousWorks": [
+   {
+    "year": 1985,
+    "title": "Main founder of the newspaper Brecha"
+   }
+  ],
+  "awards": [],
+  "faq": [
+   {
+    "q": "Which newspaper did Hugo Alfaro found?",
+    "a": "He was the main founder of Brecha in 1985."
+   },
+   {
+    "q": "Where did Alfaro work in his youth?",
+    "a": "He contributed to the weekly newspaper Marcha."
+   }
+  ],
+  "related": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hugo_Alfaro"
+  ],
+  "image": "",
+  "imageCredit": ""
+ },
+ {
+  "slug": "emiliano-cotelo",
+  "name": "Emiliano Cotelo",
+  "category": "journalists",
+  "profession": "Journalist & Radio Personality",
+  "industry": "Radio Journalism",
+  "country": "Uruguay",
+  "birthDate": "1958-08-25",
+  "birthPlace": "Montevideo, Uruguay",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "",
+  "bio": "Emiliano Cotelo is a Uruguayan journalist and radio personality born in Montevideo, known for his in-depth interviews with local and international politicians. His morning radio show En Perspectiva has been on the air continuously since 1985.",
+  "famousWorks": [
+   {
+    "year": 1985,
+    "title": "En Perspectiva radio show (from 1985)"
+   }
+  ],
+  "awards": [],
+  "faq": [
+   {
+    "q": "What is Emiliano Cotelo known for?",
+    "a": "His in-depth interviews with local and international politicians on En Perspectiva."
+   },
+   {
+    "q": "Since when has En Perspectiva been on air?",
+    "a": "The morning radio show has been on the air continuously since 1985."
+   }
+  ],
+  "related": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emiliano_Cotelo"
+  ],
+  "image": "",
+  "imageCredit": ""
+ },
+ {
+  "slug": "blanca-rodriguez",
+  "name": "Blanca Rodríguez",
+  "category": "journalists",
+  "profession": "Journalist, Newsreader & Teacher",
+  "industry": "Television Journalism",
+  "country": "Uruguay",
+  "birthDate": "1959-04-13",
+  "birthPlace": "Montevideo, Uruguay",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "",
+  "bio": "Blanca Isabel Rodríguez González is a Uruguayan journalist, newsreader, teacher and politician born in Montevideo. She anchored Channel 10's Subrayado newscast from 1990 to 2024, co-hosting with Jorge Traverso until 2013, and was elected Senator for the Broad Front in the 2024 general election.",
+  "famousWorks": [
+   {
+    "year": 1990,
+    "title": "Anchor of Subrayado on Channel 10 (1990–2024)"
+   }
+  ],
+  "awards": [],
+  "faq": [
+   {
+    "q": "Which newscast did Blanca Rodríguez anchor?",
+    "a": "She anchored Channel 10's Subrayado from 1990 to 2024."
+   },
+   {
+    "q": "What did Rodríguez do after leaving Subrayado?",
+    "a": "She was elected Senator of the Republic for the Broad Front in 2024."
+   }
+  ],
+  "related": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Blanca_Rodr%C3%ADguez_(journalist)"
+  ],
+  "image": "",
+  "imageCredit": ""
+ },
+ {
+  "slug": "victor-hugo-morales",
+  "name": "Víctor Hugo Morales",
+  "category": "journalists",
+  "profession": "Football Journalist & Broadcaster",
+  "industry": "Sports Journalism",
+  "country": "Uruguay",
+  "birthDate": "1947-12-26",
+  "birthPlace": "Cardona, Uruguay",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "",
+  "bio": "Víctor Hugo Morales Pérez is a Uruguayan football journalist, pundit and writer born in Cardona who has lived and worked in Argentina since 1981. His live commentary on Diego Maradona's second goal in the 1986 World Cup quarter-final against England, the Goal of the Century, was widely praised.",
+  "famousWorks": [
+   {
+    "year": 1986,
+    "title": "Live commentary of Maradona's Goal of the Century"
+   },
+   {
+    "year": 2010,
+    "title": "Bajada de línea television program"
+   }
+  ],
+  "awards": [
+   "Illustrious Citizen of the City of Buenos Aires Medal (2011)",
+   "Rodolfo Walsh Prize"
+  ],
+  "faq": [
+   {
+    "q": "What commentary is Víctor Hugo Morales famous for?",
+    "a": "His live commentary of Maradona's Goal of the Century at the 1986 World Cup."
+   },
+   {
+    "q": "Where has Morales worked since 1981?",
+    "a": "He has lived and worked in Argentina since 1981."
+   }
+  ],
+  "related": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/V%C3%ADctor_Hugo_Morales"
+  ],
+  "image": "",
+  "imageCredit": ""
+ },
+ {
+  "slug": "alberto-sonsol",
+  "name": "Alberto Sonsol",
+  "category": "journalists",
+  "profession": "Sports Journalist & Television Presenter",
+  "industry": "Sports Journalism",
+  "country": "Uruguay",
+  "birthDate": "1957-11-26",
+  "birthPlace": "Montevideo, Uruguay",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "",
+  "bio": "Alberto Sonsol Cohen was a Uruguayan sports journalist, sportscaster and television presenter born in the Palermo neighbourhood of Montevideo. He began as a basketball announcer in 1984, was a panelist on La Hora de los Deportes from the 1990s, and presented Escape perfecto on Channel 10 from 2015 to 2020.",
+  "famousWorks": [
+   {
+    "year": 2015,
+    "title": "Presenter of Escape perfecto (2015–2020)"
+   },
+   {
+    "year": 2020,
+    "title": "Panelist on Punto Penal"
+   }
+  ],
+  "awards": [
+   "Golden Iris Award (2016)"
+  ],
+  "faq": [
+   {
+    "q": "How did Alberto Sonsol start his career?",
+    "a": "He began his career as a basketball announcer in 1984."
+   },
+   {
+    "q": "Which show did Sonsol present on Channel 10?",
+    "a": "He presented Escape perfecto from 2015 to 2020."
+   }
+  ],
+  "related": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alberto_Sonsol"
+  ],
+  "image": "",
+  "imageCredit": ""
+ }
 ]

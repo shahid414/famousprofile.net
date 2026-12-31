@@ -1,1168 +1,1261 @@
 [
-  {
-    "slug": "usain-bolt",
-    "name": "Usain Bolt",
-    "category": "athletes",
-    "profession": "Sprinter & Olympic Champion",
-    "industry": "Track & Field",
-    "country": "Jamaica",
-    "birthDate": "1986-08-21",
-    "birthPlace": "Sherwood Content, Trelawny, Jamaica",
-    "languages": [
-      "English",
-      "Jamaican Patois"
-    ],
-    "nickname": "Lightning Bolt",
-    "bio": "Usain St. Leo Bolt is a retired Jamaican sprinter widely regarded as the greatest sprinter of all time. He is an eight-time Olympic gold medallist and the world record holder in the 100 metres (9.58 seconds), 200 metres (19.19 seconds), and 4 × 100 metres relay. Bolt achieved unprecedented global dominance by sweeping Olympic sprint doubles across three consecutive Olympic Games (Beijing 2008, London 2012, Rio 2016).",
-    "famousWorks": [
-      {
-        "year": 2008,
-        "title": "World Record 100m (9.69s) at Beijing Olympics"
-      },
-      {
-        "year": 2009,
-        "title": "Unbroken World Record 100m (9.58s) and 200m (19.19s) in Berlin"
-      },
-      {
-        "year": 2012,
-        "title": "Historic Triple-Gold Olympic Defense in London"
-      },
-      {
-        "year": 2016,
-        "title": "Olympic 100m and 200m sprint double for the third consecutive Games in Rio"
-      }
-    ],
-    "awards": [
-      "8 Olympic Gold Medals",
-      "11 World Championship Gold Medals",
-      "4 Laureus World Sportsman of the Year Awards (2009, 2010, 2013, 2017)"
-    ],
-    "faq": [
-      {
-        "q": "What is Usain Bolt's 100-meter world record time?",
-        "a": "He ran the 100m in 9.58 seconds at the 2009 World Athletics Championships in Berlin, reaching a top speed of 44.72 km/h (27.78 mph)."
-      },
-      {
-        "q": "What is Usain Bolt's signature victory pose?",
-        "a": "His iconic 'Lightning Bolt' or 'To Di World' pose, where he leans back with one arm bent and the other pointing diagonally toward the sky."
-      }
-    ],
-    "related": [
-      "michael-phelps",
-      "lionel-messi",
-      "muhammad-ali"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Usain_Bolt",
-      "https://worldathletics.org/athletes/jamaica/usain-bolt-14201847",
-      "https://www.nbcsports.com/olympics/news/usain-bolt-nesta-carter-olympic-medals-stripped"
-    ],
-    "image": "/avatars/usain-bolt.jpg",
-    "imageCredit": "Wikimedia Commons / Usain Bolt"
-  },
-  {
-    "slug": "michael-phelps",
-    "name": "Michael Phelps",
-    "category": "athletes",
-    "profession": "Former Competitive Swimmer",
-    "industry": "Swimming & Olympic Sports",
-    "country": "United States",
-    "birthDate": "1985-06-30",
-    "birthPlace": "Baltimore, Maryland, USA",
-    "languages": [
-      "English"
-    ],
-    "nickname": "The Baltimore Bullet / Flying Fish",
-    "bio": "Michael Fred Phelps II is an American former competitive swimmer and the most successful and most decorated Olympian of all time, with a total of 28 medals. He holds the all-time records for Olympic gold medals (23), Olympic gold medals in individual events (13), and Olympic medals in individual events (16). At the 2008 Beijing Games, Phelps won a historic eight gold medals, breaking Mark Spitz's 1972 record.",
-    "famousWorks": [
-      {
-        "year": 2004,
-        "title": "Won 6 Gold Medals at Athens Summer Olympics"
-      },
-      {
-        "year": 2008,
-        "title": "Record 8 Gold Medals in a Single Olympic Games (Beijing 2008)"
-      },
-      {
-        "year": 2012,
-        "title": "Became the most decorated Olympian in history at London 2012"
-      },
-      {
-        "year": 2016,
-        "title": "Won 5 Gold Medals at Rio 2016 concluding his legendary Olympic career"
-      }
-    ],
-    "awards": [
-      "23 Olympic Gold Medals (28 medals overall)",
-      "26 World Championship (LC) Gold Medals",
-      "World Swimmer of the Year (8 times)"
-    ],
-    "faq": [
-      {
-        "q": "How many total Olympic medals did Michael Phelps win?",
-        "a": "Phelps won 28 Olympic medals: 23 gold, 3 silver, and 2 bronze. He competed at five Olympic Games (2000–2016) and won medals at four of them (2004–2016); he did not medal at Sydney 2000."
-      },
-      {
-        "q": "What record did Michael Phelps break at the 2008 Beijing Olympics?",
-        "a": "He won eight gold medals in a single Games, breaking Mark Spitz's 1972 record of seven golds."
-      }
-    ],
-    "related": [
-      "usain-bolt",
-      "lionel-messi",
-      "cristiano-ronaldo"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Michael_Phelps",
-      "https://www.worldaquatics.com/athletes/1010377/michael-phelps",
-      "https://www.teamusa.com/profiles/michael-phelps"
-    ],
-    "image": "/avatars/michael-phelps.jpg",
-    "imageCredit": "Wikimedia Commons / Michael Phelps"
-  },
-  {
-    "awards": [
-      "8× World Open champion (2005, 2006, 2008, 2009, 2010, 2011, 2012, 2014)",
-      "5× British Open champion",
-      "World No. 1 for a record 108 consecutive months",
-      "Order of Merit of Malaysia (Darjah Bakti) (2008)"
-    ],
-    "bio": "Nicol Ann David is a Malaysian retired professional squash player. She was world number one for a record-breaking 108 consecutive months. David won the World Open title a record eight times and the British Open title five times. She is also the first squash player to win the World Junior title twice, in 1999 and 2001.",
-    "birthDate": "1983-08-26",
-    "birthPlace": "Penang, Malaysia",
-    "category": "athletes",
-    "country": "Malaysia",
-    "famousWorks": [
-      {
-        "title": "Won first World Junior Championship title",
-        "year": 1999
-      },
-      {
-        "title": "Won first World Open title",
-        "year": 2005
-      },
-      {
-        "title": "Won record eighth World Open title",
-        "year": 2014
-      }
-    ],
-    "faq": [
-      {
-        "a": "Nicol David was born on 26 August 1983 in Penang, Malaysia.",
-        "q": "When was Nicol David born?"
-      },
-      {
-        "a": "She won the World Open title a record eight times: in 2005, 2006, 2008, 2009, 2010, 2011, 2012 and 2014.",
-        "q": "How many World Open titles did Nicol David win?"
-      },
-      {
-        "a": "She held the world number one ranking for a record-breaking 108 consecutive months.",
-        "q": "How long was Nicol David world number one?"
-      }
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Nicol_David_-_240422_183136_%28cropped%29.jpg",
-    "imageCredit": "Wikimedia Commons",
-    "industry": "Sports",
-    "languages": [
-      "English",
-      "Malay"
-    ],
-    "name": "Nicol David",
-    "nickname": "",
-    "profession": "Squash Player",
-    "related": [
-      "michelle-yeoh",
-      "mohamed-salah",
-      "luka-modric"
-    ],
-    "slug": "nicol-david",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Nicol_David"
-    ]
-  },
-  {
-    "awards": [
-      "French Open Men's Doubles Champion (2008)",
-      "6 ATP Tour singles titles",
-      "Career-high ATP singles ranking: No. 19 (2016)"
-    ],
-    "bio": "Pablo Gabriel Cuevas Urroz is a Uruguayan tennis coach and former professional player. Cuevas won the 2008 French Open men's doubles title with Luis Horna. He won six ATP singles titles and reached a career-high singles ranking of world No. 19 in August 2016. He was especially noted throughout his career for spectacular trickshots.",
-    "birthDate": "1986-01-01",
-    "birthPlace": "Concordia, Argentina",
-    "category": "athletes",
-    "country": "Uruguay",
-    "famousWorks": [
-      {
-        "title": "Won French Open men's doubles title with Luis Horna",
-        "year": 2008
-      },
-      {
-        "title": "Reached career-high singles ranking of world No. 19",
-        "year": 2016
-      }
-    ],
-    "faq": [
-      {
-        "a": "Pablo Cuevas was born on 1 January 1986 in Concordia, Argentina.",
-        "q": "When was Pablo Cuevas born?"
-      },
-      {
-        "a": "He won the 2008 French Open men's doubles title with Luis Horna.",
-        "q": "What Grand Slam title did Pablo Cuevas win?"
-      },
-      {
-        "a": "His career-high singles ranking was world No. 19, achieved in August 2016.",
-        "q": "What was Pablo Cuevas's highest ranking?"
-      }
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Cuevas_WMQ23_%2853061896334%29.jpg",
-    "imageCredit": "Wikimedia Commons",
-    "industry": "Sports",
-    "languages": [
-      "Spanish"
-    ],
-    "name": "Pablo Cuevas",
-    "nickname": "",
-    "profession": "Tennis Player",
-    "related": [
-      "luis-suarez",
-      "luka-modric",
-      "mohamed-salah"
-    ],
-    "slug": "pablo-cuevas",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Pablo_Cuevas"
-    ]
-  },
-  {
-    "awards": [
-      "NBA Champion (2021)",
-      "NBA Finals MVP (2021)",
-      "2× NBA Most Valuable Player (2019, 2020)",
-      "NBA Defensive Player of the Year (2020)",
-      "NBA Most Improved Player (2017)",
-      "10× NBA All-Star (2017–2026)"
-    ],
-    "bio": "Giannis Sina Ougko Antetokounmpo is a Greek-Nigerian professional basketball player in the National Basketball Association (NBA). His size, speed, and strength have earned him the nickname \"Greek Freak\". He is widely regarded as one of the greatest players and power forwards of all time. Antetokounmpo won the NBA championship and Finals MVP with the Milwaukee Bucks in 2021. He was traded from the Milwaukee Bucks to the Miami Heat in July 2026.",
-    "birthDate": "1994-12-06",
-    "birthPlace": "Athens, Greece",
-    "category": "athletes",
-    "country": "Greece",
-    "famousWorks": [
-      {
-        "title": "Won NBA Most Improved Player award",
-        "year": 2017
-      },
-      {
-        "title": "Won first NBA Most Valuable Player award",
-        "year": 2019
-      },
-      {
-        "title": "Won NBA championship and Finals MVP with Milwaukee Bucks",
-        "year": 2021
-      }
-    ],
-    "faq": [
-      {
-        "a": "Giannis Antetokounmpo was born on 6 December 1994 in Athens, Greece.",
-        "q": "When was Giannis Antetokounmpo born?"
-      },
-      {
-        "a": "His nickname is the \"Greek Freak\".",
-        "q": "What is Giannis Antetokounmpo's nickname?"
-      },
-      {
-        "a": "He won the NBA championship with the Milwaukee Bucks in 2021 and was named Finals MVP.",
-        "q": "When did Giannis win the NBA championship?"
-      },
-      {
-        "q": "Which NBA team does Giannis Antetokounmpo play for?",
-        "a": "Giannis Antetokounmpo joined the Miami Heat in a trade from the Milwaukee Bucks that became official on 6 July 2026."
-      },
-      {
-        "q": "How many NBA All-Star selections does Giannis Antetokounmpo have?",
-        "a": "He has ten NBA All-Star selections, from 2017 to 2026."
-      }
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Giannis_Antetokounmpo_%2851915153421%29_%28cropped%29.jpg",
-    "imageCredit": "Wikimedia Commons",
-    "industry": "Sports",
-    "languages": [
-      "Greek",
-      "English"
-    ],
-    "name": "Giannis Antetokounmpo",
-    "nickname": "Greek Freak",
-    "profession": "Basketball Player",
-    "related": [
-      "luka-modric",
-      "cristiano-ronaldo",
-      "mohamed-salah"
-    ],
-    "slug": "giannis-antetokounmpo",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Giannis_Antetokounmpo",
-      "https://www.reuters.com/sports/giannis-antetokounmpo-trade-heat-becomes-official--flm-2026-07-06/"
-    ]
-  },
-  {
-    "slug": "conor-mcgregor",
-    "name": "Conor McGregor",
-    "category": "athletes",
-    "profession": "Mixed Martial Artist",
-    "industry": "MMA",
-    "country": "Ireland",
-    "birthDate": "1988-07-14",
-    "birthPlace": "Dublin, Ireland",
-    "languages": [
-      "English"
-    ],
-    "nickname": "The Notorious",
-    "bio": "Conor Anthony McGregor is an Irish professional mixed martial artist and a former UFC Featherweight and Lightweight Champion. He became the first fighter to hold UFC championships in two weight classes simultaneously, winning the Featherweight title at UFC 194 by knocking out José Aldo in 13 seconds and the Lightweight title at UFC 205 in 2016. Before joining the UFC in 2013, he won the Cage Warriors Featherweight and Lightweight Championships in 2012. He is the biggest pay-per-view draw in MMA history, headlining the five highest-selling UFC pay-per-view events; his UFC 229 bout drew 2.4 million buys, the most ever for an MMA event. He returned at UFC 329 on 11 July 2026 and lost to Max Holloway by first-round TKO (knee injury) after 69 seconds, taking his professional record to 22-7.",
-    "famousWorks": [
-      {
-        "year": 2012,
-        "title": "Cage Warriors Featherweight & Lightweight Championships"
-      },
-      {
-        "year": 2015,
-        "title": "UFC Featherweight Championship (UFC 194)"
-      },
-      {
-        "year": 2016,
-        "title": "UFC Lightweight Championship (UFC 205)"
-      },
-      {
-        "year": 2017,
-        "title": "Boxing match against Floyd Mayweather Jr."
-      },
-      {
-        "year": 2026,
-        "title": "UFC 329 comeback vs Max Holloway — lost by first-round TKO (knee injury)"
-      }
-    ],
-    "awards": [
-      "UFC Featherweight Championship",
-      "UFC Lightweight Championship",
-      "Cage Warriors Featherweight & Lightweight Championships"
-    ],
-    "faq": [
-      {
-        "q": "When was Conor McGregor born?",
-        "a": "Conor McGregor was born on 14 July 1988 in Dublin, Ireland."
-      },
-      {
-        "q": "What records does Conor McGregor hold?",
-        "a": "He was the first fighter to hold UFC championships in two weight classes simultaneously, and his 13-second knockout of José Aldo at UFC 194 is the fastest finish in UFC title fight history."
-      },
-      {
-        "q": "Did Conor McGregor fight Floyd Mayweather?",
-        "a": "Yes. McGregor briefly transitioned to professional boxing and faced Floyd Mayweather Jr. in 2017, losing via TKO in the 10th round."
-      },
-      {
-        "q": "What happened in Conor McGregor’s UFC comeback in 2026?",
-        "a": "At UFC 329 on 11 July 2026, McGregor lost to Max Holloway by first-round TKO due to a knee injury after 69 seconds, taking his professional record to 22-7."
-      }
-    ],
-    "related": [
-      "bruce-lee",
-      "jackie-chan"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Conor_McGregor",
-      "https://www.reuters.com/sports/conor-mcgregor-final-ufc-fight-has-be-max-holloway--flm-2026-11-09/"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Conor_McGregor_2025.jpeg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "goran-ivanisevic",
-    "name": "Goran Ivanišević",
-    "category": "athletes",
-    "profession": "Tennis Player",
-    "industry": "Tennis",
-    "country": "Croatia",
-    "birthDate": "1971-09-13",
-    "birthPlace": "Split, Croatia",
-    "languages": [
-      "Croatian",
-      "English"
-    ],
-    "nickname": "",
-    "bio": "Goran Ivanišević is a Croatian former professional tennis player and current coach who was ranked world No. 2 in men's singles by the ATP in July 1994. He won 22 ATP Tour-level singles titles, including the 2001 Wimbledon Championships, and is the only singles player to win Wimbledon as a wild card, achieving the feat while ranked world No. 125 after finishing runner-up in 1992, 1994 and 1998. He was known for his powerful left-handed serve and held the record for most aces at Wimbledon with 1,377 for almost two decades. He was inducted into the International Tennis Hall of Fame in 2020.",
-    "famousWorks": [
-      {
-        "year": 1994,
-        "title": "Career-high world No. 2 ranking"
-      },
-      {
-        "year": 2001,
-        "title": "Wimbledon champion"
-      },
-      {
-        "year": 2020,
-        "title": "International Tennis Hall of Fame induction"
-      }
-    ],
-    "awards": [
-      "Wimbledon champion (2001)",
-      "International Tennis Hall of Fame (2020)",
-      "22 ATP Tour singles titles"
-    ],
-    "faq": [
-      {
-        "q": "When was Goran Ivanišević born?",
-        "a": "Goran Ivanišević was born on 13 September 1971 in Split, Croatia."
-      },
-      {
-        "q": "What is Goran Ivanišević famous for?",
-        "a": "He is famous for winning Wimbledon in 2001 as a wild card while ranked world No. 125 — the only singles player ever to do so — after three runner-up finishes in 1992, 1994 and 1998."
-      },
-      {
-        "q": "What did Goran Ivanišević do after retiring?",
-        "a": "He became a coach, leading Marin Čilić to the 2014 US Open title and coaching Novak Djokovic from 2019 to 2024, during which Djokovic won nine major titles."
-      }
-    ],
-    "related": [
-      "luka-modric",
-      "cristiano-ronaldo"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Goran_Ivani%C5%A1evi%C4%87"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Goran_Ivanisevic_Vienna_2016.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "blanka-vlasic",
-    "name": "Blanka Vlašić",
-    "category": "athletes",
-    "profession": "High Jumper",
-    "industry": "Athletics",
-    "country": "Croatia",
-    "birthDate": "1983-11-08",
-    "birthPlace": "Split, Croatia",
-    "languages": [
-      "Croatian",
-      "English"
-    ],
-    "nickname": "",
-    "bio": "Blanka Vlašić is a Croatian former track and field athlete who specialised in the high jump. She is a double world champion, an indoor world champion and a twice Olympic medallist, winning silver at the Beijing 2008 Olympics and bronze in 2016. Her personal best of 2.08 m is a Croatian record and the joint third best mark of all time. She won the World Championships in 2007 and 2009 and was named IAAF World Athlete of the Year in 2010.",
-    "famousWorks": [
-      {
-        "year": 2007,
-        "title": "World Champion (high jump)"
-      },
-      {
-        "year": 2008,
-        "title": "Olympic silver medal (Beijing)"
-      },
-      {
-        "year": 2009,
-        "title": "World Champion (high jump)"
-      },
-      {
-        "year": 2016,
-        "title": "Olympic bronze medal (Rio)"
-      }
-    ],
-    "awards": [
-      "IAAF World Athlete of the Year (2010)",
-      "European Athlete of the Year (2007, 2010)",
-      "World Champion (2007, 2009)",
-      "Olympic silver (2008) and bronze (2016)"
-    ],
-    "faq": [
-      {
-        "q": "When was Blanka Vlašić born?",
-        "a": "Blanka Vlašić was born on 8 November 1983 in Split, Croatia."
-      },
-      {
-        "q": "What is Blanka Vlašić's personal best?",
-        "a": "Her personal best of 2.08 m is a Croatian record and the joint third best high jump mark of all time."
-      },
-      {
-        "q": "How many Olympic medals did Blanka Vlašić win?",
-        "a": "She won two Olympic medals: silver at Beijing 2008 and bronze at Rio 2016."
-      }
-    ],
-    "related": [
-      "luka-modric",
-      "cristiano-ronaldo"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Blanka_Vla%C5%A1i%C4%87"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Blanka_Vla%C5%A1i%C4%87_crop.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "caroline-wozniacki",
-    "name": "Caroline Wozniacki",
-    "category": "athletes",
-    "profession": "Professional Tennis Player",
-    "industry": "Tennis",
-    "country": "Denmark",
-    "birthDate": "1990-07-11",
-    "birthPlace": "Odense, Denmark",
-    "languages": [
-      "Danish",
-      "English",
-      "Polish"
-    ],
-    "nickname": "",
-    "bio": "Caroline Wozniacki is a Danish former professional tennis player who was ranked world No. 1 in women's singles by the WTA for a total of 71 weeks. She won 30 WTA Tour-level singles titles, including a Grand Slam title at the 2018 Australian Open and the 2017 WTA Finals. She was named WTA Newcomer of the Year in 2008 and first reached the world No. 1 ranking on 11 October 2010.",
-    "famousWorks": [
-      {
-        "year": 2010,
-        "title": "Reached WTA World No. 1 Ranking"
-      },
-      {
-        "year": 2017,
-        "title": "WTA Finals Champion"
-      },
-      {
-        "year": 2018,
-        "title": "Australian Open Champion"
-      }
-    ],
-    "awards": [
-      "WTA Newcomer of the Year (2008)",
-      "WTA Finals Champion (2017)",
-      "Australian Open Champion (2018)"
-    ],
-    "faq": [
-      {
-        "q": "Did Caroline Wozniacki win a Grand Slam title?",
-        "a": "Yes, she won the Australian Open in 2018."
-      },
-      {
-        "q": "How long was Caroline Wozniacki ranked world No. 1?",
-        "a": "She held the WTA world No. 1 ranking for a total of 71 weeks, first reaching it on 11 October 2010."
-      },
-      {
-        "q": "Where was Caroline Wozniacki born?",
-        "a": "She was born on 11 July 1990 in Odense, Denmark."
-      }
-    ],
-    "related": [
-      "mads-mikkelsen"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Caroline_Wozniacki"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Caroline_Wozniacki_%2835449695422%29.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "rafael-nadal",
-    "name": "Rafael Nadal",
-    "category": "athletes",
-    "profession": "Former Professional Tennis Player",
-    "industry": "Tennis",
-    "country": "Spain",
-    "birthDate": "1986-06-03",
-    "birthPlace": "Manacor, Mallorca, Spain",
-    "languages": [
-      "Spanish",
-      "English"
-    ],
-    "nickname": "Rafa",
-    "bio": "Rafael 'Rafa' Nadal Parera is a Spanish former professional tennis player who was ranked world No. 1 in men's singles for 209 weeks. He won 92 ATP Tour-level singles titles, including 22 major titles with a record 14 French Open titles, as well as two Olympic gold medals. He is one of three men to complete the career Golden Slam in singles, and his 81 consecutive wins on clay are the longest single-surface win streak in the Open Era. He retired from professional tennis in November 2024. In June 2025, King Felipe VI created him Marquess of Llevant de Mallorca.",
-    "famousWorks": [
-      {
-        "year": 2005,
-        "title": "First French Open title"
-      },
-      {
-        "year": 2008,
-        "title": "Wimbledon title and Beijing Olympic gold"
-      },
-      {
-        "year": 2010,
-        "title": "Career Grand Slam completed at the US Open"
-      },
-      {
-        "year": 2022,
-        "title": "Record 22nd major title at the French Open"
-      }
-    ],
-    "awards": [
-      "Princess of Asturias Award for Sports",
-      "Laureus World Sports Award for Sportsman of the Year",
-      "BBC World Sport Star of the Year",
-      "Best Male Tennis Player ESPY Award",
-      "Marquess of Llevant de Mallorca (created by King Felipe VI, 2025)"
-    ],
-    "faq": [
-      {
-        "q": "When was Rafael Nadal born?",
-        "a": "Rafael Nadal was born on 3 June 1986 in Manacor, Mallorca, Spain."
-      },
-      {
-        "q": "How many French Open titles did Nadal win?",
-        "a": "He won a record 14 French Open titles, part of his 22 major singles titles."
-      },
-      {
-        "q": "How many Olympic gold medals did Nadal win?",
-        "a": "He won two Olympic gold medals: singles in Beijing 2008 and doubles in Rio 2016."
-      },
-      {
-        "q": "What noble title does Rafael Nadal hold?",
-        "a": "In June 2025, King Felipe VI created Nadal Marquess of Llevant de Mallorca."
-      }
-    ],
-    "related": [
-      "cristiano-ronaldo",
-      "lionel-messi",
-      "luka-modric"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Rafael_Nadal",
-      "http://www.atptour.com/en/news/nadal-marquess-june-2025"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Rafael_Nadal_en_2024_%28cropped%29.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "lee-chong-wei",
-    "name": "Lee Chong Wei",
-    "category": "athletes",
-    "profession": "Former Professional Badminton Player",
-    "industry": "Badminton",
-    "country": "Malaysia",
-    "birthDate": "1982-10-21",
-    "birthPlace": "Bagan Serai, Perak, Malaysia",
-    "languages": [
-      "Malay",
-      "English"
-    ],
-    "nickname": "Lee Chong Wei",
-    "bio": "Lee Chong Wei is a Malaysian former professional badminton player who competed in men’s singles. He was ranked world number one for a record 349 weeks, including 199 consecutive weeks from 2008 to 2012. He won Olympic silver medals in 2008, 2012 and 2016, becoming Malaysia’s most successful Olympian. He retired on 13 June 2019 after struggling to return to full fitness following a nose cancer diagnosis.",
-    "famousWorks": [
-      {
-        "year": 2008,
-        "title": "Olympic men’s singles silver medal, Beijing"
-      },
-      {
-        "year": 2010,
-        "title": "All England Open title"
-      },
-      {
-        "year": 2012,
-        "title": "Olympic men’s singles silver medal, London"
-      },
-      {
-        "year": 2016,
-        "title": "Olympic men’s singles silver medal, Rio de Janeiro"
-      }
-    ],
-    "awards": [
-      "Olympic silver medals (2008, 2012, 2016)",
-      "BWF Badminton Hall of Fame inductee (2023)"
-    ],
-    "faq": [
-      {
-        "q": "How many Olympic silver medals did Lee Chong Wei win?",
-        "a": "He won three, in 2008, 2012 and 2016."
-      }
-    ],
-    "related": [
-      "nicol-david",
-      "michelle-yeoh",
-      "jimmy-choo"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Lee_Chong_Wei"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Lee_Chong_Wei_in_the_2012_Summer_Olympics_%283to4_portrait%29.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "juan-manuel-fangio",
-    "name": "Juan Manuel Fangio",
-    "category": "athletes",
-    "profession": "Racing Driver",
-    "industry": "Formula One",
-    "country": "Argentina",
-    "birthDate": "1911-06-24",
-    "deathDate": "1995-07-17",
-    "birthPlace": "Balcarce, Argentina",
-    "languages": [
-      "Spanish"
-    ],
-    "nickname": "El Maestro",
-    "bio": "Juan Manuel Fangio was an Argentine racing driver who competed in Formula One from 1950 to 1958. Nicknamed 'El Maestro', he won five Formula One World Drivers' Championships, a record that stood for decades. He won championships with four different teams, Alfa Romeo, Ferrari, Mercedes-Benz and Maserati, and remains one of the most successful drivers in the sport's history.",
-    "famousWorks": [
-      {
-        "year": 1951,
-        "title": "Formula One World Championship with Alfa Romeo"
-      },
-      {
-        "year": 1954,
-        "title": "Formula One World Championship with Mercedes-Benz"
-      },
-      {
-        "year": 1957,
-        "title": "Formula One World Championship with Maserati"
-      }
-    ],
-    "awards": [
-      "Five Formula One World Drivers' Championships (1951, 1954, 1955, 1956, 1957)"
-    ],
-    "faq": [
-      {
-        "q": "How many Formula One titles did Juan Manuel Fangio win?",
-        "a": "He won five Formula One World Drivers' Championships."
-      },
-      {
-        "q": "Where was Juan Manuel Fangio born?",
-        "a": "He was born on 24 June 1911 in Balcarce, Argentina."
-      }
-    ],
-    "related": [
-      "lionel-messi",
-      "diego-maradona",
-      "rene-favaloro"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Juan_Manuel_Fangio"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Fangio_in_1955_%28cropped%29.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "carlos-alcaraz",
-    "name": "Carlos Alcaraz",
-    "category": "athletes",
-    "profession": "Professional Tennis Player",
-    "industry": "Tennis",
-    "country": "Spain",
-    "birthDate": "2003-05-05",
-    "birthPlace": "El Palmar, Murcia, Spain",
-    "languages": [
-      "Spanish",
-      "English"
-    ],
-    "nickname": "",
-    "bio": "Carlos Alcaraz Garfia is a Spanish professional tennis player. He has been ranked world No. 1 in men's singles by the ATP for 66 weeks and finished as the year-end No. 1 in 2022 and 2025. He has won 30 ATP Tour-level singles titles, including seven majors — the US Open (2022, 2025), Wimbledon (2023, 2024), the French Open (2024, 2025) and the Australian Open (2026) — and the 2026 ATP Finals. His 2026 Australian Open title made him the youngest man to complete the career Grand Slam, at 22.",
-    "famousWorks": [
-      {
-        "year": 2022,
-        "title": "US Open men's singles title"
-      },
-      {
-        "year": 2023,
-        "title": "Wimbledon men's singles title"
-      },
-      {
-        "year": 2024,
-        "title": "French Open men's singles title"
-      },
-      {
-        "year": 2024,
-        "title": "Wimbledon men's singles title"
-      },
-      {
-        "year": 2025,
-        "title": "French Open men's singles title"
-      },
-      {
-        "year": 2025,
-        "title": "US Open men's singles title"
-      },
-      {
-        "year": 2026,
-        "title": "Australian Open title — youngest man to complete the career Grand Slam"
-      },
-      {
-        "year": 2026,
-        "title": "ATP Finals champion"
-      }
-    ],
-    "awards": [
-      "7 Grand Slam singles titles (2022–2026)",
-      "30 ATP Tour singles titles",
-      "ATP Year-End World No. 1 (2022, 2025)",
-      "ATP Finals champion (2026)",
-      "Laureus World Breakthrough of the Year (2023)"
-    ],
-    "faq": [
-      {
-        "q": "When did Carlos Alcaraz win his first Grand Slam title?",
-        "a": "He won his first Grand Slam title at the 2022 US Open."
-      },
-      {
-        "q": "Where was Carlos Alcaraz born?",
-        "a": "He was born on 5 May 2003 in El Palmar, Murcia, Spain."
-      },
-      {
-        "q": "How many Grand Slam titles has Carlos Alcaraz won?",
-        "a": "Seven: the US Open in 2022 and 2025, Wimbledon in 2023 and 2024, the French Open in 2024 and 2025, and the Australian Open in 2026, which completed his career Grand Slam."
-      }
-    ],
-    "related": [
-      "rafael-nadal",
-      "andres-iniesta",
-      "penelope-cruz"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Carlos_Alcaraz",
-      "https://lavercup.com/player/carlos-alcaraz"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_%28cropped%29.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "siya-kolisi",
-    "name": "Siya Kolisi",
-    "category": "athletes",
-    "profession": "Professional Rugby Union Player",
-    "industry": "Rugby Union",
-    "country": "South Africa",
-    "birthDate": "1991-06-16",
-    "birthPlace": "Zwide, Eastern Cape, South Africa",
-    "languages": [
-      "English",
-      "Xhosa"
-    ],
-    "nickname": "",
-    "bio": "Siyamthanda 'Siya' Kolisi is a South African professional rugby union player who captains the South Africa national team, the Springboks. He became the first black captain of the Springboks in 2018 and led South Africa to Rugby World Cup victories in 2019 and 2023. He grew up in the township of Zwide near Gqeberha and rose through the Stormers and Western Province. He won his 100th Test cap against France in November 2025, becoming the ninth South African to reach that mark.",
-    "famousWorks": [
-      {
-        "year": 2019,
-        "title": "Rugby World Cup winner as South Africa captain"
-      },
-      {
-        "year": 2023,
-        "title": "Rugby World Cup winner as South Africa captain"
-      },
-      {
-        "year": 2021,
-        "title": "British & Irish Lions series winner as South Africa captain"
-      },
-      {
-        "year": 2025,
-        "title": "Won 100th Test cap against France"
-      }
-    ],
-    "awards": [
-      "Rugby World Cup winner (2019, 2023)",
-      "Rugby Championship winner (2019, 2024, 2025)",
-      "British & Irish Lions series winner as captain (2021)"
-    ],
-    "faq": [
-      {
-        "q": "How many Rugby World Cups has Siya Kolisi won as captain?",
-        "a": "He captained South Africa to Rugby World Cup victories in 2019 and 2023."
-      },
-      {
-        "q": "Where was Siya Kolisi born?",
-        "a": "He was born on 16 June 1991 in Zwide, Eastern Cape, South Africa."
-      },
-      {
-        "q": "When did Siya Kolisi win his 100th Test cap?",
-        "a": "He won his 100th Test cap against France in November 2025, becoming the ninth South African player to reach 100 Tests."
-      }
-    ],
-    "related": [
-      "nelson-mandela",
-      "ab-de-villiers",
-      "jacques-kallis"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Siya_Kolisi",
-      "https://springboks.rugby/sa-teams-players/springboks/siya-kolisi"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Siya_Kolisi_2022.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "caster-semenya",
-    "name": "Caster Semenya",
-    "category": "athletes",
-    "profession": "Middle-Distance Runner",
-    "industry": "Athletics",
-    "country": "South Africa",
-    "birthDate": "1991-01-07",
-    "birthPlace": "Ga-Masehlong, Limpopo, South Africa",
-    "languages": [
-      "English",
-      "Northern Sotho"
-    ],
-    "nickname": "",
-    "bio": "Caster Semenya is a South African middle-distance runner and winner of two Olympic gold medals and three World Championships in the women's 800 metres. She first won gold at the 2009 World Championships and later won Olympic titles at London 2012 and Rio 2016. Her career has also been marked by long-running legal disputes over athletics eligibility rules.",
-    "famousWorks": [
-      {
-        "year": 2009,
-        "title": "World Championships 800m gold, Berlin"
-      },
-      {
-        "year": 2012,
-        "title": "Olympic 800m gold, London"
-      },
-      {
-        "year": 2016,
-        "title": "Olympic 800m gold, Rio de Janeiro"
-      }
-    ],
-    "awards": [
-      "Olympic gold medals in the 800m (2012, 2016)",
-      "Three World Championships 800m titles (2009, 2011, 2017)"
-    ],
-    "faq": [
-      {
-        "q": "How many Olympic gold medals has Caster Semenya won?",
-        "a": "She won two Olympic gold medals in the women's 800 metres, in 2012 and 2016."
-      },
-      {
-        "q": "Where was Caster Semenya born?",
-        "a": "She was born on 7 January 1991 in Ga-Masehlong, Limpopo, South Africa."
-      }
-    ],
-    "related": [
-      "siya-kolisi",
-      "nelson-mandela",
-      "charlize-theron"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Caster_Semenya"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Caster_Semenya_of_South_Africa_at_the_2018_African_Athletics_Championships.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "katie-taylor",
-    "name": "Katie Taylor",
-    "category": "athletes",
-    "profession": "Former Professional Boxer",
-    "industry": "Boxing",
-    "country": "Ireland",
-    "birthDate": "1986-07-02",
-    "birthPlace": "Bray, County Wicklow, Ireland",
-    "languages": [
-      "English"
-    ],
-    "nickname": "",
-    "bio": "Katie Taylor is an Irish former professional boxer and former footballer. As an amateur she won an Olympic gold medal at London 2012 and five consecutive World Championships. As a professional she became the undisputed lightweight champion and later the undisputed super lightweight champion, headlining major fights in Ireland, Britain and the United States. She retired on 5 September 2026 after beating Flora Pili at Croke Park to become undisputed super lightweight champion for a third time overall, finishing with a 26-1 professional record.",
-    "famousWorks": [
-      {
-        "year": 2012,
-        "title": "Olympic lightweight gold medal, London"
-      },
-      {
-        "year": 2019,
-        "title": "Undisputed lightweight world champion"
-      },
-      {
-        "year": 2023,
-        "title": "Undisputed super lightweight world champion"
-      },
-      {
-        "year": 2026,
-        "title": "Retired as undisputed super lightweight champion after beating Flora Pili at Croke Park"
-      }
-    ],
-    "awards": [
-      "Olympic gold medal (2012)",
-      "Five amateur World Championship gold medals"
-    ],
-    "faq": [
-      {
-        "q": "When did Katie Taylor win Olympic gold?",
-        "a": "She won the women's lightweight gold medal at the London 2012 Olympics."
-      },
-      {
-        "q": "Where was Katie Taylor born?",
-        "a": "She was born on 2 July 1986 in Bray, County Wicklow, Ireland."
-      },
-      {
-        "q": "Has Katie Taylor retired?",
-        "a": "Yes. Katie Taylor retired on 5 September 2026 after beating Flora Pili at Croke Park, finishing 26-1 as a three-time undisputed champion."
-      }
-    ],
-    "related": [
-      "conor-mcgregor",
-      "cillian-murphy",
-      "saoirse-ronan"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Katie_Taylor",
-      "https://www.espn.ph/boxing/story/_/id/49838362/katie-taylor-beats-flora-pili-sign-illustrious-career-sold-croke-park"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Katie_Taylor_2012_%28cropped%29.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "jannik-sinner",
-    "name": "Jannik Sinner",
-    "category": "athletes",
-    "profession": "Professional Tennis Player",
-    "industry": "Tennis",
-    "country": "Italy",
-    "birthDate": "2001-08-16",
-    "birthPlace": "San Candido, Italy",
-    "languages": [
-      "Italian",
-      "German",
-      "English"
-    ],
-    "nickname": "",
-    "bio": "Jannik Sinner is an Italian professional tennis player who has been ranked world No. 1 in men's singles by the ATP for 95 weeks, finishing as year-end No. 1 in 2024, the first Italian to reach No. 1. He has won 30 ATP Tour-level singles titles, including five majors — the Australian Open (2024, 2025), the US Open (2024) and Wimbledon (2025, 2026) — ten Masters 1000 titles and two ATP Finals titles. In 2026 he completed the career Golden Masters, becoming only the second man, after Novak Djokovic, and the youngest to win all nine Masters 1000 tournaments.",
-    "famousWorks": [
-      {
-        "year": 2024,
-        "title": "Australian Open title"
-      },
-      {
-        "year": 2024,
-        "title": "US Open title"
-      },
-      {
-        "year": 2025,
-        "title": "Australian Open title"
-      },
-      {
-        "year": 2025,
-        "title": "Wimbledon singles title"
-      },
-      {
-        "year": 2026,
-        "title": "Completed the career Golden Masters (all nine Masters 1000 titles)"
-      },
-      {
-        "year": 2026,
-        "title": "Defended Wimbledon title — fifth Grand Slam title"
-      }
-    ],
-    "awards": [
-      "5 Grand Slam singles titles (2024–2026)",
-      "30 ATP Tour singles titles",
-      "Career Golden Masters completed (2026)",
-      "ATP Year-End No. 1 (2024)"
-    ],
-    "faq": [
-      {
-        "q": "When did Jannik Sinner become world No. 1?",
-        "a": "In June 2024, the first Italian tennis player to reach No. 1."
-      },
-      {
-        "q": "How many Grand Slam titles has Jannik Sinner won?",
-        "a": "Five: the Australian Open in 2024 and 2025, the US Open in 2024, and Wimbledon in 2025 and 2026."
-      }
-    ],
-    "related": [
-      "carlos-alcaraz"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Jannik_Sinner",
-      "https://www.atptour.com/en/news/sinner-2026-season-recap"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Jannik_Sinner_2025_US_Open.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "michael-schumacher",
-    "name": "Michael Schumacher",
-    "category": "athletes",
-    "profession": "Former Formula One Racing Driver",
-    "industry": "Motorsport",
-    "country": "Germany",
-    "birthDate": "1969-01-03",
-    "birthPlace": "Hürth, Germany",
-    "languages": [
-      "German",
-      "English"
-    ],
-    "nickname": "",
-    "bio": "Michael Schumacher is a German former Formula One driver, a seven-time World Champion widely regarded as one of the greatest drivers in the sport's history. He won two titles with Benetton and five consecutive titles with Ferrari between 2000 and 2004, His seven championships are the joint Formula One record, shared with Lewis Hamilton, who tied the mark in 2020.",
-    "famousWorks": [
-      {
-        "year": 1994,
-        "title": "First Formula One World Championship"
-      },
-      {
-        "year": 2000,
-        "title": "Formula One title with Ferrari"
-      },
-      {
-        "year": 2004,
-        "title": "Seventh Formula One World Championship"
-      }
-    ],
-    "awards": [
-      "Formula One World Champion (7 times — joint record with Lewis Hamilton)"
-    ],
-    "faq": [
-      {
-        "q": "How many Formula One titles did Michael Schumacher win?",
-        "a": "Seven World Championships, a joint Formula One record shared with Lewis Hamilton, who tied it in 2020."
-      }
-    ],
-    "related": [
-      "steffi-graf",
-      "toni-kroos"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Michael_Schumacher",
-      "https://www.formula1.com/en/latest/article/in-numbers-the-incredible-records-hamilton-holds-ahead-of-his-400th-grand-prix.1yNnQ8vuefRFhQj4AprTh0"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Michael_Schumacher%2C_September_2005.jpg",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "slug": "steffi-graf",
-    "name": "Steffi Graf",
-    "category": "athletes",
-    "profession": "Former Professional Tennis Player",
-    "industry": "Tennis",
-    "country": "Germany",
-    "birthDate": "1969-06-14",
-    "birthPlace": "Mannheim, Germany",
-    "languages": [
-      "German",
-      "English"
-    ],
-    "nickname": "",
-    "bio": "Steffi Graf is a German former professional tennis player who won 22 Grand Slam singles titles. In 1988 she achieved the Golden Slam, winning all four Grand Slam tournaments and the Olympic gold medal in the same year, a feat no other player has matched. She was ranked world No. 1 for a record 377 weeks and won 107 WTA Tour-level singles titles.",
-    "famousWorks": [
-      {
-        "year": 1988,
-        "title": "Golden Slam"
-      },
-      {
-        "year": 1988,
-        "title": "Olympic gold medal, Seoul"
-      },
-      {
-        "year": 1999,
-        "title": "French Open title"
-      }
-    ],
-    "awards": [
-      "22 Grand Slam singles titles",
-      "Olympic gold medal (1988)",
-      "Record 377 weeks as WTA world No. 1",
-      "107 WTA Tour singles titles"
-    ],
-    "faq": [
-      {
-        "q": "What is Steffi Graf's Golden Slam?",
-        "a": "Winning all four Grand Slams and Olympic gold in 1988."
-      },
-      {
-        "q": "How long was Steffi Graf ranked world No. 1?",
-        "a": "Graf spent a record 377 weeks as WTA world No. 1 and won 107 WTA Tour-level singles titles."
-      }
-    ],
-    "related": [
-      "michael-schumacher"
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Steffi_Graf",
-      "https://www.wtatennis.com/news/4487574/legend-bio-steffi-graf"
-    ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Steffi_Graf_in_Hamburg_2010_%28cropped%29.jpg",
-    "imageCredit": "Wikimedia Commons"
-  }
+ {
+  "slug": "usain-bolt",
+  "name": "Usain Bolt",
+  "category": "athletes",
+  "profession": "Sprinter & Olympic Champion",
+  "industry": "Track & Field",
+  "country": "Jamaica",
+  "birthDate": "1986-08-21",
+  "birthPlace": "Sherwood Content, Trelawny, Jamaica",
+  "languages": [
+   "English",
+   "Jamaican Patois"
+  ],
+  "nickname": "Lightning Bolt",
+  "bio": "Usain St. Leo Bolt is a retired Jamaican sprinter widely regarded as the greatest sprinter of all time. He is an eight-time Olympic gold medallist and the world record holder in the 100 metres (9.58 seconds), 200 metres (19.19 seconds), and 4 × 100 metres relay. Bolt achieved unprecedented global dominance by sweeping Olympic sprint doubles across three consecutive Olympic Games (Beijing 2008, London 2012, Rio 2016).",
+  "famousWorks": [
+   {
+    "year": 2008,
+    "title": "World Record 100m (9.69s) at Beijing Olympics"
+   },
+   {
+    "year": 2009,
+    "title": "Unbroken World Record 100m (9.58s) and 200m (19.19s) in Berlin"
+   },
+   {
+    "year": 2012,
+    "title": "Historic Triple-Gold Olympic Defense in London"
+   },
+   {
+    "year": 2016,
+    "title": "Olympic 100m and 200m sprint double for the third consecutive Games in Rio"
+   }
+  ],
+  "awards": [
+   "8 Olympic Gold Medals",
+   "11 World Championship Gold Medals",
+   "4 Laureus World Sportsman of the Year Awards (2009, 2010, 2013, 2017)"
+  ],
+  "faq": [
+   {
+    "q": "What is Usain Bolt's 100-meter world record time?",
+    "a": "He ran the 100m in 9.58 seconds at the 2009 World Athletics Championships in Berlin, reaching a top speed of 44.72 km/h (27.78 mph)."
+   },
+   {
+    "q": "What is Usain Bolt's signature victory pose?",
+    "a": "His iconic 'Lightning Bolt' or 'To Di World' pose, where he leans back with one arm bent and the other pointing diagonally toward the sky."
+   }
+  ],
+  "related": [
+   "michael-phelps",
+   "lionel-messi",
+   "muhammad-ali"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Usain_Bolt",
+   "https://worldathletics.org/athletes/jamaica/usain-bolt-14201847",
+   "https://www.nbcsports.com/olympics/news/usain-bolt-nesta-carter-olympic-medals-stripped"
+  ],
+  "image": "/avatars/usain-bolt.jpg",
+  "imageCredit": "Wikimedia Commons / Usain Bolt"
+ },
+ {
+  "slug": "michael-phelps",
+  "name": "Michael Phelps",
+  "category": "athletes",
+  "profession": "Former Competitive Swimmer",
+  "industry": "Swimming & Olympic Sports",
+  "country": "United States",
+  "birthDate": "1985-06-30",
+  "birthPlace": "Baltimore, Maryland, USA",
+  "languages": [
+   "English"
+  ],
+  "nickname": "The Baltimore Bullet / Flying Fish",
+  "bio": "Michael Fred Phelps II is an American former competitive swimmer and the most successful and most decorated Olympian of all time, with a total of 28 medals. He holds the all-time records for Olympic gold medals (23), Olympic gold medals in individual events (13), and Olympic medals in individual events (16). At the 2008 Beijing Games, Phelps won a historic eight gold medals, breaking Mark Spitz's 1972 record.",
+  "famousWorks": [
+   {
+    "year": 2004,
+    "title": "Won 6 Gold Medals at Athens Summer Olympics"
+   },
+   {
+    "year": 2008,
+    "title": "Record 8 Gold Medals in a Single Olympic Games (Beijing 2008)"
+   },
+   {
+    "year": 2012,
+    "title": "Became the most decorated Olympian in history at London 2012"
+   },
+   {
+    "year": 2016,
+    "title": "Won 5 Gold Medals at Rio 2016 concluding his legendary Olympic career"
+   }
+  ],
+  "awards": [
+   "23 Olympic Gold Medals (28 medals overall)",
+   "26 World Championship (LC) Gold Medals",
+   "World Swimmer of the Year (8 times)"
+  ],
+  "faq": [
+   {
+    "q": "How many total Olympic medals did Michael Phelps win?",
+    "a": "Phelps won 28 Olympic medals: 23 gold, 3 silver, and 2 bronze. He competed at five Olympic Games (2000–2016) and won medals at four of them (2004–2016); he did not medal at Sydney 2000."
+   },
+   {
+    "q": "What record did Michael Phelps break at the 2008 Beijing Olympics?",
+    "a": "He won eight gold medals in a single Games, breaking Mark Spitz's 1972 record of seven golds."
+   }
+  ],
+  "related": [
+   "usain-bolt",
+   "lionel-messi",
+   "cristiano-ronaldo"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Phelps",
+   "https://www.worldaquatics.com/athletes/1010377/michael-phelps",
+   "https://www.teamusa.com/profiles/michael-phelps"
+  ],
+  "image": "/avatars/michael-phelps.jpg",
+  "imageCredit": "Wikimedia Commons / Michael Phelps"
+ },
+ {
+  "awards": [
+   "8× World Open champion (2005, 2006, 2008, 2009, 2010, 2011, 2012, 2014)",
+   "5× British Open champion",
+   "World No. 1 for a record 108 consecutive months",
+   "Order of Merit of Malaysia (Darjah Bakti) (2008)"
+  ],
+  "bio": "Nicol Ann David is a Malaysian retired professional squash player. She was world number one for a record-breaking 108 consecutive months. David won the World Open title a record eight times and the British Open title five times. She is also the first squash player to win the World Junior title twice, in 1999 and 2001.",
+  "birthDate": "1983-08-26",
+  "birthPlace": "Penang, Malaysia",
+  "category": "athletes",
+  "country": "Malaysia",
+  "famousWorks": [
+   {
+    "title": "Won first World Junior Championship title",
+    "year": 1999
+   },
+   {
+    "title": "Won first World Open title",
+    "year": 2005
+   },
+   {
+    "title": "Won record eighth World Open title",
+    "year": 2014
+   }
+  ],
+  "faq": [
+   {
+    "a": "Nicol David was born on 26 August 1983 in Penang, Malaysia.",
+    "q": "When was Nicol David born?"
+   },
+   {
+    "a": "She won the World Open title a record eight times: in 2005, 2006, 2008, 2009, 2010, 2011, 2012 and 2014.",
+    "q": "How many World Open titles did Nicol David win?"
+   },
+   {
+    "a": "She held the world number one ranking for a record-breaking 108 consecutive months.",
+    "q": "How long was Nicol David world number one?"
+   }
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Nicol_David_-_240422_183136_%28cropped%29.jpg",
+  "imageCredit": "Wikimedia Commons",
+  "industry": "Sports",
+  "languages": [
+   "English",
+   "Malay"
+  ],
+  "name": "Nicol David",
+  "nickname": "",
+  "profession": "Squash Player",
+  "related": [
+   "michelle-yeoh",
+   "mohamed-salah",
+   "luka-modric"
+  ],
+  "slug": "nicol-david",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nicol_David"
+  ]
+ },
+ {
+  "awards": [
+   "French Open Men's Doubles Champion (2008)",
+   "6 ATP Tour singles titles",
+   "Career-high ATP singles ranking: No. 19 (2016)"
+  ],
+  "bio": "Pablo Gabriel Cuevas Urroz is a Uruguayan tennis coach and former professional player. Cuevas won the 2008 French Open men's doubles title with Luis Horna. He won six ATP singles titles and reached a career-high singles ranking of world No. 19 in August 2016. He was especially noted throughout his career for spectacular trickshots.",
+  "birthDate": "1986-01-01",
+  "birthPlace": "Concordia, Argentina",
+  "category": "athletes",
+  "country": "Uruguay",
+  "famousWorks": [
+   {
+    "title": "Won French Open men's doubles title with Luis Horna",
+    "year": 2008
+   },
+   {
+    "title": "Reached career-high singles ranking of world No. 19",
+    "year": 2016
+   }
+  ],
+  "faq": [
+   {
+    "a": "Pablo Cuevas was born on 1 January 1986 in Concordia, Argentina.",
+    "q": "When was Pablo Cuevas born?"
+   },
+   {
+    "a": "He won the 2008 French Open men's doubles title with Luis Horna.",
+    "q": "What Grand Slam title did Pablo Cuevas win?"
+   },
+   {
+    "a": "His career-high singles ranking was world No. 19, achieved in August 2016.",
+    "q": "What was Pablo Cuevas's highest ranking?"
+   }
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Cuevas_WMQ23_%2853061896334%29.jpg",
+  "imageCredit": "Wikimedia Commons",
+  "industry": "Sports",
+  "languages": [
+   "Spanish"
+  ],
+  "name": "Pablo Cuevas",
+  "nickname": "",
+  "profession": "Tennis Player",
+  "related": [
+   "luis-suarez",
+   "luka-modric",
+   "mohamed-salah"
+  ],
+  "slug": "pablo-cuevas",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pablo_Cuevas"
+  ]
+ },
+ {
+  "awards": [
+   "NBA Champion (2021)",
+   "NBA Finals MVP (2021)",
+   "2× NBA Most Valuable Player (2019, 2020)",
+   "NBA Defensive Player of the Year (2020)",
+   "NBA Most Improved Player (2017)",
+   "10× NBA All-Star (2017–2026)"
+  ],
+  "bio": "Giannis Sina Ougko Antetokounmpo is a Greek-Nigerian professional basketball player in the National Basketball Association (NBA). His size, speed, and strength have earned him the nickname \"Greek Freak\". He is widely regarded as one of the greatest players and power forwards of all time. Antetokounmpo won the NBA championship and Finals MVP with the Milwaukee Bucks in 2021. He was traded from the Milwaukee Bucks to the Miami Heat in July 2026.",
+  "birthDate": "1994-12-06",
+  "birthPlace": "Athens, Greece",
+  "category": "athletes",
+  "country": "Greece",
+  "famousWorks": [
+   {
+    "title": "Won NBA Most Improved Player award",
+    "year": 2017
+   },
+   {
+    "title": "Won first NBA Most Valuable Player award",
+    "year": 2019
+   },
+   {
+    "title": "Won NBA championship and Finals MVP with Milwaukee Bucks",
+    "year": 2021
+   }
+  ],
+  "faq": [
+   {
+    "a": "Giannis Antetokounmpo was born on 6 December 1994 in Athens, Greece.",
+    "q": "When was Giannis Antetokounmpo born?"
+   },
+   {
+    "a": "His nickname is the \"Greek Freak\".",
+    "q": "What is Giannis Antetokounmpo's nickname?"
+   },
+   {
+    "a": "He won the NBA championship with the Milwaukee Bucks in 2021 and was named Finals MVP.",
+    "q": "When did Giannis win the NBA championship?"
+   },
+   {
+    "q": "Which NBA team does Giannis Antetokounmpo play for?",
+    "a": "Giannis Antetokounmpo joined the Miami Heat in a trade from the Milwaukee Bucks that became official on 6 July 2026."
+   },
+   {
+    "q": "How many NBA All-Star selections does Giannis Antetokounmpo have?",
+    "a": "He has ten NBA All-Star selections, from 2017 to 2026."
+   }
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Giannis_Antetokounmpo_%2851915153421%29_%28cropped%29.jpg",
+  "imageCredit": "Wikimedia Commons",
+  "industry": "Sports",
+  "languages": [
+   "Greek",
+   "English"
+  ],
+  "name": "Giannis Antetokounmpo",
+  "nickname": "Greek Freak",
+  "profession": "Basketball Player",
+  "related": [
+   "luka-modric",
+   "cristiano-ronaldo",
+   "mohamed-salah"
+  ],
+  "slug": "giannis-antetokounmpo",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Giannis_Antetokounmpo",
+   "https://www.reuters.com/sports/giannis-antetokounmpo-trade-heat-becomes-official--flm-2026-07-06/"
+  ]
+ },
+ {
+  "slug": "conor-mcgregor",
+  "name": "Conor McGregor",
+  "category": "athletes",
+  "profession": "Mixed Martial Artist",
+  "industry": "MMA",
+  "country": "Ireland",
+  "birthDate": "1988-07-14",
+  "birthPlace": "Dublin, Ireland",
+  "languages": [
+   "English"
+  ],
+  "nickname": "The Notorious",
+  "bio": "Conor Anthony McGregor is an Irish professional mixed martial artist and a former UFC Featherweight and Lightweight Champion. He became the first fighter to hold UFC championships in two weight classes simultaneously, winning the Featherweight title at UFC 194 by knocking out José Aldo in 13 seconds and the Lightweight title at UFC 205 in 2016. Before joining the UFC in 2013, he won the Cage Warriors Featherweight and Lightweight Championships in 2012. He is the biggest pay-per-view draw in MMA history, headlining the five highest-selling UFC pay-per-view events; his UFC 229 bout drew 2.4 million buys, the most ever for an MMA event. He returned at UFC 329 on 11 July 2026 and lost to Max Holloway by first-round TKO (knee injury) after 69 seconds, taking his professional record to 22-7.",
+  "famousWorks": [
+   {
+    "year": 2012,
+    "title": "Cage Warriors Featherweight & Lightweight Championships"
+   },
+   {
+    "year": 2015,
+    "title": "UFC Featherweight Championship (UFC 194)"
+   },
+   {
+    "year": 2016,
+    "title": "UFC Lightweight Championship (UFC 205)"
+   },
+   {
+    "year": 2017,
+    "title": "Boxing match against Floyd Mayweather Jr."
+   },
+   {
+    "year": 2026,
+    "title": "UFC 329 comeback vs Max Holloway — lost by first-round TKO (knee injury)"
+   }
+  ],
+  "awards": [
+   "UFC Featherweight Championship",
+   "UFC Lightweight Championship",
+   "Cage Warriors Featherweight & Lightweight Championships"
+  ],
+  "faq": [
+   {
+    "q": "When was Conor McGregor born?",
+    "a": "Conor McGregor was born on 14 July 1988 in Dublin, Ireland."
+   },
+   {
+    "q": "What records does Conor McGregor hold?",
+    "a": "He was the first fighter to hold UFC championships in two weight classes simultaneously, and his 13-second knockout of José Aldo at UFC 194 is the fastest finish in UFC title fight history."
+   },
+   {
+    "q": "Did Conor McGregor fight Floyd Mayweather?",
+    "a": "Yes. McGregor briefly transitioned to professional boxing and faced Floyd Mayweather Jr. in 2017, losing via TKO in the 10th round."
+   },
+   {
+    "q": "What happened in Conor McGregor’s UFC comeback in 2026?",
+    "a": "At UFC 329 on 11 July 2026, McGregor lost to Max Holloway by first-round TKO due to a knee injury after 69 seconds, taking his professional record to 22-7."
+   }
+  ],
+  "related": [
+   "bruce-lee",
+   "jackie-chan"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Conor_McGregor",
+   "https://www.reuters.com/sports/conor-mcgregor-final-ufc-fight-has-be-max-holloway--flm-2026-11-09/"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Conor_McGregor_2025.jpeg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "goran-ivanisevic",
+  "name": "Goran Ivanišević",
+  "category": "athletes",
+  "profession": "Tennis Player",
+  "industry": "Tennis",
+  "country": "Croatia",
+  "birthDate": "1971-09-13",
+  "birthPlace": "Split, Croatia",
+  "languages": [
+   "Croatian",
+   "English"
+  ],
+  "nickname": "",
+  "bio": "Goran Ivanišević is a Croatian former professional tennis player and current coach who was ranked world No. 2 in men's singles by the ATP in July 1994. He won 22 ATP Tour-level singles titles, including the 2001 Wimbledon Championships, and is the only singles player to win Wimbledon as a wild card, achieving the feat while ranked world No. 125 after finishing runner-up in 1992, 1994 and 1998. He was known for his powerful left-handed serve and held the record for most aces at Wimbledon with 1,377 for almost two decades. He was inducted into the International Tennis Hall of Fame in 2020.",
+  "famousWorks": [
+   {
+    "year": 1994,
+    "title": "Career-high world No. 2 ranking"
+   },
+   {
+    "year": 2001,
+    "title": "Wimbledon champion"
+   },
+   {
+    "year": 2020,
+    "title": "International Tennis Hall of Fame induction"
+   }
+  ],
+  "awards": [
+   "Wimbledon champion (2001)",
+   "International Tennis Hall of Fame (2020)",
+   "22 ATP Tour singles titles"
+  ],
+  "faq": [
+   {
+    "q": "When was Goran Ivanišević born?",
+    "a": "Goran Ivanišević was born on 13 September 1971 in Split, Croatia."
+   },
+   {
+    "q": "What is Goran Ivanišević famous for?",
+    "a": "He is famous for winning Wimbledon in 2001 as a wild card while ranked world No. 125 — the only singles player ever to do so — after three runner-up finishes in 1992, 1994 and 1998."
+   },
+   {
+    "q": "What did Goran Ivanišević do after retiring?",
+    "a": "He became a coach, leading Marin Čilić to the 2014 US Open title and coaching Novak Djokovic from 2019 to 2024, during which Djokovic won nine major titles."
+   }
+  ],
+  "related": [
+   "luka-modric",
+   "cristiano-ronaldo"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Goran_Ivani%C5%A1evi%C4%87"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Goran_Ivanisevic_Vienna_2016.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "blanka-vlasic",
+  "name": "Blanka Vlašić",
+  "category": "athletes",
+  "profession": "High Jumper",
+  "industry": "Athletics",
+  "country": "Croatia",
+  "birthDate": "1983-11-08",
+  "birthPlace": "Split, Croatia",
+  "languages": [
+   "Croatian",
+   "English"
+  ],
+  "nickname": "",
+  "bio": "Blanka Vlašić is a Croatian former track and field athlete who specialised in the high jump. She is a double world champion, an indoor world champion and a twice Olympic medallist, winning silver at the Beijing 2008 Olympics and bronze in 2016. Her personal best of 2.08 m is a Croatian record and the joint third best mark of all time. She won the World Championships in 2007 and 2009 and was named IAAF World Athlete of the Year in 2010.",
+  "famousWorks": [
+   {
+    "year": 2007,
+    "title": "World Champion (high jump)"
+   },
+   {
+    "year": 2008,
+    "title": "Olympic silver medal (Beijing)"
+   },
+   {
+    "year": 2009,
+    "title": "World Champion (high jump)"
+   },
+   {
+    "year": 2016,
+    "title": "Olympic bronze medal (Rio)"
+   }
+  ],
+  "awards": [
+   "IAAF World Athlete of the Year (2010)",
+   "European Athlete of the Year (2007, 2010)",
+   "World Champion (2007, 2009)",
+   "Olympic silver (2008) and bronze (2016)"
+  ],
+  "faq": [
+   {
+    "q": "When was Blanka Vlašić born?",
+    "a": "Blanka Vlašić was born on 8 November 1983 in Split, Croatia."
+   },
+   {
+    "q": "What is Blanka Vlašić's personal best?",
+    "a": "Her personal best of 2.08 m is a Croatian record and the joint third best high jump mark of all time."
+   },
+   {
+    "q": "How many Olympic medals did Blanka Vlašić win?",
+    "a": "She won two Olympic medals: silver at Beijing 2008 and bronze at Rio 2016."
+   }
+  ],
+  "related": [
+   "luka-modric",
+   "cristiano-ronaldo"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Blanka_Vla%C5%A1i%C4%87"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Blanka_Vla%C5%A1i%C4%87_crop.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "caroline-wozniacki",
+  "name": "Caroline Wozniacki",
+  "category": "athletes",
+  "profession": "Professional Tennis Player",
+  "industry": "Tennis",
+  "country": "Denmark",
+  "birthDate": "1990-07-11",
+  "birthPlace": "Odense, Denmark",
+  "languages": [
+   "Danish",
+   "English",
+   "Polish"
+  ],
+  "nickname": "",
+  "bio": "Caroline Wozniacki is a Danish former professional tennis player who was ranked world No. 1 in women's singles by the WTA for a total of 71 weeks. She won 30 WTA Tour-level singles titles, including a Grand Slam title at the 2018 Australian Open and the 2017 WTA Finals. She was named WTA Newcomer of the Year in 2008 and first reached the world No. 1 ranking on 11 October 2010.",
+  "famousWorks": [
+   {
+    "year": 2010,
+    "title": "Reached WTA World No. 1 Ranking"
+   },
+   {
+    "year": 2017,
+    "title": "WTA Finals Champion"
+   },
+   {
+    "year": 2018,
+    "title": "Australian Open Champion"
+   }
+  ],
+  "awards": [
+   "WTA Newcomer of the Year (2008)",
+   "WTA Finals Champion (2017)",
+   "Australian Open Champion (2018)"
+  ],
+  "faq": [
+   {
+    "q": "Did Caroline Wozniacki win a Grand Slam title?",
+    "a": "Yes, she won the Australian Open in 2018."
+   },
+   {
+    "q": "How long was Caroline Wozniacki ranked world No. 1?",
+    "a": "She held the WTA world No. 1 ranking for a total of 71 weeks, first reaching it on 11 October 2010."
+   },
+   {
+    "q": "Where was Caroline Wozniacki born?",
+    "a": "She was born on 11 July 1990 in Odense, Denmark."
+   }
+  ],
+  "related": [
+   "mads-mikkelsen"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caroline_Wozniacki"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Caroline_Wozniacki_%2835449695422%29.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "rafael-nadal",
+  "name": "Rafael Nadal",
+  "category": "athletes",
+  "profession": "Former Professional Tennis Player",
+  "industry": "Tennis",
+  "country": "Spain",
+  "birthDate": "1986-06-03",
+  "birthPlace": "Manacor, Mallorca, Spain",
+  "languages": [
+   "Spanish",
+   "English"
+  ],
+  "nickname": "Rafa",
+  "bio": "Rafael 'Rafa' Nadal Parera is a Spanish former professional tennis player who was ranked world No. 1 in men's singles for 209 weeks. He won 92 ATP Tour-level singles titles, including 22 major titles with a record 14 French Open titles, as well as two Olympic gold medals. He is one of three men to complete the career Golden Slam in singles, and his 81 consecutive wins on clay are the longest single-surface win streak in the Open Era. He retired from professional tennis in November 2024. In June 2025, King Felipe VI created him Marquess of Llevant de Mallorca.",
+  "famousWorks": [
+   {
+    "year": 2005,
+    "title": "First French Open title"
+   },
+   {
+    "year": 2008,
+    "title": "Wimbledon title and Beijing Olympic gold"
+   },
+   {
+    "year": 2010,
+    "title": "Career Grand Slam completed at the US Open"
+   },
+   {
+    "year": 2022,
+    "title": "Record 22nd major title at the French Open"
+   }
+  ],
+  "awards": [
+   "Princess of Asturias Award for Sports",
+   "Laureus World Sports Award for Sportsman of the Year",
+   "BBC World Sport Star of the Year",
+   "Best Male Tennis Player ESPY Award",
+   "Marquess of Llevant de Mallorca (created by King Felipe VI, 2025)"
+  ],
+  "faq": [
+   {
+    "q": "When was Rafael Nadal born?",
+    "a": "Rafael Nadal was born on 3 June 1986 in Manacor, Mallorca, Spain."
+   },
+   {
+    "q": "How many French Open titles did Nadal win?",
+    "a": "He won a record 14 French Open titles, part of his 22 major singles titles."
+   },
+   {
+    "q": "How many Olympic gold medals did Nadal win?",
+    "a": "He won two Olympic gold medals: singles in Beijing 2008 and doubles in Rio 2016."
+   },
+   {
+    "q": "What noble title does Rafael Nadal hold?",
+    "a": "In June 2025, King Felipe VI created Nadal Marquess of Llevant de Mallorca."
+   }
+  ],
+  "related": [
+   "cristiano-ronaldo",
+   "lionel-messi",
+   "luka-modric"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rafael_Nadal",
+   "http://www.atptour.com/en/news/nadal-marquess-june-2025"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Rafael_Nadal_en_2024_%28cropped%29.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "lee-chong-wei",
+  "name": "Lee Chong Wei",
+  "category": "athletes",
+  "profession": "Former Professional Badminton Player",
+  "industry": "Badminton",
+  "country": "Malaysia",
+  "birthDate": "1982-10-21",
+  "birthPlace": "Bagan Serai, Perak, Malaysia",
+  "languages": [
+   "Malay",
+   "English"
+  ],
+  "nickname": "Lee Chong Wei",
+  "bio": "Lee Chong Wei is a Malaysian former professional badminton player who competed in men’s singles. He was ranked world number one for a record 349 weeks, including 199 consecutive weeks from 2008 to 2012. He won Olympic silver medals in 2008, 2012 and 2016, becoming Malaysia’s most successful Olympian. He retired on 13 June 2019 after struggling to return to full fitness following a nose cancer diagnosis.",
+  "famousWorks": [
+   {
+    "year": 2008,
+    "title": "Olympic men’s singles silver medal, Beijing"
+   },
+   {
+    "year": 2010,
+    "title": "All England Open title"
+   },
+   {
+    "year": 2012,
+    "title": "Olympic men’s singles silver medal, London"
+   },
+   {
+    "year": 2016,
+    "title": "Olympic men’s singles silver medal, Rio de Janeiro"
+   }
+  ],
+  "awards": [
+   "Olympic silver medals (2008, 2012, 2016)",
+   "BWF Badminton Hall of Fame inductee (2023)"
+  ],
+  "faq": [
+   {
+    "q": "How many Olympic silver medals did Lee Chong Wei win?",
+    "a": "He won three, in 2008, 2012 and 2016."
+   }
+  ],
+  "related": [
+   "nicol-david",
+   "michelle-yeoh",
+   "jimmy-choo"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lee_Chong_Wei"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Lee_Chong_Wei_in_the_2012_Summer_Olympics_%283to4_portrait%29.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "juan-manuel-fangio",
+  "name": "Juan Manuel Fangio",
+  "category": "athletes",
+  "profession": "Racing Driver",
+  "industry": "Formula One",
+  "country": "Argentina",
+  "birthDate": "1911-06-24",
+  "deathDate": "1995-07-17",
+  "birthPlace": "Balcarce, Argentina",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "El Maestro",
+  "bio": "Juan Manuel Fangio was an Argentine racing driver who competed in Formula One from 1950 to 1958. Nicknamed 'El Maestro', he won five Formula One World Drivers' Championships, a record that stood for decades. He won championships with four different teams, Alfa Romeo, Ferrari, Mercedes-Benz and Maserati, and remains one of the most successful drivers in the sport's history.",
+  "famousWorks": [
+   {
+    "year": 1951,
+    "title": "Formula One World Championship with Alfa Romeo"
+   },
+   {
+    "year": 1954,
+    "title": "Formula One World Championship with Mercedes-Benz"
+   },
+   {
+    "year": 1957,
+    "title": "Formula One World Championship with Maserati"
+   }
+  ],
+  "awards": [
+   "Five Formula One World Drivers' Championships (1951, 1954, 1955, 1956, 1957)"
+  ],
+  "faq": [
+   {
+    "q": "How many Formula One titles did Juan Manuel Fangio win?",
+    "a": "He won five Formula One World Drivers' Championships."
+   },
+   {
+    "q": "Where was Juan Manuel Fangio born?",
+    "a": "He was born on 24 June 1911 in Balcarce, Argentina."
+   }
+  ],
+  "related": [
+   "lionel-messi",
+   "diego-maradona",
+   "rene-favaloro"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Juan_Manuel_Fangio"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Fangio_in_1955_%28cropped%29.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "carlos-alcaraz",
+  "name": "Carlos Alcaraz",
+  "category": "athletes",
+  "profession": "Professional Tennis Player",
+  "industry": "Tennis",
+  "country": "Spain",
+  "birthDate": "2003-05-05",
+  "birthPlace": "El Palmar, Murcia, Spain",
+  "languages": [
+   "Spanish",
+   "English"
+  ],
+  "nickname": "",
+  "bio": "Carlos Alcaraz Garfia is a Spanish professional tennis player. He has been ranked world No. 1 in men's singles by the ATP for 66 weeks and finished as the year-end No. 1 in 2022 and 2025. He has won 30 ATP Tour-level singles titles, including seven majors — the US Open (2022, 2025), Wimbledon (2023, 2024), the French Open (2024, 2025) and the Australian Open (2026) — and the 2026 ATP Finals. His 2026 Australian Open title made him the youngest man to complete the career Grand Slam, at 22.",
+  "famousWorks": [
+   {
+    "year": 2022,
+    "title": "US Open men's singles title"
+   },
+   {
+    "year": 2023,
+    "title": "Wimbledon men's singles title"
+   },
+   {
+    "year": 2024,
+    "title": "French Open men's singles title"
+   },
+   {
+    "year": 2024,
+    "title": "Wimbledon men's singles title"
+   },
+   {
+    "year": 2025,
+    "title": "French Open men's singles title"
+   },
+   {
+    "year": 2025,
+    "title": "US Open men's singles title"
+   },
+   {
+    "year": 2026,
+    "title": "Australian Open title — youngest man to complete the career Grand Slam"
+   },
+   {
+    "year": 2026,
+    "title": "ATP Finals champion"
+   }
+  ],
+  "awards": [
+   "7 Grand Slam singles titles (2022–2026)",
+   "30 ATP Tour singles titles",
+   "ATP Year-End World No. 1 (2022, 2025)",
+   "ATP Finals champion (2026)",
+   "Laureus World Breakthrough of the Year (2023)"
+  ],
+  "faq": [
+   {
+    "q": "When did Carlos Alcaraz win his first Grand Slam title?",
+    "a": "He won his first Grand Slam title at the 2022 US Open."
+   },
+   {
+    "q": "Where was Carlos Alcaraz born?",
+    "a": "He was born on 5 May 2003 in El Palmar, Murcia, Spain."
+   },
+   {
+    "q": "How many Grand Slam titles has Carlos Alcaraz won?",
+    "a": "Seven: the US Open in 2022 and 2025, Wimbledon in 2023 and 2024, the French Open in 2024 and 2025, and the Australian Open in 2026, which completed his career Grand Slam."
+   }
+  ],
+  "related": [
+   "rafael-nadal",
+   "andres-iniesta",
+   "penelope-cruz"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carlos_Alcaraz",
+   "https://lavercup.com/player/carlos-alcaraz"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_%28cropped%29.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "siya-kolisi",
+  "name": "Siya Kolisi",
+  "category": "athletes",
+  "profession": "Professional Rugby Union Player",
+  "industry": "Rugby Union",
+  "country": "South Africa",
+  "birthDate": "1991-06-16",
+  "birthPlace": "Zwide, Eastern Cape, South Africa",
+  "languages": [
+   "English",
+   "Xhosa"
+  ],
+  "nickname": "",
+  "bio": "Siyamthanda 'Siya' Kolisi is a South African professional rugby union player who captains the South Africa national team, the Springboks. He became the first black captain of the Springboks in 2018 and led South Africa to Rugby World Cup victories in 2019 and 2023. He grew up in the township of Zwide near Gqeberha and rose through the Stormers and Western Province. He won his 100th Test cap against France in November 2025, becoming the ninth South African to reach that mark.",
+  "famousWorks": [
+   {
+    "year": 2019,
+    "title": "Rugby World Cup winner as South Africa captain"
+   },
+   {
+    "year": 2023,
+    "title": "Rugby World Cup winner as South Africa captain"
+   },
+   {
+    "year": 2021,
+    "title": "British & Irish Lions series winner as South Africa captain"
+   },
+   {
+    "year": 2025,
+    "title": "Won 100th Test cap against France"
+   }
+  ],
+  "awards": [
+   "Rugby World Cup winner (2019, 2023)",
+   "Rugby Championship winner (2019, 2024, 2025)",
+   "British & Irish Lions series winner as captain (2021)"
+  ],
+  "faq": [
+   {
+    "q": "How many Rugby World Cups has Siya Kolisi won as captain?",
+    "a": "He captained South Africa to Rugby World Cup victories in 2019 and 2023."
+   },
+   {
+    "q": "Where was Siya Kolisi born?",
+    "a": "He was born on 16 June 1991 in Zwide, Eastern Cape, South Africa."
+   },
+   {
+    "q": "When did Siya Kolisi win his 100th Test cap?",
+    "a": "He won his 100th Test cap against France in November 2025, becoming the ninth South African player to reach 100 Tests."
+   }
+  ],
+  "related": [
+   "nelson-mandela",
+   "ab-de-villiers",
+   "jacques-kallis"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Siya_Kolisi",
+   "https://springboks.rugby/sa-teams-players/springboks/siya-kolisi"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Siya_Kolisi_2022.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "caster-semenya",
+  "name": "Caster Semenya",
+  "category": "athletes",
+  "profession": "Middle-Distance Runner",
+  "industry": "Athletics",
+  "country": "South Africa",
+  "birthDate": "1991-01-07",
+  "birthPlace": "Ga-Masehlong, Limpopo, South Africa",
+  "languages": [
+   "English",
+   "Northern Sotho"
+  ],
+  "nickname": "",
+  "bio": "Caster Semenya is a South African middle-distance runner and winner of two Olympic gold medals and three World Championships in the women's 800 metres. She first won gold at the 2009 World Championships and later won Olympic titles at London 2012 and Rio 2016. Her career has also been marked by long-running legal disputes over athletics eligibility rules.",
+  "famousWorks": [
+   {
+    "year": 2009,
+    "title": "World Championships 800m gold, Berlin"
+   },
+   {
+    "year": 2012,
+    "title": "Olympic 800m gold, London"
+   },
+   {
+    "year": 2016,
+    "title": "Olympic 800m gold, Rio de Janeiro"
+   }
+  ],
+  "awards": [
+   "Olympic gold medals in the 800m (2012, 2016)",
+   "Three World Championships 800m titles (2009, 2011, 2017)"
+  ],
+  "faq": [
+   {
+    "q": "How many Olympic gold medals has Caster Semenya won?",
+    "a": "She won two Olympic gold medals in the women's 800 metres, in 2012 and 2016."
+   },
+   {
+    "q": "Where was Caster Semenya born?",
+    "a": "She was born on 7 January 1991 in Ga-Masehlong, Limpopo, South Africa."
+   }
+  ],
+  "related": [
+   "siya-kolisi",
+   "nelson-mandela",
+   "charlize-theron"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caster_Semenya"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Caster_Semenya_of_South_Africa_at_the_2018_African_Athletics_Championships.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "katie-taylor",
+  "name": "Katie Taylor",
+  "category": "athletes",
+  "profession": "Former Professional Boxer",
+  "industry": "Boxing",
+  "country": "Ireland",
+  "birthDate": "1986-07-02",
+  "birthPlace": "Bray, County Wicklow, Ireland",
+  "languages": [
+   "English"
+  ],
+  "nickname": "",
+  "bio": "Katie Taylor is an Irish former professional boxer and former footballer. As an amateur she won an Olympic gold medal at London 2012 and five consecutive World Championships. As a professional she became the undisputed lightweight champion and later the undisputed super lightweight champion, headlining major fights in Ireland, Britain and the United States. She retired on 5 September 2026 after beating Flora Pili at Croke Park to become undisputed super lightweight champion for a third time overall, finishing with a 26-1 professional record.",
+  "famousWorks": [
+   {
+    "year": 2012,
+    "title": "Olympic lightweight gold medal, London"
+   },
+   {
+    "year": 2019,
+    "title": "Undisputed lightweight world champion"
+   },
+   {
+    "year": 2023,
+    "title": "Undisputed super lightweight world champion"
+   },
+   {
+    "year": 2026,
+    "title": "Retired as undisputed super lightweight champion after beating Flora Pili at Croke Park"
+   }
+  ],
+  "awards": [
+   "Olympic gold medal (2012)",
+   "Five amateur World Championship gold medals"
+  ],
+  "faq": [
+   {
+    "q": "When did Katie Taylor win Olympic gold?",
+    "a": "She won the women's lightweight gold medal at the London 2012 Olympics."
+   },
+   {
+    "q": "Where was Katie Taylor born?",
+    "a": "She was born on 2 July 1986 in Bray, County Wicklow, Ireland."
+   },
+   {
+    "q": "Has Katie Taylor retired?",
+    "a": "Yes. Katie Taylor retired on 5 September 2026 after beating Flora Pili at Croke Park, finishing 26-1 as a three-time undisputed champion."
+   }
+  ],
+  "related": [
+   "conor-mcgregor",
+   "cillian-murphy",
+   "saoirse-ronan"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Katie_Taylor",
+   "https://www.espn.ph/boxing/story/_/id/49838362/katie-taylor-beats-flora-pili-sign-illustrious-career-sold-croke-park"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Katie_Taylor_2012_%28cropped%29.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "jannik-sinner",
+  "name": "Jannik Sinner",
+  "category": "athletes",
+  "profession": "Professional Tennis Player",
+  "industry": "Tennis",
+  "country": "Italy",
+  "birthDate": "2001-08-16",
+  "birthPlace": "San Candido, Italy",
+  "languages": [
+   "Italian",
+   "German",
+   "English"
+  ],
+  "nickname": "",
+  "bio": "Jannik Sinner is an Italian professional tennis player who has been ranked world No. 1 in men's singles by the ATP for 95 weeks, finishing as year-end No. 1 in 2024, the first Italian to reach No. 1. He has won 30 ATP Tour-level singles titles, including five majors — the Australian Open (2024, 2025), the US Open (2024) and Wimbledon (2025, 2026) — ten Masters 1000 titles and two ATP Finals titles. In 2026 he completed the career Golden Masters, becoming only the second man, after Novak Djokovic, and the youngest to win all nine Masters 1000 tournaments.",
+  "famousWorks": [
+   {
+    "year": 2024,
+    "title": "Australian Open title"
+   },
+   {
+    "year": 2024,
+    "title": "US Open title"
+   },
+   {
+    "year": 2025,
+    "title": "Australian Open title"
+   },
+   {
+    "year": 2025,
+    "title": "Wimbledon singles title"
+   },
+   {
+    "year": 2026,
+    "title": "Completed the career Golden Masters (all nine Masters 1000 titles)"
+   },
+   {
+    "year": 2026,
+    "title": "Defended Wimbledon title — fifth Grand Slam title"
+   }
+  ],
+  "awards": [
+   "5 Grand Slam singles titles (2024–2026)",
+   "30 ATP Tour singles titles",
+   "Career Golden Masters completed (2026)",
+   "ATP Year-End No. 1 (2024)"
+  ],
+  "faq": [
+   {
+    "q": "When did Jannik Sinner become world No. 1?",
+    "a": "In June 2024, the first Italian tennis player to reach No. 1."
+   },
+   {
+    "q": "How many Grand Slam titles has Jannik Sinner won?",
+    "a": "Five: the Australian Open in 2024 and 2025, the US Open in 2024, and Wimbledon in 2025 and 2026."
+   }
+  ],
+  "related": [
+   "carlos-alcaraz"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jannik_Sinner",
+   "https://www.atptour.com/en/news/sinner-2026-season-recap"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Jannik_Sinner_2025_US_Open.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "michael-schumacher",
+  "name": "Michael Schumacher",
+  "category": "athletes",
+  "profession": "Former Formula One Racing Driver",
+  "industry": "Motorsport",
+  "country": "Germany",
+  "birthDate": "1969-01-03",
+  "birthPlace": "Hürth, Germany",
+  "languages": [
+   "German",
+   "English"
+  ],
+  "nickname": "",
+  "bio": "Michael Schumacher is a German former Formula One driver, a seven-time World Champion widely regarded as one of the greatest drivers in the sport's history. He won two titles with Benetton and five consecutive titles with Ferrari between 2000 and 2004, His seven championships are the joint Formula One record, shared with Lewis Hamilton, who tied the mark in 2020.",
+  "famousWorks": [
+   {
+    "year": 1994,
+    "title": "First Formula One World Championship"
+   },
+   {
+    "year": 2000,
+    "title": "Formula One title with Ferrari"
+   },
+   {
+    "year": 2004,
+    "title": "Seventh Formula One World Championship"
+   }
+  ],
+  "awards": [
+   "Formula One World Champion (7 times — joint record with Lewis Hamilton)"
+  ],
+  "faq": [
+   {
+    "q": "How many Formula One titles did Michael Schumacher win?",
+    "a": "Seven World Championships, a joint Formula One record shared with Lewis Hamilton, who tied it in 2020."
+   }
+  ],
+  "related": [
+   "steffi-graf",
+   "toni-kroos"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Schumacher",
+   "https://www.formula1.com/en/latest/article/in-numbers-the-incredible-records-hamilton-holds-ahead-of-his-400th-grand-prix.1yNnQ8vuefRFhQj4AprTh0"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Michael_Schumacher%2C_September_2005.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "steffi-graf",
+  "name": "Steffi Graf",
+  "category": "athletes",
+  "profession": "Former Professional Tennis Player",
+  "industry": "Tennis",
+  "country": "Germany",
+  "birthDate": "1969-06-14",
+  "birthPlace": "Mannheim, Germany",
+  "languages": [
+   "German",
+   "English"
+  ],
+  "nickname": "",
+  "bio": "Steffi Graf is a German former professional tennis player who won 22 Grand Slam singles titles. In 1988 she achieved the Golden Slam, winning all four Grand Slam tournaments and the Olympic gold medal in the same year, a feat no other player has matched. She was ranked world No. 1 for a record 377 weeks and won 107 WTA Tour-level singles titles.",
+  "famousWorks": [
+   {
+    "year": 1988,
+    "title": "Golden Slam"
+   },
+   {
+    "year": 1988,
+    "title": "Olympic gold medal, Seoul"
+   },
+   {
+    "year": 1999,
+    "title": "French Open title"
+   }
+  ],
+  "awards": [
+   "22 Grand Slam singles titles",
+   "Olympic gold medal (1988)",
+   "Record 377 weeks as WTA world No. 1",
+   "107 WTA Tour singles titles"
+  ],
+  "faq": [
+   {
+    "q": "What is Steffi Graf's Golden Slam?",
+    "a": "Winning all four Grand Slams and Olympic gold in 1988."
+   },
+   {
+    "q": "How long was Steffi Graf ranked world No. 1?",
+    "a": "Graf spent a record 377 weeks as WTA world No. 1 and won 107 WTA Tour-level singles titles."
+   }
+  ],
+  "related": [
+   "michael-schumacher"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Steffi_Graf",
+   "https://www.wtatennis.com/news/4487574/legend-bio-steffi-graf"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Steffi_Graf_in_Hamburg_2010_%28cropped%29.jpg",
+  "imageCredit": "Wikimedia Commons"
+ },
+ {
+  "slug": "emiliano-lasa",
+  "name": "Emiliano Lasa",
+  "category": "athletes",
+  "profession": "Long Jumper",
+  "industry": "Track & Field",
+  "country": "Uruguay",
+  "birthDate": "1990-01-25",
+  "birthPlace": "Montevideo, Uruguay",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "",
+  "bio": "Emiliano Lasa is a Uruguayan track and field athlete who competes in the long jump. He won bronze medals at the 2015 and 2019 Pan American Games, South American titles in 2015 and 2019, and placed sixth in the long jump final at the 2016 Olympic Games.",
+  "famousWorks": [
+   {
+    "year": 2015,
+    "title": "Pan American Games bronze and South American long jump title"
+   },
+   {
+    "year": 2016,
+    "title": "Sixth place in the Olympic long jump final"
+   },
+   {
+    "year": 2019,
+    "title": "Pan American Games bronze medallist"
+   }
+  ],
+  "awards": [
+   "Pan American Games bronze medallist (2015, 2019)",
+   "South American long jump champion (2015, 2019)",
+   "Olympic finalist (2016)"
+  ],
+  "faq": [
+   {
+    "q": "Which event does Emiliano Lasa compete in?",
+    "a": "He competes in the long jump."
+   }
+  ],
+  "related": [
+   "deborah-rodriguez",
+   "pablo-cuevas"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emiliano_Lasa"
+  ],
+  "image": "",
+  "imageCredit": ""
+ },
+ {
+  "slug": "deborah-rodriguez",
+  "name": "Déborah Rodríguez",
+  "category": "athletes",
+  "profession": "Athlete (800m / 400m Hurdles)",
+  "industry": "Track & Field",
+  "country": "Uruguay",
+  "birthDate": "1992-12-02",
+  "birthPlace": "Montevideo, Uruguay",
+  "languages": [
+   "Spanish"
+  ],
+  "nickname": "",
+  "bio": "Déborah Rodríguez is a Uruguayan athlete who has competed in the 800 metres and 400 metres hurdles. At the 2015 South American Championships she won both the 800m and 400m hurdles with national records, and she later won a Pan American Games bronze medal in the 800m in 2019.",
+  "famousWorks": [
+   {
+    "year": 2015,
+    "title": "South American champion in the 800m and 400m hurdles"
+   },
+   {
+    "year": 2019,
+    "title": "Pan American Games 800m bronze medallist"
+   }
+  ],
+  "awards": [
+   "South American champion (800m and 400m hurdles, 2015)",
+   "Pan American Games bronze medallist (2019)"
+  ],
+  "faq": [
+   {
+    "q": "Which events has Déborah Rodríguez competed in?",
+    "a": "She has competed in the 800 metres and the 400 metres hurdles."
+   }
+  ],
+  "related": [
+   "emiliano-lasa",
+   "pablo-cuevas"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/D%C3%A9borah_Rodr%C3%ADguez"
+  ],
+  "image": "",
+  "imageCredit": ""
+ }
 ]
