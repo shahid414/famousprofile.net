@@ -21,6 +21,7 @@ import ProfileTabs from "@/components/ProfileTabs";
 import {
   buildLocalFacts,
   buildLocalFaq,
+  buildQuickAnswer,
   buildWikiFaq,
   formatProfileDate,
   keyWorksHeading,
@@ -461,11 +462,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const localProfile = getProfileBySlug(params.slug);
 
   if (localProfile) {
-    const title = `${localProfile.name} - Biography, Facts & Career Highlights`;
-    const description = localProfile.bio.slice(0, 155);
+    const description = buildQuickAnswer(localProfile).slice(0, 158);
 
     return {
-      title: `${localProfile.name} - Biography, Facts & Career Highlights`,
+      title: `${localProfile.name} – Age, Birthday, Biography & Facts`,
       description,
       alternates: {
         canonical: `https://famousprofile-net.vercel.app/people/${localProfile.slug}`,
@@ -475,7 +475,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         description,
         type: "profile",
         url: `https://famousprofile-net.vercel.app/people/${localProfile.slug}`,
-        images: localProfile.image ? [{ url: localProfile.image, alt: localProfile.name }] : [],
+        images: localProfile.image ? [{ url: localProfile.image, alt: `${localProfile.name}, ${localProfile.profession} from ${localProfile.country}` }] : [],
       },
       twitter: {
         card: "summary_large_image",
@@ -582,6 +582,7 @@ export default async function UniversalPersonPage({ params }: Props) {
       alternateName: localProfile.nickname,
       jobTitle: localProfile.profession,
       description: localProfile.bio,
+      ...(localProfile.image ? { image: localProfile.image } : {}),
       birthDate: localProfile.birthDate,
       ...(localProfile.deathDate ? { deathDate: localProfile.deathDate } : {}),
       birthPlace: {
@@ -664,10 +665,6 @@ export default async function UniversalPersonPage({ params }: Props) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
         />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbsJsonLd) }}
-        />
         {faqJsonLd && (
           <script
             type="application/ld+json"
@@ -705,6 +702,7 @@ export default async function UniversalPersonPage({ params }: Props) {
               </>
             )}
           </p>
+          <p className="pb-profile-quick-answer"><strong>{buildQuickAnswer(localProfile)}</strong></p>
         </header>
 
         <ProfileTabs
@@ -733,7 +731,7 @@ export default async function UniversalPersonPage({ params }: Props) {
             <div className="pb-profile-split">
               <div className="pb-profile-portrait">
                 <PortraitImage
-                  name={localProfile.name}
+                  name={`${localProfile.name}, ${localProfile.profession} from ${localProfile.country}`}
                   image={localProfile.image}
                   priority
                   sizes="135px"
@@ -751,8 +749,10 @@ export default async function UniversalPersonPage({ params }: Props) {
 
           <div className="pb-profile-center">
             <section className="pb-profile-panel" id="biography">
-              <h2>Biography &amp; Life Overview</h2>
+              <h2>Who is {localProfile.name}?</h2>
               <p>{localProfile.bio}</p>
+              {localProfile.earlyLife && (<><h3>Early Life and Education</h3><p>{localProfile.earlyLife}</p></>)}
+              {localProfile.career && (<><h3>Career and Achievements</h3><p>{localProfile.career}</p></>)}
               {bioSupplement && (
                 <>
                   <p>{bioSupplement.text}</p>
