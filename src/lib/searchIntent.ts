@@ -639,6 +639,12 @@ const COUNTRY_TO_DEMONYM: Record<string, string> = {
   "Hong Kong": "Hong Kong",
   "Sri Lanka": "Sri Lankan",
   Nepal: "Nepali",
+  Uruguay: "Uruguayan",
+  Barbados: "Barbadian",
+  "Antigua and Barbuda": "Antiguan",
+  "Austrian Empire": "Austrian",
+  "Democratic Republic of the Congo": "Congolese",
+  "Trinidad and Tobago": "Trinidadian",
 };
 
 export function demonymFor(country: string): string {

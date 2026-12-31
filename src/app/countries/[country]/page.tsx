@@ -6,8 +6,10 @@ import { getCountryContent } from "@/lib/countryContent";
 import { Profile } from "@/types";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import RankedList from "@/components/RankedList";
+import { zodiacSign } from "@/lib/profileSections";
 import SearchBar from "@/components/SearchBar";
-import { MapPin, Users, Sparkles } from "lucide-react";
+import { ThumbsUp } from "lucide-react";
+import { demonymFor } from "@/lib/searchIntent";
 
 interface Props {
   params: { country: string };
@@ -87,6 +89,17 @@ export default function CountryDetailPage({ params }: Props) {
   const content = getCountryContent(params.country);
   const isHongKong = params.country === "hong-kong";
   const now = new Date();
+  const demonym = demonymFor(current.country);
+  const hasDemonym =
+    !isHongKong && !current.country.includes(",") && current.country !== "Ancient Greece";
+  const heading = isHongKong
+    ? "Celebrities Born In Hong Kong, China"
+    : hasDemonym
+      ? `Famous ${demonym} People`
+      : `Famous People from ${current.country}`;
+  const voteBanner = hasDemonym
+    ? `Vote For Your Favourite ${demonym} Personality`
+    : `Vote For Your Favourite Personality from ${current.country}`;
 
   const featured: Profile[] = (content?.featuredSlugs || [])
     .map((s) => profiles.find((p) => p.slug === s))
@@ -173,45 +186,92 @@ export default function CountryDetailPage({ params }: Props) {
   };
 
   return (
-    <div className="space-y-8">
+    <div className="space-y-6">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
-      <Breadcrumbs
-        items={[{ label: "Countries", href: "/countries" }, { label: current.country }]}
+
+      {/* Search first: full-width bar + Advanced Search */}
+      <div className="flex flex-col sm:flex-row sm:items-center gap-3">
+        <div className="flex-1 min-w-0">
+          <SearchBar
+            placeholder={`Search ${current.country} figures or any personality worldwide (e.g. Marie Curie, Messi)...`}
+            size="large"
+          />
+        </div>
+        <Link
+          href="/search"
+          className="shrink-0 text-base font-bold text-slate-900 dark:text-white border-b-[3px] border-[#bd0a20] pb-0.5 hover:text-[#bd0a20] transition-colors self-start sm:self-center"
+        >
+          Advanced Search
+        </Link>
+      </div>
+
+      {/* Main keyword heading */}
+      <h1 className="text-center font-serif text-4xl sm:text-5xl font-bold text-slate-900 dark:text-white pt-4 pb-2">
+        {heading}
+      </h1>
+
+      {/* Vote banner */}
+      <div className="bg-slate-100 dark:bg-slate-800/70 py-4 px-4 text-center">
+        <p className="text-lg sm:text-xl font-bold text-slate-800 dark:text-slate-100">
+          {voteBanner}
+        </p>
+      </div>
+
+      {/* Honest ranking note */}
+      <div className="bg-[#333333] dark:bg-slate-900 text-white px-4 py-3 flex items-start sm:items-center gap-2.5">
+        <ThumbsUp className="w-5 h-5 shrink-0 text-[#e63946]" aria-hidden="true" />
+        <p className="text-sm sm:text-base leading-snug">
+          This is an editorial list of the {profiles.length} personalities from {current.country}{" "}
+          documented on ProfileBook. Your votes are saved on your device only and do not change
+          the order for other visitors.
+        </p>
+      </div>
+
+      <RankedList
+        showHeading={false}
+        country={current.country}
+        items={ordered.map((profile) => {
+          const birth = parseDate(profile.birthDate);
+          const death = parseDate(profile.deathDate);
+          return {
+            slug: profile.slug, name: profile.name, profession: profile.profession,
+            category: profile.category, categoryLabel: categoryLabel(profile.category),
+            birthdate: profile.birthDateDisplay || (birth ? fmtDate(birth) : ""),
+            sunSign: zodiacSign(profile) || "",
+            birthPlace: profile.birthPlace || "",
+            died: profile.deathDateDisplay || (death ? fmtDate(death) : ""),
+            bio: profile.bio || "",
+            image: profile.image,
+          };
+        })}
       />
 
-      <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 md:p-10 shadow-sm relative">
-        <div className="space-y-3">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-400 text-xs font-semibold">
-            <MapPin className="w-3.5 h-3.5" />
-            <span>Country Archive</span>
-          </div>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white">
-            {isHongKong ? "Celebrities Born In Hong Kong, China" : `Famous People from ${current.country}`}
-          </h1>
-          {content ? (
-            content.intro.map((para, i) => (
-              <p key={i} className="text-sm sm:text-base text-slate-600 dark:text-slate-300 max-w-3xl">
-                {para}
-              </p>
-            ))
-          ) : (
-            <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 max-w-2xl">
-              {isHongKong
-                ? "Explore curated profiles of iconic celebrities, actors, martial artists, and cultural icons born in Hong Kong, China."
-                : `Explore curated profiles of prominent figures, leaders, athletes, and artists originating from or representing ${current.country}.`}
+
+      {/* SEO content kept below the ranked list */}
+      <section className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 md:p-8 shadow-sm space-y-3">
+        <h2 className="text-xl font-bold text-slate-900 dark:text-white">
+          About Famous People from {current.country}
+        </h2>
+        {content ? (
+          content.intro.map((para, i) => (
+            <p key={i} className="text-sm sm:text-base text-slate-600 dark:text-slate-300">
+              {para}
             </p>
-          )}
-          <div className="pt-2 flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
-            <Users className="w-4 h-4 text-slate-400" />
-            <span>
-              <strong className="text-slate-900 dark:text-white">{profiles.length}</strong> profiles documented
-            </span>
-          </div>
-        </div>
-      </div>
+          ))
+        ) : (
+          <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300">
+            {isHongKong
+              ? "Explore curated profiles of iconic celebrities, actors, martial artists, and cultural icons born in Hong Kong, China."
+              : `Explore curated profiles of prominent figures, leaders, athletes, and artists originating from or representing ${current.country}.`}
+          </p>
+        )}
+        <p className="text-xs text-slate-500 dark:text-slate-400">
+          <strong className="text-slate-900 dark:text-white">{profiles.length}</strong> profiles documented
+        </p>
+      </section>
 
       {/* Direct answers */}
       <section className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 md:p-8 shadow-sm space-y-3">
@@ -284,38 +344,6 @@ export default function CountryDetailPage({ params }: Props) {
         </nav>
       )}
 
-      <div className="bg-gradient-to-r from-indigo-50/70 via-white to-purple-50/70 dark:from-indigo-950/30 dark:via-slate-900 dark:to-purple-950/30 border border-indigo-100 dark:border-indigo-900/40 rounded-2xl p-4 sm:p-5 shadow-sm space-y-2">
-        <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
-          <span className="font-semibold text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
-            <Sparkles className="w-3.5 h-3.5 text-indigo-500" />
-            Search Personalities from {current.country} or Live Wikipedia
-          </span>
-          <span className="text-[11px] text-indigo-600 dark:text-indigo-400 font-medium hidden sm:inline">
-            Direct &amp; Live Wiki Dual Search
-          </span>
-        </div>
-        <SearchBar
-          placeholder={`Search ${current.country} figures or any personality worldwide (e.g. Marie Curie, Messi)...`}
-          size="large"
-        />
-      </div>
-
-      <RankedList
-        country={current.country}
-        items={ordered.map((profile) => {
-          const birth = parseDate(profile.birthDate);
-          const death = parseDate(profile.deathDate);
-          return {
-            slug: profile.slug, name: profile.name, profession: profile.profession,
-            category: profile.category,
-            birthLabel: birth ? `Born ${fmtDate(birth)}` : "",
-            birthPlace: profile.birthPlace || "",
-            ageLabel: birth ? (death ? `Died aged ${ageOn(birth, death)}` : `Age ${ageOn(birth, now)}`) : "",
-            image: profile.image,
-          };
-        })}
-      />
-
       {faqs.length > 0 && (
         <section className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 md:p-8 shadow-sm space-y-4">
           <h2 className="text-xl font-bold text-slate-900 dark:text-white">
@@ -329,6 +357,10 @@ export default function CountryDetailPage({ params }: Props) {
           ))}
         </section>
       )}
+
+      <Breadcrumbs
+        items={[{ label: "Countries", href: "/countries" }, { label: current.country }]}
+      />
     </div>
   );
 }
