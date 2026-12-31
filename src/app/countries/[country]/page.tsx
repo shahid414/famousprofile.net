@@ -273,6 +273,34 @@ export default function CountryDetailPage({ params }: Props) {
         </p>
       </section>
 
+      {/* External resources (only where curated for this country) */}
+      {content?.externalLinks && content.externalLinks.length > 0 && (
+        <section className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 md:p-8 shadow-sm space-y-3">
+          <h2 className="text-xl font-bold text-slate-900 dark:text-white">
+            External Resources
+          </h2>
+          <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300">
+            Authoritative outside sources for learning more about {current.country} and its
+            people. These links open in a new tab.
+          </p>
+          <ul className="text-sm sm:text-base space-y-2 list-disc pl-5">
+            {content.externalLinks.map((link) => (
+              <li key={link.href} className="text-slate-600 dark:text-slate-300">
+                <a
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-indigo-600 dark:text-indigo-400 font-semibold hover:underline"
+                >
+                  {link.label}
+                </a>{" "}
+                — {link.description}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       {/* Direct answers */}
       <section className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 md:p-8 shadow-sm space-y-3">
         <h2 className="text-xl font-bold text-slate-900 dark:text-white">
