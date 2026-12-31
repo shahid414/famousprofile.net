@@ -8,9 +8,10 @@ import { MapPin, Award, BookOpen, ArrowRight, CheckCircle2 } from "lucide-react"
 
 interface Props {
   profile: Profile;
+  showAge?: boolean;
 }
 
-export default function ProfileCard({ profile }: Props) {
+export default function ProfileCard({ profile, showAge }: Props) {
   const [imgError, setImgError] = useState(false);
   const isDeceased = Boolean(profile.deathDate);
 
@@ -22,6 +23,22 @@ export default function ProfileCard({ profile }: Props) {
       return `${birthYear} – ${deathYear}`;
     }
     return birthYear ? `b. ${birthYear}` : "";
+  };
+
+  const getAgeText = () => {
+    const m = (profile.birthDate || "").match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    if (!m) return "";
+    const birth = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3]));
+    let end = new Date();
+    if (profile.deathDate) {
+      const d = profile.deathDate.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+      if (!d) return "";
+      end = new Date(Date.UTC(+d[1], +d[2] - 1, +d[3]));
+    }
+    let age = end.getUTCFullYear() - birth.getUTCFullYear();
+    if (end.getUTCMonth() < birth.getUTCMonth() || (end.getUTCMonth() === birth.getUTCMonth() && end.getUTCDate() < birth.getUTCDate())) age--;
+    if (age < 0 || age > 130) return "";
+    return profile.deathDate ? `Died aged ${age}` : `Age ${age}`;
   };
 
   const getInitials = (fullName: string) => {
@@ -174,6 +191,12 @@ export default function ProfileCard({ profile }: Props) {
           <p className={`pb-card-meta line-clamp-1 ${currentTheme.text}`}>
             {profile.profession}
           </p>
+
+          {showAge && getAgeText() && (
+            <p className="text-xs font-semibold text-slate-500 dark:text-slate-400 mt-1">
+              {getAgeText()}{profile.birthPlace ? ` · ${profile.birthPlace}` : ""}
+            </p>
+          )}
 
           {/* Famous Name */}
           <h3 className="pb-card-name text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors line-clamp-1 mt-1">
