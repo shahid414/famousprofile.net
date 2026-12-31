@@ -728,6 +728,7 @@ html.dark [class~="dark:focus-within:border-indigo-400"]:focus-within {border-co
   color: #fff; margin: 0; overflow-wrap: anywhere;
 }
 .pb-profile-head h1 .pb-profile-section-word { color: #bd0a20; }
+.pb-profile-quick-answer { margin: 12px 0 0; font-size: 16px; line-height: 1.55; color: #e8e8e8; max-width: 760px; }
 .pb-profile-subtitle { margin: 8px 0 0; font-size: 15px; font-style: italic; color: #b8b8b8; }
 .pb-profile-subtitle .pb-profile-dot { color: #bd0a20; font-style: normal; padding: 0 6px; }
 .pb-profile-tabs {
