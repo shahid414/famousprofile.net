@@ -5,7 +5,7 @@ import { getAllCountries, getProfilesByCountry } from "@/lib/data";
 import { getCountryContent } from "@/lib/countryContent";
 import { Profile } from "@/types";
 import Breadcrumbs from "@/components/Breadcrumbs";
-import ProfileCard from "@/components/ProfileCard";
+import RankedList from "@/components/RankedList";
 import SearchBar from "@/components/SearchBar";
 import { MapPin, Users, Sparkles } from "lucide-react";
 
@@ -300,39 +300,21 @@ export default function CountryDetailPage({ params }: Props) {
         />
       </div>
 
-      {featured.length > 0 && (
-        <section className="space-y-4">
-          <h2 className="text-2xl font-bold text-slate-900 dark:text-white">
-            Featured Personalities from {current.country}
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-            {featured.map((profile) => (
-              <ProfileCard key={profile.slug} profile={profile} showAge />
-            ))}
-          </div>
-        </section>
-      )}
-
-      {groupList.map(([cat, list]) => (
-        <section key={cat} id={cat} className="space-y-4 scroll-mt-24">
-          <div className="flex items-baseline justify-between gap-3">
-            <h2 className="text-2xl font-bold text-slate-900 dark:text-white">
-              Famous {categoryLabel(cat)} from {current.country}
-            </h2>
-            <Link
-              href={`/category/${cat}`}
-              className="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline shrink-0"
-            >
-              All {categoryLabel(cat)}
-            </Link>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-            {list.map((profile) => (
-              <ProfileCard key={profile.slug} profile={profile} showAge />
-            ))}
-          </div>
-        </section>
-      ))}
+      <RankedList
+        country={current.country}
+        items={ordered.map((profile) => {
+          const birth = parseDate(profile.birthDate);
+          const death = parseDate(profile.deathDate);
+          return {
+            slug: profile.slug, name: profile.name, profession: profile.profession,
+            category: profile.category,
+            birthLabel: birth ? `Born ${fmtDate(birth)}` : "",
+            birthPlace: profile.birthPlace || "",
+            ageLabel: birth ? (death ? `Died aged ${ageOn(birth, death)}` : `Age ${ageOn(birth, now)}`) : "",
+            image: profile.image,
+          };
+        })}
+      />
 
       {faqs.length > 0 && (
         <section className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 md:p-8 shadow-sm space-y-4">
