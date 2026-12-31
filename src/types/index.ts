@@ -24,6 +24,8 @@ export interface Profile {
   languages: string[];
   nickname: string;
   bio: string;
+  earlyLife?: string;
+  career?: string;
   famousWorks: FamousWork[];
   awards: string[];
   faq: FAQItem[];
