@@ -2222,5 +2222,61 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/en/d/d6/Roberto_Caldeyro-Barcia_and_his_machine.jpg",
     "imageCredit": "Wikipedia"
+  },
+  {
+    "awards": [
+      "First certified Indian female doctor of Western medicine"
+    ],
+    "bio": "Anandibai Gopalrao Joshi was the first certified Indian female doctor of Western medicine. Born Yamuna in Kalyan in 1865, she was married at nine and renamed Anandi, as was customary. After losing her infant child, she resolved to study medicine so Indian women could receive care from women doctors. In 1883 she sailed to the United States and studied at the Woman's Medical College of Pennsylvania in Philadelphia, graduating as a Doctor of Medicine in March 1886. She was appointed to lead the women's ward at Albert Edward Hospital in Kolhapur, but tuberculosis cut her life short before she could begin practice.",
+    "birthDate": "1865-03-31",
+    "birthPlace": "Kalyan, Bombay Presidency, British India",
+    "career": "Supported by her husband, Anandibai travelled to the United States in 1883 and enrolled at the Woman's Medical College of Pennsylvania. She completed her medical degree in 1886, writing her thesis on obstetrics among the Aryan Hindus. She was then appointed lady doctor in charge of the women's ward at the Albert Edward Hospital in Kolhapur. Ill with tuberculosis, she returned to India in November 1886 and died in Poona on 26 February 1887, aged twenty-one.",
+    "category": "doctors",
+    "country": "India",
+    "deathDate": "1887-02-26",
+    "earlyLife": "Anandibai was born Yamuna Joshi on 31 March 1865 in Kalyan, the fifth of nine children in a Marathi Chitpavan Brahmin family. She was married at the age of nine to Gopalrao Joshi, a postal clerk about twenty years older, and renamed Anandi after marriage. She became a mother at fourteen, but her baby lived only ten days, an experience that strengthened her determination to become a doctor.",
+    "famousWorks": [
+      {
+        "title": "Doctor of Medicine degree, Woman's Medical College of Pennsylvania",
+        "year": 1886
+      },
+      {
+        "title": "Thesis on obstetrics among the Aryan Hindus",
+        "year": 1886
+      }
+    ],
+    "faq": [
+      {
+        "q": "Why is Anandibai Joshi famous?",
+        "a": "She was the first certified Indian female doctor of Western medicine, earning her MD in the United States in 1886."
+      },
+      {
+        "q": "Where did Anandibai Joshi study medicine?",
+        "a": "She studied at the Woman's Medical College of Pennsylvania in Philadelphia."
+      },
+      {
+        "q": "How old was Anandibai Joshi when she died?",
+        "a": "She died of tuberculosis on 26 February 1887, aged twenty-one."
+      }
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Anandibai_joshi.jpg/500px-Anandibai_joshi.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "industry": "Medicine",
+    "languages": [
+      "Marathi",
+      "English"
+    ],
+    "name": "Anandibai Joshi",
+    "nickname": "",
+    "profession": "Physician",
+    "related": [
+      "birbal-sahni",
+      "tessy-thomas",
+      "cyrus-poonawalla"
+    ],
+    "slug": "anandibai-joshi",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anandi_Gopal_Joshi"
+    ]
   }
 ]

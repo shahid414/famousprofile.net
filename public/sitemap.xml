@@ -556,6 +556,66 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://famousprofile-net.vercel.app/people/dev-anand</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/guru-dutt</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/waheeda-rehman</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/rekha</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/sridevi</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/kamal-haasan</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/mohanlal</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/mammootty</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/irrfan-khan</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/nawazuddin-siddiqui</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/vidya-balan</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/kangana-ranaut</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://famousprofile-net.vercel.app/people/zaha-hadid</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -736,6 +796,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://famousprofile-net.vercel.app/people/abhinav-bindra</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/leander-paes</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://famousprofile-net.vercel.app/people/muhammad-ali</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -832,6 +902,21 @@
   </url>
   <url>
     <loc>https://famousprofile-net.vercel.app/people/satya-nadella</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/verghese-kurien</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/cyrus-poonawalla</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/shiv-nadar</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1031,6 +1116,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://famousprofile-net.vercel.app/people/smriti-mandhana</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://famousprofile-net.vercel.app/people/christopher-nolan</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1137,6 +1227,31 @@
   </url>
   <url>
     <loc>https://famousprofile-net.vercel.app/people/mani-ratnam</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/shyam-benegal</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/ritwik-ghatak</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/mrinal-sen</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/anurag-kashyap</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/zoya-akhtar</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1302,6 +1417,11 @@
   </url>
   <url>
     <loc>https://famousprofile-net.vercel.app/people/roberto-caldeyro-barcia</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/anandibai-joshi</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1986,6 +2106,41 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://famousprofile-net.vercel.app/people/dadabhai-naoroji</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/gopal-krishna-gokhale</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/bal-gangadhar-tilak</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/lala-lajpat-rai</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/bipin-chandra-pal</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/c-rajagopalachari</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/p-v-narasimha-rao</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://famousprofile-net.vercel.app/people/albert-einstein</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -2227,6 +2382,26 @@
   </url>
   <url>
     <loc>https://famousprofile-net.vercel.app/people/cnr-rao</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/birbal-sahni</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/tessy-thomas</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/k-sivan</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/manjul-bhargava</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2551,6 +2726,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://famousprofile-net.vercel.app/people/ilaiyaraaja</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/hariharan</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/udit-narayan</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/alka-yagnik</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/bhimsen-joshi</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://famousprofile-net.vercel.app/people/khaby-lame</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -2822,6 +3022,36 @@
   </url>
   <url>
     <loc>https://famousprofile-net.vercel.app/people/mf-husain</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/girish-karnad</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/ismat-chughtai</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/kamaladevi-chattopadhyay</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/mahadevi-verma</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/khushwant-singh</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://famousprofile-net.vercel.app/people/kamala-das</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

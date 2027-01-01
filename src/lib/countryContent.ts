@@ -76,19 +76,13 @@ export const countryContent: Record<string, CountryContent> = {
   },
   india: {
     intro: [
-      "India has produced personalities who shaped world history, science, cinema, music, sport and business — from Mahatma Gandhi and B. R. Ambedkar to Srinivasa Ramanujan, Rabindranath Tagore, Sachin Tendulkar and Shah Rukh Khan. This page brings together 104 famous personalities of India documented on ProfileBook, each with biography, birthplace, career highlights, awards and frequently asked questions.",
+      "India has produced personalities who shaped world history, science, cinema, music, sport and business — from Mahatma Gandhi and B. R. Ambedkar to Srinivasa Ramanujan, Rabindranath Tagore, Sachin Tendulkar and Shah Rukh Khan. This page brings together 150 famous personalities of India documented on ProfileBook, each with biography, birthplace, career highlights, awards and frequently asked questions.",
       "The list mixes historical figures such as Jawaharlal Nehru, Rani Lakshmibai, C. V. Raman and A. P. J. Abdul Kalam with modern names from film, cricket and technology. Ages and birthdays are calculated from the birth dates recorded in each profile; deceased personalities are shown with their birth and death years.",
     ],
     aboutSubheading: "Famous Personalities of India by Profession",
     quickAnswers: [
       "Looking for a famous person from India? Start with the featured profiles in the ranked list above — Mahatma Gandhi, Sachin Tendulkar, Shah Rukh Khan and A. P. J. Abdul Kalam — then browse the full list by profession using the chips above the list.",
     ],
-    topQuickAnswer: {
-      q: "Who is the most famous person from India?",
-      a: "There is no single official ranking, because fame depends on the field and the measure used. Mahatma Gandhi is the most widely known Indian in world history for leading India's nonviolent independence movement. Among living Indians, Sachin Tendulkar in cricket and Shah Rukh Khan in cinema are among the most recognised names worldwide, while Narendra Modi is India's prime minister. This page lists Gandhi first as an editorial selection, not as the result of a measured popularity contest.",
-    },
-    rankingNote:
-      "This is an editorial list, not a measured popularity ranking. The first four profiles — Mahatma Gandhi, Sachin Tendulkar, Shah Rukh Khan and A. P. J. Abdul Kalam — are featured to represent history, sport, cinema and science. The remaining profiles follow in the order they are documented in ProfileBook's category files, so a lower number does not prove greater fame. Inclusion is based on documented notability and verified profile information. Visitor votes are saved on each visitor's own device only and do not change this order for anyone else.",
     faqs: [
       {
         q: "Who is the most famous person from India?",
