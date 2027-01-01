@@ -3444,7 +3444,7 @@
       "Spanish"
     ],
     "nickname": "",
-    "bio": "Ricardo Alberto Darín is an Argentine actor, film director and film producer, considered one of the best and most prolific actors of Argentine cinema. He starred in Nine Queens, The Secret in Their Eyes, which won the Academy Award for Best Foreign Language Film, Wild Tales and Argentina, 1985. He began acting as a child and has worked across theatre, television and film for over five decades.",
+    "bio": "Ricardo Darín is an Argentine actor widely regarded as one of the finest screen performers in Spanish-language cinema. Born in Buenos Aires in 1957, he moved from popular television and theatre into leading film roles that brought Argentine stories to audiences around the world. He is best known internationally for Nine Queens, The Secret in Their Eyes, Wild Tales and Argentina, 1985. The Secret in Their Eyes won the Academy Award for Best Foreign Language Film, while Argentina, 1985 was nominated in the corresponding international category. Darín is admired for natural, understated performances that mix humour, melancholy and moral tension without showy effects. He remains a leading figure in Argentine theatre and cinema today.",
     "famousWorks": [
       {
         "year": 2000,
@@ -3488,7 +3488,9 @@
       "https://en.wikipedia.org/wiki/Ricardo_Darín"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/28/Alejandra_Dar%C3%ADn_y_Ricardo_Dar%C3%ADn_%28cropped%29.jpg",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Darín was born on 16 January 1957 in Buenos Aires to actors Ricardo Darín and Renée Roxana, so performance was part of family life from childhood. He began acting as a child and appeared on Argentine television while still young. As a teenager he worked in popular series and theatre, learning timing and character work in front of live and studio audiences before adult film fame arrived.",
+    "career": "After years as a familiar television and stage actor, Darín reached a wider audience with Nine Queens in 2000, playing a small-time con man in a twist-filled crime story. Son of the Bride, The Aura, The Secret in Their Eyes and Wild Tales confirmed his range across drama, thriller and comedy. He later played prosecutor Julio Strassera in Argentina, 1985, about the trial of former military rulers, earning renewed international praise. He has also worked in Spanish productions and on stage, including directing and acting in theatre."
   },
   {
     "slug": "javier-bardem",
@@ -6386,5 +6388,368 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Kangana_Ranaut"
     ]
+  },
+  {
+    "slug": "norma-aleandro",
+    "name": "Norma Aleandro",
+    "category": "actors",
+    "profession": "Actress",
+    "industry": "Film and television",
+    "country": "Argentina",
+    "birthDate": "1936-05-02",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Norma Aleandro is an Argentine actress considered one of the most celebrated and prolific performers in her country's history. Born into an acting family, she worked on stage and screen from the 1950s, endured exile during the military dictatorship, and returned to international acclaim with The Official Story in 1985, winning the Cannes Award for Best Actress. An Academy Award nomination followed for Gaby: A True Story, and she later starred in Son of the Bride, Autumn Sun and Cama adentro. A cultural icon in Argentina, she has also written for film, performed major stage roles and won the Diamond Konex Award. She remains a revered reference point for Argentine stage and screen acting across generations.",
+    "earlyLife": "Aleandro was born in Buenos Aires on 2 May 1936, the daughter of actors Pedro Aleandro and María Luisa Robledo and sister of actress María Vaner. Growing up in a theatrical household, she began a career that would span stage, film and television from 1952 onward. During the late 1970s her progressive views led to exile in Uruguay and then Spain under the military dictatorship, and she returned only after the junta fell in 1983.",
+    "career": "Her breakout came in 1985 with The Official Story, which won the Academy Award for Best Foreign Language Film and brought her the Cannes Best Actress prize. She earned Oscar and Golden Globe nominations for Gaby: A True Story, appeared in Cousins, and co-starred five times with Héctor Alterio, including Son of the Bride. Stage successes included Master Class and August: Osage County, and she won six Martín Fierro Awards. Argentina's Konex Foundation gave her its Diamond Award in 2001.",
+    "famousWorks": [
+      {
+        "title": "The Truce",
+        "year": 1974
+      },
+      {
+        "title": "The Official Story",
+        "year": 1985
+      },
+      {
+        "title": "Gaby: A True Story",
+        "year": 1987
+      },
+      {
+        "title": "Son of the Bride",
+        "year": 2001
+      }
+    ],
+    "awards": [
+      "Cannes Award for Best Actress for The Official Story (1985)",
+      "David di Donatello for Best Foreign Actress (1987)",
+      "Diamond Konex Award (2001)"
+    ],
+    "faq": [
+      {
+        "q": "What is Norma Aleandro's most famous film?",
+        "a": "The Official Story from 1985 won her the Cannes Award for Best Actress and won the Academy Award for Best Foreign Language Film."
+      },
+      {
+        "q": "Was Norma Aleandro nominated for an Oscar?",
+        "a": "Yes, she was nominated for Best Supporting Actress for Gaby: A True Story in 1987."
+      },
+      {
+        "q": "When was Norma Aleandro born?",
+        "a": "She was born on 2 May 1936 in Buenos Aires, Argentina."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Norma_Aleandro"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Norma_Aleandro_-_Festival_Internacional_de_Cine_de_Mar_del_Plata_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia"
+  },
+  {
+    "slug": "hector-alterio",
+    "name": "Héctor Alterio",
+    "category": "actors",
+    "profession": "Actor",
+    "industry": "Film and television",
+    "country": "Argentina",
+    "birthDate": "1929-09-21",
+    "deathDate": "2025-12-13",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Héctor Alterio was an Argentine theatre, film and television actor well known in both Argentina and Spain. He co-founded the Nuevo Teatro company in 1950, helped change the Argentine theatrical scene, and appeared in landmark films including The Truce, Camila, The Official Story and Son of the Bride. Threatened by the Argentine Anticommunist Alliance while in Spain in 1975, he remained in exile and built a second career in Spanish cinema, winning Best Actor at San Sebastián for To an Unknown God. He received an Honorary Goya Award in 2004 and acted into his nineties, dying in Madrid in 2025 aged ninety-six. His performances remain central to the shared film heritage of Argentina and Spain.",
+    "earlyLife": "Héctor Benjamín Alterio Onorato was born in Chacarita, Buenos Aires, on 21 September 1929, to parents from Carpinone, Italy. He made his acting debut in 1948 in the stage play Cómo suicidarse en primavera. After finishing drama school he created the Nuevo Teatro company in 1950, where he worked until 1968 and helped transform Argentine theatre during the 1960s before moving into cinema.",
+    "career": "Alterio's screen debut came in Todo sol es amargo in 1965, followed by major 1970s films such as La Patagonia rebelde. Exiled in Spain from 1975, he won festival prizes for To an Unknown God and The Nest. After democracy returned, he worked in both countries, appearing in five Academy Award-nominated foreign-language films, and received the Honorary Goya in 2004. His final screen appearance was in the 2025 series Su majestad. Spain honoured his lifetime's work with an Honorary Goya Award in 2004.",
+    "famousWorks": [
+      {
+        "title": "The Truce",
+        "year": 1974
+      },
+      {
+        "title": "Camila",
+        "year": 1984
+      },
+      {
+        "title": "The Official Story",
+        "year": 1985
+      },
+      {
+        "title": "Son of the Bride",
+        "year": 2001
+      }
+    ],
+    "awards": [
+      "Silver Condor for Best Supporting Actor (1973)",
+      "San Sebastián Best Actor for To an Unknown God (1977)",
+      "Honorary Goya Award (2004)"
+    ],
+    "faq": [
+      {
+        "q": "Why did Héctor Alterio live in Spain?",
+        "a": "He received death threats in 1975 and remained in exile in Spain, where he also obtained citizenship."
+      },
+      {
+        "q": "Which Oscar-nominated films was Héctor Alterio in?",
+        "a": "He appeared in five, including The Truce, Camila, The Official Story and Son of the Bride."
+      },
+      {
+        "q": "When did Héctor Alterio die?",
+        "a": "He died in Madrid on 13 December 2025, aged ninety-six."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/H%C3%A9ctor_Alterio"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/H%C3%A9ctor_Alterio_2023.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia"
+  },
+  {
+    "slug": "cecilia-roth",
+    "name": "Cecilia Roth",
+    "category": "actors",
+    "profession": "Actress",
+    "industry": "Film and television",
+    "country": "Argentina",
+    "birthDate": "1956-08-08",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Cecilia Roth is an Argentine actress celebrated in both Argentina and Spain, winner of two Goya Awards and a European Film Award. She fled the military dictatorship for Spain in 1976 and became closely associated with director Pedro Almodóvar, appearing in Pepi, Luci, Bom, Labyrinth of Passion, All About My Mother and Pain and Glory. Her performances in Martín (Hache) and All About My Mother both won Goya Awards for Best Actress. Known as an Almodóvar girl and, in the 1990s, as the muse of Fito Páez, she has also worked extensively in television and theatre in both countries over five decades. She continues to work across film, television and theatre in Argentina and Spain.",
+    "earlyLife": "Cecilia Edith Rotenberg Gutkin was born on 8 August 1956 in Buenos Aires. Her father, Abrasha Rotenberg, of Ukrainian Jewish origin, moved to Buenos Aires in the 1930s and worked as a writer, editor and journalist. Her mother, singer Dina Gutkin, known as Dina Rot, was born in Mendoza. Her brother Ariel Rot became a musician with the Spanish-Argentine group Los Rodríguez and lives in Spain.",
+    "career": "Roth began acting in Argentina before fleeing the dictatorship to Spain in 1976. Early Spanish successes included Las verdes praderas, Arrebato and Almodóvar's Labyrinth of Passion. She won Goya Awards for Best Actress for Martín (Hache) and All About My Mother, a European Film Award, and later appeared in Pain and Glory and the 2020 film Alice. Television roles include Epitafios and Tratame bien, alongside stage work in Argentina and Spain. Spain awarded her the Gold Medal of Merit in the Fine Arts in 2009.",
+    "famousWorks": [
+      {
+        "title": "Pepi, Luci, Bom",
+        "year": 1980
+      },
+      {
+        "title": "Martín (Hache)",
+        "year": 1997
+      },
+      {
+        "title": "All About My Mother",
+        "year": 1999
+      },
+      {
+        "title": "Pain and Glory",
+        "year": 2019
+      }
+    ],
+    "awards": [
+      "Goya Award for Best Actress (1998)",
+      "European Film Award (1999)",
+      "Goya Award for Best Actress (2000)",
+      "Gold Medal of Merit in the Fine Arts (2009)"
+    ],
+    "faq": [
+      {
+        "q": "Why is Cecilia Roth called an Almodóvar girl?",
+        "a": "She acted in several Pedro Almodóvar films, including Pepi, Luci, Bom and All About My Mother."
+      },
+      {
+        "q": "How many Goya Awards has Cecilia Roth won?",
+        "a": "She has won two Goya Awards for Best Actress, for Martín (Hache) and All About My Mother."
+      },
+      {
+        "q": "Why did Cecilia Roth move to Spain?",
+        "a": "She fled Argentina's military dictatorship in 1976 and built her career in Spanish film."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cecilia_Roth"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Cecilia_Roth_2014_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia"
+  },
+  {
+    "slug": "guillermo-francella",
+    "name": "Guillermo Francella",
+    "category": "actors",
+    "profession": "Actor and comedian",
+    "industry": "Film and television",
+    "country": "Argentina",
+    "birthDate": "1955-02-14",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Guillermo Francella is an Argentine actor and comedian regarded as one of the most influential and popular performers in his country. A television leading man for decades, he starred in hit comedies including La familia Benvenuto, Poné a Francella and Casados con hijos, where his Pepe Argento became a national favourite. In film he moved between broad comedy, such as Los extermineitors, and acclaimed dramatic roles in The Secret in Their Eyes and The Clan. His timing, expressive face and ability to shift from humour to menace have kept him at the centre of Argentine entertainment since the 1980s, with major television and film awards. He remains one of the most recognisable faces in Argentine film and television today.",
+    "earlyLife": "Guillermo Héctor Francella was born on 14 February 1955 in Buenos Aires, the second son of bank employee and weightlifting coach Ricardo Héctor Francella and Adelina Redondo. He spent his first two years in Villa del Parque, then grew up in Béccar, next door to his paternal grandparents; his grandfather was an Italian immigrant from Calabria. He finished school in San Isidro in 1972 and studied journalism before turning to acting.",
+    "career": "Francella debuted on television in 1980 and in film in 1985, breaking through with De carne somos and the Los extermineitors comedies. Poné a Francella and Casados con hijos made him a television institution, winning Martín Fierro Awards. He then earned critical acclaim as the troubled Sandoval in The Secret in Their Eyes in 2009 and as crime patriarch Arquímedes Puccio in The Clan in 2015, winning the Silver Condor for Best Supporting Actor. The Konex Foundation named him best television actor of the decade in 2011.",
+    "famousWorks": [
+      {
+        "title": "Los extermineitors",
+        "year": 1989
+      },
+      {
+        "title": "Casados con hijos",
+        "year": 2005
+      },
+      {
+        "title": "The Secret in Their Eyes",
+        "year": 2009
+      },
+      {
+        "title": "The Clan",
+        "year": 2015
+      }
+    ],
+    "awards": [
+      "Martín Fierro Award for Best Actor in Comedy for Casados con hijos (2005)",
+      "Silver Condor Award for Best Supporting Actor for The Secret in Their Eyes (2010)",
+      "Platinum Konex Award for Best Television Actor of the Decade (2011)"
+    ],
+    "faq": [
+      {
+        "q": "What is Guillermo Francella's most famous TV role?",
+        "a": "He played José Pepe Argento in Casados con hijos from 2005 to 2006."
+      },
+      {
+        "q": "Which dramatic films is Guillermo Francella known for?",
+        "a": "He won acclaim for The Secret in Their Eyes in 2009 and The Clan in 2015."
+      },
+      {
+        "q": "When was Guillermo Francella born?",
+        "a": "He was born on 14 February 1955 in Buenos Aires, Argentina."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guillermo_Francella"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/Malaga_Film_Festival_2025_-_Guillermo_Francella_01.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia"
+  },
+  {
+    "slug": "tita-merello",
+    "name": "Tita Merello",
+    "category": "actors",
+    "profession": "Actress, tango singer and dancer",
+    "industry": "Film and tango music",
+    "country": "Argentina",
+    "birthDate": "1904-10-11",
+    "deathDate": "2002-12-24",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Tita",
+    "bio": "Tita Merello was an Argentine film actress, tango dancer and singer of the Golden Age of Argentine cinema. Rising from a childhood of extreme poverty, she became one of the defining female voices of tango in the 1920s, remembered for songs such as Se dice de mí and La milonga y yo. She debuted in Argentina's first sound film, ¡Tango!, in 1933 and went on to film more than thirty movies, including La fuga, Arrabalera and Los isleros, widely considered her finest performance. Honoured as a Citizen of Buenos Aires, she remained a beloved popular figure until her death in 2002, aged ninety-eight. Her voice, humour and screen presence remain beloved symbols of Buenos Aires popular culture.",
+    "earlyLife": "Laura Ana Merello was born on 11 October 1904 in a tenement in San Telmo, Buenos Aires, to coachman Santiago Merello and ironer Ana Gianelli. Her father died of tuberculosis before she was one, and poverty marked her childhood: she was sent to an orphan asylum at five, worked unpaid as a maid in Montevideo, and laboured on a farm near Magdalena. She never attended school and learned to read only as a teenager.",
+    "career": "Merello began in Buenos Aires revue theatre, earning popularity with the tango Titina, and debuted in the first Argentine sound film, ¡Tango!, in 1933. She established herself as a dramatic actress in La fuga, won an Ariel Award in Mexico for Cinco rostros de mujer, and reached her peak in the 1950s with Arrabalera, Los isleros and Guacho. She retired from film in 1985 after six decades in entertainment. Konex diplomas recognised her both as a dramatic actress and a tango singer.",
+    "famousWorks": [
+      {
+        "title": "¡Tango!",
+        "year": 1933
+      },
+      {
+        "title": "La fuga",
+        "year": 1937
+      },
+      {
+        "title": "Arrabalera",
+        "year": 1950
+      },
+      {
+        "title": "Los isleros",
+        "year": 1951
+      }
+    ],
+    "awards": [
+      "Ariel Award for Best Supporting Actress (1948)",
+      "Silver Condor Award for Best Actress for Arrabalera (1951)",
+      "Silver Condor Award for Best Actress for Guacho (1955)"
+    ],
+    "faq": [
+      {
+        "q": "What songs is Tita Merello remembered for?",
+        "a": "She is primarily remembered for the tangos Se dice de mí and La milonga y yo."
+      },
+      {
+        "q": "What was Tita Merello's first sound film?",
+        "a": "She debuted in ¡Tango! in 1933, the first sound movie produced in Argentina."
+      },
+      {
+        "q": "When did Tita Merello die?",
+        "a": "She died on 24 December 2002 in Buenos Aires, aged ninety-eight."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tita_Merello"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Tita_Merello.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia"
+  },
+  {
+    "slug": "libertad-lamarque",
+    "name": "Libertad Lamarque",
+    "category": "actors",
+    "profession": "Actress and tango singer",
+    "industry": "Film and tango music",
+    "country": "Argentina",
+    "birthDate": "1908-11-24",
+    "deathDate": "2000-12-12",
+    "birthPlace": "Rosario, Santa Fe, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "La Novia de América",
+    "bio": "Libertad Lamarque was an Argentine actress and tango singer who became one of the most iconic stars of the Golden Age of cinema in Argentina and Mexico. Known across Latin America as La Novia de América, the Girlfriend of America, she was crowned Queen of Tango in 1930 and starred in Argentina's first sound film, ¡Tango!. Her light soprano voice and romantic screen persona carried her through sixty-five films, six telenovelas and more than eight hundred recorded songs. After moving to Mexico in the 1940s she remained adored by audiences there for decades, working almost until her death in Mexico City in 2000. Her recordings and films still introduce new audiences to the tango era's romantic style.",
+    "earlyLife": "Libertad Lamarque Bouza was born on 24 November 1908 in Rosario, Santa Fe, to Gaudencio Lamarque, a Uruguayan of French descent, and Josefa Bouza, of Spanish origin. She was named Libertad, meaning liberty, because her anarchist father was imprisoned and pleading for release when she was born. At seven she won first prize in a stage competition and toured nearby cities with a group of street singers.",
+    "career": "In 1923 Lamarque took her first professional stage role, and the family moved to Buenos Aires, where she sang on radio and recorded for Victor Records from 1926. Winning a Teatro Colón tango competition in 1930 earned her the Queen of Tango title. Films such as Ayúdame a vivir and Madreselva followed, and after relocating to Mexico she became a leading star of Mexican cinema, later sharing a Critic's Choice Award with María Félix in 1980. In 1980 she shared a Critic's Choice Award with Mexican star María Félix.",
+    "famousWorks": [
+      {
+        "title": "¡Tango!",
+        "year": 1933
+      },
+      {
+        "title": "Ayúdame a vivir",
+        "year": 1936
+      },
+      {
+        "title": "Madreselva",
+        "year": 1938
+      },
+      {
+        "title": "La cabalgata del circo",
+        "year": 1945
+      }
+    ],
+    "awards": [
+      "First prize, Teatro Colón tango competition (1930)",
+      "Critic's Choice Award shared with María Félix (1980)"
+    ],
+    "faq": [
+      {
+        "q": "Why was Libertad Lamarque called La Novia de América?",
+        "a": "The nickname, meaning the Girlfriend of America, reflected her fame throughout Latin America."
+      },
+      {
+        "q": "How many films did Libertad Lamarque make?",
+        "a": "She appeared in sixty-five films, filmed mainly in Argentina and Mexico, and recorded over eight hundred songs."
+      },
+      {
+        "q": "Where did Libertad Lamarque die?",
+        "a": "She died in Mexico City on 12 December 2000."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Libertad_Lamarque"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/LibertadLamarque.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia"
   }
 ]

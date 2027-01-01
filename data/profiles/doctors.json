@@ -1243,7 +1243,7 @@
       "English"
     ],
     "nickname": "Father of Coronary Bypass Surgery",
-    "bio": "Dr. René Gerónimo Favaloro was an Argentine cardiac surgeon celebrated as a legendary figure in modern cardiovascular medicine for pioneering coronary artery bypass graft (CABG) surgery. While practicing at the Cleveland Clinic in May 1967, he used the patient's own saphenous vein to reconstruct and bypass a severely obstructed right coronary artery, establishing a standardized surgical protocol that has saved tens of millions of heart patients globally. Favaloro subsequently returned to Argentina to establish the non-profit Favaloro Foundation in Buenos Aires to provide cutting-edge cardiology to all patients regardless of economic background. He was widely revered throughout Latin America for his ethical integrity and humanitarian devotion.",
+    "bio": "René Favaloro was an Argentine cardiac surgeon whose work transformed the treatment of coronary heart disease. Born in La Plata in 1923, he trained as a doctor and spent years serving a rural community before specialising in cardiovascular surgery. At the Cleveland Clinic in the United States, he developed and popularised coronary artery bypass grafting, using a vein graft to carry blood around a blocked coronary artery. Returning to Argentina, he founded the Favaloro Foundation and a university hospital in Buenos Aires. His name remains linked worldwide with modern heart bypass surgery. Every year, doctors and patients in Argentina remember him as both a scientific pioneer and a public-spirited physician devoted to accessible, humane care.",
     "famousWorks": [
       {
         "year": 1967,
@@ -1293,7 +1293,9 @@
       "https://www.fundacionfavaloro.org"
     ],
     "image": "/avatars/rene-favaloro.jpg",
-    "imageCredit": "Wikimedia Commons / René Favaloro"
+    "imageCredit": "Wikimedia Commons / René Favaloro",
+    "earlyLife": "Favaloro was born on 12 July 1923 in La Plata and studied medicine at the National University of La Plata, graduating in 1949. Instead of staying in the city, he worked for about a decade as a country doctor in Jacinto Aráuz, in La Pampa province. That experience, treating poor patients with limited resources, shaped his lifelong belief that advanced medicine should also serve ordinary people.",
+    "career": "In the early 1960s Favaloro trained in cardiovascular surgery at the Cleveland Clinic, where in 1967 he performed pioneering coronary bypass operations using the saphenous vein. The technique spread rapidly because it offered relief and longer life to many patients with severe coronary disease. Back in Argentina he built the Favaloro Foundation, opened its hospital in 1992, and promoted research, teaching and prevention. He died in Buenos Aires in 2000, leaving a major medical institution behind. His foundation continues that combined mission of care, research and education."
   },
   {
     "slug": "charles-drew",

@@ -692,7 +692,7 @@
       "Spanish"
     ],
     "nickname": "El Maestro",
-    "bio": "Juan Manuel Fangio was an Argentine racing driver who competed in Formula One from 1950 to 1958. Nicknamed 'El Maestro', he won five Formula One World Drivers' Championships, a record that stood for decades. He won championships with four different teams, Alfa Romeo, Ferrari, Mercedes-Benz and Maserati, and remains one of the most successful drivers in the sport's history.",
+    "bio": "Juan Manuel Fangio was an Argentine racing driver who became the dominant figure of Formula One in its first decade. Born in Balcarce in 1911, he rose from working as a mechanic and racing on South American roads to winning five Formula One World Championships. His titles came in 1951, 1954, 1955, 1956 and 1957, a record that stood for decades. Fangio won 24 Grands Prix for teams including Alfa Romeo, Mercedes-Benz, Ferrari and Maserati. Calm, precise and mechanically sympathetic, he is still ranked among the greatest drivers in motorsport history. His Fangio Museum in Balcarce preserves his cars and trophies and keeps his story central to Argentine sporting memory for new generations of racing fans.",
     "famousWorks": [
       {
         "year": 1951,
@@ -729,7 +729,9 @@
       "https://en.wikipedia.org/wiki/Juan_Manuel_Fangio"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Fangio_in_1955_%28cropped%29.jpg",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Fangio was born on 24 June 1911 in Balcarce, in Buenos Aires Province, to Italian immigrant parents. He left school early and worked as a mechanic, opening his own workshop as a young man. Racing in Argentina in the 1930s, often in cars he prepared himself, taught him endurance, judgement and how machinery behaves under stress, skills that later defined his Grand Prix career.",
+    "career": "Fangio reached Europe after the Second World War and won his first Formula One title with Alfa Romeo in 1951, at the age of forty. After a serious crash in 1952, he returned to win consecutive championships with Mercedes-Benz, Ferrari and Maserati. His final title in 1957 included a celebrated comeback victory at the Nürburgring. He retired in 1958, later became a Mercedes-Benz ambassador in Argentina, and died in Buenos Aires in 1995. Argentina later honoured him as a national sporting hero and statesman of motor racing."
   },
   {
     "slug": "carlos-alcaraz",
@@ -1767,5 +1769,452 @@
       "https://en.wikipedia.org/wiki/Leander_Paes",
       "https://www.britannica.com/print/article/1441499"
     ]
+  },
+  {
+    "slug": "gabriela-sabatini",
+    "name": "Gabriela Sabatini",
+    "category": "athletes",
+    "profession": "Former Professional Tennis Player",
+    "industry": "Tennis",
+    "country": "Argentina",
+    "birthDate": "1970-05-16",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Gaby",
+    "bio": "Gabriela Sabatini is an Argentine former tennis player who became one of the sport's leading stars from the mid-1980s to the mid-1990s. Known for her heavy topspin, elegant one-handed backhand and calm competitiveness, she reached world No. 3 in singles and doubles. Sabatini won twenty-seven WTA singles titles, including the 1990 US Open, plus the Tour Finals in 1988 and 1994. She earned Olympic silver at Seoul in 1988 and won the Wimbledon doubles title that year with Steffi Graf. After retiring in 1996, she remained an Argentine sporting icon and was inducted into the International Tennis Hall of Fame. That record, centred on winning the 1990 US Open and reaching world No. 3, still defines this Argentine career.",
+    "earlyLife": "Sabatini was born in Buenos Aires in 1970 and took up tennis as a child, quickly standing out in junior competition. By her mid-teens she was playing professional events and representing Argentina, drawing attention for her powerful topspin game. That early development took place in a country with passionate sporting traditions, where success abroad carried national significance and young athletes often had to travel far from home to find stronger competition and professional support.",
+    "career": "She broke into the elite in the 1980s, won Olympic silver and Wimbledon doubles in 1988, then captured the 1990 US Open singles crown. Fourteen doubles titles and twenty-seven singles titles preceded her retirement in 1996 and Hall of Fame induction. Key milestones include Wimbledon women's doubles title (1988), US Open women's singles title (1990), WTA Tour Finals titles (1988). Recognition associated with this record includes International Tennis Hall of Fame (2006), Olympic silver medal, Seoul (1988), Philippe Chatrier Award, reflecting influence across Argentina and abroad.",
+    "famousWorks": [
+      {
+        "title": "Wimbledon women's doubles title",
+        "year": 1988
+      },
+      {
+        "title": "US Open women's singles title",
+        "year": 1990
+      },
+      {
+        "title": "WTA Tour Finals titles",
+        "year": 1988
+      }
+    ],
+    "awards": [
+      "International Tennis Hall of Fame (2006)",
+      "Olympic silver medal, Seoul (1988)",
+      "Philippe Chatrier Award"
+    ],
+    "faq": [
+      {
+        "q": "When and where was Gabriela Sabatini born?",
+        "a": "Gabriela Sabatini was born on 1970-05-16 in Buenos Aires, Argentina."
+      },
+      {
+        "q": "What is Gabriela Sabatini best known for?",
+        "a": "Gabriela Sabatini is best known for winning the 1990 US Open and reaching world No. 3."
+      },
+      {
+        "q": "What are Gabriela Sabatini's most notable achievements?",
+        "a": "Notable achievements include International Tennis Hall of Fame (2006), Olympic silver medal, Seoul (1988), Philippe Chatrier Award."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gabriela_Sabatini"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Gabriela_Sabatini_US_Embassy_in_Argentina_cropped.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia pageimage"
+  },
+  {
+    "slug": "guillermo-vilas",
+    "name": "Guillermo Vilas",
+    "category": "athletes",
+    "profession": "Former Professional Tennis Player",
+    "industry": "Tennis",
+    "country": "Argentina",
+    "birthDate": "1952-08-17",
+    "birthPlace": "Mar del Plata, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Willy",
+    "bio": "Guillermo Vilas is an Argentine former tennis player widely regarded as a pioneer of South American tennis. A powerful left-hander with heavy topspin, he won sixty-two singles titles and sixteen doubles titles, including four Grand Slam singles crowns. His finest season came in 1977, when he won the French Open and US Open and was rated world No. 1 by several authorities, although the ATP computer ranking peaked at No. 2. Vilas also won the Australian Open in 1978 and 1979 and led Argentina to its first ATP World Team Cup in 1980. He entered the International Tennis Hall of Fame in 1991. That record, centred on winning four Grand Slam singles titles and 62 tour titles, still defines this Argentine career.",
+    "earlyLife": "Vilas was born in Mar del Plata in 1952 and developed his game on Argentine clay courts. A strong junior, he turned professional in the late 1960s and gradually built the stamina and topspin that defined his baseline style. That early development took place in a country with passionate sporting traditions, where success abroad carried national significance and young athletes often had to travel far from home to find stronger competition and professional support.",
+    "career": "He dominated much of the 1977 season, winning Roland Garros and the US Open, then added two Australian Open titles. With sixty-two singles titles and a Davis Cup final with Argentina in 1981, he inspired later generations of Argentine players. Key milestones include French Open singles title (1977), US Open singles title (1977), Australian Open singles titles (1978). Recognition associated with this record includes International Tennis Hall of Fame (1991), Four Grand Slam singles titles, reflecting influence across Argentina and abroad.",
+    "famousWorks": [
+      {
+        "title": "French Open singles title",
+        "year": 1977
+      },
+      {
+        "title": "US Open singles title",
+        "year": 1977
+      },
+      {
+        "title": "Australian Open singles titles",
+        "year": 1978
+      }
+    ],
+    "awards": [
+      "International Tennis Hall of Fame (1991)",
+      "Four Grand Slam singles titles"
+    ],
+    "faq": [
+      {
+        "q": "When and where was Guillermo Vilas born?",
+        "a": "Guillermo Vilas was born on 1952-08-17 in Mar del Plata, Argentina."
+      },
+      {
+        "q": "What is Guillermo Vilas best known for?",
+        "a": "Guillermo Vilas is best known for winning four Grand Slam singles titles and 62 tour titles."
+      },
+      {
+        "q": "What are Guillermo Vilas's most notable achievements?",
+        "a": "Notable achievements include International Tennis Hall of Fame (1991), Four Grand Slam singles titles."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guillermo_Vilas"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Vilas-1975.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia pageimage"
+  },
+  {
+    "slug": "juan-martin-del-potro",
+    "name": "Juan Martín del Potro",
+    "category": "athletes",
+    "profession": "Former Professional Tennis Player",
+    "industry": "Tennis",
+    "country": "Argentina",
+    "birthDate": "1988-09-23",
+    "birthPlace": "Tandil, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Delpo",
+    "bio": "Juan Martín del Potro is an Argentine former tennis player celebrated for his towering serve, huge forehand and resilience through serious injuries. In 2009 he won the US Open by defeating Rafael Nadal and five-time defending champion Roger Federer, becoming a Grand Slam champion at twenty. He reached world No. 3, won twenty-two ATP singles titles, and earned Olympic bronze in London in 2012 and silver in Rio in 2016. Del Potro also led Argentina to its first Davis Cup title in 2016. Repeated wrist and knee problems shortened his prime, but his comebacks made him one of tennis's most admired competitors. That record, centred on winning the 2009 US Open and leading Argentina to the 2016 Davis Cup, still defines this Argentine career.",
+    "earlyLife": "Del Potro was born in Tandil in 1988 and grew up playing tennis and football before focusing on the court. His height and power marked him as a prospect, and he entered the ATP top ten shortly after turning twenty in 2008. That early development took place in a country with passionate sporting traditions, where success abroad carried national significance and young athletes often had to travel far from home to find stronger competition and professional support.",
+    "career": "He won the 2009 US Open, then battled wrist injuries that required multiple surgeries. Comebacks brought Olympic medals, the 2016 Davis Cup, the 2018 Indian Wells title and another US Open final before knee problems ended his career. Key milestones include US Open singles title (2009), Davis Cup title with Argentina (2016), Indian Wells title (2018). Recognition associated with this record includes Olympic silver medal, Rio (2016), Olympic bronze medal, London (2012), US Open champion (2009), reflecting influence across Argentina and abroad.",
+    "famousWorks": [
+      {
+        "title": "US Open singles title",
+        "year": 2009
+      },
+      {
+        "title": "Davis Cup title with Argentina",
+        "year": 2016
+      },
+      {
+        "title": "Indian Wells title",
+        "year": 2018
+      }
+    ],
+    "awards": [
+      "Olympic silver medal, Rio (2016)",
+      "Olympic bronze medal, London (2012)",
+      "US Open champion (2009)"
+    ],
+    "faq": [
+      {
+        "q": "When and where was Juan Martín del Potro born?",
+        "a": "Juan Martín del Potro was born on 1988-09-23 in Tandil, Argentina."
+      },
+      {
+        "q": "What is Juan Martín del Potro best known for?",
+        "a": "Juan Martín del Potro is best known for winning the 2009 US Open and leading Argentina to the 2016 Davis Cup."
+      },
+      {
+        "q": "What are Juan Martín del Potro's most notable achievements?",
+        "a": "Notable achievements include Olympic silver medal, Rio (2016), Olympic bronze medal, London (2012), US Open champion (2009)."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juan_Martín_del_Potro"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Juan_Martin_Del_Potro_-_Queen%27s_Club_2011.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia pageimage"
+  },
+  {
+    "slug": "david-nalbandian",
+    "name": "David Nalbandian",
+    "category": "athletes",
+    "profession": "Former Professional Tennis Player",
+    "industry": "Tennis",
+    "country": "Argentina",
+    "birthDate": "1982-01-01",
+    "birthPlace": "Unquillo, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Rey David",
+    "bio": "David Nalbandian is an Argentine former tennis player known for exceptional timing, a superb two-handed backhand and tactical intelligence. He reached world No. 3 in 2006, won eleven ATP singles titles, and claimed the 2005 Tennis Masters Cup by defeating Roger Federer in a five-set final. Nalbandian was runner-up at Wimbledon in 2002 and reached the semifinals of all four Grand Slam tournaments, the only Argentine man to achieve that feat. He also helped Argentina reach three Davis Cup finals. Often described as one of the best players never to win a major, he later competed in rally racing after retiring from tennis. That record, centred on winning the 2005 Tennis Masters Cup and reaching all four major semifinals, still defines this Argentine career.",
+    "earlyLife": "Nalbandian was born in Unquillo, Córdoba, in 1982 to a family of Armenian descent. He excelled as a junior, winning major youth titles, and turned professional with a game built on return position, balance and a two-handed backhand. That early development took place in a country with passionate sporting traditions, where success abroad carried national significance and young athletes often had to travel far from home to find stronger competition and professional support.",
+    "career": "He reached the 2002 Wimbledon final at twenty, won the 2005 Masters Cup, and peaked at world No. 3 in 2006. Masters titles in Madrid and Paris followed in 2007, alongside Davis Cup finals with Argentina before retirement in 2013. Key milestones include Wimbledon final (2002), Tennis Masters Cup title (2005), Madrid Masters title (2007). Recognition associated with this record includes Tennis Masters Cup champion (2005), Career-high ATP ranking of world No. 3 (2006), reflecting influence across Argentina and abroad.",
+    "famousWorks": [
+      {
+        "title": "Wimbledon final",
+        "year": 2002
+      },
+      {
+        "title": "Tennis Masters Cup title",
+        "year": 2005
+      },
+      {
+        "title": "Madrid Masters title",
+        "year": 2007
+      }
+    ],
+    "awards": [
+      "Tennis Masters Cup champion (2005)",
+      "Career-high ATP ranking of world No. 3 (2006)"
+    ],
+    "faq": [
+      {
+        "q": "When and where was David Nalbandian born?",
+        "a": "David Nalbandian was born on 1982-01-01 in Unquillo, Argentina."
+      },
+      {
+        "q": "What is David Nalbandian best known for?",
+        "a": "David Nalbandian is best known for winning the 2005 Tennis Masters Cup and reaching all four major semifinals."
+      },
+      {
+        "q": "What are David Nalbandian's most notable achievements?",
+        "a": "Notable achievements include Tennis Masters Cup champion (2005), Career-high ATP ranking of world No. 3 (2006)."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Nalbandian"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/David_Nalbandian_Boodles.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia pageimage"
+  },
+  {
+    "slug": "manu-ginobili",
+    "name": "Manu Ginóbili",
+    "category": "athletes",
+    "profession": "Former Professional Basketball Player",
+    "industry": "Basketball",
+    "country": "Argentina",
+    "birthDate": "1977-07-28",
+    "birthPlace": "Bahía Blanca, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Manu",
+    "bio": "Manu Ginóbili is an Argentine former basketball player whose creativity, competitiveness and unselfish play made him a global star. After success in Argentina and Italy, he joined the San Antonio Spurs in 2002 and formed the famous Big Three with Tim Duncan and Tony Parker. Together they won four NBA championships. Ginóbili also led Argentina's golden generation to Olympic gold at Athens in 2004 and bronze in Beijing in 2008. A two-time NBA All-Star and Sixth Man of the Year, he popularized the Euro step for many fans. He was inducted into the Naismith Memorial Basketball Hall of Fame in 2022. That record, centred on winning four NBA championships with the San Antonio Spurs and Olympic gold in 2004, still defines this Argentine career.",
+    "earlyLife": "Ginóbili was born in Bahía Blanca in 1977 into a basketball family; his father coached and his brothers played professionally. He developed in local clubs before debuting in Argentina's top league as a teenager. That early development took place in a country with passionate sporting traditions, where success abroad carried national significance and young athletes often had to travel far from home to find stronger competition and professional support.",
+    "career": "He starred in Italy with Kinder Bologna, winning European honours, then joined San Antonio in 2002. Four NBA titles, Olympic gold with Argentina and a Hall of Fame career followed before he retired in 2018 after twenty-three professional seasons. Key milestones include Olympic gold medal with Argentina (2004), NBA championships with San Antonio Spurs (2003), Naismith Memorial Basketball Hall of Fame induction (2022). Recognition associated with this record includes Four NBA championships, Olympic gold medal, Athens (2004), Naismith Memorial Basketball Hall of Fame (2022), reflecting influence across Argentina and abroad.",
+    "famousWorks": [
+      {
+        "title": "Olympic gold medal with Argentina",
+        "year": 2004
+      },
+      {
+        "title": "NBA championships with San Antonio Spurs",
+        "year": 2003
+      },
+      {
+        "title": "Naismith Memorial Basketball Hall of Fame induction",
+        "year": 2022
+      }
+    ],
+    "awards": [
+      "Four NBA championships",
+      "Olympic gold medal, Athens (2004)",
+      "Naismith Memorial Basketball Hall of Fame (2022)",
+      "NBA Sixth Man of the Year (2008)"
+    ],
+    "faq": [
+      {
+        "q": "When and where was Manu Ginóbili born?",
+        "a": "Manu Ginóbili was born on 1977-07-28 in Bahía Blanca, Argentina."
+      },
+      {
+        "q": "What is Manu Ginóbili best known for?",
+        "a": "Manu Ginóbili is best known for winning four NBA championships with the San Antonio Spurs and Olympic gold in 2004."
+      },
+      {
+        "q": "What are Manu Ginóbili's most notable achievements?",
+        "a": "Notable achievements include Four NBA championships, Olympic gold medal, Athens (2004), Naismith Memorial Basketball Hall of Fame (2022)."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manu_Ginóbili"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Manu_Ginobili_Spurs-Magic011_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia pageimage"
+  },
+  {
+    "slug": "luis-scola",
+    "name": "Luis Scola",
+    "category": "athletes",
+    "profession": "Former Basketball Player and Executive",
+    "industry": "Basketball",
+    "country": "Argentina",
+    "birthDate": "1980-04-30",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Luifa",
+    "bio": "Luis Scola is an Argentine former basketball player known for skilled post play, durability and leadership with Argentina's golden generation. He won Olympic gold in Athens in 2004 and bronze in Beijing in 2008, and remained a national-team regular for more than two decades. After three All-EuroLeague selections with Tau Cerámica in Spain, Scola joined the Houston Rockets in 2007 and made the NBA All-Rookie First Team. He later played for Phoenix, Indiana, Toronto and Brooklyn. Scola carried Argentina's flag at the Rio 2016 Olympics and, after retiring, became chief executive of Italian club Pallacanestro Varese. That record, centred on winning Olympic gold with Argentina in 2004 and a long NBA career, still defines this Argentine career.",
+    "earlyLife": "Scola was born in Buenos Aires in 1980 and began his professional career with Ferro Carril Oeste as a teenager. His footwork and mid-range touch attracted Spanish club Tau Cerámica, where he developed into a leading European power forward. That early development took place in a country with passionate sporting traditions, where success abroad carried national significance and young athletes often had to travel far from home to find stronger competition and professional support.",
+    "career": "He joined Houston in 2007, earned All-Rookie honours, and played a decade in the NBA. Internationally, he anchored Argentina through Olympic gold, bronze and a 2019 World Cup final, later moving into club management in Italy. Key milestones include Olympic gold medal with Argentina (2004), NBA All-Rookie First Team (2008), FIBA World Cup silver medal with Argentina (2019). Recognition associated with this record includes Olympic gold medal, Athens (2004), Olympic bronze medal, Beijing (2008), NBA All-Rookie First Team (2008), reflecting influence across Argentina and abroad.",
+    "famousWorks": [
+      {
+        "title": "Olympic gold medal with Argentina",
+        "year": 2004
+      },
+      {
+        "title": "NBA All-Rookie First Team",
+        "year": 2008
+      },
+      {
+        "title": "FIBA World Cup silver medal with Argentina",
+        "year": 2019
+      }
+    ],
+    "awards": [
+      "Olympic gold medal, Athens (2004)",
+      "Olympic bronze medal, Beijing (2008)",
+      "NBA All-Rookie First Team (2008)"
+    ],
+    "faq": [
+      {
+        "q": "When and where was Luis Scola born?",
+        "a": "Luis Scola was born on 1980-04-30 in Buenos Aires, Argentina."
+      },
+      {
+        "q": "What is Luis Scola best known for?",
+        "a": "Luis Scola is best known for winning Olympic gold with Argentina in 2004 and a long NBA career."
+      },
+      {
+        "q": "What are Luis Scola's most notable achievements?",
+        "a": "Notable achievements include Olympic gold medal, Athens (2004), Olympic bronze medal, Beijing (2008), NBA All-Rookie First Team (2008)."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luis_Scola"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Luis_Scola_Italy_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia pageimage"
+  },
+  {
+    "slug": "luciana-aymar",
+    "name": "Luciana Aymar",
+    "category": "athletes",
+    "profession": "Retired Field Hockey Player",
+    "industry": "Field Hockey",
+    "country": "Argentina",
+    "birthDate": "1977-08-10",
+    "birthPlace": "Rosario, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "La Maga",
+    "bio": "Luciana Aymar is an Argentine retired field hockey player widely considered the greatest female player in the sport's history. Nicknamed La Maga, the Magician, for her pace and dribbling, she captained Argentina's Las Leonas and was named FIH Player of the Year a record eight times. Aymar won World Cups in 2002 and 2010, Olympic silver medals in 2000 and 2012, and Olympic bronze in 2004 and 2008. She carried Argentina's flag at the London 2012 opening ceremony. Her ability to beat defenders in tight spaces drew comparisons with Diego Maradona and transformed the profile of women's hockey in Argentina. That record, centred on being named FIH Player of the Year eight times and winning two World Cups, still defines this Argentine career.",
+    "earlyLife": "Aymar was born in Rosario in 1977 and began playing hockey at Club Atlético Fisherton before joining Jockey Club Rosario. Her speed and stick skills earned early selection for Argentina's junior and then senior national teams. That early development took place in a country with passionate sporting traditions, where success abroad carried national significance and young athletes often had to travel far from home to find stronger competition and professional support.",
+    "career": "She became the creative heart of Las Leonas, winning two World Cups, four Olympic medals and eight FIH Player of the Year awards. After retiring in 2014, she remained a symbol of Argentine women's sport and hockey excellence. Key milestones include FIH World Cup title with Argentina (2002), FIH World Cup title with Argentina (2010), Olympic silver medal, London (2012). Recognition associated with this record includes FIH Player of the Year eight times, Platinum Konex Award (2010), Olympic silver medals (2000, 2012), reflecting influence across Argentina and abroad.",
+    "famousWorks": [
+      {
+        "title": "FIH World Cup title with Argentina",
+        "year": 2002
+      },
+      {
+        "title": "FIH World Cup title with Argentina",
+        "year": 2010
+      },
+      {
+        "title": "Olympic silver medal, London",
+        "year": 2012
+      }
+    ],
+    "awards": [
+      "FIH Player of the Year eight times",
+      "Platinum Konex Award (2010)",
+      "Olympic silver medals (2000, 2012)"
+    ],
+    "faq": [
+      {
+        "q": "When and where was Luciana Aymar born?",
+        "a": "Luciana Aymar was born on 1977-08-10 in Rosario, Argentina."
+      },
+      {
+        "q": "What is Luciana Aymar best known for?",
+        "a": "Luciana Aymar is best known for being named FIH Player of the Year eight times and winning two World Cups."
+      },
+      {
+        "q": "What are Luciana Aymar's most notable achievements?",
+        "a": "Notable achievements include FIH Player of the Year eight times, Platinum Konex Award (2010), Olympic silver medals (2000, 2012)."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luciana_Aymar"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Luciana_Aymar.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia pageimage"
+  },
+  {
+    "slug": "paula-pareto",
+    "name": "Paula Pareto",
+    "category": "athletes",
+    "profession": "Retired Judoka and Physician",
+    "industry": "Judo",
+    "country": "Argentina",
+    "birthDate": "1986-01-16",
+    "birthPlace": "San Fernando, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "La Peque",
+    "bio": "Paula Pareto is an Argentine retired judoka and physician who made history at the Rio 2016 Olympics. Competing in the women's 48-kilogram division, she won gold and became the first Argentine woman to become an Olympic champion. Nicknamed La Peque, she had earlier earned bronze at Beijing 2008 and became world champion in 2015. Pareto competed at four Olympic Games and carried Argentina's flag at the Rio closing ceremony. Alongside elite sport, she studied medicine and worked as a doctor. Her discipline, humility and success in a weight class dominated by larger sporting nations made her one of Argentina's most admired athletes. That record, centred on becoming Argentina's first female Olympic champion in judo at Rio 2016, still defines this Argentine career.",
+    "earlyLife": "Pareto was born in San Fernando, Buenos Aires province, in 1986 and began judo as a child. Despite her small stature, she progressed through Argentine and continental competition while also pursuing medical studies at university. That early development took place in a country with passionate sporting traditions, where success abroad carried national significance and young athletes often had to travel far from home to find stronger competition and professional support.",
+    "career": "She won Olympic bronze in 2008, a world title in 2015 and Olympic gold in 2016. After competing at Tokyo 2020, she retired from judo and continued her medical career, remaining an ambassador for Argentine sport. Key milestones include Olympic bronze medal, Beijing (2008), World Judo Championships gold medal (2015), Olympic gold medal, Rio (2016). Recognition associated with this record includes Olympic gold medal, Rio (2016), Olympic bronze medal, Beijing (2008), World champion (2015), reflecting influence across Argentina and abroad.",
+    "famousWorks": [
+      {
+        "title": "Olympic bronze medal, Beijing",
+        "year": 2008
+      },
+      {
+        "title": "World Judo Championships gold medal",
+        "year": 2015
+      },
+      {
+        "title": "Olympic gold medal, Rio",
+        "year": 2016
+      }
+    ],
+    "awards": [
+      "Olympic gold medal, Rio (2016)",
+      "Olympic bronze medal, Beijing (2008)",
+      "World champion (2015)"
+    ],
+    "faq": [
+      {
+        "q": "When and where was Paula Pareto born?",
+        "a": "Paula Pareto was born on 1986-01-16 in San Fernando, Argentina."
+      },
+      {
+        "q": "What is Paula Pareto best known for?",
+        "a": "Paula Pareto is best known for becoming Argentina's first female Olympic champion in judo at Rio 2016."
+      },
+      {
+        "q": "What are Paula Pareto's most notable achievements?",
+        "a": "Notable achievements include Olympic gold medal, Rio (2016), Olympic bronze medal, Beijing (2008), World champion (2015)."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paula_Pareto"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Paula_Pareto%2C_ganadora_de_una_estatuilla_en_los_Premios_Mart%C3%ADn_Fierro_Federal_-_Auditorio_%C3%81ngel_Bustelo%2C_Mendoza%2C_Argentina_%28s%C3%A1bado_8_de_junio_de_2024%29_06.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia pageimage"
   }
 ]

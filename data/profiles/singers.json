@@ -4469,5 +4469,733 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Bhimsen_Joshi"
     ]
+  },
+  {
+    "slug": "carlos-gardel",
+    "name": "Carlos Gardel",
+    "category": "singers",
+    "profession": "Singer-songwriter and actor",
+    "industry": "Tango music",
+    "country": "Argentina",
+    "birthDate": "1890-12-11",
+    "deathDate": "1935-06-24",
+    "birthPlace": "Toulouse, France",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "El Zorzal",
+    "bio": "Carlos Gardel was a French-born Argentine singer, composer and actor who became the defining voice of tango. Raised in Buenos Aires after arriving from France as a small child, he helped create the tango-canción in 1917 and carried the genre to audiences across Latin America, Europe and the United States. His warm baritone-tenor voice, clear diction and dramatic phrasing set a standard later singers still measure themselves against. Working closely with lyricist Alfredo Le Pera, he recorded enduring songs and starred in popular films. His death in a 1935 plane crash in Medellín cut his career short and turned him into a lasting symbol of tango. His recordings and films still define how tango singing is heard, taught and remembered today.",
+    "earlyLife": "Born Charles Romuald Gardès in Toulouse on 11 December 1890, Gardel was the son of laundress Berthe Gardès. In early 1893 mother and son sailed from Bordeaux to Buenos Aires, arriving that March. They settled in the San Nicolás district, where Berthe pressed clothes for a living. The boy grew up speaking Spanish rather than French, was called Carlos or Carlitos, and later adopted the more Spanish-sounding surname Gardel.",
+    "career": "Gardel began singing in bars and at private parties, then performed with Francisco Martino and José Razzano. His 1917 recording of Mi noche triste helped establish the sung tango and sold widely across Latin America. Tours took him through the Americas and to Paris, New York, Barcelona and Madrid, where record sales were enormous. In the 1930s he also made Paramount films in France and the United States, including Cuesta abajo and El día que me quieras, before his fatal 1935 crash. Posthumous honours include induction into two Latin music halls of fame in 2000 and 2014.",
+    "famousWorks": [
+      {
+        "title": "Mi noche triste",
+        "year": 1917
+      },
+      {
+        "title": "Volver",
+        "year": 1934
+      },
+      {
+        "title": "Cuesta abajo",
+        "year": 1934
+      },
+      {
+        "title": "El día que me quieras",
+        "year": 1935
+      }
+    ],
+    "awards": [
+      "International Latin Music Hall of Fame (2000)",
+      "Latin Songwriters Hall of Fame (2014)"
+    ],
+    "faq": [
+      {
+        "q": "Where was Carlos Gardel born?",
+        "a": "He was born in Toulouse, France, on 11 December 1890, and was raised in Buenos Aires, Argentina."
+      },
+      {
+        "q": "What is Carlos Gardel known for?",
+        "a": "He is regarded as the most famous tango singer of all time and helped create the tango-canción in 1917."
+      },
+      {
+        "q": "How did Carlos Gardel die?",
+        "a": "He died in an airplane crash in Medellín, Colombia, on 24 June 1935."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carlos_Gardel"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Carlos_gardel_en_su_casa_1933.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia"
+  },
+  {
+    "slug": "astor-piazzolla",
+    "name": "Astor Piazzolla",
+    "category": "singers",
+    "profession": "Composer, bandoneon player and arranger",
+    "industry": "Tango music",
+    "country": "Argentina",
+    "birthDate": "1921-03-11",
+    "deathDate": "1992-07-04",
+    "birthPlace": "Mar del Plata, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Astor Piazzolla was an Argentine composer and virtuoso bandoneon player who transformed traditional tango into nuevo tango. Drawing on jazz and classical music, he wrote works of rhythmic drive, counterpoint and lyrical intensity that first divided tango audiences and later won worldwide respect. Raised partly in New York and trained in Buenos Aires, he played in leading orchestras before forming his own ensembles. Compositions such as Adiós Nonino, María de Buenos Aires and Libertango are now performed by tango, jazz and classical musicians alike. Critics have called him the foremost composer of tango music, and his influence continues to shape Argentine music. His music is now standard repertoire for tango ensembles, jazz groups and classical orchestras worldwide.",
+    "earlyLife": "Piazzolla was born in Mar del Plata on 11 March 1921, the only child of Vicente Piazzolla and Asunta Manetti, both of Italian immigrant background. In 1925 the family moved to New York, where he heard tango records at home alongside jazz and Bach. His father bought him a bandoneon from a pawn shop in 1929, and lessons with pianist Béla Wilda soon followed.",
+    "career": "Returning to Argentina in 1936, Piazzolla played in tango orchestras and joined Aníbal Troilo's celebrated orchestra in 1939 as bandoneonist and arranger, while studying composition with Alberto Ginastera. He later led his own orchestras and quintets, wrote the operita María de Buenos Aires with Horacio Ferrer in 1968, and recorded Libertango in Milan in 1974. Film scores, concert works and constant touring spread nuevo tango internationally before his death in 1992. He received the Platinum Konex Award in 1985 and a César for film music in 1986.",
+    "famousWorks": [
+      {
+        "title": "Adiós Nonino",
+        "year": 1959
+      },
+      {
+        "title": "María de Buenos Aires",
+        "year": 1968
+      },
+      {
+        "title": "Libertango",
+        "year": 1974
+      },
+      {
+        "title": "Summit",
+        "year": 1974
+      }
+    ],
+    "awards": [
+      "Platinum Konex Award (1985)",
+      "César Award for Best Film Music for El exilio de Gardel (1986)",
+      "Honour Konex Award (1995)"
+    ],
+    "faq": [
+      {
+        "q": "What is nuevo tango?",
+        "a": "It is the style Piazzolla created by blending traditional tango with elements of jazz and classical music."
+      },
+      {
+        "q": "Which instrument did Astor Piazzolla play?",
+        "a": "He was a virtuoso player of the bandoneon, the concertina central to tango orchestras."
+      },
+      {
+        "q": "When was Astor Piazzolla born and when did he die?",
+        "a": "He was born on 11 March 1921 in Mar del Plata and died on 4 July 1992 in Buenos Aires."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Astor_Piazzolla"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Astor_Piazzolla.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia"
+  },
+  {
+    "slug": "mercedes-sosa",
+    "name": "Mercedes Sosa",
+    "category": "singers",
+    "profession": "Folk singer",
+    "industry": "Folk music",
+    "country": "Argentina",
+    "birthDate": "1935-07-09",
+    "deathDate": "2009-10-04",
+    "birthPlace": "San Miguel de Tucumán, Tucumán, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "La Negra",
+    "bio": "Mercedes Sosa was an Argentine folk singer whose powerful voice carried Latin American song to audiences around the world. Rooted in the folk traditions of her native Tucumán, she became a leading figure of the nuevo cancionero movement and gave lasting interpretations of songs by writers across the continent, including Violeta Parra's Gracias a la vida. She was often called the voice of the voiceless and the conscience of Latin America. Barred from performing under Argentina's military regime, she lived in exile before returning to triumphant concerts in 1982. She won six Latin Grammy Awards and remained a beloved cultural figure until her death in 2009. Her recordings remain essential listening for anyone exploring Argentine and Latin American folk song traditions.",
+    "earlyLife": "Haydée Mercedes Sosa was born on 9 July 1935 in San Miguel de Tucumán, of French, Spanish and Diaguita descent. Her father was a day labourer and her mother a washerwoman. Nicknamed la Negra, she began singing for the Peronist Party in Tucumán under the name Gladys Osorio, won a local radio singing competition at fifteen in 1950, and recorded her first album, La voz de la zafra, in 1959.",
+    "career": "A celebrated appearance at the 1965 Cosquín folklore festival brought Sosa national attention, and with Manuel Oscar Matus she helped shape the nuevo cancionero movement. Albums such as Hasta la Victoria and Traigo un pueblo en mi voz broadened her repertoire across Latin America. Arrested on stage in La Plata in 1979 and banned by the military regime, she moved to Paris and Madrid, returned to Argentina in February 1982, and later filled venues from Carnegie Hall to the Roman Colosseum. She won six Latin Grammy Awards, including a Lifetime Achievement Award in 2004.",
+    "famousWorks": [
+      {
+        "title": "La voz de la zafra",
+        "year": 1959
+      },
+      {
+        "title": "Hasta la Victoria",
+        "year": 1972
+      },
+      {
+        "title": "Traigo un pueblo en mi voz",
+        "year": 1973
+      },
+      {
+        "title": "Cantora 1",
+        "year": 2009
+      }
+    ],
+    "awards": [
+      "Diamond Konex Award (1995)",
+      "Latin Grammy Lifetime Achievement Award (2004)",
+      "Six Latin Grammy Awards, including Best Folk Album"
+    ],
+    "faq": [
+      {
+        "q": "Why was Mercedes Sosa called the voice of the voiceless?",
+        "a": "She was hailed that way for singing songs about Latin American people, inequality and social justice."
+      },
+      {
+        "q": "What movement was Mercedes Sosa part of?",
+        "a": "She was a leading exponent of the nuevo cancionero, or new songbook, movement in Argentine folk music."
+      },
+      {
+        "q": "When did Mercedes Sosa return from exile?",
+        "a": "She returned to Argentina in February 1982 after being banned under the military regime."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mercedes_Sosa"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Mercedes_Sosa%2C_by_Annemarie_Heinrich.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia"
+  },
+  {
+    "slug": "charly-garcia",
+    "name": "Charly García",
+    "category": "singers",
+    "profession": "Singer-songwriter and musician",
+    "industry": "Rock music",
+    "country": "Argentina",
+    "birthDate": "1951-10-23",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Charly García is an Argentine singer-songwriter, multi-instrumentalist and producer widely regarded as a founder of rock nacional. From the folk-rock duo Sui Generis in the early 1970s through the progressive bands La Máquina de Hacer Pájaros and Serú Girán, he wrote songs that captured the hopes and frustrations of a generation, often challenging Argentina's military dictatorship. His solo albums of the 1980s, including Clics modernos and Piano bar, pushed Argentine pop and rock in bold new directions. Known for complex compositions, sharp lyrics and an extravagant public persona, García remains one of the most important musicians in Latin American rock history. His songs remain staples of Argentine radio, concerts and everyday musical life across generations today.",
+    "earlyLife": "Carlos Alberto García was born in Buenos Aires on 23 October 1951, the firstborn of Carmen Moreno and Carlos Jaime García Lange, who owned Argentina's first Formica factory. The family lived in the Caballito neighbourhood, near Parque Centenario, where the young Charly loved drawing dinosaurs at the natural sciences museum. When the factory closed in 1959, the family lost much of its property and moved to a rented apartment in Palermo Viejo.",
+    "career": "As a teenager García founded Sui Generis with Nito Mestre, releasing three successful albums before the duo split in 1975. He then played in PorSuiGieco and La Máquina de Hacer Pájaros, and co-founded Serú Girán in the late 1970s. His solo career took off with Yendo de la cama al living in 1982, followed by Clics modernos and Piano bar. Later decades brought further acclaimed albums, public controversies and health struggles, and a return with Kill Gil and Random. He won the Gardel de Oro three times, in 2002, 2003 and 2018.",
+    "famousWorks": [
+      {
+        "title": "Yendo de la cama al living",
+        "year": 1982
+      },
+      {
+        "title": "Clics modernos",
+        "year": 1983
+      },
+      {
+        "title": "Piano bar",
+        "year": 1984
+      },
+      {
+        "title": "Parte de la religión",
+        "year": 1987
+      }
+    ],
+    "awards": [
+      "Konex Platino Award as best rock instrumentalist (1985)",
+      "Grammy Award for Musical Excellence (2009)",
+      "Gardel de Oro Award (2002, 2003 and 2018)"
+    ],
+    "faq": [
+      {
+        "q": "Why is Charly García called the father of rock nacional?",
+        "a": "He is credited with founding and shaping Argentine rock through Sui Generis, Serú Girán and his solo work."
+      },
+      {
+        "q": "Which bands was Charly García in?",
+        "a": "His best-known groups include Sui Generis, La Máquina de Hacer Pájaros and Serú Girán."
+      },
+      {
+        "q": "What are Charly García's famous solo albums?",
+        "a": "They include Yendo de la cama al living, Clics modernos and Piano bar from the early 1980s."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charly_Garc%C3%ADa"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Charly_Garc%C3%ADa_%26_the_Prostitution_at_Cosqu%C3%ADn_Rock_12.02.2011_%285449800300%29.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia"
+  },
+  {
+    "slug": "gustavo-cerati",
+    "name": "Gustavo Cerati",
+    "category": "singers",
+    "profession": "Singer-songwriter and guitarist",
+    "industry": "Rock music",
+    "country": "Argentina",
+    "birthDate": "1959-08-11",
+    "deathDate": "2014-09-04",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Gustavo Cerati was an Argentine singer-songwriter and guitarist who led Soda Stereo, one of the most influential bands in Latin rock. As the group's vocalist, composer and guitarist, he helped define Spanish-language rock in the 1980s and 1990s with albums such as Signos, Canción Animal and Dynamo. His solo career explored electronic, dream-pop and alternative sounds on records including Bocanada and Ahí vamos, and he collaborated with artists from Charly García to Shakira. A stroke in 2010 left him in a coma until his death in 2014. Critics and musicians widely rank him among the most important artists in Latin American music. His voice and guitar sound remain instantly recognisable symbols of modern Spanish-language rock music.",
+    "earlyLife": "Cerati was born on 11 August 1959 in Barracas, Buenos Aires, to accountant Juan José Cerati and Lilian Clarke, in a middle-class household. Given a guitar at nine, he was inspired by records his father brought from business trips, including Jimi Hendrix's Purple Haze. By thirteen he had formed a trio playing at house parties and school events, and after military service he studied marketing at the Universidad del Salvador.",
+    "career": "In 1982 Cerati founded Soda Stereo with Zeta Bosio and Charly Alberti; their 1984 debut and hits such as Cuando pase el temblor launched them across Latin America. Parallel solo work began with Colores Santos in 1992 and Amor Amarillo in 1993, maturing on Bocanada and Ahí vamos. Soda Stereo reunited in 2007 for a tour that sold over a million tickets. Cerati sold more than ten million records as a solo artist before his 2010 stroke. His solo honours included Latin Grammy, MTV, Konex and Gardel Awards.",
+    "famousWorks": [
+      {
+        "title": "Signos",
+        "year": 1986
+      },
+      {
+        "title": "Canción Animal",
+        "year": 1990
+      },
+      {
+        "title": "Bocanada",
+        "year": 1999
+      },
+      {
+        "title": "Ahí vamos",
+        "year": 2006
+      }
+    ],
+    "awards": [
+      "Latin Grammy Awards",
+      "MTV Awards",
+      "Konex Awards",
+      "Gardel Awards"
+    ],
+    "faq": [
+      {
+        "q": "Which band did Gustavo Cerati lead?",
+        "a": "He was the leader, vocalist, composer and guitarist of the Argentine rock band Soda Stereo."
+      },
+      {
+        "q": "What are Gustavo Cerati's best-known solo albums?",
+        "a": "They include Amor Amarillo, Bocanada, Siempre es hoy and Ahí vamos."
+      },
+      {
+        "q": "When did Gustavo Cerati die?",
+        "a": "He died on 4 September 2014 in Buenos Aires, after a stroke in 2010 left him in a coma."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gustavo_Cerati"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Gustavo_Cerati%2C_Madrid%2C_2006.10.10_retouched.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia"
+  },
+  {
+    "slug": "fito-paez",
+    "name": "Fito Páez",
+    "category": "singers",
+    "profession": "Singer-songwriter and filmmaker",
+    "industry": "Rock music",
+    "country": "Argentina",
+    "birthDate": "1963-03-13",
+    "birthPlace": "Rosario, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Fito",
+    "bio": "Fito Páez is an Argentine Latin rock musician and filmmaker, often called the troubadour of Argentine rock. Emerging from Rosario's Trova Rosarina scene, he became known for poetic, piano-driven songs that mix rock, pop and tango influences. His 1992 album El amor después del amor became a commercial landmark, selling more than 750,000 copies and filling stadiums. Over a career spanning more than four decades he has collaborated with figures such as Luis Alberto Spinetta, Charly García and Joaquín Sabina, directed films, and won multiple Latin Grammy Awards, including a Lifetime Achievement Award in 2021. He remains a central figure in Argentine popular music. His piano-led songs continue to anchor concerts and recordings across the Spanish-speaking world today.",
+    "earlyLife": "Rodolfo Páez was born in Rosario on 13 March 1963, sharing his father's first name; childhood friends called him Rodolfito, which shortened to Fito. He formed his first band, Staff, at thirteen, played in El Banquete in 1977, and was performing solo in pubs the following year. Straight out of high school he began touring with established musicians, gaining experience that led to his first solo album.",
+    "career": "Páez released his debut solo album Del '63 in 1984, followed by Giros and the duet album La La La with Luis Alberto Spinetta. Ciudad de pobres corazones marked a darker turn in 1987. El amor después del amor in 1992 was his commercial peak, and later records included Circo Beat, Naturaleza sangre and El mundo cabe en una canción, which won a Latin Grammy in 2007. He has also directed films including Vidas privadas. A Latin Grammy Lifetime Achievement Award followed in 2021, honouring his long career.",
+    "famousWorks": [
+      {
+        "title": "Del '63",
+        "year": 1984
+      },
+      {
+        "title": "Ciudad de pobres corazones",
+        "year": 1987
+      },
+      {
+        "title": "El amor después del amor",
+        "year": 1992
+      },
+      {
+        "title": "Naturaleza sangre",
+        "year": 2003
+      }
+    ],
+    "awards": [
+      "Two Latin Grammy Awards (2000)",
+      "Latin Grammy Award for Best Rock Solo Vocal Album (2007)",
+      "Latin Grammy Lifetime Achievement Award (2021)"
+    ],
+    "faq": [
+      {
+        "q": "Where does the name Fito come from?",
+        "a": "It comes from Rodolfito, the childhood diminutive used to distinguish Rodolfo Páez from his father."
+      },
+      {
+        "q": "What is Fito Páez's most successful album?",
+        "a": "El amor después del amor from 1992 sold more than 750,000 copies."
+      },
+      {
+        "q": "Has Fito Páez made films?",
+        "a": "Yes, he directed films including Vidas privadas in 2001 and Women on the Edge in 2023."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fito_P%C3%A1ez"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Homenaje_Gustavo_Cerati_%2815528982867%29_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia"
+  },
+  {
+    "slug": "andres-calamaro",
+    "name": "Andrés Calamaro",
+    "category": "singers",
+    "profession": "Musician, songwriter and producer",
+    "industry": "Rock music",
+    "country": "Argentina",
+    "birthDate": "1961-08-22",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Andrés Calamaro is an Argentine musician, composer and producer regarded as one of the greatest rock artists in Spanish. A multi-instrumentalist with an unusually wide range, he moves between rock, funk, reggae, ballads, boleros, tango and jazz. He first found fame with Los Abuelos de la Nada in the 1980s, then conquered Spain and Latin America with Los Rodríguez in the 1990s. His solo albums Alta suciedad, Honestidad brutal and the five-disc El salmón confirmed his reputation for prolific, literate songwriting. A Latin Grammy winner with more than 1.3 million records sold, he remains an icon of Argentine rock. His songwriting continues to influence younger Argentine and Spanish rock musicians across several generations.",
+    "earlyLife": "Calamaro was born in Buenos Aires on 22 August 1961. At seventeen he guested on an album by the group Raíces, then started his own band, the Elmer Band, with guitarist Gringui Herrera, scoring an underground hit with Tristeza de la Ciudad. When Miguel Abuelo reunited Los Abuelos de la Nada, he invited the young Calamaro to play keyboards, beginning his rise to national fame.",
+    "career": "With Los Abuelos de la Nada, Calamaro wrote hits such as Mil horas and Costumbres argentinas, while releasing solo albums including Hotel Calamaro in 1984. In Spain he co-founded Los Rodríguez with Ariel Rot, whose Sin documentos won international acclaim in 1993. Returning to solo work, he released Alta suciedad in 1997, the double album Honestidad brutal in 1999 and El salmón in 2000, later exploring tango on El cantante and Tinta roja. In 2006 he received the Golden Gardel, Argentina's main music award.",
+    "famousWorks": [
+      {
+        "title": "Sin documentos",
+        "year": 1993
+      },
+      {
+        "title": "Alta suciedad",
+        "year": 1997
+      },
+      {
+        "title": "Honestidad brutal",
+        "year": 1999
+      },
+      {
+        "title": "El salmón",
+        "year": 2000
+      }
+    ],
+    "awards": [
+      "Latin Grammy Award",
+      "Golden Gardel Award (2006)",
+      "Gardel Award for Rock Album by Male Artist (2006)"
+    ],
+    "faq": [
+      {
+        "q": "Which bands was Andrés Calamaro in?",
+        "a": "He played with Los Abuelos de la Nada in Argentina and co-founded Los Rodríguez in Spain."
+      },
+      {
+        "q": "What is Andrés Calamaro's best-known solo album?",
+        "a": "Alta suciedad from 1997 sold over half a million copies; Honestidad brutal is also highly regarded."
+      },
+      {
+        "q": "What styles does Andrés Calamaro play?",
+        "a": "His music spans rock, funk, reggae, ballads, boleros, tango and jazz."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andr%C3%A9s_Calamaro"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Andr%C3%A9s_Calamaro-Razzmatazz-03.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia"
+  },
+  {
+    "slug": "leon-gieco",
+    "name": "León Gieco",
+    "category": "singers",
+    "profession": "Folk rock singer-songwriter",
+    "industry": "Folk rock music",
+    "country": "Argentina",
+    "birthDate": "1951-11-20",
+    "birthPlace": "Cañada Rosquín, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "León Gieco is an Argentine folk rock singer-songwriter known for blending folkloric genres with rock and for lyrics with strong social and political commitment. Sometimes called the Argentine Bob Dylan, he wrote enduring songs such as Sólo le pido a Dios and En el país de la libertad. Censored under the military government and briefly forced abroad in 1978, he spent years touring every corner of Argentina, recording the De Ushuaia a La Quiaca project with local musicians. His concerts for human rights and social justice, and collaborations with Mercedes Sosa and Pete Seeger, made him a beloved figure in Argentine popular music. His songs continue to be sung at concerts, protests and gatherings across Argentina and beyond.",
+    "earlyLife": "Raúl Alberto Antonio Gieco was born on 20 November 1951 in Cañada Rosquín, Santa Fe, into a family of Italian origin. Economic hardship moved the family from the countryside into the village when he was six. At eight he bought his first guitar on credit and played at local events with his father's band, later joining folkloric and rock groups and travelling to Bolivia as an exchange student in 1965.",
+    "career": "At eighteen Gieco moved to Buenos Aires, took guitar lessons from Gustavo Santaolalla and recorded his first album in 1973. El fantasma de Canterville suffered censorship in 1976, yet Sólo le pido a Dios became one of his most famous songs. From 1981 he toured Argentina for three years over 110,000 kilometres, gathering material for De Ushuaia a La Quiaca. He later performed at Amnesty International's 1988 Buenos Aires concert and toured with Pete Seeger. Konex honours recognised him both as a rock singer and as an author-composer.",
+    "famousWorks": [
+      {
+        "title": "León Gieco",
+        "year": 1973
+      },
+      {
+        "title": "El fantasma de Canterville",
+        "year": 1976
+      },
+      {
+        "title": "De Ushuaia a La Quiaca",
+        "year": 1985
+      },
+      {
+        "title": "Bandidos rurales",
+        "year": 2001
+      }
+    ],
+    "awards": [
+      "Platinum Konex Award as Best Rock Singer",
+      "Konex Diploma of Merit as author/composer (2015)"
+    ],
+    "faq": [
+      {
+        "q": "Why is León Gieco called the Argentine Bob Dylan?",
+        "a": "He mixes folkloric genres with rock and writes lyrics with social and political themes."
+      },
+      {
+        "q": "What is León Gieco's most famous song?",
+        "a": "Sólo le pido a Dios, released on his fourth LP in 1978, is among his best known."
+      },
+      {
+        "q": "What is De Ushuaia a La Quiaca?",
+        "a": "It is a project recorded with local musicians across Argentina after a three-year national tour in the 1980s."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Le%C3%B3n_Gieco"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Le%C3%B3n_Gieco_-_Argentina_-_En_Casa_Rosada_-_23SEP05_-presidenciagovar_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia"
+  },
+  {
+    "slug": "atahualpa-yupanqui",
+    "name": "Atahualpa Yupanqui",
+    "category": "singers",
+    "profession": "Singer, songwriter, guitarist and writer",
+    "industry": "Folk music",
+    "country": "Argentina",
+    "birthDate": "1908-01-31",
+    "deathDate": "1992-05-23",
+    "birthPlace": "Pergamino, Buenos Aires Province, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Don Ata",
+    "bio": "Atahualpa Yupanqui was an Argentine singer, songwriter, guitarist and writer considered one of the most important folk musicians of the twentieth century. Born Héctor Roberto Chavero, he took a stage name honouring two Incan kings and spent his youth travelling northwestern Argentina and the Altiplano, studying indigenous cultures. His songs and books gave voice to rural workers and Andean traditions, influencing generations of nueva canción artists including Mercedes Sosa. Censored and exiled for his political views under Perón, he later found fame in Europe, settled in Paris, and received major honours in France and Argentina before his death in 1992. His guitar style and songs remain foundations for Argentine folk performers and songwriters today.",
+    "earlyLife": "Yupanqui was born Héctor Roberto Chavero Aramburu on 31 January 1908 in Pergamino, in the Argentine pampas. His father was of Quechua and Basque origin and his mother was born in the Basque country. When he was nine the family moved to Tucumán in northwestern Argentina. In his early years he travelled extensively through the northwest and the Altiplano studying indigenous cultures, experiences that shaped his music and writing.",
+    "career": "Politically active from youth, Yupanqui joined the Communist Party, took part in a failed 1931 uprising and was exiled in Uruguay. Radio performances in Buenos Aires from 1935 spread his compositions. After further exile, Édith Piaf invited him to perform in Paris in 1950, and his European LP Minero soy won first prize at the Académie Charles Cros. Nueva canción artists later popularised his songs, and he toured widely from his Paris base. France made him a knight of the Ordre des Arts et des Lettres in 1968.",
+    "famousWorks": [
+      {
+        "title": "Piedra sola",
+        "year": 1940
+      },
+      {
+        "title": "El canto del viento",
+        "year": 1965
+      },
+      {
+        "title": "¡Soy libre! ¡Soy bueno!",
+        "year": 1968
+      },
+      {
+        "title": "El payador perseguido",
+        "year": 1972
+      }
+    ],
+    "awards": [
+      "Knight of the Ordre des Arts et des Lettres (1968)",
+      "Diamond Konex Award (1985)",
+      "Académie Charles Cros first prize for best foreign disc"
+    ],
+    "faq": [
+      {
+        "q": "What was Atahualpa Yupanqui's real name?",
+        "a": "He was born Héctor Roberto Chavero Aramburu and adopted Atahualpa Yupanqui as a stage name."
+      },
+      {
+        "q": "What kind of music did Atahualpa Yupanqui make?",
+        "a": "He was a folk singer, guitarist and writer rooted in northwestern Argentine and Andean traditions."
+      },
+      {
+        "q": "Where did Atahualpa Yupanqui die?",
+        "a": "He died in Nîmes, France, on 23 May 1992, and his ashes were scattered on Cerro Colorado."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Atahualpa_Yupanqui"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Atahualpa_yupanqui_young.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia"
+  },
+  {
+    "slug": "maria-elena-walsh",
+    "name": "María Elena Walsh",
+    "category": "singers",
+    "profession": "Poet, singer and children's author",
+    "industry": "Music and literature",
+    "country": "Argentina",
+    "birthDate": "1930-02-01",
+    "deathDate": "2011-01-10",
+    "birthPlace": "Ramos Mejía, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "María Elena Walsh was an Argentine poet, novelist, musician and playwright best known for songs and books for children that became part of everyday life in her country. Characters such as Manuelita the turtle and books including Dailan Kifki shaped generations of young readers, while her adult songs, including Como la cigarra, became anthems of resilience. A precocious poet published as a teenager, she worked in France with Leda Valladares before creating her children's repertoire in Buenos Aires. Her playful language, humour and defence of women and childhood earned her honours at home and abroad before her death in 2011. Her rhymes and characters are still passed from parents to children across Argentina today.",
+    "earlyLife": "Walsh was born on 1 February 1930 in Greater Buenos Aires, the daughter of railway employee Enrique Roberto Walsh, of Irish descent, and Lucía Elena Monsalvo. Raised in a large, book-filled house, she learned to read at four, loved her father's nursery rhymes and piano playing, and absorbed British nonsense verse. In 1943 the family moved to Ramos Mejía, which she later called the end of childhood, and she studied art in Buenos Aires.",
+    "career": "Walsh published her first poem at fifteen and her acclaimed collection Otoño imperdonable in 1947. After time in France performing folklore with Leda Valladares, she turned to children's songs and books, releasing Canciones para mí in 1963 and publishing Dailan Kifki and El país del Nomeacuerdo in 1966. She later wrote celebrated songs for adults, defended women's rights, and received honours including Illustrious Citizen of Buenos Aires in 1985. Buenos Aires named her an Illustrious Citizen in 1985 for her cultural contribution.",
+    "famousWorks": [
+      {
+        "title": "Otoño imperdonable",
+        "year": 1947
+      },
+      {
+        "title": "Canciones para mí",
+        "year": 1963
+      },
+      {
+        "title": "Dailan Kifki",
+        "year": 1966
+      },
+      {
+        "title": "El país del Nomeacuerdo",
+        "year": 1966
+      }
+    ],
+    "awards": [
+      "Illustrious Citizen of the City of Buenos Aires (1985)",
+      "Order of the Smile (1987)",
+      "Honorary doctorate, University of Córdoba (1990)",
+      "José Martí World Prize for Children's Literature (1995)"
+    ],
+    "faq": [
+      {
+        "q": "What is María Elena Walsh best known for?",
+        "a": "She is best known for children's songs and books, including Manuelita the turtle and Dailan Kifki."
+      },
+      {
+        "q": "What was María Elena Walsh's first book?",
+        "a": "Her poetry collection Otoño imperdonable was published in 1947, when she was a teenager."
+      },
+      {
+        "q": "When did María Elena Walsh die?",
+        "a": "She died on 10 January 2011 in Buenos Aires."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mar%C3%ADa_Elena_Walsh"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Maria_Elena_Walsh_1995.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia"
+  },
+  {
+    "slug": "lali-esposito",
+    "name": "Lali Espósito",
+    "category": "singers",
+    "profession": "Singer and actress",
+    "industry": "Pop music",
+    "country": "Argentina",
+    "birthDate": "1991-10-10",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Lali",
+    "bio": "Lali Espósito is an Argentine singer, actress and dancer who grew from child television star to one of Latin America's leading pop performers. She rose to fame in the telenovela Casi Ángeles and its band Teen Angels, touring Argentina, Israel, Spain and Italy. Her solo albums A Bailar, Soy, Brava and Libra produced hit singles and gold certifications in Argentina, while acting roles in The Accused and Netflix's Sky Rojo won critical praise. With six Gardel Awards and five MTV Europe Music Awards among many honours, she has been named one of Argentina's most influential women and remains a major figure in Spanish-language pop. She continues to release music and take leading roles in film and streaming television.",
+    "earlyLife": "Mariana Espósito was born on 10 October 1991 in Buenos Aires to football coach Carlos Espósito and Maria José Riera, who later road-managed her tours. She grew up in the Parque Patricios neighbourhood before the family moved to Banfield, and is of Italian descent through some great-grandparents. She made her television debut at six in 1998, impersonating Natalia Oreiro on a children's programme.",
+    "career": "Cast in Cris Morena's Rincón de Luz in 2003, Espósito continued through Floricienta and Chiquititas before her leading role in Casi Ángeles made her a household name. She sang with Teen Angels from 2007 to 2012, then signed with Sony Music Argentina and released her debut solo album A Bailar in 2014. Soy, Brava and Libra followed, alongside acclaimed stage and screen acting, including Sky Rojo. Her honours include six Gardel Awards and five MTV Europe Music Awards.",
+    "famousWorks": [
+      {
+        "title": "A Bailar",
+        "year": 2014
+      },
+      {
+        "title": "Soy",
+        "year": 2016
+      },
+      {
+        "title": "Brava",
+        "year": 2018
+      },
+      {
+        "title": "Libra",
+        "year": 2020
+      }
+    ],
+    "awards": [
+      "Six Gardel Awards",
+      "Five MTV Europe Music Awards",
+      "Billboard Latin Music Award",
+      "Seven MTV Millennial Awards"
+    ],
+    "faq": [
+      {
+        "q": "How did Lali Espósito become famous?",
+        "a": "She rose to fame in the telenovela Casi Ángeles and as a member of its band Teen Angels."
+      },
+      {
+        "q": "What was Lali Espósito's first solo album?",
+        "a": "Her debut solo studio album A Bailar was released in 2014."
+      },
+      {
+        "q": "What is Lali Espósito's full name?",
+        "a": "She was born Mariana Espósito on 10 October 1991 in Buenos Aires."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lali_Esp%C3%B3sito"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Lali_en_DDM_01.png",
+    "imageCredit": "Wikimedia Commons via Wikipedia"
+  },
+  {
+    "slug": "tini-stoessel",
+    "name": "Tini Stoessel",
+    "category": "singers",
+    "profession": "Singer and actress",
+    "industry": "Pop music",
+    "country": "Argentina",
+    "birthDate": "1997-03-21",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "La Triple T",
+    "bio": "Tini Stoessel, known professionally as Tini, is an Argentine singer and actress who became an international teen idol as the star of Disney Channel's Violetta. After signing with Hollywood Records, she built a solo career moving from bilingual pop to Latin pop, reggaeton, urbano and cumbia on albums including Quiero volver, Tini Tini Tini and Cupido. She has sold out repeated runs at Luna Park and the Hipódromo de Palermo, charted on Billboard's Global 200 and Hot 100, and collected five Gardel Awards among many honours. She is one of the best-selling and most-streamed Argentine music artists of her generation. She continues to tour internationally and release music for a large global streaming audience.",
+    "earlyLife": "Martina Stoessel was born on 21 March 1997 in Buenos Aires, the daughter of Mariana Muzlera and television producer Alejandro Stoessel. She trained from a young age in singing, piano, musical comedy, theatre and dance, and attended bilingual schools in San Isidro. In 2007 she appeared in the children's telenovela Patito Feo, and in 2011 she recorded a Spanish version of The Glow for a Disney Princess album.",
+    "career": "After a long casting process, Stoessel won the title role in Violetta, which ran from 2012 to 2015 and made her famous across Latin America and Europe. She released her self-titled debut album in 2016, explored Latin pop on Quiero volver, and reached new heights with Tini Tini Tini and Cupido, whose singles Miénteme, Bar and La Triple T topped the Billboard Argentina Hot 100. She has also judged The Voice in Argentina and Spain. Her honours include five Gardel Awards and two Martín Fierro Awards.",
+    "famousWorks": [
+      {
+        "title": "Violetta",
+        "year": 2012
+      },
+      {
+        "title": "Tini",
+        "year": 2016
+      },
+      {
+        "title": "Quiero volver",
+        "year": 2018
+      },
+      {
+        "title": "Cupido",
+        "year": 2023
+      }
+    ],
+    "awards": [
+      "Five Gardel Awards",
+      "Lo Nuestro Award",
+      "Two Martín Fierro Awards",
+      "Two MTV Europe Music Awards"
+    ],
+    "faq": [
+      {
+        "q": "What made Tini Stoessel famous?",
+        "a": "Her title role in the Disney Channel telenovela Violetta made her an international teen idol."
+      },
+      {
+        "q": "What is Tini Stoessel's nickname?",
+        "a": "She is known as La Triple T, also the title of one of her hit singles."
+      },
+      {
+        "q": "When was Tini Stoessel born?",
+        "a": "She was born Martina Stoessel on 21 March 1997 in Buenos Aires."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tini_(singer)"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Tini_%282021%29_02.png",
+    "imageCredit": "Wikimedia Commons via Wikipedia"
   }
 ]

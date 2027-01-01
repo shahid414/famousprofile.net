@@ -390,7 +390,7 @@
       "English"
     ],
     "nickname": "",
-    "bio": "Jorge Luis Borges was an Argentine short-story writer, essayist, poet, and translator regarded as a key figure in Spanish-language and international literature. His best-known works, Ficciones and El Aleph, are collections of short stories exploring dreams, labyrinths, infinity, mirrors, and mythology. His writing contributed to philosophical literature and fantasy and had a major influence on the magical realist movement in 20th-century Latin American literature.",
+    "bio": "Jorge Luis Borges was an Argentine writer whose short stories, poems and essays reshaped twentieth-century literature. Born in Buenos Aires in 1899, he wrote in Spanish and read widely in English, French and German from childhood. Collections such as Ficciones and The Aleph explore labyrinths, mirrors, doubles, infinite libraries and the nature of time and identity. Although he became progressively blind, he continued composing by dictation and remained a central figure in Argentine culture. Borges influenced writers across the world and is regarded as a founder of modern fantastic and postmodern fiction. Readers return to him for stories that are brief on the page yet open onto questions about reality, authorship, memory and the universe itself.",
     "famousWorks": [
       {
         "year": 1935,
@@ -436,7 +436,9 @@
       "https://en.wikipedia.org/wiki/Jorge_Luis_Borges"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Jorge_Luis_Borges_1951%2C_by_Grete_Stern_%28full%29.jpg",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Borges was born on 24 August 1899 in Buenos Aires, into a family with literary and military traditions, and grew up partly in Palermo. His father's large library, much of it in English, gave him early access to world literature. The family lived in Europe during the First World War, including Geneva and Spain, where he encountered avant-garde movements before returning to Argentina in 1921.",
+    "career": "Back in Buenos Aires, Borges helped promote ultraísmo, founded literary magazines and published poetry and essays before his mature fiction appeared in the 1940s. He worked as a librarian, lecturer and editor, and after Juan Perón's fall in 1955 became director of the National Library, even as his sight failed. International recognition grew through translations, lectures and prizes. He died in Geneva in 1986, leaving stories studied in universities worldwide. He shared major international literary honours, including the Formentor Prize with Samuel Beckett in 1961."
   },
   {
     "slug": "omar-khayyam",
@@ -675,7 +677,7 @@
       "French"
     ],
     "nickname": "",
-    "bio": "Julio Florencio Cortázar was an Argentine novelist, short story writer, poet, essayist and translator. Born in Brussels to Argentine parents and raised in Argentina, he later lived in Paris and became a naturalised French citizen. He is known as one of the founders of the Latin American Boom and for the experimental novel Hopscotch and short stories such as 'Blow-Up'.",
+    "bio": "Julio Cortázar was an Argentine writer best known for inventive short stories and the experimental novel Hopscotch. Born in Brussels in 1914 to Argentine parents and raised near Buenos Aires, he became a teacher and translator before settling in Paris. Stories such as Blow-Up, later filmed by Michelangelo Antonioni, blend ordinary life with fantasy, doubles and sudden shifts in reality. Hopscotch, published in Spanish as Rayuela in 1963, can be read in more than one order and became a landmark of the Latin American Boom. Cortázar's playful style influenced generations of Spanish-language writers. His writing combines intellectual games with warmth, humour and a strong sense of place, whether the setting is Buenos Aires or Paris.",
     "famousWorks": [
       {
         "year": 1951,
@@ -712,7 +714,9 @@
       "https://en.wikipedia.org/wiki/Julio_Cortázar"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Cort%C3%A1zar.jpg",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Cortázar was born on 26 August 1914 in Ixelles, Brussels, where his father worked in diplomacy, and the family returned to Argentina after the First World War. He grew up in Banfield, south of Buenos Aires, reading voraciously despite poor health. He studied to become a teacher, worked in provincial schools and at the University of Cuyo, and began publishing poems and stories under his own name in the 1940s.",
+    "career": "In 1951 Cortázar moved to Paris, worked as a translator for UNESCO and wrote most of his major work there while remaining closely tied to Latin American politics and culture. Bestiary, End of the Game and Blow-Up established his reputation for fantastic short fiction. Rayuela made him internationally famous, followed by novels, stories, essays and collaborations with artists. He became a French citizen in 1981 and died in Paris in 1984. His papers and correspondence continue to be studied by scholars of Latin American literature around the world."
   },
   {
     "slug": "federico-garcia-lorca",
@@ -2988,5 +2992,673 @@
         "a": "She was born on 31 March 1934 and died on 31 May 2009."
       }
     ]
+  },
+  {
+    "slug": "ernesto-sabato",
+    "name": "Ernesto Sabato",
+    "category": "writers",
+    "profession": "Novelist, Essayist & Physicist",
+    "industry": "Argentine Literature",
+    "country": "Argentina",
+    "birthDate": "1911-06-24",
+    "deathDate": "2011-04-30",
+    "birthPlace": "Rojas, Buenos Aires Province, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Ernesto Sabato was an Argentine novelist, essayist, painter and physicist regarded as one of the classic writers of Argentine literature. Trained in physics in La Plata and Paris, he abandoned science after the Second World War to write fiction and essays exploring isolation, violence and the human condition. His three novels, El túnel, Sobre héroes y tumbas and Abaddón el exterminador, brought him international recognition and major Hispanic literary prizes. At President Raúl Alfonsín's request he presided over the National Commission on the Disappearance of Persons, linking his literary career to Argentina's democratic reckoning with dictatorship. His essays and public interventions made him a moral voice in Argentina, especially during the transition from dictatorship to democracy in the 1980s.",
+    "earlyLife": "Sabato was born in Rojas, a small town in Buenos Aires Province, and studied at the Colegio Nacional de La Plata. He earned a physics doctorate at the Universidad Nacional de La Plata, then attended the Sorbonne in Paris and worked at the Curie Institute before losing interest in science. His scientific education gave his later writing a distinctive concern with reason, obsession and the limits of rational explanation.",
+    "career": "Sabato published the essay collection Uno y el Universo in 1945 and his first novel, El túnel, in 1948. Sobre héroes y tumbas in 1961 established his reputation, followed by Abaddón el exterminador in 1974. He received the Miguel de Cervantes Prize in 1984 and, that same era, led the commission investigating forced disappearances under the military dictatorship. Living to almost one hundred, he became a revered elder figure whose novels and essays were read across the Spanish-speaking world.",
+    "famousWorks": [
+      {
+        "title": "Uno y el Universo",
+        "year": 1945
+      },
+      {
+        "title": "El túnel (The Tunnel)",
+        "year": 1948
+      },
+      {
+        "title": "Sobre héroes y tumbas (On Heroes and Tombs)",
+        "year": 1961
+      },
+      {
+        "title": "Abaddón el exterminador",
+        "year": 1974
+      }
+    ],
+    "awards": [
+      "Gran Premio de Honor de la SADE (1974)",
+      "Knight of the Legion of Honour (1979)",
+      "Miguel de Cervantes Prize (1984)",
+      "Menéndez Pelayo International Prize (1997)"
+    ],
+    "faq": [
+      {
+        "q": "What are Ernesto Sabato's three novels?",
+        "a": "El túnel (1948), Sobre héroes y tumbas (1961) and Abaddón el exterminador (1974)."
+      },
+      {
+        "q": "What did Sabato study before becoming a writer?",
+        "a": "He studied physics, earning a doctorate in La Plata and working in Paris."
+      },
+      {
+        "q": "What public role did Sabato take in the 1980s?",
+        "a": "He presided over the National Commission on the Disappearance of Persons under President Raúl Alfonsín."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ernesto_Sabato"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Ernesto_Sabato_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons / Ernesto Sabato"
+  },
+  {
+    "slug": "adolfo-bioy-casares",
+    "name": "Adolfo Bioy Casares",
+    "category": "writers",
+    "profession": "Fiction Writer & Translator",
+    "industry": "Argentine Literature",
+    "country": "Argentina",
+    "birthDate": "1914-09-15",
+    "deathDate": "1999-03-08",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Adolfo Bioy Casares was an Argentine fiction writer, journalist, diarist and translator, best known for the fantastic novel La invención de Morel, published in English as The Invention of Morel. A close friend and frequent collaborator of Jorge Luis Borges, he helped shape Argentine fantastic literature through novels, short stories and anthologies edited with Borges and Silvina Ocampo. His precise, ironic narratives blend fantasy, science fiction and terror, exploring doubles, recordings and parallel worlds. He received the Miguel de Cervantes Prize, the Legion of Honour and Argentina's Diamond Konex Award for literature. His diaries and collaborations also document the literary world of Buenos Aires and his extraordinary friendship with Borges over many decades.",
+    "earlyLife": "Bioy Casares was born in the Recoleta neighbourhood of Buenos Aires, the only child of Adolfo Bioy Domecq and Marta Ignacia Casares Lynch. Raised in a wealthy, cultured family, he began writing young and published early books in the 1930s while forming his lifelong literary friendship with Jorge Luis Borges. Access to books, travel and literary society from youth helped him develop the polished, playful style of his fantastic fiction.",
+    "career": "La invención de Morel appeared in 1940 and won the First Municipal Prize of Literature in 1941, with an introduction by Borges praising its reasoned imagination. Bioy Casares went on to write Plan de evasión, El sueño de los héroes and Diario de la guerra del cerdo, collaborating with Borges and Silvina Ocampo on anthologies of fantastic and police literature. Later novels and story collections confirmed his reputation, while translations carried The Invention of Morel to readers around the world.",
+    "famousWorks": [
+      {
+        "title": "La invención de Morel (The Invention of Morel)",
+        "year": 1940
+      },
+      {
+        "title": "Plan de evasión (A Plan for Escape)",
+        "year": 1945
+      },
+      {
+        "title": "El sueño de los héroes (The Dream of Heroes)",
+        "year": 1954
+      },
+      {
+        "title": "Diario de la guerra del cerdo (Diary of the War of the Pig)",
+        "year": 1969
+      }
+    ],
+    "awards": [
+      "Gran Premio de Honor de la SADE (1975)",
+      "Knight of the Legion of Honour (1981)",
+      "Miguel de Cervantes Prize (1990)",
+      "Diamond Konex Award of Literature (1994)"
+    ],
+    "faq": [
+      {
+        "q": "What is Adolfo Bioy Casares's most famous novel?",
+        "a": "La invención de Morel, published in 1940 and known in English as The Invention of Morel."
+      },
+      {
+        "q": "Who was Bioy Casares's famous literary collaborator?",
+        "a": "Jorge Luis Borges, his close friend and frequent collaborator."
+      },
+      {
+        "q": "Which major Spanish-language prize did he receive?",
+        "a": "He received the Miguel de Cervantes Prize in 1990."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adolfo_Bioy_Casares"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Adolfo_Bioy_Casares_1968.png",
+    "imageCredit": "Wikimedia Commons / Adolfo Bioy Casares"
+  },
+  {
+    "slug": "manuel-puig",
+    "name": "Manuel Puig",
+    "category": "writers",
+    "profession": "Novelist & Screenwriter",
+    "industry": "Argentine Literature",
+    "country": "Argentina",
+    "birthDate": "1932-12-28",
+    "deathDate": "1990-07-22",
+    "birthPlace": "General Villegas, Buenos Aires Province, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Juan Manuel Puig Delledonne, known as Manuel Puig, was an Argentine author whose novels transformed popular culture, cinema and melodrama into serious literature. His best-known books include La traición de Rita Hayworth, Boquitas pintadas, known in English as Heartbreak Tango, and El beso de la mujer araña, or Kiss of the Spider Woman, later adapted into a celebrated film and a Broadway musical. Puig built narratives from dialogue, letters, film plots and mass-media forms, exploring sexuality, repression and fantasy under authoritarian societies. He lived much of his life in exile and died in Mexico in 1990. His work challenged literary conventions by treating film, radio, gossip and popular song as materials worthy of serious artistic attention.",
+    "earlyLife": "Puig was born in General Villegas, Buenos Aires Province, and sent to Buenos Aires in 1946 because his town had no high school. At Colegio Ward he began reading systematically and discovered European cinema, deciding he wanted to direct films and learning Italian, French and German. The cinema of his childhood in General Villegas and Buenos Aires supplied images and voices that recur throughout his mature novels.",
+    "career": "After studying architecture and philosophy and working in film archives in Buenos Aires and Italy, Puig turned to fiction. La traición de Rita Hayworth appeared in 1968 and Boquitas pintadas in 1969. He moved to Mexico in 1973, where he wrote Kiss of the Spider Woman, published in 1976, and continued writing novels until his death in Cuernavaca in 1990. Exile shaped his later fiction, which continued to examine Argentina from abroad through memory, fantasy and popular cultural forms.",
+    "famousWorks": [
+      {
+        "title": "La traición de Rita Hayworth (Betrayed by Rita Hayworth)",
+        "year": 1968
+      },
+      {
+        "title": "Boquitas pintadas (Heartbreak Tango)",
+        "year": 1969
+      },
+      {
+        "title": "The Buenos Aires Affair",
+        "year": 1973
+      },
+      {
+        "title": "El beso de la mujer araña (Kiss of the Spider Woman)",
+        "year": 1976
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "What is Manuel Puig's most famous novel internationally?",
+        "a": "El beso de la mujer araña, known in English as Kiss of the Spider Woman, published in 1976."
+      },
+      {
+        "q": "Where was Manuel Puig born?",
+        "a": "He was born in General Villegas, Buenos Aires Province."
+      },
+      {
+        "q": "What influenced Puig's writing style?",
+        "a": "Cinema, melodrama and popular culture strongly shaped his dialogue-driven, pop-art narrative style."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manuel_Puig"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Manuel_Puig%2C_1979.jpg",
+    "imageCredit": "Wikimedia Commons / Manuel Puig"
+  },
+  {
+    "slug": "roberto-arlt",
+    "name": "Roberto Arlt",
+    "category": "writers",
+    "profession": "Novelist, Playwright & Journalist",
+    "industry": "Argentine Literature",
+    "country": "Argentina",
+    "birthDate": "1900-04-02",
+    "deathDate": "1942-07-26",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Roberto Arlt was an Argentine novelist, short-story writer, playwright and journalist whose raw, inventive prose captured the frustrations of working-class Buenos Aires. The son of immigrants, he wrote about inventors, con men, dreamers and outcasts in novels such as El juguete rabioso, Los siete locos and Los lanzallamas. His newspaper columns, the Aguafuertes porteñas, turned everyday city life into sharp social observation. Initially marginal to Argentina's literary establishment, Arlt is now recognised as a foundational modern Argentine writer whose themes of humiliation, fantasy and revolt influenced later generations across Latin America. His language mixed street speech, technical jargon and literary invention, creating a voice unlike that of Argentina's established writers of his time.",
+    "earlyLife": "Roberto Godofredo Christophersen Arlt was born in Buenos Aires to immigrant parents: Karl Arlt, from Posen in present-day Poland, and Ekatherine Lobs. He grew up in a modest household, left formal schooling early and educated himself through reading while working various jobs. Immigrant family life and precarious work gave him firsthand knowledge of the marginal Buenos Aires world his characters inhabit daily.",
+    "career": "Arlt published El juguete rabioso in 1926, followed by Los siete locos in 1929 and its sequel Los lanzallamas in 1931. As a journalist he wrote the popular Aguafuertes porteñas columns from 1933, alongside plays such as Saverio el Cruel. He died in Buenos Aires in 1942, with much of his reputation growing after his death. His plays and columns widened his audience, but full recognition as a major Argentine author came mainly after his early death.",
+    "famousWorks": [
+      {
+        "title": "El juguete rabioso (Mad Toy)",
+        "year": 1926
+      },
+      {
+        "title": "Los siete locos (Seven Madmen)",
+        "year": 1929
+      },
+      {
+        "title": "Los lanzallamas (The Flame-Throwers)",
+        "year": 1931
+      },
+      {
+        "title": "Aguafuertes porteñas",
+        "year": 1933
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "What are Roberto Arlt's best-known novels?",
+        "a": "El juguete rabioso, Los siete locos and Los lanzallamas."
+      },
+      {
+        "q": "What were the Aguafuertes porteñas?",
+        "a": "They were Arlt's newspaper columns observing everyday life in Buenos Aires, collected in 1933."
+      },
+      {
+        "q": "When did Roberto Arlt die?",
+        "a": "He died on 26 July 1942 in Buenos Aires."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roberto_Arlt"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/RobertoArlt.jpg",
+    "imageCredit": "Wikimedia Commons / Roberto Arlt"
+  },
+  {
+    "slug": "alejandra-pizarnik",
+    "name": "Alejandra Pizarnik",
+    "category": "writers",
+    "profession": "Poet",
+    "industry": "Argentine Poetry",
+    "country": "Argentina",
+    "birthDate": "1936-04-29",
+    "deathDate": "1972-09-25",
+    "birthPlace": "Avellaneda, Buenos Aires Province, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Flora Alejandra Pizarnik was an Argentine poet whose intense, introspective work is considered one of the most unusual bodies of poetry in Latin American literature. Her writing returns obsessively to the limits of language, silence, the body, night, intimacy, madness and death. She studied philosophy in Buenos Aires, lived in Paris from 1960 to 1964 translating French authors, and published major collections including Works and Nights, Extracting the Stone of Madness and The Musical Hell. Awarded Guggenheim and Fulbright support, she died in 1972 at thirty-six, leaving diaries and poems that continue to influence Spanish-language poetry. Her diaries, published after her death, deepened interest in her life and writing and confirmed her cult status among later poets.",
+    "earlyLife": "Pizarnik was born in Avellaneda, in the Greater Buenos Aires metropolitan area, to Jewish immigrant parents from Rovno in the Russian Empire, now Rivne in Ukraine. She studied philosophy at the University of Buenos Aires and worked as a writer and literary critic for publishers and magazines. Her immigrant family background and bilingual cultural world formed part of the background to her search for a poetic voice.",
+    "career": "Living in Paris between 1960 and 1964, Pizarnik translated Antonin Artaud, Henri Michaux, Aimé Césaire and Yves Bonnefoy, and studied history of religion and French literature at the Sorbonne. Back in Buenos Aires she published Works and Nights, Extracting the Stone of Madness and The Musical Hell, receiving a Guggenheim Fellowship in 1968 and a Fulbright Scholarship in 1971. Her final collections compressed her imagery into brief, intense poems that translators and readers continue to rediscover internationally today.",
+    "famousWorks": [
+      {
+        "title": "The Most Foreign Country",
+        "year": 1955
+      },
+      {
+        "title": "Diana's Tree",
+        "year": 1962
+      },
+      {
+        "title": "Works and Nights",
+        "year": 1965
+      },
+      {
+        "title": "Extracting the Stone of Madness",
+        "year": 1968
+      },
+      {
+        "title": "The Musical Hell",
+        "year": 1971
+      }
+    ],
+    "awards": [
+      "Guggenheim Fellowship (1968)",
+      "Fulbright Scholarship (1971)"
+    ],
+    "faq": [
+      {
+        "q": "What themes dominate Alejandra Pizarnik's poetry?",
+        "a": "Language and its limits, silence, the body, night, intimacy, madness and death."
+      },
+      {
+        "q": "Where did Pizarnik live in the early 1960s?",
+        "a": "She lived in Paris from 1960 to 1964, translating French authors and studying at the Sorbonne."
+      },
+      {
+        "q": "When did Alejandra Pizarnik die?",
+        "a": "She died on 25 September 1972, aged thirty-six."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alejandra_Pizarnik"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Pizarnik_byn.jpg",
+    "imageCredit": "Wikimedia Commons / Alejandra Pizarnik"
+  },
+  {
+    "slug": "alfonsina-storni",
+    "name": "Alfonsina Storni",
+    "category": "writers",
+    "profession": "Poet & Playwright",
+    "industry": "Argentine Poetry",
+    "country": "Argentina",
+    "birthDate": "1892-05-22",
+    "deathDate": "1938-10-25",
+    "birthPlace": "Sala Capriasca, Ticino, Switzerland",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Alfonsina Carolina Storni was a Swiss-born Argentine poet and playwright of the modernismo period, one of the most important women writers in Spanish-language literature. Raised in Argentina, she worked as a teacher while publishing poetry that challenged expectations placed on women and explored love, independence and social constraint. Collections such as El dulce daño, Irremediablemente and Languidez brought her national recognition, including municipal and national literary prizes. Her later work grew more austere and symbolic. After her death in 1938, she was memorialised in the famous song Alfonsina y el mar. She became a symbol of women's literary achievement in Argentina, and her poems are still widely read, taught and set to music.",
+    "earlyLife": "Storni was born in Sala Capriasca, Switzerland, to Alfonso Storni and Paola Martignoni, who were of Italian-Swiss descent. Her family moved to Argentina during her childhood, and she trained as a rural teacher, receiving her teaching title in 1910 while beginning to publish poems and articles. Moving from Switzerland to Argentina as a child placed her between cultures, while teaching gave her independence and social experience.",
+    "career": "Storni published La inquietud del rosal in 1916, El dulce daño in 1918 and Irremediablemente in 1919. Languidez, published in 1920, received the first Municipal Poetry Prize and the second National Literature Prize. She also wrote plays, journalism and later collections including Ocre and Mundo de siete pozos before her death in 1938. Her journalism and theatre work complemented her poetry, addressing education, women's roles and the pressures of public reputation in Argentina.",
+    "famousWorks": [
+      {
+        "title": "La inquietud del rosal",
+        "year": 1916
+      },
+      {
+        "title": "El dulce daño",
+        "year": 1918
+      },
+      {
+        "title": "Irremediablemente",
+        "year": 1919
+      },
+      {
+        "title": "Languidez",
+        "year": 1920
+      },
+      {
+        "title": "Mundo de siete pozos",
+        "year": 1934
+      }
+    ],
+    "awards": [
+      "Premio Anual del Consejo Nacional de Mujeres (1917)",
+      "First Municipal Poetry Prize for Languidez (1920)",
+      "Second National Literature Prize for Languidez (1920)"
+    ],
+    "faq": [
+      {
+        "q": "Where was Alfonsina Storni born?",
+        "a": "She was born in Sala Capriasca, Switzerland, and raised in Argentina."
+      },
+      {
+        "q": "Which book brought Storni major prizes?",
+        "a": "Languidez, published in 1920, won municipal and national literary prizes."
+      },
+      {
+        "q": "What song memorialises Alfonsina Storni?",
+        "a": "Alfonsina y el mar, composed by Ariel Ramírez with lyrics by Félix Luna."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alfonsina_Storni"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/AlfosinaStorni.jpg",
+    "imageCredit": "Wikimedia Commons / Alfonsina Storni"
+  },
+  {
+    "slug": "silvina-ocampo",
+    "name": "Silvina Ocampo",
+    "category": "writers",
+    "profession": "Short-Story Writer, Poet & Artist",
+    "industry": "Argentine Literature",
+    "country": "Argentina",
+    "birthDate": "1903-07-28",
+    "deathDate": "1993-12-14",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Silvina Ocampo was an Argentine short-story writer, poet and artist whose unsettling, elegant fiction explored childhood, cruelty, doubles and the fantastic. Jorge Luis Borges, her friend and collaborator, called her one of the greatest poets in the Spanish language. Her first book, Viaje olvidado, appeared in 1937, and she continued publishing stories and poetry for decades, with Las repeticiones appearing posthumously in 2006. Before establishing herself as a writer she studied painting in Paris. She received the Municipal Prize for Literature in 1954 and the National Poetry Prize in 1962. English translations published decades later introduced her strange, precise stories to new readers and renewed critical interest in her work.",
+    "earlyLife": "Ocampo was born in Buenos Aires to a wealthy family, the youngest of six daughters of Manuel Silvio Cecilio Ocampo and Ramona Aguirre. Her sister Victoria Ocampo became a leading publisher and intellectual. Silvina studied painting and drawing in Paris, meeting Fernand Léger and Giorgio de Chirico in 1920. Her privileged upbringing contrasted with the cruelty and unease beneath polished surfaces that her fiction so often explores with precision.",
+    "career": "Ocampo published Viaje olvidado in 1937 and co-wrote the novella Los que aman, odian with her husband Adolfo Bioy Casares in 1946. Collections such as Autobiografía de Irene, La furia and Las invitadas established her distinctive fantastic style, alongside poetry including Espacios métricos and Los nombres, earning national and municipal prizes. She continued writing into old age, and posthumous publications revealed how much of her work had remained unpublished during her lifetime.",
+    "famousWorks": [
+      {
+        "title": "Viaje olvidado (Forgotten Journey)",
+        "year": 1937
+      },
+      {
+        "title": "Los que aman, odian (Where There's Love, There's Hate)",
+        "year": 1946
+      },
+      {
+        "title": "Autobiografía de Irene",
+        "year": 1948
+      },
+      {
+        "title": "La furia (The Fury)",
+        "year": 1959
+      },
+      {
+        "title": "Las invitadas (The Guests)",
+        "year": 1961
+      }
+    ],
+    "awards": [
+      "Municipal Prize for Literature (1954)",
+      "National Poetry Prize (1962)",
+      "Guggenheim Fellowship (1976)",
+      "Gran Premio de Honor de la SADE (1992)"
+    ],
+    "faq": [
+      {
+        "q": "Who was Silvina Ocampo's sister?",
+        "a": "Victoria Ocampo, the writer and founder of the magazine Sur."
+      },
+      {
+        "q": "What was Silvina Ocampo's first book?",
+        "a": "Viaje olvidado, published in 1937 and translated as Forgotten Journey."
+      },
+      {
+        "q": "Who did Silvina Ocampo marry?",
+        "a": "She married writer Adolfo Bioy Casares, with whom she co-wrote a novella."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Silvina_Ocampo"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Silvina-tomado-por-Bioy-Casares-en-Posadas-1959.jpg",
+    "imageCredit": "Wikimedia Commons / Silvina Ocampo"
+  },
+  {
+    "slug": "victoria-ocampo",
+    "name": "Victoria Ocampo",
+    "category": "writers",
+    "profession": "Writer, Publisher & Intellectual",
+    "industry": "Argentine Literature & Publishing",
+    "country": "Argentina",
+    "birthDate": "1890-04-07",
+    "deathDate": "1979-01-27",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Ramona Victoria Epifanía Rufina Ocampo was an Argentine writer and intellectual, best known as founder and publisher of the literary magazine Sur, the most important literary magazine of its time in Latin America. She was also a critic and essayist in her own right and one of the most prominent South American women of her era. Through Sur she published Borges, Ernesto Sabato, Adolfo Bioy Casares, Julio Cortázar and Gabriela Mistral, among many others. Nominated for the Nobel Prize in Literature in 1970 and 1974, she opposed fascism and was briefly imprisoned in 1953 under Juan Perón's government. Her houses, correspondence and editorial work connected Argentine culture with writers and thinkers from Europe and the Americas for decades.",
+    "earlyLife": "Ocampo was born in Buenos Aires into a high-society family and educated at home by a French governess, becoming fluent in French. Her younger sister Silvina Ocampo also became a writer. Victoria's first book, De Francesca a Beatrice, a commentary on Dante written in French, appeared in 1924. Her French-language education and privileged background gave her access to international literary circles unusual for Argentine women of her generation.",
+    "career": "In 1931 Ocampo founded Sur, linking Argentine writing with international modern literature and liberal, anti-fascist politics. She published ten volumes of Testimonios, supported anti-Nazi publishing during the Second World War and attended the Nuremberg Trials in 1946 as the only Argentine present. She continued writing essays and autobiography until her death in 1979. Even after Sur ceased publication, her essays and autobiographical writing preserved a record of twentieth-century Argentine intellectual life and debate.",
+    "famousWorks": [
+      {
+        "title": "De Francesca a Beatrice",
+        "year": 1924
+      },
+      {
+        "title": "Sur magazine founded",
+        "year": 1931
+      },
+      {
+        "title": "Testimonios, first series",
+        "year": 1935
+      },
+      {
+        "title": "Autobiografía I: El archipiélago",
+        "year": 1979
+      }
+    ],
+    "awards": [
+      "Gran Premio de Honor de la SADE (1950)",
+      "Maria Moors Cabot Prize (1965)",
+      "Commander of the Order of the British Empire"
+    ],
+    "faq": [
+      {
+        "q": "What magazine did Victoria Ocampo found?",
+        "a": "She founded the literary magazine Sur in 1931."
+      },
+      {
+        "q": "Who was Victoria Ocampo's sister?",
+        "a": "Silvina Ocampo, also a noted Argentine writer."
+      },
+      {
+        "q": "Was Victoria Ocampo nominated for the Nobel Prize?",
+        "a": "Yes, she was nominated for the Nobel Prize in Literature in 1970 and 1974."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victoria_Ocampo"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Victoria_Ocampo_y_Sur.jpg",
+    "imageCredit": "Wikimedia Commons / Victoria Ocampo"
+  },
+  {
+    "slug": "jose-hernandez",
+    "name": "José Hernández",
+    "category": "writers",
+    "profession": "Poet, Journalist & Politician",
+    "industry": "Argentine Literature",
+    "country": "Argentina",
+    "birthDate": "1834-11-10",
+    "deathDate": "1886-10-21",
+    "birthPlace": "Chacras del Perdriel, near San Martín, Buenos Aires Province, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "José Rafael Hernández y Pueyrredón, known as José Hernández, was an Argentine journalist, poet and politician best known as author of the epic poem Martín Fierro, the pinnacle of gauchesque literature. Published in two parts in 1872 and 1879, the poem gives voice to the gaucho Martín Fierro and criticises the treatment of rural people by the state. Hernández's birthday, 10 November, is celebrated in Argentina as Tradition Day. A federalist who opposed the centralising policies of President Domingo Sarmiento without defending Juan Manuel de Rosas, he also founded the newspaper El Río de la Plata. Martín Fierro became a national symbol, quoted and reinterpreted by later writers, politicians and musicians across Argentina and the wider region.",
+    "earlyLife": "Hernández was born on a farm near San Martín, Buenos Aires Province, where his father worked as a foreman of cattle ranches. Of Spanish ancestry, he grew up close to rural and gaucho life, experience that later shaped his writing and political views on pastoral Argentina. Rural work and gaucho culture were not distant subjects for him but part of the world in which he was raised.",
+    "career": "Hernández alternated between service on the Federal side in Argentina's civil wars, newspaper work and legislative posts. He founded El Río de la Plata to advocate local autonomy and elected local authorities. Begun during exile in Brazil after the defeat at Ñaembé in 1870, Martín Fierro appeared in 1872, with its second part in 1879. His political writing defended rural communities against conscription and centralised power, themes that also animate his famous epic poem.",
+    "famousWorks": [
+      {
+        "title": "Martín Fierro, first part",
+        "year": 1872
+      },
+      {
+        "title": "La vuelta de Martín Fierro, second part",
+        "year": 1879
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "What is José Hernández's most famous work?",
+        "a": "Martín Fierro, the epic gauchesque poem published in two parts in 1872 and 1879."
+      },
+      {
+        "q": "Why is 10 November celebrated in Argentina?",
+        "a": "It is José Hernández's birthday, marked as Tradition Day in his tribute."
+      },
+      {
+        "q": "Where was José Hernández born?",
+        "a": "He was born at Chacras del Perdriel, near San Martín, Buenos Aires Province."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Hern%C3%A1ndez_(writer)"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/Jos%C3%A9_Hern%C3%A1ndez.jpg",
+    "imageCredit": "Wikimedia Commons / José Hernández"
+  },
+  {
+    "slug": "osvaldo-soriano",
+    "name": "Osvaldo Soriano",
+    "category": "writers",
+    "profession": "Journalist & Novelist",
+    "industry": "Argentine Literature & Journalism",
+    "country": "Argentina",
+    "birthDate": "1943-01-06",
+    "deathDate": "1997-01-29",
+    "birthPlace": "Mar del Plata, Buenos Aires Province, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Osvaldo Soriano was an Argentine journalist and writer whose novels mixed political commitment, humour, football and cinema. His first novel, Triste, solitario y final, imagines a character named Osvaldo Soriano investigating with Philip Marlowe, setting the tone for later work blending real facts with melancholic, contradictory heroes. Forced into exile after the 1976 coup, he lived in Brussels and Paris until 1984, befriending Julio Cortázar. On returning to Buenos Aires his books achieved wide success in Argentina, Italy and elsewhere, and several were adapted for film. His work has been translated into at least fifteen languages. His blend of detective fiction, political satire and football writing made him one of Argentina's most popular post-dictatorship novelists internationally.",
+    "earlyLife": "Soriano was born in Mar del Plata, Argentina. He became a staff writer at the newspaper La Opinión from its founding in 1971 by Jacobo Timerman. When his articles went unpublished for six months, he began writing the story that became his first novel, featuring Stan Laurel and Philip Marlowe. Journalism in Buenos Aires gave him the newsroom experience and political awareness that later fed directly into his fiction and chronicles.",
+    "career": "Triste, solitario y final appeared in 1973. After the 1976 military coup Soriano lived in exile in Brussels and Paris, co-founding the magazine Sin censura with Julio Cortázar. Returning in 1984, he published successful novels including Una sombra ya pronto serás and El ojo de la patria, remaining a known San Lorenzo football supporter until his death in 1997. Film adaptations of his novels widened his audience, while his chronicles preserved the humour and anger of democratic Argentina.",
+    "famousWorks": [
+      {
+        "title": "Triste, solitario y final",
+        "year": 1973
+      },
+      {
+        "title": "No habrá más penas ni olvido (Funny Dirty Little War)",
+        "year": 1979
+      },
+      {
+        "title": "Cuarteles de invierno (Winter Quarters)",
+        "year": 1981
+      },
+      {
+        "title": "Una sombra ya pronto serás (A Shadow You Soon Will Be)",
+        "year": 1990
+      },
+      {
+        "title": "El ojo de la patria",
+        "year": 1992
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "What was Osvaldo Soriano's first novel?",
+        "a": "Triste, solitario y final, published in 1973."
+      },
+      {
+        "q": "Why did Soriano live in exile?",
+        "a": "After the 1976 military coup he feared for his safety and lived in Brussels and Paris until 1984."
+      },
+      {
+        "q": "Which football club did Osvaldo Soriano support?",
+        "a": "He was a known supporter of San Lorenzo."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Osvaldo_Soriano"
+    ],
+    "image": "",
+    "imageCredit": ""
+  },
+  {
+    "slug": "samanta-schweblin",
+    "name": "Samanta Schweblin",
+    "category": "writers",
+    "profession": "Author",
+    "industry": "Argentine Literature",
+    "country": "Argentina",
+    "birthDate": "1978-03-08",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Samanta Schweblin is an Argentine author based in Berlin whose unsettling short stories and novels have been translated into more than forty languages. Her books include the story collections Mouthful of Birds and Seven Empty Houses, the novella Fever Dream and the novel Little Eyes. Fever Dream, translated by Megan McDowell, was shortlisted for the Man Booker International Prize and adapted into a Netflix film in 2021. Seven Empty Houses won the National Book Award for Translated Literature in 2022. Schweblin's spare, tense fiction finds horror and strangeness inside family life, technology and everyday places. Critics praise her ability to create dread from ordinary situations, using precise language and endings that leave lasting unease behind.",
+    "earlyLife": "Schweblin was born in Buenos Aires, Argentina, in 1978. She published her first book, El núcleo del disturbio, in 2002, winning an award from Argentina's National Endowment for the Arts. She later settled in Berlin, Germany, while continuing to write in Spanish and publish internationally. Her early success in Argentine literary competitions helped launch a career that soon reached readers far beyond her home country.",
+    "career": "In 2008 Schweblin won the Casa de las Américas award for Pájaros en la boca. Distancia de rescate appeared in 2014 and, as Fever Dream, won the Shirley Jackson Award for Best Novella in 2017. Siete casas vacías won the National Book Award for Translated Literature in 2022, and Kentukis, translated as Little Eyes, was longlisted for the Man Booker International Prize. Her later books expanded her themes to technology and environmental threat while keeping the intimate focus of her short fiction.",
+    "famousWorks": [
+      {
+        "title": "El núcleo del disturbio",
+        "year": 2002
+      },
+      {
+        "title": "Pájaros en la boca (Mouthful of Birds)",
+        "year": 2009
+      },
+      {
+        "title": "Distancia de rescate (Fever Dream)",
+        "year": 2014
+      },
+      {
+        "title": "Siete casas vacías (Seven Empty Houses)",
+        "year": 2015
+      },
+      {
+        "title": "Kentukis (Little Eyes)",
+        "year": 2018
+      }
+    ],
+    "awards": [
+      "Casa de las Américas Prize (2008)",
+      "Shirley Jackson Award for Best Novella (2017)",
+      "National Book Award for Translated Literature (2022)"
+    ],
+    "faq": [
+      {
+        "q": "What is Samanta Schweblin's best-known novella?",
+        "a": "Distancia de rescate, translated as Fever Dream, published in Spanish in 2014."
+      },
+      {
+        "q": "Which award did Seven Empty Houses win?",
+        "a": "It won the National Book Award for Translated Literature in 2022."
+      },
+      {
+        "q": "Where is Samanta Schweblin based?",
+        "a": "She is an Argentine author currently based in Berlin, Germany."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Samanta_Schweblin"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Samanta_Schweblin_en_el_FILBA_Montevideo_2018.jpg",
+    "imageCredit": "Wikimedia Commons / Samanta Schweblin"
   }
 ]

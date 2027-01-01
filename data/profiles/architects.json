@@ -525,5 +525,119 @@
     ],
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Carlos_Ott.jpg/500px-Carlos_Ott.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "cesar-pelli",
+    "name": "César Pelli",
+    "category": "architects",
+    "profession": "Architect",
+    "industry": "Architecture",
+    "country": "Argentina",
+    "birthDate": "1926-10-12",
+    "deathDate": "2019-07-19",
+    "birthPlace": "San Miguel de Tucumán, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "César Pelli was an Argentine-American architect who designed some of the world's tallest and most recognizable buildings. His Petronas Towers in Kuala Lumpur, completed in 1998, were then the tallest buildings on earth and drew on Islamic geometric patterns. In New York he designed the World Financial Center, and in San Francisco the Salesforce Tower became a defining skyline landmark. Pelli studied in Tucumán, worked with Eero Saarinen in the United States, and later led his own firm, Pelli Clarke Pelli. The American Institute of Architects awarded him its Gold Medal in 1995 and named him among the most influential living American architects. That record, centred on designing the Petronas Towers, World Financial Center and Salesforce Tower, still defines this Argentine career.",
+    "earlyLife": "Pelli was born in San Miguel de Tucumán in 1926 and studied architecture at the National University of Tucumán. After moving to the United States, he earned a master's degree at the University of Illinois and joined Eero Saarinen's office. That formation linked drawing, art and construction, at a time when modern architecture was transforming Argentine cities and young designers were debating how international ideas should respond to local climate, materials and culture.",
+    "career": "He worked on major modernist projects, became dean of Yale's architecture school, and founded his practice in 1977. Landmarks followed in New York, Kuala Lumpur, Hong Kong and San Francisco, earning the AIA Gold Medal in 1995. Key milestones include World Financial Center, New York (1988), Petronas Towers, Kuala Lumpur (1998), Salesforce Tower, San Francisco (2018). Recognition associated with this record includes AIA Gold Medal (1995), Lynn S. Beedle Lifetime Achievement Award (2008), Diamond Konex Award, reflecting influence across Argentina and abroad.",
+    "famousWorks": [
+      {
+        "title": "World Financial Center, New York",
+        "year": 1988
+      },
+      {
+        "title": "Petronas Towers, Kuala Lumpur",
+        "year": 1998
+      },
+      {
+        "title": "Salesforce Tower, San Francisco",
+        "year": 2018
+      }
+    ],
+    "awards": [
+      "AIA Gold Medal (1995)",
+      "Lynn S. Beedle Lifetime Achievement Award (2008)",
+      "Diamond Konex Award"
+    ],
+    "faq": [
+      {
+        "q": "When and where was César Pelli born?",
+        "a": "César Pelli was born on 1926-10-12 in San Miguel de Tucumán, Argentina."
+      },
+      {
+        "q": "What is César Pelli best known for?",
+        "a": "César Pelli is best known for designing the Petronas Towers, World Financial Center and Salesforce Tower."
+      },
+      {
+        "q": "What are César Pelli's most notable achievements?",
+        "a": "Notable achievements include AIA Gold Medal (1995), Lynn S. Beedle Lifetime Achievement Award (2008), Diamond Konex Award."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/César_Pelli"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/C%C3%A9sar_Pelli_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia pageimage"
+  },
+  {
+    "slug": "clorindo-testa",
+    "name": "Clorindo Testa",
+    "category": "architects",
+    "profession": "Architect and Artist",
+    "industry": "Architecture",
+    "country": "Argentina",
+    "birthDate": "1923-12-10",
+    "deathDate": "2013-04-11",
+    "birthPlace": "Benevento, Italy",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Clorindo Testa was an Italian-Argentine architect and artist who reshaped modern Buenos Aires with expressive concrete landmarks. A leader of Argentine rationalism and a pioneer of brutalism in the country, he treated buildings as sculptural works shaped by colour, tension and metaphor. His Banco de Londres building, completed in 1966, used a dramatic folded concrete structure, while the National Library, designed with Francisco Bullrich and Alicia Cazzaniga and opened in 1992, raised reading rooms above a park-like base. Testa also designed the Centro Cultural Recoleta and won Konex Awards in 1982, 1992 and 2012 for his visual art and architecture. That record, centred on designing Buenos Aires landmarks including the National Library and Banco de Londres, still defines this Argentine career.",
+    "earlyLife": "Testa was born in Benevento, Italy, in 1923 and moved to Argentina as a child. He studied architecture at the University of Buenos Aires and developed parallel careers in painting, sculpture and design within Argentine avant-garde circles. That formation linked drawing, art and construction, at a time when modern architecture was transforming Argentine cities and young designers were debating how international ideas should respond to local climate, materials and culture.",
+    "career": "He won major competitions for the Bank of London and National Library in Buenos Aires, becoming a central figure of Argentine brutalism. Later works, exhibitions and three Konex Awards sustained his influence until his death in 2013. Key milestones include Banco de Londres building, Buenos Aires (1966), Centro Cultural Recoleta (1980), Biblioteca Nacional de la República Argentina (1992). Recognition associated with this record includes Konex Award (1982), Konex Award (1992), Konex Award (2012), reflecting influence across Argentina and abroad.",
+    "famousWorks": [
+      {
+        "title": "Banco de Londres building, Buenos Aires",
+        "year": 1966
+      },
+      {
+        "title": "Centro Cultural Recoleta",
+        "year": 1980
+      },
+      {
+        "title": "Biblioteca Nacional de la República Argentina",
+        "year": 1992
+      }
+    ],
+    "awards": [
+      "Konex Award (1982)",
+      "Konex Award (1992)",
+      "Konex Award (2012)"
+    ],
+    "faq": [
+      {
+        "q": "When and where was Clorindo Testa born?",
+        "a": "Clorindo Testa was born on 1923-12-10 in Benevento, Italy."
+      },
+      {
+        "q": "What is Clorindo Testa best known for?",
+        "a": "Clorindo Testa is best known for designing Buenos Aires landmarks including the National Library and Banco de Londres."
+      },
+      {
+        "q": "What are Clorindo Testa's most notable achievements?",
+        "a": "Notable achievements include Konex Award (1982), Konex Award (1992), Konex Award (2012)."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clorindo_Testa"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Faillace%2C_Zuain_y_Testa_%282%29_-_extracted.jpg",
+    "imageCredit": "Wikimedia Commons via Wikipedia pageimage"
   }
 ]

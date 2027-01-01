@@ -261,7 +261,7 @@
       "Spanish"
     ],
     "nickname": "Evita",
-    "bio": "María Eva Duarte de Perón, better known as Eva \"Evita\" Perón, was an Argentine politician, activist, and actress who served as First Lady of Argentina from June 1946 until her death in July 1952, as the wife of President Juan Perón. Born into poverty in the rural village of Los Toldos, she moved to Buenos Aires at age 15 to pursue a career as a stage, radio, and film actress. She became a central figure of Peronism through the Eva Perón Foundation, a charitable organization she led from 1948.",
+    "bio": "Eva Perón, known affectionately as Evita, was an Argentine actress and political figure who became one of the most influential women in her country's history. Born in Los Toldos in 1919, she worked in radio and film before marrying Juan Perón, who became president in 1946. As first lady she campaigned for workers, the poor and women's rights, and ran a large charitable foundation bearing her name. Women gained the right to vote in Argentina in 1947 during her campaigning. She died of cancer in 1952, aged thirty-three, and remains a powerful, contested symbol. Her image and speeches still appear in Argentine politics, where supporters and critics continue to debate her legacy and Peronism itself.",
     "famousWorks": [
       {
         "year": 1946,
@@ -302,7 +302,9 @@
       "https://en.wikipedia.org/wiki/Eva_Per%C3%B3n"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/Evita_%28cropped%29.JPG",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "María Eva Duarte was born on 7 May 1919 in Los Toldos, Buenos Aires Province, the youngest of five children. Her childhood was marked by poverty and the early death of her father. At about fifteen she moved to Buenos Aires to pursue acting, finding work in theatre, radio dramas and films. That public career gave her confidence, a distinctive voice and first-hand knowledge of hardship.",
+    "career": "Eva met Colonel Juan Perón in 1944 and married him the following year, campaigning energetically for his election. As first lady she addressed huge crowds, pressed for women's suffrage, helped organise the Female Peronist Party and directed the Eva Perón Foundation, which built hospitals, schools and homes and distributed aid. Ill health forced her to decline a vice-presidential candidacy in 1951. After her death the following year, she was given a state funeral. Her preserved body later became the subject of a long and dramatic political odyssey."
   },
   {
     "slug": "mahathir-mohamad",
@@ -492,7 +494,7 @@
       "English"
     ],
     "nickname": "",
-    "bio": "Pope Francis, born Jorge Mario Bergoglio in Buenos Aires, was head of the Catholic Church and sovereign of Vatican City from his election in 2013 until his death in 2025. He was the first Jesuit pope and the first pope from Latin America. Before his election he served as Archbishop of Buenos Aires, and his papacy emphasised care for the poor, dialogue and protection of the environment.",
+    "bio": "Pope Francis was the head of the Roman Catholic Church from 2013 until his death in 2025 and the first pope from the Americas. Born Jorge Mario Bergoglio in Buenos Aires in 1936, he was a Jesuit priest who became Archbishop of Buenos Aires before his election. He was also the first Jesuit pope and the first from the Southern Hemisphere. Francis emphasised mercy, care for the poor, dialogue and concern for the environment, expressed in documents such as Laudato si'. His simple style, including living in a Vatican guesthouse rather than the papal apartments, drew worldwide attention. He appointed cardinals from many countries and encouraged a church more attentive to people on society's margins.",
     "famousWorks": [
       {
         "year": 2013,
@@ -529,7 +531,9 @@
       "https://en.wikipedia.org/wiki/Pope_Francis"
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Pope_Francis_Korea_Haemi_Castle_19_%284x5_cropped%29.jpg",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Bergoglio was born on 17 December 1936 in Flores, Buenos Aires, to Italian immigrant parents, and trained first as a chemical technician. After a serious illness in his youth, he entered the Society of Jesus in 1958 and studied philosophy and theology. He was ordained a priest in 1969, taught literature and psychology, and later led the Jesuits in Argentina during a difficult period in the country's history.",
+    "career": "Bergoglio became Archbishop of Buenos Aires in 1998 and a cardinal in 2001, gaining a reputation for pastoral work in poor neighbourhoods. Elected pope on 13 March 2013, he took the name Francis after Saint Francis of Assisi. His papacy addressed migration, climate change, abuse scandals and church reform, and included historic travel to Iraq and other regions. He died on 21 April 2025, after twelve years as pope. His funeral in Rome drew world leaders and large crowds before his burial at Saint Mary Major."
   },
   {
     "slug": "che-guevara",
@@ -545,7 +549,7 @@
       "Spanish"
     ],
     "nickname": "Che",
-    "bio": "Ernesto 'Che' Guevara was an Argentine Marxist revolutionary, author and guerrilla leader. Trained as a physician, he travelled across South America in the early 1950s and later joined Fidel Castro's movement in Mexico. He became a major figure of the Cuban Revolution and held government posts in Cuba before leaving to support revolutionary movements abroad. He was captured and executed in Bolivia in 1967.",
+    "bio": "Ernesto Che Guevara was an Argentine physician, revolutionary and political figure who became an enduring symbol of rebellion. Born in Rosario in 1928, he travelled widely through Latin America as a young doctor and became convinced that poverty and inequality required radical change. He joined Fidel Castro's movement in Mexico and fought in the Cuban Revolution that took power in 1959. In Cuba he held senior government posts, including minister of industry and president of the national bank. He later tried to spread revolution in Africa and Bolivia, where he was captured and executed in 1967. His portrait, especially the famous image by Alberto Korda, became one of the most reproduced political images in the world.",
     "famousWorks": [
       {
         "year": 1961,
@@ -577,7 +581,9 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg",
     "imageCredit": "Wikimedia Commons",
-    "birthDateDisplay": "14 May 1928 (family account; birth certificate gives 14 June 1928)"
+    "birthDateDisplay": "14 May 1928 (family account; birth certificate gives 14 June 1928)",
+    "earlyLife": "Guevara was born on 14 June 1928 in Rosario, Santa Fe, into a middle-class family, and suffered from asthma throughout his life. He studied medicine at the University of Buenos Aires. Long motorcycle and hitchhiking journeys through South and Central America, later described in The Motorcycle Diaries, exposed him to mining communities, leprosy patients and deep social inequality, shaping his political outlook before he qualified as a doctor in 1953.",
+    "career": "In Guatemala and then Mexico, Guevara moved in revolutionary circles and met Fidel and Raúl Castro. He sailed to Cuba aboard the Granma in 1956, became a guerrilla commander in the Sierra Maestra, and helped lead the rebel victory in 1959. After senior roles in revolutionary Cuba, he left in 1965 to support armed movements abroad. His Bolivian campaign failed, and he was killed on 9 October 1967, aged thirty-nine. His remains were later found in Bolivia and reburied in Santa Clara, Cuba, in 1997."
   },
   {
     "slug": "desmond-tutu",
@@ -2303,5 +2309,711 @@
         "a": "He was born on 28 June 1921 and died on 23 December 2004."
       }
     ]
+  },
+  {
+    "slug": "juan-peron",
+    "name": "Juan Perón",
+    "category": "politicians",
+    "profession": "Military Officer & President of Argentina",
+    "industry": "Argentine Politics & Peronism",
+    "country": "Argentina",
+    "birthDate": "1895-10-08",
+    "deathDate": "1974-07-01",
+    "birthPlace": "Lobos, Buenos Aires Province, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "El General",
+    "bio": "Juan Domingo Perón was an Argentine military officer and politician who served as president of Argentina from 1946 until his overthrow in 1955, and again from 1973 until his death in 1974. He was the only Argentine president elected three times. The movement built around his ideas and policies, Peronism, remains a major force in Argentine politics. His governments expanded labour and social rights, promoted industrialisation and free university tuition, and, with his wife Eva Perón, granted women the vote. Critics also point to pressure on dissidents and the press, making him one of Argentina's most influential and controversial twentieth-century figures. His name still organises Argentine politics, as supporters and opponents alike define themselves in relation to the movement he founded.",
+    "earlyLife": "Perón was born in Lobos, Buenos Aires Province, to Juana Sosa Toledo and Mario Tomás Perón. He entered military college in 1911 and rose through the army ranks. In 1930 he supported the coup against President Hipólito Yrigoyen, a decision he later regretted. Between 1939 and 1941 he served as a military attaché in Italy, an experience that helped shape his political ideas. That rural upbringing preceded a long army career in which he studied military organisation and observed European politics at close quarters.",
+    "career": "After the 1943 revolution Perón became Minister of Labor, then Minister of War and vice president, winning support through labour reforms. Arrested in October 1945, he was freed after workers gathered in Plaza de Mayo, then won the 1946 election. Re-elected in 1951, he was deposed in 1955 and lived in exile before returning to win the presidency again in 1973, dying in office the following year. His return in 1973 briefly reunited a divided movement, but his death months later left Argentina facing deepening political violence and instability.",
+    "famousWorks": [
+      {
+        "title": "First presidency of Argentina",
+        "year": 1946
+      },
+      {
+        "title": "Women's suffrage law under his government",
+        "year": 1947
+      },
+      {
+        "title": "Second presidency begins after re-election",
+        "year": 1952
+      },
+      {
+        "title": "Third presidency of Argentina",
+        "year": 1973
+      }
+    ],
+    "awards": [
+      "Collar of the Order of Isabella the Catholic (1946)",
+      "Grand Cross Special Class of the Order of Merit of the Federal Republic of Germany (1953)",
+      "Grand Cordon of the Supreme Order of the Chrysanthemum (1954)"
+    ],
+    "faq": [
+      {
+        "q": "When was Juan Perón president of Argentina?",
+        "a": "He served from 1946 to 1955 and again from 1973 until his death in 1974."
+      },
+      {
+        "q": "What is Peronism?",
+        "a": "Peronism is the political movement and set of ideas associated with Juan Perón, centred historically on labour rights, social welfare and national industry."
+      },
+      {
+        "q": "How many times was Juan Perón elected president?",
+        "a": "He was elected three times, the only Argentine president to achieve that."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juan_Per%C3%B3n"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Juan_Domingo_Per%C3%B3n_1973.jpg",
+    "imageCredit": "Wikimedia Commons / Juan Perón"
+  },
+  {
+    "slug": "raul-alfonsin",
+    "name": "Raúl Alfonsín",
+    "category": "politicians",
+    "profession": "Lawyer & President of Argentina",
+    "industry": "Argentine Politics & Democracy",
+    "country": "Argentina",
+    "birthDate": "1927-03-12",
+    "deathDate": "2009-03-31",
+    "birthPlace": "Chascomús, Buenos Aires Province, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Raúl Ricardo Alfonsín was an Argentine lawyer and statesman who served as president of Argentina from 10 December 1983 to 8 July 1989. He was the first democratically elected president after the National Reorganization Process military dictatorship. A leader of the Radical Civic Union, he identified as a radical and a social democrat, and his approach became known as Alfonsinism. His government revoked the military's self-amnesty, created the National Commission on the Disappearance of Persons and oversaw the Trial of the Juntas. Economic crisis and hyperinflation later weakened his presidency, and he left office early in 1989. For many Argentines he symbolises the restoration of democracy, even though his economic programme ultimately failed to contain inflation and social unrest.",
+    "earlyLife": "Alfonsín was born in Chascomús, Buenos Aires Province, where his parents worked as shopkeepers. He began studying law at the National University of La Plata and graduated from the University of Buenos Aires. He joined the Radical Civic Union, aligning with Ricardo Balbín's faction after the party split, and entered provincial politics in the 1950s. Growing up in a provincial town shaped the civic, legalistic style that later defined his public career and democratic commitments.",
+    "career": "Elected a provincial deputy in 1958 and later a national deputy, Alfonsín opposed abuses during the Dirty War and filed habeas corpus petitions for victims of forced disappearance. After Balbín's death he led the Radical Civic Union and won the 1983 presidential election. As president he pursued democratic accountability, resolved the Beagle conflict, passed Argentina's first divorce law and launched the Austral economic plan. His decision to leave office early, after the 1989 election defeat, allowed a constitutional transfer of power during a severe economic emergency.",
+    "famousWorks": [
+      {
+        "title": "Elected President of Argentina",
+        "year": 1983
+      },
+      {
+        "title": "National Commission on the Disappearance of Persons established",
+        "year": 1983
+      },
+      {
+        "title": "Trial of the Juntas",
+        "year": 1985
+      },
+      {
+        "title": "First divorce law of Argentina",
+        "year": 1987
+      }
+    ],
+    "awards": [
+      "Princess of Asturias Award for International Cooperation (1985)",
+      "Collar of the Order of Isabella the Catholic (1984)",
+      "Gold Medal of the Community of Madrid (1986)"
+    ],
+    "faq": [
+      {
+        "q": "When was Raúl Alfonsín president?",
+        "a": "He served from 10 December 1983 to 8 July 1989."
+      },
+      {
+        "q": "Why is Alfonsín important in Argentine history?",
+        "a": "He was the first democratically elected president after the military dictatorship and oversaw investigations and trials for crimes committed under that regime."
+      },
+      {
+        "q": "Which party did Raúl Alfonsín lead?",
+        "a": "He led the Radical Civic Union, known by its Spanish initials UCR."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ra%C3%BAl_Alfons%C3%ADn"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Ra%C3%BAl_Alfons%C3%ADn_con_banda_presidencial_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons / Raúl Alfonsín"
+  },
+  {
+    "slug": "carlos-menem",
+    "name": "Carlos Menem",
+    "category": "politicians",
+    "profession": "Politician & President of Argentina",
+    "industry": "Argentine Politics & Peronism",
+    "country": "Argentina",
+    "birthDate": "1930-07-02",
+    "deathDate": "2021-02-14",
+    "birthPlace": "Anillaco, La Rioja Province, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Carlos Saúl Menem was an Argentine politician who served as president of Argentina for ten years, from 1989 to 1999. A Peronist who led the Justicialist Party for many years, his political approach became known as Menemism. His presidency adopted the Convertibility plan in 1991 to tackle inflation, carried out extensive privatisations and aligned Argentina closely with the United States. The 1994 constitutional amendment, agreed through the Pact of Olivos, allowed his re-election in 1995. His later years were marked by criminal investigations and convictions, while his economic reforms remain widely debated in Argentina. Supporters credit him with ending hyperinflation and modernising the economy, while critics associate his era with unemployment, inequality and corruption scandals.",
+    "earlyLife": "Menem was born in Anillaco, La Rioja Province, to a Syrian family. Raised as a Muslim, he later converted to Roman Catholicism to pursue a political career. He became a Peronist during a visit to Buenos Aires and built his base in La Rioja, winning election as provincial governor in 1973 before being deposed and detained after the 1976 coup. His provincial background and Syrian immigrant family roots remained part of his public identity throughout his long political career in Argentina.",
+    "career": "Re-elected governor of La Rioja in 1983, Menem defeated Antonio Cafiero in the Peronist primary and won the 1989 presidential election amid hyperinflation. His government privatised state companies, restored relations with the United Kingdom and joined the 1991 Gulf War coalition. After a second term from 1995 to 1999, he later served as a senator and ran for president again in 2003 before withdrawing. Even after leaving the presidency he remained an influential Peronist figure, serving in the Senate despite the legal cases against him.",
+    "famousWorks": [
+      {
+        "title": "First presidency of Argentina",
+        "year": 1989
+      },
+      {
+        "title": "Convertibility plan introduced",
+        "year": 1991
+      },
+      {
+        "title": "Pact of Olivos and constitutional amendment",
+        "year": 1994
+      },
+      {
+        "title": "Re-elected President of Argentina",
+        "year": 1995
+      }
+    ],
+    "awards": [
+      "Collar of the Order of Isabella the Catholic (1994)",
+      "Knight Grand Cross with Collar of the Order of Merit of the Italian Republic (1992)",
+      "Grand Order of King Tomislav (1995)"
+    ],
+    "faq": [
+      {
+        "q": "How long was Carlos Menem president of Argentina?",
+        "a": "He served for ten years, from 1989 to 1999."
+      },
+      {
+        "q": "What was the Convertibility plan?",
+        "a": "Introduced in 1991, it pegged the Argentine peso to the US dollar as a way to control inflation."
+      },
+      {
+        "q": "Where was Carlos Menem born?",
+        "a": "He was born in Anillaco, La Rioja Province, Argentina."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carlos_Menem"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Menemposaretrato_%28cropped%29.png",
+    "imageCredit": "Wikimedia Commons / Carlos Menem"
+  },
+  {
+    "slug": "nestor-kirchner",
+    "name": "Néstor Kirchner",
+    "category": "politicians",
+    "profession": "Lawyer & President of Argentina",
+    "industry": "Argentine Politics & Kirchnerism",
+    "country": "Argentina",
+    "birthDate": "1950-02-25",
+    "deathDate": "2010-10-27",
+    "birthPlace": "Río Gallegos, Santa Cruz, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Néstor Carlos Kirchner was an Argentine lawyer and politician who served as president of Argentina from 2003 to 2007. A member of the Justicialist Party, he had previously been mayor of Río Gallegos and governor of Santa Cruz Province. His political approach, Kirchnerism, combined Peronism with progressive positions. As president he retained economy minister Roberto Lavagna during recovery from the 2001 crisis, negotiated a swap of defaulted debt, repaid the International Monetary Fund and supported repealing amnesty laws for Dirty War crimes, leading to new trials. He later served as first gentleman during his wife Cristina Fernández de Kirchner's presidency. His presidency marked a turn away from the market policies of the 1990s and began the Kirchnerist era that shaped Argentine politics for years.",
+    "earlyLife": "Kirchner was born in Río Gallegos, Santa Cruz, then a federal territory. He studied law at the National University of La Plata, where he met Cristina Fernández. After graduating, the couple returned to Río Gallegos and opened a law firm, building the local base from which both later entered national politics. Life in Patagonia, far from the capital, gave him a regional political base and a style distinct from Buenos Aires politicians.",
+    "career": "Kirchner became mayor of Río Gallegos in 1987 and governor of Santa Cruz in 1991, winning re-election in 1995 and 1999. Backed by Eduardo Duhalde, he ran for president in 2003; Carlos Menem withdrew before the runoff, and Kirchner took office on 25 May 2003. He chose not to seek re-election in 2007 and died in 2010 during his wife's presidency. His unexpected rise from a sparsely populated southern province to the presidency reshaped the Justicialist Party and national politics alike.",
+    "famousWorks": [
+      {
+        "title": "Governor of Santa Cruz Province",
+        "year": 1991
+      },
+      {
+        "title": "President of Argentina",
+        "year": 2003
+      },
+      {
+        "title": "Repayment of IMF debt",
+        "year": 2005
+      },
+      {
+        "title": "First gentleman of Argentina",
+        "year": 2007
+      }
+    ],
+    "awards": [
+      "Order of the Liberator",
+      "Honorary doctorate of Fudan University (2004)"
+    ],
+    "faq": [
+      {
+        "q": "When was Néstor Kirchner president of Argentina?",
+        "a": "He served from 2003 to 2007."
+      },
+      {
+        "q": "What office did he hold before the presidency?",
+        "a": "He was governor of Santa Cruz Province from 1991 to 2003, after serving as mayor of Río Gallegos."
+      },
+      {
+        "q": "Who succeeded Néstor Kirchner as president?",
+        "a": "His wife, Cristina Fernández de Kirchner, succeeded him in 2007."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/N%C3%A9stor_Kirchner"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Presidente_Nestor_Kirchner_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons / Néstor Kirchner"
+  },
+  {
+    "slug": "cristina-fernandez-de-kirchner",
+    "name": "Cristina Fernández de Kirchner",
+    "category": "politicians",
+    "profession": "Lawyer & President of Argentina",
+    "industry": "Argentine Politics & Kirchnerism",
+    "country": "Argentina",
+    "birthDate": "1953-02-19",
+    "birthPlace": "Tolosa, La Plata, Buenos Aires Province, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Cristina Elisabet Fernández de Kirchner is an Argentine lawyer and politician who served as President of Argentina from 2007 to 2015 and as vice president from 2019 to 2023. The widow of Néstor Kirchner, she was first lady during his presidency, then became Argentina's second female president and the first woman directly elected to the office. Her governments nationalised private pension funds, renationalised the energy company YPF and continued human-rights policies relating to the dictatorship era. Re-elected in 2011 with 54.11 percent of the vote, she remains a central and divisive figure in Peronist politics. Her supporters praise social inclusion and sovereignty over resources, while opponents criticise currency controls, inflation and corruption allegations during her governments.",
+    "earlyLife": "Fernández de Kirchner was born in Tolosa, a suburb of La Plata, Buenos Aires Province. She studied law at the National University of La Plata, where she met Néstor Kirchner. After graduating, she moved with him to Río Gallegos, Santa Cruz, and entered provincial politics while he built his career there. Her legal training and early activism in La Plata prepared her for the parliamentary and executive roles she later held nationally.",
+    "career": "She was elected to the Santa Cruz provincial legislature, joined the 1994 constituent assembly and became a national senator in 1995. In 2007 she won the presidency for the Front for Victory alliance and was re-elected in 2011. After leaving office in 2015, she returned as vice president under Alberto Fernández from 2019 to 2023 and later became president of the Justicialist Party. Her return as vice president kept her at the centre of Peronism, and she remained one of Argentina's most debated political leaders.",
+    "famousWorks": [
+      {
+        "title": "President of Argentina",
+        "year": 2007
+      },
+      {
+        "title": "Nationalisation of private pension funds",
+        "year": 2008
+      },
+      {
+        "title": "Re-elected President of Argentina",
+        "year": 2011
+      },
+      {
+        "title": "Vice President of Argentina",
+        "year": 2019
+      }
+    ],
+    "awards": [
+      "Collar of the Order of Isabella the Catholic (2009)",
+      "Golden Key of Madrid (2009)",
+      "Order of the Sun of Peru (2010)"
+    ],
+    "faq": [
+      {
+        "q": "When was Cristina Fernández de Kirchner president?",
+        "a": "She served two terms, from 2007 to 2015."
+      },
+      {
+        "q": "Was she Argentina's first female president?",
+        "a": "No. Isabel Perón served earlier, but Cristina Fernández de Kirchner was the first woman directly elected president of Argentina."
+      },
+      {
+        "q": "What role did she hold from 2019 to 2023?",
+        "a": "She served as vice president under President Alberto Fernández."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cristina_Fern%C3%A1ndez_de_Kirchner"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Cristina_Fern%C3%A1ndez_de_Kirchner_en_la_Apertura_de_Sesiones_Ordinarias_2022_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons / Cristina Fernández de Kirchner"
+  },
+  {
+    "slug": "mauricio-macri",
+    "name": "Mauricio Macri",
+    "category": "politicians",
+    "profession": "Businessman & President of Argentina",
+    "industry": "Argentine Politics & Business",
+    "country": "Argentina",
+    "birthDate": "1959-02-08",
+    "birthPlace": "Tandil, Buenos Aires Province, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Mauricio Macri is an Argentine businessman and politician who served as President of Argentina from 2015 to 2019. He has led the Republican Proposal party, known as PRO, since its founding in 2005, after serving as Chief of Government of Buenos Aires from 2007 to 2015. Ideologically a liberal conservative on the centre-right, his presidency moved Argentina from a fixed to a floating exchange rate, removed export taxes, reduced energy subsidies and reopened the country to international markets. He won the 2015 election in Argentina's first presidential runoff, but economic difficulties shaped the later part of his term. His election ended twelve years of Kirchnerist government and promised institutional normality, investment and reintegration into global markets and diplomacy.",
+    "earlyLife": "Macri was born in Tandil, Buenos Aires Province, the son of Italian-born businessman Francesco Macri and Alicia Blanco-Villegas Cinque. He trained as a civil engineer at the Pontifical Catholic University of Argentina and attended Columbia University for business school. A kidnapping in 1991, after which he was released, prompted his move toward politics. Coming from a prominent business family, he entered public life with managerial experience rather than a traditional party-political background in Argentina.",
+    "career": "Macri served as president of football club Boca Juniors from 1994 to 2007, raising his public profile. He entered Congress in 2005, became Chief of Government of Buenos Aires in 2007 and won re-election in 2011. In 2015 he defeated Daniel Scioli in the presidential runoff and governed until 2019, pursuing market reforms and closer ties with the United States and the European Union. His defeat in 2019 did not end his influence, as PRO remained a leading force within Argentina's centre-right opposition coalition.",
+    "famousWorks": [
+      {
+        "title": "President of Boca Juniors",
+        "year": 1994
+      },
+      {
+        "title": "Chief of Government of Buenos Aires",
+        "year": 2007
+      },
+      {
+        "title": "President of Argentina",
+        "year": 2015
+      },
+      {
+        "title": "Annulled the Argentina–Iran memorandum of understanding",
+        "year": 2015
+      }
+    ],
+    "awards": [
+      "Collar of the Order of Isabella the Catholic (2017)",
+      "Golden Key of Madrid (2017)",
+      "Time 100 (2018)",
+      "Global Citizen Award (2018)"
+    ],
+    "faq": [
+      {
+        "q": "When was Mauricio Macri president of Argentina?",
+        "a": "He served from 2015 to 2019."
+      },
+      {
+        "q": "Which party does Mauricio Macri lead?",
+        "a": "He leads Republican Proposal, known as PRO, founded in 2005."
+      },
+      {
+        "q": "What did Macri do before national politics?",
+        "a": "He worked in business and served as president of Boca Juniors football club from 1994 to 2007."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mauricio_Macri"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Retrato_oficial_del_Presidente_Mauricio_Macri.jpg",
+    "imageCredit": "Wikimedia Commons / Mauricio Macri"
+  },
+  {
+    "slug": "javier-milei",
+    "name": "Javier Milei",
+    "category": "politicians",
+    "profession": "Economist & President of Argentina",
+    "industry": "Argentine Politics & Economics",
+    "country": "Argentina",
+    "birthDate": "1970-10-22",
+    "birthPlace": "Palermo, Buenos Aires, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "El León",
+    "bio": "Javier Gerardo Milei is an Argentine politician and economist who has served as President of Argentina since 2023. A member of La Libertad Avanza, he previously sat in the Chamber of Deputies from 2021 to 2023. Milei rose to prominence in the 2010s as a television pundit criticising Argentina's political establishment and high government spending. Described as a right-wing populist and libertarian, he supports laissez-faire economics and a smaller state. He defeated economy minister Sergio Massa in the 2023 runoff, and his government has pursued spending cuts, deregulation and monetary restraint to stabilise the economy. His rapid rise from television studios to the presidency reflected public anger over inflation, poverty and Argentina's repeated economic crises.",
+    "earlyLife": "Milei was born in Palermo, Buenos Aires, to Norberto Milei and Alicia Lucich, and grew up in the Villa Devoto neighbourhood. He studied economics at the University of Belgrano and undertook postgraduate coursework at the Instituto de Desarrollo Económico y Social and Torcuato di Tella University, without completing those degrees. His interest in economics developed into an academic and media career built around criticism of state intervention and central banking.",
+    "career": "After working as an economist and media commentator, Milei co-founded the La Libertad Avanza coalition and was elected national deputy for Buenos Aires in 2021, donating his salary through a monthly raffle. In 2023 he won the presidential runoff against Sergio Massa. Since taking office he has focused on cutting public spending, deregulating the economy and aligning Argentina more closely with the United States and Israel. His government quickly became a test case watched internationally for radical market reform, fiscal austerity and confrontational political communication.",
+    "famousWorks": [
+      {
+        "title": "Elected to the Chamber of Deputies",
+        "year": 2021
+      },
+      {
+        "title": "La Libertad Avanza coalition established",
+        "year": 2021
+      },
+      {
+        "title": "Elected President of Argentina",
+        "year": 2023
+      }
+    ],
+    "awards": [
+      "Hayek Medal (2024)",
+      "Juan de Mariana Award (2024)",
+      "Order of Liberty (2024)",
+      "Genesis Prize (2025)",
+      "Time 100 (2025)"
+    ],
+    "faq": [
+      {
+        "q": "Since when has Javier Milei been president of Argentina?",
+        "a": "He has served as president since December 2023."
+      },
+      {
+        "q": "What is Javier Milei's party?",
+        "a": "He belongs to La Libertad Avanza."
+      },
+      {
+        "q": "What was Milei known for before politics?",
+        "a": "He was an economist and television pundit known for criticising Argentina's political establishment and government spending."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Javier_Milei"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Javier_Milei_in_pull-aside_meeting_at_the_United_Nations_Headquarters_%283x4_cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons / Javier Milei"
+  },
+  {
+    "slug": "domingo-faustino-sarmiento",
+    "name": "Domingo Faustino Sarmiento",
+    "category": "politicians",
+    "profession": "President of Argentina, Writer & Educator",
+    "industry": "Argentine Politics & Education",
+    "country": "Argentina",
+    "birthDate": "1811-02-15",
+    "deathDate": "1888-09-11",
+    "birthPlace": "Carrascal, San Juan, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Domingo Faustino Sarmiento was President of Argentina from 1868 to 1874 and a leading member of the Generation of 1837 intellectuals who shaped nineteenth-century Argentina. Frequently exiled in Chile, he wrote Facundo, his famous critique of Juan Manuel de Rosas contrasting enlightened, educated society with the rule of caudillos. As president he championed public education for children and women, democracy, railways, postal services and modern state institutions. He died in Asunción, Paraguay, in 1888 and was buried in Buenos Aires. He is remembered as both a political innovator and one of the great writers of Spanish prose. His ideas about education, immigration and progress helped define modern Argentina, though his views on indigenous peoples and gauchos remain controversial today.",
+    "earlyLife": "Sarmiento was born in Carrascal, a poor suburb of San Juan, to José Clemente Quiroga Sarmiento and Paula Zoila de Albarracín. One of fifteen children, he was the only son to survive to adulthood. Influenced by his mother and his uncle José de Oro, he attended primary school in San Juan and later taught while working in a shop. Poverty and limited schooling made his later faith in education personal as well as political, rooted in his own difficult childhood.",
+    "career": "Exiled to Chile in 1831 and again in the 1840s, Sarmiento wrote for newspapers, directed the first Normal School in South America and published Facundo in 1845. He later served as governor of San Juan and as Argentina's minister to the United States before winning the presidency in 1868. After his term he continued promoting free, mandatory, secular education. His long career as teacher, journalist, governor, diplomat and president made him one of nineteenth-century Argentina's defining public intellectuals.",
+    "famousWorks": [
+      {
+        "title": "Facundo",
+        "year": 1845
+      },
+      {
+        "title": "Recuerdos de Provincia",
+        "year": 1850
+      },
+      {
+        "title": "President of Argentina",
+        "year": 1868
+      },
+      {
+        "title": "Free Education law passed with his support",
+        "year": 1882
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "When was Domingo Faustino Sarmiento president?",
+        "a": "He served as President of Argentina from 1868 to 1874."
+      },
+      {
+        "q": "What is Sarmiento's most famous book?",
+        "a": "Facundo, published in 1845, his critique of Juan Manuel de Rosas and caudillo rule."
+      },
+      {
+        "q": "What cause is Sarmiento most associated with?",
+        "a": "Public education, including schooling for children and women."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Domingo_Faustino_Sarmiento"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Sarmiento.jpg",
+    "imageCredit": "Wikimedia Commons / Domingo Faustino Sarmiento"
+  },
+  {
+    "slug": "bartolome-mitre",
+    "name": "Bartolomé Mitre",
+    "category": "politicians",
+    "profession": "General, Statesman & President of Argentina",
+    "industry": "Argentine Politics & History",
+    "country": "Argentina",
+    "birthDate": "1821-06-26",
+    "deathDate": "1906-01-19",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Bartolomé Mitre was an Argentine general, statesman and author who served as President of Argentina from 1862 to 1868, becoming the first president of a unified Argentina. A versatile figure, he worked as a soldier, politician, journalist, historian, writer and poet, and was a major force in Argentine public life during the second half of the nineteenth century. Mitre represented liberalism in Argentina, though in a moderate and flexible form. Victorious at the Battle of Pavón in 1861, he brought Buenos Aires back into the Argentine Confederation and led the country through unification and the Paraguayan War era. After the presidency he remained influential as a historian and journalist, shaping how Argentines remembered independence and national unification.",
+    "earlyLife": "Mitre was born in Buenos Aires to a family of Greek descent whose surname was originally Mitropoulos. In 1831 his family settled in Uruguay, and he graduated from the Military School of Montevideo in 1839 as a second lieutenant of artillery. He also worked as a journalist supporting the Colorado Party in Uruguay's civil wars. Exile in Uruguay, Bolivia and Chile exposed him to liberal ideas and journalism that complemented his military training and experience.",
+    "career": "Mitre later lived in Bolivia and Chile, writing for newspapers including El Progreso under Domingo Faustino Sarmiento. After Rosas fell at Caseros in 1852, he led Buenos Aires Province's revolt against Justo José de Urquiza's federal system. His victory at Pavón in 1861 paved the way for national unification and his presidency from 1862 to 1868, followed by decades of historical writing. His historical writing, including his history of Belgrano, extended his influence well beyond his years in government and military command.",
+    "famousWorks": [
+      {
+        "title": "Victory at the Battle of Pavón",
+        "year": 1861
+      },
+      {
+        "title": "President of a unified Argentina",
+        "year": 1862
+      },
+      {
+        "title": "Historia de Belgrano y de la independencia argentina",
+        "year": 1857
+      }
+    ],
+    "awards": [
+      "Grand Officer of the Order of the Sun of Peru"
+    ],
+    "faq": [
+      {
+        "q": "When was Bartolomé Mitre president of Argentina?",
+        "a": "He served from 1862 to 1868."
+      },
+      {
+        "q": "Why is Mitre called the first president of unified Argentina?",
+        "a": "After his victory at Pavón in 1861, Buenos Aires rejoined the Confederation and he became president of the reunified country."
+      },
+      {
+        "q": "What else was Mitre besides a politician?",
+        "a": "He was also a general, journalist, historian, writer and poet."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bartolom%C3%A9_Mitre"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Bartolom%C3%A9_Mitre_01.jpg",
+    "imageCredit": "Wikimedia Commons / Bartolomé Mitre"
+  },
+  {
+    "slug": "hipolito-yrigoyen",
+    "name": "Hipólito Yrigoyen",
+    "category": "politicians",
+    "profession": "Politician & President of Argentina",
+    "industry": "Argentine Politics",
+    "country": "Argentina",
+    "birthDate": "1852-07-12",
+    "deathDate": "1933-07-03",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Father of the Poor",
+    "bio": "Juan Hipólito del Sagrado Corazón de Jesús Yrigoyen was an Argentine Radical Civic Union politician who served as President of Argentina from 1916 to 1922 and again from 1928 until his overthrow in 1930. He was the first president elected democratically under the secret ballot and mandatory male suffrage established by the Sáenz Peña Law of 1912, a reform his activism helped bring about. Known as the father of the poor, he presided over rising working-class living standards and progressive reforms covering factory conditions, working hours, compulsory pensions and accessible public education, alongside a nationalist economic outlook. His governments expanded democratic participation, yet his second term ended amid economic depression, political polarisation and military intervention in 1930.",
+    "earlyLife": "Yrigoyen was born in Buenos Aires a few months after the Battle of Caseros and baptised in 1856. His father, Martín Yrigoyen Dodagaray, was a Basque-French immigrant, and his mother, Marcelina Alén Ponce, was the daughter of Leandro Antonio Alén. He grew up in a politically connected family in the Argentine capital. His family connections linked him to earlier Radical politics, while Buenos Aires provided the setting for his rise within the movement.",
+    "career": "Yrigoyen became a leading figure in the Radical Civic Union and campaigned for electoral reform, helping secure the Sáenz Peña Law in 1912. Elected president in 1916, he introduced social and labour reforms and university reform. Re-elected in 1928, his second government faced economic crisis after 1929 and was overthrown by a military coup in 1930. His overthrow in 1930 began a long period of military intervention in Argentine politics and ended the Radical era he led.",
+    "famousWorks": [
+      {
+        "title": "Sáenz Peña electoral reform law",
+        "year": 1912
+      },
+      {
+        "title": "First presidency of Argentina",
+        "year": 1916
+      },
+      {
+        "title": "Homework conditions law",
+        "year": 1918
+      },
+      {
+        "title": "Second presidency of Argentina",
+        "year": 1928
+      }
+    ],
+    "awards": [
+      "Collar of the Order of Isabella the Catholic (1928)"
+    ],
+    "faq": [
+      {
+        "q": "When was Hipólito Yrigoyen president?",
+        "a": "He served from 1916 to 1922 and again from 1928 until his overthrow in 1930."
+      },
+      {
+        "q": "Why was Yrigoyen's 1916 election historic?",
+        "a": "He was the first president elected under secret ballot and mandatory male suffrage after the Sáenz Peña Law of 1912."
+      },
+      {
+        "q": "What nickname was Yrigoyen known by?",
+        "a": "He was known as the father of the poor."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hip%C3%B3lito_Yrigoyen"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Hipolito_Yrigoyen_-_NAC.jpg",
+    "imageCredit": "Wikimedia Commons / Hipólito Yrigoyen"
+  },
+  {
+    "slug": "arturo-frondizi",
+    "name": "Arturo Frondizi",
+    "category": "politicians",
+    "profession": "Lawyer & President of Argentina",
+    "industry": "Argentine Politics & Development",
+    "country": "Argentina",
+    "birthDate": "1908-10-28",
+    "deathDate": "1995-04-18",
+    "birthPlace": "Paso de los Libres, Corrientes Province, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Arturo Frondizi Ércoli was an Argentine lawyer, journalist, teacher and politician who governed as President of Argentina from 1 May 1958 until his overthrow in a military coup on 29 March 1962. His government pursued developmentalist policies, associated with adviser Rogelio Frigerio, promoting heavy industry and foreign investment by multinational companies. A member of the Radical Civic Union from the 1930s, he helped revive the party through the Intransigence and Renewal Movement. His labour, oil and education policies sparked intense conflict, yet his presidency is remembered for industrialisation and an independent foreign policy. His short presidency is often studied as an attempt to modernise Argentina through industry, energy development and pragmatic foreign policy.",
+    "earlyLife": "Frondizi was born in Paso de los Libres, Corrientes Province, the thirteenth child of Italian immigrants Isabella Ércoli and Giulio Frondizi. He studied law and became a journalist and teacher, joining the Radical Civic Union in the 1930s and opposing military involvement in politics. As one of many children of Italian immigrants, he belonged to a generation shaped by immigration, education and upward social mobility.",
+    "career": "Elected national deputy in 1946, Frondizi ran unsuccessfully for vice president in 1951. After Perón's fall in 1955 he led the intransigent Radical faction, forming the UCRI, and won the 1958 election with Peronist support. As president he promoted industry and oil development and met figures such as John F. Kennedy and Che Guevara before the military removed him in 1962. Although removed from office, his developmentalist ideas continued to influence Argentine debates about industry, oil and the role of foreign capital.",
+    "famousWorks": [
+      {
+        "title": "Elected national deputy",
+        "year": 1946
+      },
+      {
+        "title": "President of Argentina",
+        "year": 1958
+      },
+      {
+        "title": "Developmentalist industrialisation programme",
+        "year": 1958
+      }
+    ],
+    "awards": [
+      "Knight Grand Cross with Collar of the Order of Merit of the Italian Republic (1960)",
+      "Collar of the Order of Isabella the Catholic (1960)",
+      "Grand Cross Special Class of the Order of Merit of the Federal Republic of Germany (1960)"
+    ],
+    "faq": [
+      {
+        "q": "When was Arturo Frondizi president of Argentina?",
+        "a": "He governed from 1 May 1958 until he was overthrown on 29 March 1962."
+      },
+      {
+        "q": "What economic approach did Frondizi promote?",
+        "a": "Developmentalism, encouraging heavy industry and multinational investment."
+      },
+      {
+        "q": "Where was Arturo Frondizi born?",
+        "a": "He was born in Paso de los Libres, Corrientes Province."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arturo_Frondizi"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Arturo_Frondizi.jpg",
+    "imageCredit": "Wikimedia Commons / Arturo Frondizi"
+  },
+  {
+    "slug": "maria-estela-martinez-de-peron",
+    "name": "María Estela Martínez de Perón",
+    "category": "politicians",
+    "profession": "Politician & President of Argentina",
+    "industry": "Argentine Politics & Peronism",
+    "country": "Argentina",
+    "birthDate": "1931-02-04",
+    "birthPlace": "La Rioja, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Isabel Perón",
+    "bio": "María Estela Martínez de Perón, known as Isabel Perón, is an Argentine politician who served as President of Argentina from 1974 to 1976. She was one of the first female republican heads of state in the world and the first woman to serve as president of a country. The third wife of Juan Perón, she was vice president and first lady during his third term, then succeeded him on his death in 1974. Her government, associated with right-wing Peronism, faced economic and political crisis before the military seized power in the 1976 coup and placed her under house arrest. Her presidency remains controversial because of political violence, economic crisis and the decrees issued against armed groups before the 1976 coup.",
+    "earlyLife": "Born María Estela Martínez Cartas in La Rioja, Argentina, she was the daughter of María Josefa Cartas Olguín and Carmelo Martínez Rosales. She left school after the fifth grade and in the early 1950s became a nightclub dancer, adopting the name Isabel from her confirmation name. She met Juan Perón in 1955 while he was in exile. Her modest upbringing and work as a dancer were far removed from the presidential palace she would later occupy in Argentina.",
+    "career": "Isabel married Juan Perón and lived with him in Madrid during his exile before returning to Argentina. Elected vice president in 1973, she became president on his death in July 1974 and also led the Justicialist Party. Overthrown in 1976, she spent five years under house arrest, was exiled to Spain in 1981 and later largely withdrew from active politics. After exile in Spain she lived largely outside public life, while Argentine courts later pursued cases connected to her government.",
+    "famousWorks": [
+      {
+        "title": "Vice President of Argentina",
+        "year": 1973
+      },
+      {
+        "title": "President of Argentina",
+        "year": 1974
+      },
+      {
+        "title": "President of the Justicialist Party",
+        "year": 1974
+      }
+    ],
+    "awards": [
+      "Grand Cross of the Order of Isabella the Catholic (1974)",
+      "Order of the Liberator General San Martín",
+      "Order of May"
+    ],
+    "faq": [
+      {
+        "q": "When was Isabel Perón president of Argentina?",
+        "a": "She served from 1974 to 1976, succeeding her husband Juan Perón."
+      },
+      {
+        "q": "Why is Isabel Perón historically significant?",
+        "a": "She was the first woman to serve as president of a country."
+      },
+      {
+        "q": "What happened to her in 1976?",
+        "a": "The military overthrew her government in a coup and placed her under house arrest."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Isabel_Per%C3%B3n"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Isabel_Martinez_de_Peron.jpg",
+    "imageCredit": "Wikimedia Commons / María Estela Martínez de Perón"
   }
 ]

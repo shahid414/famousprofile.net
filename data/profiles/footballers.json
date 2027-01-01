@@ -13,7 +13,7 @@
       "English"
     ],
     "nickname": "La Pulga (The Flea) / Leo",
-    "bio": "Lionel Andrés Messi is an Argentine professional footballer who captains Inter Miami widely considered the greatest football player of all time. Having spent the majority of his career with FC Barcelona, he won 35 trophies there, scoring a record 672 goals. In December 2022, he fulfilled his lifelong destiny by captaining Argentina to victory in the FIFA World Cup in Qatar, winning his eighth Ballon d'Or in 2023. He joined Inter Miami in 2023 and retired from Argentina duty in 2026, announcing the decision on 31 August and playing his farewell match on 6 October, finishing with 126 goals in 208 appearances. He won a second Copa América with Argentina in 2024 and Inter Miami's first MLS Cup in 2025, when he was named MLS MVP for a second consecutive year. At the 2026 World Cup he led Argentina to the final and won the Silver Ball and Silver Boot.",
+    "bio": "Lionel Messi is an Argentine footballer widely considered one of the greatest players in the history of the sport. Born in Rosario in 1987, he joined Barcelona's academy as a boy and became the club's record goalscorer during a career filled with league titles and European Cups. With Argentina, he won the Copa América in 2021 and led his country to victory at the 2022 FIFA World Cup in Qatar. Messi has won the Ballon d'Or eight times, more than any other player. His close control, vision, passing and finishing have defined an era of football. Generations of young players study his movement, first touch and decision-making as a model for modern attacking football.",
     "famousWorks": [
       {
         "year": 2009,
@@ -90,7 +90,9 @@
       "https://mendel-qa.dev-ext.britannica.com/biography/Lionel-Messi"
     ],
     "image": "/avatars/lionel-messi.jpg",
-    "imageCredit": "Wikimedia Commons (CC BY-SA / Public Domain)"
+    "imageCredit": "Wikimedia Commons (CC BY-SA / Public Domain)",
+    "earlyLife": "Messi was born on 24 June 1987 in Rosario, Santa Fe, and began playing football locally with Grandoli and then Newell's Old Boys. As a child he was diagnosed with a growth hormone deficiency, and treatment was expensive for his family. Barcelona offered to pay for that treatment if he joined their La Masia academy, so he moved to Spain at thirteen and developed through their youth teams.",
+    "career": "Messi made his Barcelona first-team debut in 2004 and formed the heart of teams that won ten La Liga titles and four Champions Leagues, scoring 672 goals for the club. He left for Paris Saint-Germain in 2021, winning two French league titles, then joined Inter Miami in the United States in 2023. For Argentina, after years of near misses, he lifted the Copa América, the Finalissima and the World Cup, completing his major honours. He remains Argentina's record goalscorer and most capped male player."
   },
   {
     "slug": "cristiano-ronaldo",
@@ -260,7 +262,7 @@
       "Italian"
     ],
     "nickname": "El Pibe de Oro (The Golden Boy) / D10S",
-    "bio": "Diego Armando Maradona was an Argentine professional footballer and manager renowned for his superhuman dribbling, vision, and rebellious charisma. In the 1986 World Cup in Mexico, he captained Argentina to victory, scoring the controversial 'Hand of God' goal and the sublime 60-meter slalom 'Goal of the Century' against England. He transformed SSC Napoli into double Serie A champions against all odds.",
+    "bio": "Diego Maradona was an Argentine footballer whose skill, charisma and turbulent life made him one of sport's most famous figures. Born in Lanús in 1960 and raised in a poor neighbourhood, he became a star with Argentinos Juniors and Boca Juniors before moving to Europe. He captained Argentina to victory at the 1986 FIFA World Cup in Mexico, producing performances still shown around the world. At Napoli he led a previously unfashionable club to two Italian league titles. Maradona's brilliance on the ball and his very public struggles off it shaped his enduring legend. In Argentina and Naples especially, murals, songs and anniversaries keep his memory alive as a symbol of joy, defiance and belonging.",
     "famousWorks": [
       {
         "year": 1986,
@@ -309,7 +311,9 @@
       "https://www.britannica.com/biography/Diego-Maradona"
     ],
     "image": "/avatars/diego-maradona.jpg",
-    "imageCredit": "Wikimedia Commons / Diego Maradona"
+    "imageCredit": "Wikimedia Commons / Diego Maradona",
+    "earlyLife": "Maradona was born on 30 October 1960 in Lanús, in the province of Buenos Aires, and grew up in Villa Fiorito, a shantytown south of the capital. Football offered both joy and a route out of poverty, and his talent was obvious in youth football. He joined Argentinos Juniors as a boy, made his professional debut at fifteen in 1976, and quickly became known across Argentina.",
+    "career": "After winning a league title with Boca Juniors, Maradona moved to Barcelona in 1982, then to Napoli in 1984, where he inspired Serie A championships in 1987 and 1990 and a UEFA Cup. His peak came at the 1986 World Cup, scoring the controversial Hand of God goal and then the celebrated Goal of the Century against England. Later years brought suspensions, injuries and short spells with Sevilla and Newell's Old Boys before retirement in 1997. He died in 2020. He later coached Argentina at the 2010 World Cup."
   },
   {
     "slug": "zinedine-zidane",
@@ -3997,5 +4001,1354 @@
     "imageCredit": "Wikimedia Commons",
     "earlyLife": "Sunil Chhetri was born on 3 August 1984 in Secunderabad, then in Andhra Pradesh and now in Telangana. His father, K. B. Chhetri, served in the Indian Army, and his mother, Sushila, had played for the Nepal women's national football team. Chhetri spent much of his childhood in Darjeeling and played for City Club in Delhi as a teenager, earning a move to Mohun Bagan in 2002.",
     "career": "Chhetri scored on his India debut against Pakistan in 2005 and went on to become the national team's most-capped player and record goalscorer. At club level he played for Mohun Bagan, East Bengal and Dempo, had spells with Kansas City Wizards in the United States and Sporting CP's reserve side in Portugal, and joined Bengaluru in 2013, winning the Indian Super League title in 2018-19. He won the AFC Challenge Cup in 2008 and four SAFF Championships with India."
+  },
+  {
+    "slug": "alfredo-di-stefano",
+    "name": "Alfredo Di Stéfano",
+    "category": "footballers",
+    "profession": "Forward",
+    "industry": "Professional Football (Soccer)",
+    "country": "Argentina",
+    "birthDate": "1926-07-04",
+    "deathDate": "2014-07-07",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Saeta Rubia (The Blond Arrow)",
+    "bio": "Alfredo Di Stéfano was an Argentine and Spanish forward widely regarded as one of the greatest footballers of all time. After beginning at River Plate and playing for Millonarios in Colombia, he joined Real Madrid in 1953 and transformed the club's history. He played in all five of Madrid's consecutive European Cup victories from 1956 to 1960, scoring in each final, and helped define the modern complete forward by defending, creating and finishing. Di Stéfano represented Argentina, Colombia and Spain internationally. He later coached in Spain and Argentina, and Real Madrid named him honorary president in recognition of his unmatched influence. His honours include ballon d'or 1957 and 1959, and his career remains a reference point for Argentine players who followed him.",
+    "earlyLife": "Di Stéfano was born in Buenos Aires on 4 July 1926 to a family of Italian descent. Football was part of daily life in his neighbourhood, and his speed, stamina and competitiveness stood out early. He joined River Plate as a teenager and made his senior debut in 1943, aged seventeen. A loan spell at Huracán gave him regular first-team football before he returned to River and established himself as a prolific, hard-working forward in Argentina's top division.",
+    "career": "After a players' strike in Argentina, Di Stéfano moved to Millonarios in 1949 and won Colombian league titles before a disputed transfer took him to Real Madrid in 1953. In Madrid he scored 216 league goals, won eight Spanish league titles and five European Cups, and formed a famous partnership with Ferenc Puskás. He finished playing at Espanyol, then coached clubs including Valencia, Boca Juniors and River Plate, winning league titles in Spain and Argentina before becoming a revered ambassador for Real Madrid.",
+    "famousWorks": [
+      {
+        "title": "European Cup with Real Madrid",
+        "year": 1956
+      },
+      {
+        "title": "European Cup with Real Madrid",
+        "year": 1960
+      },
+      {
+        "title": "Ballon d'Or",
+        "year": 1957
+      },
+      {
+        "title": "Ballon d'Or",
+        "year": 1959
+      }
+    ],
+    "awards": [
+      "Ballon d'Or 1957 and 1959",
+      "Super Ballon d'Or 1989",
+      "European Cup winner 1956, 1957, 1958, 1959 and 1960"
+    ],
+    "faq": [
+      {
+        "q": "When was Alfredo Di Stéfano born?",
+        "a": "He was born on 4 July 1926 in Buenos Aires, Argentina."
+      },
+      {
+        "q": "Which club is Alfredo Di Stéfano most associated with?",
+        "a": "Real Madrid, where he won five consecutive European Cups between 1956 and 1960."
+      },
+      {
+        "q": "What was Alfredo Di Stéfano's nickname?",
+        "a": "He was nicknamed Saeta Rubia, meaning The Blond Arrow."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Alfredo_Di_Stefano_River_Plate.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "mario-kempes",
+    "name": "Mario Kempes",
+    "category": "footballers",
+    "profession": "Striker",
+    "industry": "Professional Football (Soccer)",
+    "country": "Argentina",
+    "birthDate": "1954-07-15",
+    "birthPlace": "Bell Ville, Córdoba, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "El Matador",
+    "bio": "Mario Kempes was an Argentine striker whose goals carried his country to its first World Cup title in 1978. A powerful left-footed finisher who could also drop deep and run at defences, he starred for Rosario Central before moving to Valencia, where he finished as La Liga's top scorer twice. At the 1978 World Cup on home soil he scored twice in the final against the Netherlands, won the Golden Boot as top scorer and the Golden Ball as the tournament's best player. Kempes later played in Argentina, Spain and Austria, and remains one of Argentina's most celebrated forwards. Among his honours is fifa world cup golden ball 1978, a measure of the impact he made at the highest level of the game.",
+    "earlyLife": "Kempes was born in Bell Ville, Córdoba, on 15 July 1954 and grew up in a football-loving family; his father had played locally. He joined Instituto de Córdoba as a youngster and broke into senior football as a teenager. His pace and finishing quickly attracted bigger clubs, and in 1974 he moved to Rosario Central, where strong scoring seasons in Argentina's top flight earned him a place in the national team and a transfer to Europe.",
+    "career": "In 1976 Kempes joined Valencia and scored 116 league goals for the club, winning the Copa del Rey in 1979 and the European Cup Winners' Cup in 1980. His defining moment came at the 1978 World Cup, where six goals, including two in the final, delivered Argentina's first world title. He later returned home with River Plate, winning a league title, and had spells with Hércules, Austria Vienna and smaller clubs before retiring and moving into coaching and commentary.",
+    "famousWorks": [
+      {
+        "title": "FIFA World Cup with Argentina",
+        "year": 1978
+      },
+      {
+        "title": "Copa del Rey with Valencia",
+        "year": 1979
+      },
+      {
+        "title": "European Cup Winners' Cup with Valencia",
+        "year": 1980
+      }
+    ],
+    "awards": [
+      "FIFA World Cup Golden Ball 1978",
+      "FIFA World Cup Golden Boot 1978",
+      "South American Footballer of the Year 1978",
+      "La Liga top scorer 1976-77 and 1977-78"
+    ],
+    "faq": [
+      {
+        "q": "When was Mario Kempes born?",
+        "a": "He was born on 15 July 1954 in Bell Ville, Argentina."
+      },
+      {
+        "q": "What did Mario Kempes win at the 1978 World Cup?",
+        "a": "He won the World Cup with Argentina, plus the Golden Boot and Golden Ball awards."
+      },
+      {
+        "q": "Which Spanish club did Mario Kempes star for?",
+        "a": "Valencia, where he was La Liga's top scorer twice."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mario_Kempes"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Mario_Kempes_Argentina_v_Spain_19_July_2026-036_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "gabriel-batistuta",
+    "name": "Gabriel Batistuta",
+    "category": "footballers",
+    "profession": "Striker",
+    "industry": "Professional Football (Soccer)",
+    "country": "Argentina",
+    "birthDate": "1969-02-01",
+    "birthPlace": "Reconquista, Santa Fe, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Batigol",
+    "bio": "Gabriel Batistuta was an Argentine striker renowned for his powerful shooting, aerial strength and relentless penalty-box instincts. After starting with Newell's Old Boys, River Plate and Boca Juniors, he spent most of his career at Fiorentina, becoming the club's all-time top scorer in Serie A with 151 goals. He later won the Italian league title with Roma in 2001. For Argentina, Batistuta won the Copa América in 1991 and 1993 and played at three World Cups, scoring in each. Named by Pelé among the greatest living players in 2004, he remains an icon in Florence and in Argentina. His trophy record includes serie a top scorer 1994-95, underlining a career spent competing for the biggest prizes in football.",
+    "earlyLife": "Batistuta was born in Reconquista, Santa Fe, on 1 February 1969 and grew up playing football in his home province. He joined Newell's Old Boys and made his professional debut in 1988. Early spells with River Plate brought limited opportunities, but a move to Boca Juniors allowed his finishing to flourish. His goals for Boca and for Argentina's under-23 side marked him out as a striker ready for European football while still in his early twenties.",
+    "career": "In 1991 Batistuta joined Fiorentina and became a club legend, staying after relegation in 1993 and helping the team return to Serie A. He was Serie A's top scorer in 1994-95 and won the Coppa Italia in 1996 and 2001. A transfer to Roma brought the 2000-01 Serie A title, before a loan at Inter Milan and a final spell with Al-Arabi in Qatar. Internationally he won two Copa América titles and scored ten World Cup goals for Argentina.",
+    "famousWorks": [
+      {
+        "title": "Copa América with Argentina",
+        "year": 1991
+      },
+      {
+        "title": "Copa América with Argentina",
+        "year": 1993
+      },
+      {
+        "title": "Coppa Italia with Fiorentina",
+        "year": 1996
+      },
+      {
+        "title": "Serie A title with Roma",
+        "year": 2001
+      }
+    ],
+    "awards": [
+      "Serie A top scorer 1994-95",
+      "FIFA 100 list of greatest living players 2004",
+      "Copa América winner 1991 and 1993"
+    ],
+    "faq": [
+      {
+        "q": "When was Gabriel Batistuta born?",
+        "a": "He was born on 1 February 1969 in Reconquista, Argentina."
+      },
+      {
+        "q": "Which club is Gabriel Batistuta most associated with?",
+        "a": "Fiorentina, where he is the club's all-time top scorer in Serie A."
+      },
+      {
+        "q": "What was Gabriel Batistuta's nickname?",
+        "a": "He was nicknamed Batigol for his goalscoring."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gabriel_Batistuta"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Omar_Batistuta_%282%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "hernan-crespo",
+    "name": "Hernán Crespo",
+    "category": "footballers",
+    "profession": "Striker",
+    "industry": "Professional Football (Soccer)",
+    "country": "Argentina",
+    "birthDate": "1975-07-05",
+    "birthPlace": "Florida, Buenos Aires Province, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Valdanito",
+    "bio": "Hernán Crespo was an Argentine striker celebrated for his movement, heading and clinical finishing inside the penalty area. He won the Copa Libertadores with River Plate before moving to Italy, where he starred for Parma and Lazio and became the world's most expensive player in 2000. Crespo later played for Inter Milan, Chelsea and AC Milan, winning league titles in England and Italy. For Argentina he scored 35 international goals and played at three World Cups. After retiring he became a coach, working in Argentina, Italy, Qatar, Brazil and Mexico, and is remembered as one of his generation's finest centre-forwards. Recognition such as serie a top scorer 2000-01 reflects the esteem in which his performances are still held today.",
+    "earlyLife": "Crespo was born in Florida, in Buenos Aires Province, on 5 July 1975. He came through River Plate's youth system, one of Argentina's most productive academies, and made his senior debut in 1993. His intelligent runs and finishing soon made him a regular, and he helped River win domestic titles. In 1996 he won the Copa Libertadores with River and a silver medal with Argentina at the Atlanta Olympics, finishing as that tournament's top scorer before moving to Europe.",
+    "career": "Crespo joined Parma in 1996 and won the UEFA Cup and Coppa Italia in 1999. A record transfer to Lazio followed, where he was Serie A's top scorer in 2000-01. He then played for Inter Milan, Chelsea, AC Milan and Genoa, winning the Premier League with Chelsea in 2006 and further Italian titles with Inter. He returned to Parma to finish his career. As a coach he has led clubs including Defensa y Justicia, São Paulo and Al Ain, winning continental trophies.",
+    "famousWorks": [
+      {
+        "title": "Copa Libertadores with River Plate",
+        "year": 1996
+      },
+      {
+        "title": "UEFA Cup with Parma",
+        "year": 1999
+      },
+      {
+        "title": "Premier League with Chelsea",
+        "year": 2006
+      }
+    ],
+    "awards": [
+      "Serie A top scorer 2000-01",
+      "Olympic silver medal 1996",
+      "UEFA Cup winner 1999"
+    ],
+    "faq": [
+      {
+        "q": "When was Hernán Crespo born?",
+        "a": "He was born on 5 July 1975 in Florida, Argentina."
+      },
+      {
+        "q": "How many goals did Hernán Crespo score for Argentina?",
+        "a": "He scored 35 goals for the Argentina national team."
+      },
+      {
+        "q": "Which English club did Hernán Crespo play for?",
+        "a": "Chelsea, with whom he won the Premier League in 2006."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hern%C3%A1n_Crespo"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Chelsea_Legends_1_Inter_Forever_4_%2827457022797%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "juan-roman-riquelme",
+    "name": "Juan Román Riquelme",
+    "category": "footballers",
+    "profession": "Attacking Midfielder",
+    "industry": "Professional Football (Soccer)",
+    "country": "Argentina",
+    "birthDate": "1978-06-24",
+    "birthPlace": "San Fernando, Buenos Aires Province, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "El Último Diez",
+    "bio": "Juan Román Riquelme was an Argentine playmaker admired for his vision, passing, free kicks and ability to control the tempo of a match. A classic enganche, he became the symbol of Boca Juniors' most successful era, leading the club to three Copa Libertadores titles and victory over Real Madrid in the 2000 Intercontinental Cup. He also played for Barcelona and Villarreal, guiding the Spanish club to a Champions League semi-final in 2006. For Argentina he won Olympic gold in 2008 and reached the 2007 Copa América final. Riquelme later became president of Boca Juniors. His honours include south american footballer of the year 2001, and his career remains a reference point for Argentine players who followed him.",
+    "earlyLife": "Riquelme was born in San Fernando, Buenos Aires Province, on 24 June 1978 and raised in a large family in Don Torcuato. He developed at Argentinos Juniors, famous for producing technically gifted players, before Boca Juniors signed him as a teenager. He made his professional debut for Boca in 1996 at eighteen. His calmness on the ball and precise passing quickly set him apart, even in a side full of experienced internationals competing for places.",
+    "career": "Under coach Carlos Bianchi, Riquelme led Boca to league titles, back-to-back Copa Libertadores triumphs in 2000 and 2001, and the Intercontinental Cup. He moved to Barcelona in 2002, then found his best European form at Villarreal, reaching the 2006 Champions League semi-finals. Returning to Boca, he won a third Libertadores in 2007. He finished at Argentinos Juniors, helping them win promotion, before retiring in 2015 and later taking charge of Boca as a director and president.",
+    "famousWorks": [
+      {
+        "title": "Copa Libertadores with Boca Juniors",
+        "year": 2000
+      },
+      {
+        "title": "Intercontinental Cup with Boca Juniors",
+        "year": 2000
+      },
+      {
+        "title": "Copa Libertadores with Boca Juniors",
+        "year": 2007
+      },
+      {
+        "title": "Olympic gold medal with Argentina",
+        "year": 2008
+      }
+    ],
+    "awards": [
+      "South American Footballer of the Year 2001",
+      "Copa Libertadores winner 2000, 2001 and 2007",
+      "Olympic gold medal 2008"
+    ],
+    "faq": [
+      {
+        "q": "When was Juan Román Riquelme born?",
+        "a": "He was born on 24 June 1978 in San Fernando, Argentina."
+      },
+      {
+        "q": "Which club is Juan Román Riquelme most associated with?",
+        "a": "Boca Juniors, where he won three Copa Libertadores titles."
+      },
+      {
+        "q": "What position did Juan Román Riquelme play?",
+        "a": "He played as an attacking midfielder, a classic playmaker or enganche."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juan_Rom%C3%A1n_Riquelme"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Juan_Rom%C3%A1n_Riquelme_-_2019.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "juan-sebastian-veron",
+    "name": "Juan Sebastián Verón",
+    "category": "footballers",
+    "profession": "Midfielder",
+    "industry": "Professional Football (Soccer)",
+    "country": "Argentina",
+    "birthDate": "1975-03-09",
+    "birthPlace": "La Plata, Buenos Aires Province, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "La Brujita (The Little Witch)",
+    "bio": "Juan Sebastián Verón was an Argentine midfielder known for his passing range, long-range shooting and leadership. Nicknamed La Brujita after his father Juan Ramón, a former Estudiantes player, he began and ended his career with Estudiantes de La Plata. In between he played for Boca Juniors, Sampdoria, Parma, Lazio, Manchester United, Chelsea and Inter Milan, winning league titles in Italy and England and the UEFA Cup with Parma. Verón captained Estudiantes to the 2009 Copa Libertadores and represented Argentina at two World Cups. He later became chairman of Estudiantes, continuing his family's deep bond with the club. Among his honours is south american footballer of the year 2008 and 2009, a measure of the impact he made at the highest level of the game.",
+    "earlyLife": "Verón was born in La Plata on 9 March 1975 into a footballing family; his father had won the Copa Libertadores with Estudiantes. He joined the club's youth ranks and made his senior debut in 1994. After Estudiantes were relegated, he moved to Boca Juniors, where playing alongside Diego Maradona accelerated his development. His composure and passing attracted Italian clubs, and in 1996 he signed for Sampdoria, beginning a long and successful career in European football.",
+    "career": "Verón won the UEFA Cup and Coppa Italia with Parma in 1999, then the Serie A title with Lazio in 2000. He joined Manchester United in 2001 and won the Premier League in 2003, before spells at Chelsea and Inter Milan, where he added another Italian title. Returning to Estudiantes in 2006, he won the Argentine league and captained the club to the 2009 Copa Libertadores, being named South American Footballer of the Year in 2008 and 2009.",
+    "famousWorks": [
+      {
+        "title": "UEFA Cup with Parma",
+        "year": 1999
+      },
+      {
+        "title": "Serie A title with Lazio",
+        "year": 2000
+      },
+      {
+        "title": "Premier League with Manchester United",
+        "year": 2003
+      },
+      {
+        "title": "Copa Libertadores with Estudiantes",
+        "year": 2009
+      }
+    ],
+    "awards": [
+      "South American Footballer of the Year 2008 and 2009",
+      "FIFA 100 list of greatest living players 2004",
+      "Copa Libertadores winner 2009"
+    ],
+    "faq": [
+      {
+        "q": "When was Juan Sebastián Verón born?",
+        "a": "He was born on 9 March 1975 in La Plata, Argentina."
+      },
+      {
+        "q": "What does Juan Sebastián Verón's nickname La Brujita mean?",
+        "a": "It means The Little Witch, after his father, who was known as La Bruja."
+      },
+      {
+        "q": "Which club did Juan Sebastián Verón captain to the 2009 Copa Libertadores?",
+        "a": "Estudiantes de La Plata, his hometown club."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juan_Sebasti%C3%A1n_Ver%C3%B3n"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Juan_Sebastian_Veron_2017.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "javier-zanetti",
+    "name": "Javier Zanetti",
+    "category": "footballers",
+    "profession": "Full-Back / Midfielder",
+    "industry": "Professional Football (Soccer)",
+    "country": "Argentina",
+    "birthDate": "1973-08-10",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Pupi",
+    "bio": "Javier Zanetti was an Argentine defender and midfielder whose consistency, versatility and leadership made him an Inter Milan legend. After starting with Talleres and Banfield, he joined Inter in 1995 and stayed for nineteen seasons, captaining the club from 2001 until his retirement in 2014. He played more than 850 matches for Inter and was central to the treble-winning team of 2009-10. Zanetti represented Argentina for seventeen years, winning an Olympic silver medal in 1996 and playing at two World Cups. He later became Inter's vice-president, remaining one of the club's most respected figures. His trophy record includes olympic silver medal 1996, underlining a career spent competing for the biggest prizes in football.",
+    "earlyLife": "Zanetti was born in Buenos Aires on 10 August 1973 and grew up in Dock Sud, in a working-class family of Italian descent. He worked part-time jobs as a teenager while pursuing football. Released by Independiente as a youngster, he rebuilt his career at Talleres de Remedios de Escalada in the lower divisions, then moved to Banfield in the top flight. His stamina, discipline and ability to play on either flank quickly attracted attention from European clubs.",
+    "career": "Zanetti signed for Inter Milan in 1995 and became the foreign player with the most appearances in Serie A at the time of his retirement. He won five Italian league titles, four Coppa Italia trophies, the UEFA Cup in 1998 and the Champions League in 2010 as part of José Mourinho's treble-winning side. For Argentina he earned 145 caps, a national record when he retired from international football. Since 2014 he has served as Inter's vice-president and an ambassador for the club.",
+    "famousWorks": [
+      {
+        "title": "UEFA Cup with Inter Milan",
+        "year": 1998
+      },
+      {
+        "title": "Serie A title with Inter Milan",
+        "year": 2007
+      },
+      {
+        "title": "UEFA Champions League with Inter Milan",
+        "year": 2010
+      }
+    ],
+    "awards": [
+      "Olympic silver medal 1996",
+      "UEFA Champions League winner 2010",
+      "Five Serie A titles with Inter Milan"
+    ],
+    "faq": [
+      {
+        "q": "When was Javier Zanetti born?",
+        "a": "He was born on 10 August 1973 in Buenos Aires, Argentina."
+      },
+      {
+        "q": "How long did Javier Zanetti play for Inter Milan?",
+        "a": "He played for Inter from 1995 to 2014, captaining the club from 2001."
+      },
+      {
+        "q": "What did Javier Zanetti win in 2010?",
+        "a": "He captained Inter to the Serie A, Coppa Italia and Champions League treble."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Javier_Zanetti"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Metalist-Inter_%282%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "daniel-passarella",
+    "name": "Daniel Passarella",
+    "category": "footballers",
+    "profession": "Centre-Back",
+    "industry": "Professional Football (Soccer)",
+    "country": "Argentina",
+    "birthDate": "1953-05-25",
+    "birthPlace": "Chacabuco, Buenos Aires Province, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "El Gran Capitán",
+    "bio": "Daniel Passarella was an Argentine centre-back regarded as one of the greatest defenders of all time. Tough in the tackle, commanding in the air and an unusually prolific goalscorer for a defender, he captained Argentina to victory at the 1978 World Cup on home soil and was also part of the winning squad in 1986, making him the only Argentine player to win two World Cups. He starred for River Plate before playing in Italy with Fiorentina and Inter Milan. Passarella later coached River Plate, the Argentina national team and Uruguay, and served as president of River Plate. Recognition such as fifa world cup winner 1978 and 1986 reflects the esteem in which his performances are still held today.",
+    "earlyLife": "Passarella was born in Chacabuco, Buenos Aires Province, on 25 May 1953. He began his senior career with local club Sarmiento de Junín, where his leadership and defensive strength stood out despite his modest height for a centre-back. In 1974 he joined River Plate, one of Argentina's biggest clubs. There he developed into a complete defender who organised the back line, took penalties and free kicks, and scored regularly, earning his first Argentina call-up in 1976.",
+    "career": "Passarella won several Argentine league titles with River Plate and captained Argentina at the 1978 World Cup, lifting the trophy in Buenos Aires. He moved to Fiorentina in 1982 and later Inter Milan, before returning to River to finish his playing career in 1989. As a coach he won league titles with River, led Argentina to the 1998 World Cup quarter-finals and coached Uruguay. He was named among the 125 greatest living footballers by Pelé in 2004.",
+    "famousWorks": [
+      {
+        "title": "FIFA World Cup with Argentina",
+        "year": 1978
+      },
+      {
+        "title": "FIFA World Cup with Argentina",
+        "year": 1986
+      },
+      {
+        "title": "Argentine league title with River Plate",
+        "year": 1980
+      }
+    ],
+    "awards": [
+      "FIFA World Cup winner 1978 and 1986",
+      "FIFA 100 list of greatest living players 2004",
+      "South American Footballer of the Year 1976"
+    ],
+    "faq": [
+      {
+        "q": "When was Daniel Passarella born?",
+        "a": "He was born on 25 May 1953 in Chacabuco, Argentina."
+      },
+      {
+        "q": "How many World Cups did Daniel Passarella win?",
+        "a": "Two: he captained Argentina in 1978 and was in the winning 1986 squad."
+      },
+      {
+        "q": "What position did Daniel Passarella play?",
+        "a": "He played as a centre-back and was known for scoring many goals."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Passarella"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Passarella_copa_mundo.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "ubaldo-fillol",
+    "name": "Ubaldo Fillol",
+    "category": "footballers",
+    "profession": "Goalkeeper",
+    "industry": "Professional Football (Soccer)",
+    "country": "Argentina",
+    "birthDate": "1950-07-21",
+    "birthPlace": "San Miguel del Monte, Buenos Aires Province, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "El Pato (The Duck)",
+    "bio": "Ubaldo Fillol was an Argentine goalkeeper considered one of the finest his country has produced. Nicknamed El Pato, he was famous for his reflexes, bravery and penalty saves. Fillol played at three World Cups and was Argentina's goalkeeper when they won the tournament at home in 1978, producing crucial saves throughout the campaign, including a famous double save against Poland. At club level he is best remembered for a long, trophy-filled spell with River Plate, and he also won the Copa Libertadores with Argentinos Juniors in 1985. He later worked as a goalkeeping coach for Argentina. His honours include fifa world cup winner 1978, and his career remains a reference point for Argentine players who followed him.",
+    "earlyLife": "Fillol was born in San Miguel del Monte, Buenos Aires Province, on 21 July 1950. He started his career with Quilmes and made his top-flight debut as a teenager. A move to Racing Club followed, where his agility and command of the penalty area earned national attention. In 1973 he joined River Plate, beginning the most successful chapter of his club career and establishing himself as Argentina's first-choice goalkeeper during the mid-1970s.",
+    "career": "With River Plate, Fillol won multiple Argentine league titles between 1975 and 1981 and became a club idol. He was ever-present in Argentina's 1978 World Cup triumph and played again at the 1982 tournament. After leaving River he represented Argentinos Juniors, winning the 1985 Copa Libertadores, and had spells with Flamengo in Brazil and Atlético Madrid in Spain before finishing at Vélez Sarsfield. He later coached goalkeepers, including for Argentina's national teams.",
+    "famousWorks": [
+      {
+        "title": "FIFA World Cup with Argentina",
+        "year": 1978
+      },
+      {
+        "title": "Argentine league title with River Plate",
+        "year": 1975
+      },
+      {
+        "title": "Copa Libertadores with Argentinos Juniors",
+        "year": 1985
+      }
+    ],
+    "awards": [
+      "FIFA World Cup winner 1978",
+      "Copa Libertadores winner 1985",
+      "Argentine Footballer of the Year 1977"
+    ],
+    "faq": [
+      {
+        "q": "When was Ubaldo Fillol born?",
+        "a": "He was born on 21 July 1950 in San Miguel del Monte, Argentina."
+      },
+      {
+        "q": "What was Ubaldo Fillol's nickname?",
+        "a": "He was nicknamed El Pato, meaning The Duck."
+      },
+      {
+        "q": "Which World Cup did Ubaldo Fillol win?",
+        "a": "He was Argentina's goalkeeper at the 1978 World Cup, which Argentina won."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ubaldo_Fillol"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Fillol_river.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "osvaldo-ardiles",
+    "name": "Osvaldo Ardiles",
+    "category": "footballers",
+    "profession": "Midfielder",
+    "industry": "Professional Football (Soccer)",
+    "country": "Argentina",
+    "birthDate": "1952-08-03",
+    "birthPlace": "Córdoba, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Ossie",
+    "bio": "Osvaldo Ardiles was an Argentine midfielder whose skill, work rate and personality made him a cult hero in England with Tottenham Hotspur. He won the 1978 World Cup with Argentina, playing a key role in midfield alongside Américo Gallego. After starring for Instituto and Huracán in Argentina, he moved to Tottenham in 1978 and helped the club win the FA Cup in 1981 and 1982 and the UEFA Cup in 1984. Ardiles later became a manager in England, Japan and several other countries, and a respected pundit known for his insight and humour. Among his honours is fifa world cup winner 1978, a measure of the impact he made at the highest level of the game.",
+    "earlyLife": "Ardiles was born in Córdoba on 3 August 1952 and played football in the streets as a youngster, earning the nickname Pitón for his snake-like dribbling. He joined Instituto de Córdoba and combined football with law studies before deciding to turn fully professional. His performances for Instituto and then Huracán, where he formed a celebrated midfield partnership with René Houseman, earned him a place in Argentina's squad for the 1978 World Cup on home soil.",
+    "career": "After winning the World Cup in 1978, Ardiles joined Tottenham Hotspur and became one of the first South American stars of English football. He won two FA Cups and the 1984 UEFA Cup, despite a loan spell at Paris Saint-Germain during the Falklands War. He later played for Blackburn Rovers, Queens Park Rangers and Swindon Town, where he began managing. As a coach he led Tottenham, Newcastle United, West Bromwich Albion and clubs in Japan, Mexico, Croatia and Paraguay.",
+    "famousWorks": [
+      {
+        "title": "FIFA World Cup with Argentina",
+        "year": 1978
+      },
+      {
+        "title": "FA Cup with Tottenham Hotspur",
+        "year": 1981
+      },
+      {
+        "title": "FA Cup with Tottenham Hotspur",
+        "year": 1982
+      },
+      {
+        "title": "UEFA Cup with Tottenham Hotspur",
+        "year": 1984
+      }
+    ],
+    "awards": [
+      "FIFA World Cup winner 1978",
+      "FA Cup winner 1981 and 1982",
+      "UEFA Cup winner 1984"
+    ],
+    "faq": [
+      {
+        "q": "When was Osvaldo Ardiles born?",
+        "a": "He was born on 3 August 1952 in Córdoba, Argentina."
+      },
+      {
+        "q": "Which English club is Osvaldo Ardiles most associated with?",
+        "a": "Tottenham Hotspur, where he won two FA Cups and the UEFA Cup."
+      },
+      {
+        "q": "Did Osvaldo Ardiles win the World Cup?",
+        "a": "Yes, he won the 1978 World Cup with Argentina."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Osvaldo_Ardiles"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Osvaldo_Ardiles_%281981%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "jorge-valdano",
+    "name": "Jorge Valdano",
+    "category": "footballers",
+    "profession": "Forward",
+    "industry": "Professional Football (Soccer)",
+    "country": "Argentina",
+    "birthDate": "1955-10-04",
+    "birthPlace": "Las Parejas, Santa Fe, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "El Filósofo (The Philosopher)",
+    "bio": "Jorge Valdano was an Argentine forward who won the World Cup in 1986, scoring in the final against West Germany. Tall, intelligent and elegant, he played for Newell's Old Boys in Argentina before moving to Spain with Alavés, Real Zaragoza and Real Madrid, where he won two league titles and two UEFA Cups. Illness ended his playing career early, but Valdano reinvented himself as a coach, leading Real Madrid to the 1995 Spanish league title, and as a writer, commentator and football thinker. Nicknamed the Philosopher of Football, he is known for his reflective view of the game. His trophy record includes fifa world cup winner 1986, underlining a career spent competing for the biggest prizes in football.",
+    "earlyLife": "Valdano was born in Las Parejas, Santa Fe, on 4 October 1955. He joined Newell's Old Boys in Rosario and made his professional debut in 1973 while still a teenager. His height, touch and understanding of space made him an effective centre-forward. In 1975 he moved to Spain to join Alavés, then in the second division, beginning a long association with Spanish football that would shape both his playing career and his later work as a coach and analyst.",
+    "career": "Valdano impressed at Real Zaragoza before joining Real Madrid in 1984, winning La Liga in 1986 and 1987 and the UEFA Cup in 1985 and 1986. For Argentina he was a key partner for Diego Maradona at the 1986 World Cup, scoring four goals including one in the final. Hepatitis forced his retirement in 1987. As a coach he won the Spanish league with Real Madrid in 1995 and later worked as the club's sporting director and as a commentator.",
+    "famousWorks": [
+      {
+        "title": "UEFA Cup with Real Madrid",
+        "year": 1985
+      },
+      {
+        "title": "FIFA World Cup with Argentina",
+        "year": 1986
+      },
+      {
+        "title": "La Liga title with Real Madrid",
+        "year": 1987
+      }
+    ],
+    "awards": [
+      "FIFA World Cup winner 1986",
+      "UEFA Cup winner 1985 and 1986",
+      "La Liga winner as player and as coach"
+    ],
+    "faq": [
+      {
+        "q": "When was Jorge Valdano born?",
+        "a": "He was born on 4 October 1955 in Las Parejas, Argentina."
+      },
+      {
+        "q": "Did Jorge Valdano score in a World Cup final?",
+        "a": "Yes, he scored in Argentina's 3-2 win over West Germany in the 1986 final."
+      },
+      {
+        "q": "Why is Jorge Valdano called the Philosopher of Football?",
+        "a": "For his thoughtful writing and commentary about the game."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jorge_Valdano"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Jorge_Valdano_Cropped.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "claudio-caniggia",
+    "name": "Claudio Caniggia",
+    "category": "footballers",
+    "profession": "Forward / Winger",
+    "industry": "Professional Football (Soccer)",
+    "country": "Argentina",
+    "birthDate": "1967-01-09",
+    "birthPlace": "Henderson, Buenos Aires Province, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "El Pájaro (The Bird)",
+    "bio": "Claudio Caniggia was an Argentine forward and winger famous for his explosive pace, long blond hair and decisive goals at the 1990 World Cup. He scored the winner against Brazil in the round of 16 and the equaliser against hosts Italy in the semi-final as Argentina reached the final. Caniggia played for River Plate and Boca Juniors in Argentina and for clubs in Italy, Portugal, Scotland and Qatar, including Roma, Benfica and Rangers. He won the Copa América with Argentina in 1991 and remained a popular, charismatic figure whose speed terrified defenders throughout his long career. Recognition such as copa américa winner 1991 reflects the esteem in which his performances are still held today.",
+    "earlyLife": "Caniggia was born in Henderson, Buenos Aires Province, on 9 January 1967. He came through River Plate's youth system and made his senior debut in 1985, quickly becoming known for his speed on the wing. After helping River win the league, he moved to Italy with Hellas Verona in 1988, then Atalanta, where his performances earned him a place in Argentina's squad for the 1990 World Cup in Italy, the tournament that made him famous worldwide.",
+    "career": "At the 1990 World Cup Caniggia scored famous goals against Brazil and Italy as Argentina finished runners-up. He won the Copa América in 1991 and played for Roma and Benfica before returning to Argentina with Boca Juniors, where he partnered Diego Maradona. Later spells with Dundee and Rangers in Scotland extended his career into his late thirties, and he finished playing in Qatar. He represented Argentina at three World Cups, in 1990, 1994 and 2002.",
+    "famousWorks": [
+      {
+        "title": "FIFA World Cup runner-up with Argentina",
+        "year": 1990
+      },
+      {
+        "title": "Copa América with Argentina",
+        "year": 1991
+      },
+      {
+        "title": "Scottish league title with Rangers",
+        "year": 2003
+      }
+    ],
+    "awards": [
+      "Copa América winner 1991",
+      "FIFA World Cup runner-up 1990",
+      "FIFA Confederations Cup winner 1992"
+    ],
+    "faq": [
+      {
+        "q": "When was Claudio Caniggia born?",
+        "a": "He was born on 9 January 1967 in Henderson, Argentina."
+      },
+      {
+        "q": "What is Claudio Caniggia best remembered for?",
+        "a": "His goals against Brazil and Italy at the 1990 World Cup."
+      },
+      {
+        "q": "What was Claudio Caniggia's nickname?",
+        "a": "He was nicknamed El Pájaro, meaning The Bird."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Claudio_Caniggia"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Caniggia_sonriente_1988.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "diego-simeone",
+    "name": "Diego Simeone",
+    "category": "footballers",
+    "profession": "Midfielder / Manager",
+    "industry": "Professional Football (Soccer)",
+    "country": "Argentina",
+    "birthDate": "1970-04-28",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "El Cholo",
+    "bio": "Diego Simeone is an Argentine football manager and former midfielder who has coached Atlético Madrid since 2011, becoming one of the longest-serving managers in European football. As a player, nicknamed El Cholo, he was a combative, intelligent midfielder who won league titles in Spain and Italy with Atlético Madrid and Lazio, plus two Copa América titles with Argentina. As a coach he transformed Atlético into perennial contenders, winning two La Liga titles, two Europa Leagues and reaching two Champions League finals. Simeone's intensity, organisation and team-first philosophy have made him one of the most influential coaches of his era. His honours include copa américa winner 1991 and 1993, and his career remains a reference point for Argentine players who followed him.",
+    "earlyLife": "Simeone was born in Buenos Aires on 28 April 1970 and joined Vélez Sarsfield as a boy. He made his senior debut in 1987 and quickly earned a reputation for energy, tackling and leadership in midfield. His performances took him into Argentina's national team while still young. In 1990 he moved to Italy with Pisa, beginning a European career that would also take him to Spain and teach him the tactical ideas he later used as a coach.",
+    "career": "As a player Simeone won La Liga and the Copa del Rey with Atlético Madrid in 1996, the UEFA Cup with Inter Milan in 1998 and the Serie A title with Lazio in 2000, plus Copa América titles in 1991 and 1993. After retiring at Racing Club he coached in Argentina and Italy before joining Atlético in 2011. There he has won La Liga in 2014 and 2021, the Europa League in 2012 and 2018, and reached Champions League finals in 2014 and 2016.",
+    "famousWorks": [
+      {
+        "title": "Copa América with Argentina",
+        "year": 1991
+      },
+      {
+        "title": "La Liga title with Atlético Madrid as player",
+        "year": 1996
+      },
+      {
+        "title": "La Liga title with Atlético Madrid as coach",
+        "year": 2014
+      },
+      {
+        "title": "UEFA Europa League with Atlético Madrid as coach",
+        "year": 2018
+      }
+    ],
+    "awards": [
+      "Copa América winner 1991 and 1993",
+      "La Liga winner as player and coach",
+      "UEFA Europa League winner as coach 2012 and 2018"
+    ],
+    "faq": [
+      {
+        "q": "When was Diego Simeone born?",
+        "a": "He was born on 28 April 1970 in Buenos Aires, Argentina."
+      },
+      {
+        "q": "Which club has Diego Simeone coached since 2011?",
+        "a": "Atlético Madrid, winning two La Liga titles and two Europa Leagues."
+      },
+      {
+        "q": "What is Diego Simeone's nickname?",
+        "a": "He is nicknamed El Cholo."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diego_Simeone"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Diego_Simeone_-_240422_192621-2_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "sergio-aguero",
+    "name": "Sergio Agüero",
+    "category": "footballers",
+    "profession": "Striker",
+    "industry": "Professional Football (Soccer)",
+    "country": "Argentina",
+    "birthDate": "1988-06-02",
+    "birthPlace": "Buenos Aires, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Kun Agüero",
+    "bio": "Sergio Agüero was an Argentine striker regarded as one of the greatest players in Premier League history. After debuting for Independiente at fifteen and starring for Atlético Madrid, he joined Manchester City in 2011 and became the club's all-time top scorer. His stoppage-time goal against Queens Park Rangers in 2012 sealed City's first Premier League title in the most dramatic finish in English football history. Agüero won five Premier League titles with City and the Copa América with Argentina in 2021. A heart condition forced his retirement later that year while playing for Barcelona. Among his honours is premier league golden boot 2014-15, a measure of the impact he made at the highest level of the game.",
+    "earlyLife": "Agüero was born in Buenos Aires on 2 June 1988 and raised in Quilmes, in a poor neighbourhood where street football shaped his close control and finishing. Nicknamed Kun after a Japanese cartoon character, he joined Independiente's academy and became the youngest player to appear in Argentina's top division when he debuted at fifteen in 2003. His goals for Independiente and Argentina's youth teams made him one of the most sought-after teenagers in world football.",
+    "career": "Agüero moved to Atlético Madrid in 2006 and won the Europa League in 2010 before joining Manchester City in 2011. He scored 260 goals for City, won five Premier League titles, six League Cups and the FA Cup, and set the record for Premier League hat-tricks. For Argentina he won the Copa América in 2021 and Olympic gold in 2008. He joined Barcelona in 2021 but retired that December after being diagnosed with a heart arrhythmia.",
+    "famousWorks": [
+      {
+        "title": "UEFA Europa League with Atlético Madrid",
+        "year": 2010
+      },
+      {
+        "title": "Premier League title with Manchester City",
+        "year": 2012
+      },
+      {
+        "title": "Premier League title with Manchester City",
+        "year": 2021
+      },
+      {
+        "title": "Copa América with Argentina",
+        "year": 2021
+      }
+    ],
+    "awards": [
+      "Premier League Golden Boot 2014-15",
+      "Olympic gold medal 2008",
+      "Copa América winner 2021",
+      "Manchester City all-time top scorer"
+    ],
+    "faq": [
+      {
+        "q": "When was Sergio Agüero born?",
+        "a": "He was born on 2 June 1988 in Buenos Aires, Argentina."
+      },
+      {
+        "q": "What is Sergio Agüero's most famous goal?",
+        "a": "His stoppage-time winner against QPR in 2012 that sealed Manchester City's first Premier League title."
+      },
+      {
+        "q": "Why did Sergio Agüero retire?",
+        "a": "He retired in 2021 after being diagnosed with a heart arrhythmia."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sergio_Ag%C3%BCero"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Ag%C3%BCero_in_2018.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "gonzalo-higuain",
+    "name": "Gonzalo Higuaín",
+    "category": "footballers",
+    "profession": "Striker",
+    "industry": "Professional Football (Soccer)",
+    "country": "Argentina",
+    "birthDate": "1987-12-10",
+    "birthPlace": "Brest, France",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "El Pipita",
+    "bio": "Gonzalo Higuaín was a striker known for his movement, strength and predatory finishing. Born in France while his father played there, he grew up in Argentina and came through River Plate before joining Real Madrid in 2007. He won three Spanish league titles in Madrid, then starred in Italy with Napoli, where his 36 league goals in 2015-16 equalled the Serie A single-season record, and Juventus, where he won three league titles. Higuaín reached the 2014 World Cup final with Argentina and finished his career with Inter Miami in the United States. His trophy record includes serie a top scorer 2015-16, underlining a career spent competing for the biggest prizes in football.",
+    "earlyLife": "Higuaín was born in Brest, France, on 10 December 1987, where his father Jorge was playing professionally, and the family returned to Argentina when he was a baby. He joined River Plate's academy and made his senior debut in 2005. His finishing and link-up play quickly attracted European attention, and after scoring in a Superclásico against Boca Juniors he earned a transfer to Real Madrid in January 2007, shortly after turning nineteen.",
+    "career": "At Real Madrid Higuaín won La Liga in 2008, 2012 and the Copa del Rey in 2011, competing with Karim Benzema for the centre-forward role. He joined Napoli in 2013 and produced his best scoring season in 2015-16, then moved to Juventus and won three Serie A titles. Loan spells at AC Milan and Chelsea brought a Europa League title in 2019. He retired in 2022 after three seasons with Inter Miami, having played at three World Cups.",
+    "famousWorks": [
+      {
+        "title": "La Liga title with Real Madrid",
+        "year": 2008
+      },
+      {
+        "title": "FIFA World Cup runner-up with Argentina",
+        "year": 2014
+      },
+      {
+        "title": "Serie A title with Juventus",
+        "year": 2017
+      },
+      {
+        "title": "UEFA Europa League with Chelsea",
+        "year": 2019
+      }
+    ],
+    "awards": [
+      "Serie A top scorer 2015-16",
+      "FIFA World Cup runner-up 2014",
+      "Three Serie A titles with Juventus"
+    ],
+    "faq": [
+      {
+        "q": "When was Gonzalo Higuaín born?",
+        "a": "He was born on 10 December 1987 in Brest, France."
+      },
+      {
+        "q": "What Serie A record did Gonzalo Higuaín equal?",
+        "a": "He scored 36 league goals in 2015-16, equalling the single-season record at the time."
+      },
+      {
+        "q": "Which club did Gonzalo Higuaín retire with?",
+        "a": "Inter Miami in the United States, in 2022."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gonzalo_Higua%C3%ADn"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/NIG-ARG_%2822%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "angel-di-maria",
+    "name": "Ángel Di María",
+    "category": "footballers",
+    "profession": "Winger",
+    "industry": "Professional Football (Soccer)",
+    "country": "Argentina",
+    "birthDate": "1988-02-14",
+    "birthPlace": "Rosario, Santa Fe, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Fideo (Noodle)",
+    "bio": "Ángel Di María is an Argentine winger celebrated for his dribbling, crossing and habit of scoring in finals. He scored the winning goal in the 2021 Copa América final, the 2022 Finalissima and Argentina's second goal in the 2022 World Cup final, as well as the winner in the 2008 Olympic final. At club level he starred for Benfica, Real Madrid, where he was man of the match in the 2014 Champions League final, Manchester United, Paris Saint-Germain and Juventus. Di María is among Argentina's greatest players and one of the finest wingers of his generation. Recognition such as fifa world cup winner 2022 reflects the esteem in which his performances are still held today.",
+    "earlyLife": "Di María was born in Rosario on 14 February 1988 and grew up in a modest family; his father had been a footballer whose career was cut short by injury. He joined Rosario Central's academy as a boy and made his senior debut in 2005. His speed and left foot stood out immediately, and after impressing at the 2007 Under-20 World Cup he moved to Benfica in Portugal, beginning a European career that would take him to several of the continent's biggest clubs.",
+    "career": "Di María won league titles with Benfica before joining Real Madrid in 2010, winning La Liga in 2012 and the Champions League in 2014. After a season at Manchester United he spent seven years at Paris Saint-Germain, winning five French league titles and becoming the club's all-time top assist provider. He later played for Juventus and returned to Benfica and Rosario Central. With Argentina he won the Copa América, Finalissima and World Cup between 2021 and 2022.",
+    "famousWorks": [
+      {
+        "title": "Olympic gold medal with Argentina",
+        "year": 2008
+      },
+      {
+        "title": "UEFA Champions League with Real Madrid",
+        "year": 2014
+      },
+      {
+        "title": "Copa América with Argentina",
+        "year": 2021
+      },
+      {
+        "title": "FIFA World Cup with Argentina",
+        "year": 2022
+      }
+    ],
+    "awards": [
+      "FIFA World Cup winner 2022",
+      "Copa América winner 2021",
+      "Olympic gold medal 2008",
+      "UEFA Champions League winner 2014"
+    ],
+    "faq": [
+      {
+        "q": "When was Ángel Di María born?",
+        "a": "He was born on 14 February 1988 in Rosario, Argentina."
+      },
+      {
+        "q": "What is Ángel Di María famous for in finals?",
+        "a": "He scored in the Olympic, Copa América, Finalissima and World Cup finals for Argentina."
+      },
+      {
+        "q": "What is Ángel Di María's nickname?",
+        "a": "He is nicknamed Fideo, meaning Noodle."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C3%81ngel_Di_Mar%C3%ADa"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/NIG-ARG_%285%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "paulo-dybala",
+    "name": "Paulo Dybala",
+    "category": "footballers",
+    "profession": "Forward",
+    "industry": "Professional Football (Soccer)",
+    "country": "Argentina",
+    "birthDate": "1993-11-15",
+    "birthPlace": "Laguna Larga, Córdoba, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "La Joya (The Jewel)",
+    "bio": "Paulo Dybala is an Argentine forward admired for his left foot, close control and creativity between the lines. Nicknamed La Joya, he rose through Instituto and Palermo before joining Juventus in 2015, where he won five Serie A titles and became one of the club's leading scorers of the modern era. He later moved to Roma, reaching the 2023 Europa League final. Dybala was part of Argentina's 2022 World Cup-winning squad, scoring in the final shootout against France. Injuries have interrupted his career, but at his best he is one of Serie A's most elegant attackers. His honours include fifa world cup winner 2022, and his career remains a reference point for Argentine players who followed him.",
+    "earlyLife": "Dybala was born in Laguna Larga, Córdoba, on 15 November 1993, to a family with Polish and Italian roots. He joined Instituto de Córdoba's academy and made his professional debut in Argentina's second division at seventeen, scoring regularly. His dribbling and finishing attracted European scouts, and in 2012 he signed for Palermo in Italy. There he adapted to Serie A, formed a strong partnership with Franco Vázquez and earned a move to champions Juventus in 2015.",
+    "career": "At Juventus Dybala won five consecutive Serie A titles from 2016 to 2020, four Coppa Italia trophies and reached the 2017 Champions League final, and was named Serie A's most valuable player in 2020. He joined Roma in 2022 and scored in the 2023 Europa League final, which Roma lost on penalties. For Argentina he was in the squad that won the 2022 World Cup, converting his penalty in the final shootout, and had earlier won the 2019 Copa América bronze medal.",
+    "famousWorks": [
+      {
+        "title": "Serie A title with Juventus",
+        "year": 2016
+      },
+      {
+        "title": "Serie A title with Juventus",
+        "year": 2020
+      },
+      {
+        "title": "FIFA World Cup with Argentina",
+        "year": 2022
+      }
+    ],
+    "awards": [
+      "FIFA World Cup winner 2022",
+      "Serie A Most Valuable Player 2019-20",
+      "Five Serie A titles with Juventus"
+    ],
+    "faq": [
+      {
+        "q": "When was Paulo Dybala born?",
+        "a": "He was born on 15 November 1993 in Laguna Larga, Argentina."
+      },
+      {
+        "q": "What does Paulo Dybala's nickname La Joya mean?",
+        "a": "It means The Jewel."
+      },
+      {
+        "q": "Did Paulo Dybala win the World Cup?",
+        "a": "Yes, he was in Argentina's 2022 World Cup-winning squad and scored in the final shootout."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paulo_Dybala"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%AE%D0%B2%D0%B5%D0%BD%D1%82%D1%83%D1%81%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2020_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_1153905_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "lautaro-martinez",
+    "name": "Lautaro Martínez",
+    "category": "footballers",
+    "profession": "Striker",
+    "industry": "Professional Football (Soccer)",
+    "country": "Argentina",
+    "birthDate": "1997-08-22",
+    "birthPlace": "Bahía Blanca, Buenos Aires Province, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "El Toro (The Bull)",
+    "bio": "Lautaro Martínez is an Argentine striker who captains Inter Milan and leads the line for Argentina. Known for his work rate, movement and clinical finishing, he joined Inter from Racing Club in 2018 and has won two Serie A titles, two Coppa Italia trophies and reached the 2023 Champions League final. With Argentina he won the Copa América in 2021 and 2024, finishing as top scorer at the 2024 tournament, the Finalissima in 2022 and the World Cup in 2022. Nicknamed El Toro, he is regarded as one of the best centre-forwards in world football. Among his honours is fifa world cup winner 2022, a measure of the impact he made at the highest level of the game.",
+    "earlyLife": "Lautaro was born in Bahía Blanca on 22 August 1997 into a sporting family; his father was a footballer and his mother an athlete. He developed at local club Liniers before joining Racing Club's academy in Avellaneda. He made his senior debut in 2015 and, after a period of adaptation, became Racing's main striker, scoring freely in the Argentine league and Copa Libertadores. His pressing, link-up play and finishing attracted Inter Milan, who signed him in 2018.",
+    "career": "At Inter, Lautaro formed a prolific partnership with Romelu Lukaku and won Serie A in 2021, then became club captain and led Inter to another league title in 2024 as the division's top scorer. He has won the Coppa Italia twice and played in the 2023 Champions League final. For Argentina he was a regular in the teams that won the 2021 Copa América, 2022 Finalissima and World Cup, and he was top scorer when Argentina retained the Copa América in 2024.",
+    "famousWorks": [
+      {
+        "title": "Copa América with Argentina",
+        "year": 2021
+      },
+      {
+        "title": "FIFA World Cup with Argentina",
+        "year": 2022
+      },
+      {
+        "title": "Serie A title with Inter Milan",
+        "year": 2024
+      },
+      {
+        "title": "Copa América with Argentina",
+        "year": 2024
+      }
+    ],
+    "awards": [
+      "FIFA World Cup winner 2022",
+      "Copa América winner 2021 and 2024",
+      "Serie A top scorer 2023-24"
+    ],
+    "faq": [
+      {
+        "q": "When was Lautaro Martínez born?",
+        "a": "He was born on 22 August 1997 in Bahía Blanca, Argentina."
+      },
+      {
+        "q": "Which club does Lautaro Martínez captain?",
+        "a": "Inter Milan in Italy."
+      },
+      {
+        "q": "What is Lautaro Martínez's nickname?",
+        "a": "He is nicknamed El Toro, meaning The Bull."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lautaro_Mart%C3%ADnez"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Lautaro_Martinez_Argentina_v_Spain_19_July_2026-049_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "julian-alvarez",
+    "name": "Julián Álvarez",
+    "category": "footballers",
+    "profession": "Centre-Forward",
+    "industry": "Professional Football (Soccer)",
+    "country": "Argentina",
+    "birthDate": "2000-01-31",
+    "birthPlace": "Calchín, Córdoba, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "La Araña (The Spider)",
+    "bio": "Julián Álvarez is an Argentine centre-forward known for his pressing, movement and finishing. He won the Copa Libertadores with River Plate as a teenager, then joined Manchester City in 2022 and won the Premier League, FA Cup and Champions League treble in his first season. Álvarez was a key player in Argentina's 2022 World Cup triumph, scoring four goals, and also won the Copa América in 2021 and 2024. In 2024 he moved to Atlético Madrid for a club-record fee. Nicknamed La Araña, he is regarded as one of the most complete young forwards in football. His trophy record includes fifa world cup winner 2022, underlining a career spent competing for the biggest prizes in football.",
+    "earlyLife": "Álvarez was born in Calchín, a small town in Córdoba Province, on 31 January 2000. He played for local clubs and had trials in Spain as a boy before joining River Plate's academy at fifteen. He made his senior debut in 2018 and was part of the squad that won that year's Copa Libertadores. Under coach Marcelo Gallardo he developed into a versatile forward who could press, create and score, becoming one of South America's most wanted young players.",
+    "career": "Álvarez became River's main striker, winning the Argentine league in 2021 as top scorer, before joining Manchester City in 2022. In England he won two Premier League titles, the FA Cup, the Champions League and the Club World Cup. He scored four goals at the 2022 World Cup as Argentina won the tournament, including two in the semi-final against Croatia. In 2024 he signed for Atlético Madrid and also represented Argentina at the Paris Olympics that summer.",
+    "famousWorks": [
+      {
+        "title": "Copa Libertadores with River Plate",
+        "year": 2018
+      },
+      {
+        "title": "Copa América with Argentina",
+        "year": 2021
+      },
+      {
+        "title": "FIFA World Cup with Argentina",
+        "year": 2022
+      },
+      {
+        "title": "UEFA Champions League with Manchester City",
+        "year": 2023
+      }
+    ],
+    "awards": [
+      "FIFA World Cup winner 2022",
+      "UEFA Champions League winner 2023",
+      "Copa América winner 2021 and 2024"
+    ],
+    "faq": [
+      {
+        "q": "When was Julián Álvarez born?",
+        "a": "He was born on 31 January 2000 in Calchín, Argentina."
+      },
+      {
+        "q": "How many goals did Julián Álvarez score at the 2022 World Cup?",
+        "a": "He scored four goals as Argentina won the tournament."
+      },
+      {
+        "q": "What is Julián Álvarez's nickname?",
+        "a": "He is nicknamed La Araña, meaning The Spider."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juli%C3%A1n_%C3%81lvarez"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Julian_Alvarez_Argentina_v_Spain_19_July_2026-052_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "enzo-fernandez",
+    "name": "Enzo Fernández",
+    "category": "footballers",
+    "profession": "Midfielder",
+    "industry": "Professional Football (Soccer)",
+    "country": "Argentina",
+    "birthDate": "2001-01-17",
+    "birthPlace": "General San Martín, Buenos Aires Province, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Enzo Fernández is an Argentine midfielder known for his passing, composure and ability to dictate play from deep. He broke through at River Plate, won the Copa Sudamericana on loan at Defensa y Justicia, and impressed at Benfica before a British-record transfer to Chelsea in January 2023. Fernández was named Best Young Player at the 2022 World Cup, which Argentina won, and helped his country retain the Copa América in 2024. Still in his early twenties when he reached the top, he is regarded as one of the finest young midfielders in world football and a leader for club and country. Recognition such as fifa world cup winner 2022 reflects the esteem in which his performances are still held today.",
+    "earlyLife": "Fernández was born in General San Martín, Buenos Aires Province, on 17 January 2001 and named after Uruguayan legend Enzo Francescoli, a River Plate idol. He joined River's academy as a child and made his senior debut in 2019. A loan spell at Defensa y Justicia in 2020 gave him regular football and a Copa Sudamericana title. Returning to River, he became a key midfielder under Marcelo Gallardo, winning the Argentine league in 2021 before moving to Europe.",
+    "career": "Fernández joined Benfica in 2022 and quickly became a starter, earning a place in Argentina's World Cup squad. He scored against Mexico at the 2022 World Cup and won the tournament's Best Young Player award. Chelsea signed him in January 2023 for a British-record fee. He won the Copa América with Argentina in 2024 and captained Chelsea during the following seasons, adding European and world club trophies as his influence in midfield continued to grow.",
+    "famousWorks": [
+      {
+        "title": "Copa Sudamericana with Defensa y Justicia",
+        "year": 2020
+      },
+      {
+        "title": "FIFA World Cup with Argentina",
+        "year": 2022
+      },
+      {
+        "title": "Copa América with Argentina",
+        "year": 2024
+      }
+    ],
+    "awards": [
+      "FIFA World Cup winner 2022",
+      "FIFA World Cup Best Young Player 2022",
+      "Copa América winner 2024"
+    ],
+    "faq": [
+      {
+        "q": "When was Enzo Fernández born?",
+        "a": "He was born on 17 January 2001 in General San Martín, Argentina."
+      },
+      {
+        "q": "What award did Enzo Fernández win at the 2022 World Cup?",
+        "a": "He was named the tournament's Best Young Player."
+      },
+      {
+        "q": "Which English club signed Enzo Fernández in 2023?",
+        "a": "Chelsea, for a British-record transfer fee at the time."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Enzo_Fern%C3%A1ndez"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Enzo_Fernandez_Argentina_v_Spain_19_July_2026-050_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "alexis-mac-allister",
+    "name": "Alexis Mac Allister",
+    "category": "footballers",
+    "profession": "Midfielder",
+    "industry": "Professional Football (Soccer)",
+    "country": "Argentina",
+    "birthDate": "1998-12-24",
+    "birthPlace": "Santa Rosa, La Pampa, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "",
+    "bio": "Alexis Mac Allister is an Argentine midfielder praised for his passing range, tactical intelligence and ability to control the tempo of matches. He came through Argentinos Juniors, had a loan spell at Boca Juniors, and established himself in England with Brighton before joining Liverpool in 2023. Mac Allister was a starter in Argentina's 2022 World Cup-winning team, assisting a goal in the final, and helped his country win the Copa América in 2024. The son of former Argentina international Carlos Mac Allister, he has become one of the Premier League's most complete midfielders. His honours include fifa world cup winner 2022, and his career remains a reference point for Argentine players who followed him.",
+    "earlyLife": "Mac Allister was born in Santa Rosa, La Pampa, on 24 December 1998 into a footballing family; his father Carlos played for Argentina and his brothers Francis and Kevin are also professionals. He joined Argentinos Juniors' academy and made his senior debut in 2016. His technique and vision stood out in Argentina's top flight, earning a move to Brighton in 2019 and a loan back home with Boca Juniors, where he won the Argentine league title.",
+    "career": "After returning to Brighton, Mac Allister became a key midfielder in the Premier League and earned his place in Argentina's squad for the 2022 World Cup, where he started most matches and assisted Ángel Di María's goal in the final. He joined Liverpool in 2023, won the League Cup in 2024 and the Premier League title in 2025, and won the Copa América with Argentina in 2024, cementing his status among the world's leading midfielders.",
+    "famousWorks": [
+      {
+        "title": "FIFA World Cup with Argentina",
+        "year": 2022
+      },
+      {
+        "title": "League Cup with Liverpool",
+        "year": 2024
+      },
+      {
+        "title": "Copa América with Argentina",
+        "year": 2024
+      },
+      {
+        "title": "Premier League with Liverpool",
+        "year": 2025
+      }
+    ],
+    "awards": [
+      "FIFA World Cup winner 2022",
+      "Copa América winner 2024",
+      "Premier League winner 2024-25"
+    ],
+    "faq": [
+      {
+        "q": "When was Alexis Mac Allister born?",
+        "a": "He was born on 24 December 1998 in Santa Rosa, Argentina."
+      },
+      {
+        "q": "Which English clubs has Alexis Mac Allister played for?",
+        "a": "Brighton and Liverpool."
+      },
+      {
+        "q": "Did Alexis Mac Allister win the World Cup?",
+        "a": "Yes, he was a starter in Argentina's 2022 World Cup-winning team."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexis_Mac_Allister"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Alexis_Mac_Allister_Argentina_v_Spain_19_July_2026-162_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "emiliano-martinez",
+    "name": "Emiliano Martínez",
+    "category": "footballers",
+    "profession": "Goalkeeper",
+    "industry": "Professional Football (Soccer)",
+    "country": "Argentina",
+    "birthDate": "1992-09-02",
+    "birthPlace": "Mar del Plata, Buenos Aires Province, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "Dibu",
+    "bio": "Emiliano Martínez is an Argentine goalkeeper regarded as one of the best in the world, famous for his penalty-saving and big-match temperament. Nicknamed Dibu, he spent a decade at Arsenal with several loan spells before establishing himself at Aston Villa in 2020. With Argentina he won the Copa América in 2021 and 2024 and the World Cup in 2022, winning the Golden Glove at all three tournaments. His saves in the World Cup final shootout against France became iconic. Martínez has twice won the Yashin Trophy as the world's best goalkeeper. Among his honours is fifa world cup golden glove 2022, a measure of the impact he made at the highest level of the game.",
+    "earlyLife": "Martínez was born in Mar del Plata on 2 September 1992 and joined Independiente's youth system as a boy. Arsenal signed him in 2010 when he was seventeen, and he moved to England to continue his development. First-team chances were limited, so he went on loan to clubs including Oxford United, Sheffield Wednesday, Rotherham United, Wolverhampton Wanderers, Getafe and Reading, gaining experience across English and Spanish football while waiting for a permanent starting role.",
+    "career": "Martínez finally became Arsenal's starter in 2020, winning the FA Cup, then joined Aston Villa that September and established himself among the Premier League's best goalkeepers. He became Argentina's first choice in 2021 and starred in the Copa América triumph, saving three penalties in the semi-final shootout. He won the World Cup in 2022 and another Copa América in 2024, collecting Golden Glove awards at each tournament and the Yashin Trophy in 2023 and 2024.",
+    "famousWorks": [
+      {
+        "title": "FA Cup with Arsenal",
+        "year": 2020
+      },
+      {
+        "title": "Copa América with Argentina",
+        "year": 2021
+      },
+      {
+        "title": "FIFA World Cup with Argentina",
+        "year": 2022
+      },
+      {
+        "title": "Copa América with Argentina",
+        "year": 2024
+      }
+    ],
+    "awards": [
+      "FIFA World Cup Golden Glove 2022",
+      "Copa América Golden Glove 2021 and 2024",
+      "Yashin Trophy 2023 and 2024",
+      "The Best FIFA Goalkeeper 2022 and 2024"
+    ],
+    "faq": [
+      {
+        "q": "When was Emiliano Martínez born?",
+        "a": "He was born on 2 September 1992 in Mar del Plata, Argentina."
+      },
+      {
+        "q": "What is Emiliano Martínez's nickname?",
+        "a": "He is nicknamed Dibu."
+      },
+      {
+        "q": "What is Emiliano Martínez famous for?",
+        "a": "His penalty saves and Golden Glove performances for Argentina at the Copa América and World Cup."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Emiliano_Mart%C3%ADnez"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Emiliano_Martinez_Argentina_v_Spain_19_July_2026-269.jpg",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "javier-mascherano",
+    "name": "Javier Mascherano",
+    "category": "footballers",
+    "profession": "Defensive Midfielder / Centre-Back",
+    "industry": "Professional Football (Soccer)",
+    "country": "Argentina",
+    "birthDate": "1984-06-08",
+    "birthPlace": "San Lorenzo, Santa Fe, Argentina",
+    "languages": [
+      "Spanish"
+    ],
+    "nickname": "El Jefecito (The Little Chief)",
+    "bio": "Javier Mascherano was an Argentine defensive midfielder and centre-back admired for his tackling, positioning and leadership. Nicknamed El Jefecito, he played for River Plate, Corinthians, West Ham United and Liverpool before spending eight years at Barcelona, where he converted to centre-back and won five Spanish league titles and two Champions Leagues. For Argentina he won Olympic gold in 2004 and 2008 and reached the 2014 World Cup final, earning 147 caps. After retiring he became a coach, leading Argentina's youth national teams and later working in club football in the United States. His trophy record includes olympic gold medal 2004 and 2008, underlining a career spent competing for the biggest prizes in football.",
+    "earlyLife": "Mascherano was born in San Lorenzo, Santa Fe, on 8 June 1984. He joined River Plate's academy and made his senior debut in 2003, quickly becoming a regular thanks to his reading of the game and tenacity. Remarkably, he was called into Argentina's senior squad before establishing himself at River. He won the Argentine league in 2004 and Olympic gold in Athens that year, then moved to Corinthians in Brazil in 2005, where he won the Brazilian league title.",
+    "career": "After a difficult spell at West Ham, Mascherano rebuilt his career at Liverpool, reaching the 2007 Champions League final. He joined Barcelona in 2010 and became a key defender in Pep Guardiola's and Luis Enrique's teams, winning the Champions League in 2011 and 2015. He later played in China and for Estudiantes before retiring in 2020. He captained Argentina, won two Olympic gold medals, and later coached Argentina's under-20 and under-23 teams.",
+    "famousWorks": [
+      {
+        "title": "Olympic gold medal with Argentina",
+        "year": 2004
+      },
+      {
+        "title": "Olympic gold medal with Argentina",
+        "year": 2008
+      },
+      {
+        "title": "UEFA Champions League with Barcelona",
+        "year": 2011
+      },
+      {
+        "title": "UEFA Champions League with Barcelona",
+        "year": 2015
+      }
+    ],
+    "awards": [
+      "Olympic gold medal 2004 and 2008",
+      "UEFA Champions League winner 2011 and 2015",
+      "FIFA World Cup runner-up 2014"
+    ],
+    "faq": [
+      {
+        "q": "When was Javier Mascherano born?",
+        "a": "He was born on 8 June 1984 in San Lorenzo, Argentina."
+      },
+      {
+        "q": "What does Javier Mascherano's nickname El Jefecito mean?",
+        "a": "It means The Little Chief."
+      },
+      {
+        "q": "Which club did Javier Mascherano win two Champions Leagues with?",
+        "a": "Barcelona, in 2011 and 2015."
+      }
+    ],
+    "related": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Javier_Mascherano"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Javier_Mascherano_NE_Revolution_Inter_Miami_7.9.25-040_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons"
   }
 ]
