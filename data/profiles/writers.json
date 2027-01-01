@@ -1707,5 +1707,891 @@
     ],
     "image": "https://latinamericanliteraturetoday.org/wp-content/uploads/2021/05/levrerocopyrighteduardoabelgimenez1.jpg",
     "imageCredit": "Latin American Literature Today / Eduardo Abel Giménez"
+  },
+  {
+    "slug": "sarojini-naidu",
+    "name": "Sarojini Naidu",
+    "category": "writers",
+    "profession": "Poet and Political Activist",
+    "industry": "Literature and Politics",
+    "country": "India",
+    "birthDate": "1879-02-13",
+    "deathDate": "1949-03-02",
+    "birthPlace": "Hyderabad, Hyderabad State, British India",
+    "languages": [
+      "English",
+      "Bengali"
+    ],
+    "nickname": "Nightingale of India",
+    "bio": "Sarojini Naidu (1879-1949) was an Indian poet and political activist whose lyrical English verse and powerful speeches earned her the name Nightingale of India. Born in Hyderabad to a Bengali family, she published The Golden Threshold in 1905, followed by The Bird of Time and The Broken Wing. Her poetry drew on Indian landscapes, seasons, festivals and everyday life. Naidu joined the freedom struggle, campaigned for women's education and voting rights, and in 1925 became the first Indian woman president of the Indian National Congress. After independence in 1947 she served as the first governor of the United Provinces, now Uttar Pradesh, until her death in 1949. Her birthday, 13 February, is observed in India as National Women's Day in recognition of her contribution to public life.",
+    "famousWorks": [
+      {
+        "year": 1905,
+        "title": "The Golden Threshold"
+      },
+      {
+        "year": 1912,
+        "title": "The Bird of Time"
+      },
+      {
+        "year": 1925,
+        "title": "President of the Indian National Congress"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "Why is Sarojini Naidu called the Nightingale of India?",
+        "a": "The nickname reflects her lyrical poetry and public speaking."
+      },
+      {
+        "q": "When did Naidu lead the Indian National Congress?",
+        "a": "She became Congress president in 1925, the first Indian woman to hold the post."
+      },
+      {
+        "q": "What office did she hold after independence?",
+        "a": "She was the first governor of the United Provinces."
+      }
+    ],
+    "related": [
+      "mahatma-gandhi",
+      "rabindranath-tagore",
+      "indira-gandhi"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sarojini_Naidu"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Sarojini_Naidu_in_1928.jpg/960px-Sarojini_Naidu_in_1928.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Naidu was born Sarojini Chattopadhyay on 13 February 1879 in Hyderabad, the daughter of educator Aghorenath Chattopadhyay and Bengali poet Varada Sundari. A gifted child, she passed the University of Madras matriculation examination with the highest rank at twelve. Supported by a scholarship from the Nizam of Hyderabad, she studied at King's College London and Girton College, Cambridge, between 1895 and 1898 before marrying Govindarajulu Naidu.",
+    "career": "Her first poetry collection, The Golden Threshold, appeared in London in 1905 and won wide praise, as did The Bird of Time in 1912 and The Broken Wing in 1917. Drawn into nationalist politics, she worked alongside leaders such as Mahatma Gandhi, promoted Hindu-Muslim unity, led a 1917 deputation seeking women's voting rights, and joined civil disobedience campaigns. Elected Congress president in 1925, she later became governor of the United Provinces after independence. She remained a leading Congress figure through the independence years."
+  },
+  {
+    "slug": "swami-vivekananda",
+    "name": "Swami Vivekananda",
+    "category": "writers",
+    "profession": "Hindu Monk, Philosopher and Author",
+    "industry": "Philosophy and Religion",
+    "country": "India",
+    "birthDate": "1863-01-12",
+    "deathDate": "1902-07-04",
+    "birthPlace": "Calcutta, Bengal Presidency, British India",
+    "languages": [
+      "Bengali",
+      "English",
+      "Sanskrit"
+    ],
+    "nickname": "",
+    "bio": "Swami Vivekananda (1863-1902), born Narendranath Datta in Calcutta, was an Indian Hindu monk, philosopher and author who brought Vedanta and Yoga to wide Western attention. The chief disciple of the saint Ramakrishna, he travelled across India and saw at first hand the poverty and social divisions of life under British rule. His address to the Parliament of the World's Religions in Chicago in 1893 made him internationally known. Returning to India, he founded the Ramakrishna Mission in 1897 to join spiritual practice with education, relief work and service to the poor. His speeches and writings still shape modern Indian thought. His birthday is observed in India as National Youth Day, reflecting his enduring appeal to young people seeking confidence, character and a sense of national purpose.",
+    "famousWorks": [
+      {
+        "year": 1893,
+        "title": "Address to the Parliament of the World's Religions, Chicago"
+      },
+      {
+        "year": 1896,
+        "title": "Raja Yoga"
+      },
+      {
+        "year": 1897,
+        "title": "Founding of the Ramakrishna Mission"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "What was Swami Vivekananda's birth name?",
+        "a": "He was born Narendranath Datta on 12 January 1863 in Calcutta."
+      },
+      {
+        "q": "Why is his 1893 Chicago speech famous?",
+        "a": "It introduced Hindu philosophy and Vedanta to a large Western audience."
+      },
+      {
+        "q": "What organisation did Vivekananda found?",
+        "a": "He founded the Ramakrishna Mission in 1897."
+      }
+    ],
+    "related": [
+      "rabindranath-tagore",
+      "raja-ram-mohan-roy",
+      "mahatma-gandhi"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Swami_Vivekananda"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Swami_Vivekananda-1893-09-signed.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Born on 12 January 1863 in Calcutta, Narendranath Datta was the son of lawyer Vishwanath Datta and Bhuvaneshwari Devi. Bright, athletic and musically gifted, he studied Western philosophy and history at Presidency College and Scottish Church College, graduating in 1884. Sceptical about religion, he questioned many teachers before meeting Ramakrishna at Dakshineswar in 1881. That encounter changed his life, and after Ramakrishna's death in 1886 he became a wandering monk.",
+    "career": "After years travelling India, Vivekananda sailed for the United States and addressed the Parliament of the World's Religions in Chicago in 1893, speaking for religious tolerance and universal acceptance. He lectured across America and Britain, taught Vedanta, and published works including Raja Yoga in 1896. Back in India he founded the Ramakrishna Mission in 1897 and established Belur Math as its headquarters, training monks to combine meditation with practical service until his early death in 1902."
+  },
+  {
+    "slug": "jyotirao-phule",
+    "name": "Jyotirao Phule",
+    "category": "writers",
+    "profession": "Social Reformer and Writer",
+    "industry": "Social Reform and Literature",
+    "country": "India",
+    "birthDate": "1827-04-11",
+    "deathDate": "1890-11-28",
+    "birthPlace": "Pune, Bombay Presidency, British India",
+    "languages": [
+      "Marathi",
+      "English"
+    ],
+    "nickname": "Mahatma Phule / Jyotiba Phule",
+    "bio": "Jyotirao Phule (1827-1890), also called Jyotiba or Mahatma Phule, was a social reformer and writer from Maharashtra who challenged caste hierarchy and championed education for women and oppressed communities. With his wife Savitribai, he opened a school for girls in Pune in 1848, among the earliest of its kind in India, and later supported schools for Dalit children. In 1873 he founded the Satyashodhak Samaj, or Society of Truth Seekers, to promote equality without priestly mediation. His Marathi book Gulamgiri attacked caste oppression and remains a landmark of Indian reform literature. He also wrote Shetkaryacha Asud on the exploitation of farmers and argued that priestcraft and caste privilege kept ordinary people ignorant and dependent. His ideas later influenced B. R. Ambedkar and many movements for social equality in India.",
+    "famousWorks": [
+      {
+        "year": 1848,
+        "title": "First school for girls in Pune (with Savitribai Phule)"
+      },
+      {
+        "year": 1873,
+        "title": "Gulamgiri"
+      },
+      {
+        "year": 1873,
+        "title": "Founding of Satyashodhak Samaj"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "What did Jyotirao Phule campaign against?",
+        "a": "He campaigned against caste discrimination, untouchability and denial of education to women and oppressed castes."
+      },
+      {
+        "q": "When did Phule open a girls' school?",
+        "a": "He and Savitribai Phule opened a school for girls in Pune in 1848."
+      },
+      {
+        "q": "What is Gulamgiri?",
+        "a": "It is Phule's 1873 Marathi book criticising caste hierarchy."
+      }
+    ],
+    "related": [
+      "savitribai-phule",
+      "br-ambedkar",
+      "raja-ram-mohan-roy"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jyotirao_Phule"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Mahatma_Jotirao_Phule.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Phule was born on 11 April 1827 in Pune into a Mali gardener family; his father Govindrao sold vegetables. Educated at a Scottish missionary school, he read widely, including Thomas Paine's The Rights of Man, strengthening his belief in equality. He married Savitribai in 1840, and they soon questioned caste and gender customs.",
+    "career": "In 1848 Phule and Savitribai opened their Pune school for girls despite fierce opposition, then expanded into schools for children of oppressed castes. He supported widow remarriage, opened a home for pregnant widows, and argued that education was the route out of exploitation. His 1873 book Gulamgiri compared caste domination to slavery, and the Satyashodhak Samaj he founded that year campaigned for equal rights, rational religion and social justice across Maharashtra. He died in Pune in 1890, mourned by the communities he served."
+  },
+  {
+    "slug": "savitribai-phule",
+    "name": "Savitribai Phule",
+    "category": "writers",
+    "profession": "Educator, Social Reformer and Poet",
+    "industry": "Education and Social Reform",
+    "country": "India",
+    "birthDate": "1831-01-03",
+    "deathDate": "1897-03-10",
+    "birthPlace": "Naigaon, Bombay Presidency, British India",
+    "languages": [
+      "Marathi"
+    ],
+    "nickname": "",
+    "bio": "Savitribai Phule (1831-1897) was an Indian educator, social reformer and poet widely regarded as India's first female teacher. Born in Naigaon in present-day Maharashtra, she learned to read and write after her marriage to Jyotirao Phule and trained formally as a teacher. In 1848 the couple opened a school for girls in Pune, facing strong social hostility, and went on to run schools for girls and children of oppressed castes. Savitribai campaigned against caste and gender discrimination, wrote Marathi poetry including Kavya Phule, and is honoured as a pioneer of women's education in India. Her birthday is now widely celebrated in Maharashtra and beyond, and schools, universities and public institutions across India bear her name in tribute to her courage and lifelong service to learning.",
+    "famousWorks": [
+      {
+        "year": 1848,
+        "title": "First school for girls in Pune (with Jyotirao Phule)"
+      },
+      {
+        "year": 1854,
+        "title": "Kavya Phule"
+      },
+      {
+        "year": 1892,
+        "title": "Bavan Kashi Subodh Ratnakar"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "Why is Savitribai Phule important?",
+        "a": "She pioneered girls' education in India and is widely regarded as its first female teacher."
+      },
+      {
+        "q": "When was Savitribai Phule born?",
+        "a": "She was born on 3 January 1831 in Naigaon, Maharashtra."
+      },
+      {
+        "q": "What poetry did she write?",
+        "a": "Her collections include Kavya Phule, published in 1854."
+      }
+    ],
+    "related": [
+      "jyotirao-phule",
+      "br-ambedkar",
+      "sarojini-naidu"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Savitribai_Phule"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Savitribai_Phule_statue%2C_Maharashtra_sadan%2C_New_Delhi.jpg/960px-Savitribai_Phule_statue%2C_Maharashtra_sadan%2C_New_Delhi.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Savitribai was born on 3 January 1831 in Naigaon, the youngest daughter of Khandoji Nevase Patil and Lakshmi, and was married to Jyotirao Phule in 1840 while still a child. Illiterate at marriage, she was taught at home by her husband and his mentor Sagunabai Kshirsagar. She then completed teacher-training courses in Ahmednagar and at a normal school in Pune, becoming one of India's first formally trained women teachers.",
+    "career": "In January 1848 Savitribai began teaching at the girls' school she and Jyotirao opened at Bhide Wada in Pune, teaching mathematics, science and social studies. By 1851 they ran three girls' schools, and eventually many more for marginalised children. She promoted women's rights through the Mahila Seva Mandal, supported widows, led the women's work of the Satyashodhak Samaj, published Kavya Phule in 1854, and died of plague in 1897 while caring for victims. Her example still inspires teachers and reformers across India today."
+  },
+  {
+    "slug": "raja-ram-mohan-roy",
+    "name": "Raja Ram Mohan Roy",
+    "category": "writers",
+    "profession": "Social Reformer and Writer",
+    "industry": "Social Reform and Literature",
+    "country": "India",
+    "birthDate": "1772-05-22",
+    "birthDateDisplay": "c. 22 May 1772",
+    "deathDate": "1833-09-27",
+    "birthPlace": "Radhanagar, Bengal Presidency, British India",
+    "languages": [
+      "Bengali",
+      "Sanskrit",
+      "Persian",
+      "English"
+    ],
+    "nickname": "Father of the Indian Renaissance",
+    "bio": "Raja Ram Mohan Roy (1772-1833) was an Indian social reformer and writer known as the Father of the Indian Renaissance. A scholar of Bengali, Sanskrit, Persian and English, he questioned religious orthodoxy and campaigned against sati, child marriage and caste rigidity. In 1828 he co-founded the Brahmo Sabha, forerunner of the Brahmo Samaj, which promoted monotheism and social reform. His advocacy helped lead to the Bengal Sati Regulation of 1829, which banned widow burning. Roy also promoted modern education, a free press and women's property rights, and wrote an early complete grammar of Bengali. He is remembered for opening Indian society to reasoned debate about religion and custom while defending Indians' civil rights against discriminatory colonial laws and restrictions on the press.",
+    "famousWorks": [
+      {
+        "year": 1828,
+        "title": "Founding of the Brahmo Sabha"
+      },
+      {
+        "year": 1829,
+        "title": "Campaign against sati leading to the Bengal Sati Regulation"
+      },
+      {
+        "year": 1833,
+        "title": "Gaudiya Vyakaran (Bengali grammar)"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "Why is Ram Mohan Roy called the Father of the Indian Renaissance?",
+        "a": "The title reflects his leading role in social, religious and educational reform in early nineteenth-century India."
+      },
+      {
+        "q": "What practice did Roy campaign against?",
+        "a": "He campaigned for the abolition of sati, the burning of widows."
+      },
+      {
+        "q": "When was Ram Mohan Roy born?",
+        "a": "He was born around 22 May 1772 in Radhanagar, Bengal."
+      }
+    ],
+    "related": [
+      "swami-vivekananda",
+      "rabindranath-tagore",
+      "jyotirao-phule"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raja_Ram_Mohan_Roy"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Portrait_of_Raja_Ram_Mohun_Roy%2C_1833.jpg/960px-Portrait_of_Raja_Ram_Mohun_Roy%2C_1833.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Roy was born around 22 May 1772 in Radhanagar, Bengal, into a Brahmin family; his father was Ramakanta Roy and his mother Tarini Devi. He studied Persian and Arabic at Patna and Sanskrit at Varanasi, exposing him to several religious traditions while still young. After working for the East India Company, he settled in Calcutta in 1815, where his learning and reforming ideas soon attracted both followers and orthodox opponents.",
+    "career": "In Calcutta Roy founded the Atmiya Sabha in 1815 and the Brahmo Sabha in 1828, published journals such as Sambad Kaumudi, and wrote tracts against sati that helped secure its legal abolition in 1829. He supported English and scientific education and defended press freedom. In 1830 he travelled to Britain as envoy of Mughal emperor Akbar II, who gave him the title Raja, and he died in Bristol in 1833. His reforming legacy shaped generations of Indian public life thereafter."
+  },
+  {
+    "slug": "rabindranath-tagore",
+    "name": "Rabindranath Tagore",
+    "category": "writers",
+    "profession": "Poet, Author and Composer",
+    "industry": "Literature and Music",
+    "country": "India",
+    "birthDate": "1861-05-07",
+    "deathDate": "1941-08-07",
+    "birthPlace": "Calcutta, Bengal Presidency, British India",
+    "languages": [
+      "Bengali",
+      "English"
+    ],
+    "nickname": "Gurudev",
+    "bio": "Rabindranath Tagore (1861-1941) was a Bengali poet, author, playwright, composer, philosopher and painter, and a central figure of the Bengal Renaissance. Born in Calcutta, he reshaped Bengali literature and music with works such as Gitanjali, the novel Gora and stories including Kabuliwala. In 1913 he became the first Indian and first non-European to win the Nobel Prize in Literature. Tagore wrote and composed the national anthems of both India and Bangladesh, founded the school at Santiniketan that grew into Visva-Bharati University, and used his fame to speak for education, humanity and freedom. Known respectfully as Gurudev, he travelled widely lecturing on education and East-West understanding, and his songs, known as Rabindra Sangeet, remain central to Bengali cultural life in India and Bangladesh today.",
+    "famousWorks": [
+      {
+        "year": 1910,
+        "title": "Gitanjali"
+      },
+      {
+        "year": 1911,
+        "title": "Jana Gana Mana (composed)"
+      },
+      {
+        "year": 1913,
+        "title": "Nobel Prize in Literature"
+      }
+    ],
+    "awards": [
+      "Nobel Prize in Literature (1913)"
+    ],
+    "faq": [
+      {
+        "q": "What Nobel Prize did Tagore win?",
+        "a": "He won the Nobel Prize in Literature in 1913."
+      },
+      {
+        "q": "Which national anthems did Tagore write?",
+        "a": "He wrote and composed the national anthems of India and Bangladesh."
+      },
+      {
+        "q": "When was Rabindranath Tagore born?",
+        "a": "He was born on 7 May 1861 in Calcutta."
+      }
+    ],
+    "related": [
+      "sarojini-naidu",
+      "swami-vivekananda",
+      "rk-narayan"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rabindranath_Tagore"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/1926_Rabindrath_Tagore.jpg/960px-1926_Rabindrath_Tagore.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Tagore was born on 7 May 1861 in Calcutta, son of Brahmo Samaj leader Debendranath Tagore and Sarada Devi. Raised at the family home in Jorasanko among writers and musicians, he was educated mainly by tutors. His mother died when he was young. Sent to England in 1878 to study law, he returned in 1880 without a degree.",
+    "career": "Tagore published poetry, plays, novels and short stories for over six decades, managing family estates in rural Bengal that deepened his writing about village life. The English Gitanjali brought him the Nobel Prize in 1913 and worldwide fame. He founded his Santiniketan school in 1901, later Visva-Bharati University, composed more than two thousand songs, renounced his knighthood after the 1919 Jallianwala Bagh massacre, and took up painting in his later years. He died in Calcutta in 1941, still writing and composing."
+  },
+  {
+    "slug": "rk-narayan",
+    "name": "R. K. Narayan",
+    "category": "writers",
+    "profession": "Novelist and Short Story Writer",
+    "industry": "Literature",
+    "country": "India",
+    "birthDate": "1906-10-10",
+    "deathDate": "2001-05-13",
+    "birthPlace": "Madras, Madras Presidency, British India",
+    "languages": [
+      "Tamil",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "R. K. Narayan (1906-2001), full name Rasipuram Krishnaswami Narayanaswami, was an Indian novelist and short story writer celebrated for tales set in Malgudi, his fictional South Indian town. A pioneer of Indian writing in English, he portrayed ordinary people with humour, irony and compassion as they negotiated tradition, family duty and modern change. His best-known books include Swami and Friends, The English Teacher, Malgudi Days and The Guide. Narayan received the Sahitya Akademi Award in 1960 for The Guide and the Padma Vibhushan in 2000, and his gentle style won readers across the world. His fiction was translated into many languages, and later writers of Indian English prose have acknowledged his example of finding universal meaning in small-town routines, disappointments, ambitions and quiet acts of kindness.",
+    "famousWorks": [
+      {
+        "year": 1935,
+        "title": "Swami and Friends"
+      },
+      {
+        "year": 1943,
+        "title": "Malgudi Days"
+      },
+      {
+        "year": 1958,
+        "title": "The Guide"
+      }
+    ],
+    "awards": [
+      "Sahitya Akademi Award (1960)",
+      "AC Benson Medal (1980)",
+      "Padma Vibhushan (2000)"
+    ],
+    "faq": [
+      {
+        "q": "What is Malgudi?",
+        "a": "Malgudi is the fictional South Indian town where many of Narayan's stories are set."
+      },
+      {
+        "q": "What is R. K. Narayan's best-known novel?",
+        "a": "The Guide, published in 1958, is among his best-known novels."
+      },
+      {
+        "q": "When was R. K. Narayan born?",
+        "a": "He was born on 10 October 1906 in Madras, now Chennai."
+      }
+    ],
+    "related": [
+      "rabindranath-tagore",
+      "sarojini-naidu",
+      "swami-vivekananda"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/R._K._Narayan"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/RK_Narayan_2009_stamp_of_India.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Narayan was born on 10 October 1906 in Madras, now Chennai, into a Tamil Brahmin family, and spent much of his childhood with his grandmother while his father worked as a school headmaster. The family later moved to Mysore, where he studied at Maharaja's College and graduated in 1930. After brief spells as a teacher and clerk, he decided to write full time, despite early rejections and an uncertain income.",
+    "career": "His first novel, Swami and Friends, was published in London in 1935 with help from Graham Greene, introducing Malgudi to readers. The Bachelor of Arts, The English Teacher and many short stories followed, drawing on South Indian middle-class life. The Guide, published in 1958, won the Sahitya Akademi Award and was later filmed. Narayan wrote into old age, and Malgudi Days reached a new generation through television. He continued publishing novels and stories into his nineties, dying in Chennai in 2001."
+  },
+  {
+    "slug": "munshi-premchand",
+    "name": "Munshi Premchand",
+    "category": "writers",
+    "profession": "Writer",
+    "industry": "Literature",
+    "country": "India",
+    "birthDate": "1880-07-31",
+    "deathDate": "1936-10-08",
+    "birthPlace": "Varanasi, Uttar Pradesh, India",
+    "languages": [
+      "Hindi",
+      "Urdu"
+    ],
+    "nickname": "Upanyas Samrat",
+    "bio": "Munshi Premchand (1880-1936), born Dhanpat Rai Srivastava, was an Indian writer regarded as a pioneer of modern Hindi and Urdu social fiction and honoured as Upanyas Samrat, emperor of novelists. Writing first in Urdu and then in Hindi, he was among the earliest Indian authors to centre caste hierarchy, rural poverty, debt, and the lives of women and labourers. His major works include Sevasadan, Gaban, Karmabhoomi and Godaan, along with around three hundred short stories such as Idgah and Kafan, collected in Mansarovar. He remains one of the subcontinent's most widely read writers. His plain, humane language brought peasants, clerks, widows and children to the centre of Hindi literature, and his stories are still prescribed in schools and adapted for film and television.",
+    "famousWorks": [
+      {
+        "year": 1919,
+        "title": "Sevasadan"
+      },
+      {
+        "year": 1931,
+        "title": "Gaban"
+      },
+      {
+        "year": 1936,
+        "title": "Godaan"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "When was Munshi Premchand born?",
+        "a": "He was born on 31 July 1880 near Varanasi, Uttar Pradesh."
+      },
+      {
+        "q": "What was Munshi Premchand's real name?",
+        "a": "His real name was Dhanpat Rai Srivastava; Premchand was his pen name."
+      },
+      {
+        "q": "Which is Munshi Premchand's most famous novel?",
+        "a": "Godaan, published in 1936, is among his most famous novels."
+      }
+    ],
+    "related": [
+      "mulk-raj-anand",
+      "amrita-pritam",
+      "ruskin-bond"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Premchand"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Premchand_in_1930s.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Premchand was born on 31 July 1880 in Lamhi, a village near Varanasi, son of post office clerk Ajaib Lal. Educated in Urdu, Persian, Hindi and English, he loved stories early. Poverty forced him to work while studying, and he became a schoolteacher, earning a degree from Allahabad University in 1919.",
+    "career": "After hearing Mahatma Gandhi speak in 1921, Premchand resigned his government teaching post to join the freedom movement and write full time. Sevasadan, Gaban and Karmabhoomi established his reputation for realistic social novels, while stories like Idgah showed his gift for simple, moving detail. He founded the literary magazine Hans in 1930, and his final novel Godaan, published in 1936, is considered his masterpiece. He died in Varanasi in 1936, leaving Hans and several unfinished projects behind him."
+  },
+  {
+    "slug": "amrita-pritam",
+    "name": "Amrita Pritam",
+    "category": "writers",
+    "profession": "Poet and Novelist",
+    "industry": "Literature",
+    "country": "India",
+    "birthDate": "1919-08-31",
+    "deathDate": "2005-10-31",
+    "birthPlace": "Gujranwala, Punjab, British India (present-day Pakistan)",
+    "languages": [
+      "Punjabi",
+      "Hindi"
+    ],
+    "nickname": "",
+    "bio": "Amrita Pritam (1919-2005) was an Indian poet, novelist and essayist who wrote in Punjabi and Hindi and became the first prominent woman writer of modern Punjabi literature. Born in Gujranwala, in present-day Pakistan, she published her first poetry collection as a teenager and later moved to Delhi after the Partition of 1947. Her poem Ajj Aakhaan Waris Shah Nu expressed the anguish of Partition violence, while her novel Pinjar told of a woman caught across religious divides. Pritam produced over one hundred books, won the Sahitya Akademi and Jnanpith awards, and received the Padma Vibhushan. She also served a term in the Rajya Sabha, India's upper house of Parliament, and her frank writing on love, marriage and women's freedom made her a lasting feminist voice.",
+    "famousWorks": [
+      {
+        "year": 1950,
+        "title": "Pinjar"
+      },
+      {
+        "year": 1976,
+        "title": "Rasidi Ticket"
+      }
+    ],
+    "awards": [
+      "Sahitya Akademi Award",
+      "Jnanpith Award",
+      "Padma Vibhushan"
+    ],
+    "faq": [
+      {
+        "q": "When was Amrita Pritam born?",
+        "a": "She was born on 31 August 1919 in Gujranwala, in present-day Pakistan."
+      },
+      {
+        "q": "What is Amrita Pritam's most famous poem?",
+        "a": "Her poem Ajj Aakhaan Waris Shah Nu, about the violence of Partition, is her most famous."
+      },
+      {
+        "q": "Which novel by Amrita Pritam is best known?",
+        "a": "Pinjar, published in 1950, is her most noted novel."
+      }
+    ],
+    "related": [
+      "munshi-premchand",
+      "arundhati-roy",
+      "mulk-raj-anand"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Amrita_Pritam"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Amrita_Pritam_%281919_%E2%80%93_2005%29_%2C_in_1948.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Pritam was born Amrit Kaur on 31 August 1919 in Gujranwala, Punjab, only child of poet-teacher Kartar Singh Hitkari and Raj Bibi. Her mother died when she was eleven, and she turned to poetry. The family moved to Lahore, where she published her first collection, Thandiyan Kirnan, at sixteen and began working in radio before Partition forced her to Delhi.",
+    "career": "Partition shaped Pritam's most famous writing, including Ajj Aakhaan Waris Shah Nu in 1947 and the novel Pinjar in 1950. In 1956 she became the first woman to receive the Sahitya Akademi Award, for Sunehade, and later won the Jnanpith Award for Kagaz te Canvas. She edited the Punjabi literary magazine Nagmani for decades with artist Imroz, wrote the candid autobiography Rasidi Ticket, and kept publishing poetry, fiction and essays into old age. She died in New Delhi in 2005, aged eighty-six years."
+  },
+  {
+    "slug": "ruskin-bond",
+    "name": "Ruskin Bond",
+    "category": "writers",
+    "profession": "Author",
+    "industry": "Literature",
+    "country": "India",
+    "birthDate": "1934-05-19",
+    "birthPlace": "Kasauli, Himachal Pradesh, India",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Ruskin Bond, born in 1934 in Kasauli, is an Indian author and poet loved for stories of the Himalayan foothills, small towns, nature and childhood. His first novel, The Room on the Roof, written while he was still in his teens and published in 1956, won the John Llewellyn Rhys Prize. Bond has written more than five hundred short stories, essays and novels, including many books for children, often set around Dehradun and Mussoorie where he has lived for decades. He received the Sahitya Akademi Award in 1992, the Padma Shri in 1999 and the Padma Bhushan in 2014. His autobiographical writing, including Lone Fox Dancing, records a long life spent among hills, trains, gardens, small hotels and the changing towns of northern India.",
+    "famousWorks": [
+      {
+        "year": 1956,
+        "title": "The Room on the Roof"
+      },
+      {
+        "year": 1960,
+        "title": "Delhi Is Not Far"
+      }
+    ],
+    "awards": [
+      "John Llewellyn Rhys Prize",
+      "Sahitya Akademi Award",
+      "Padma Shri",
+      "Padma Bhushan"
+    ],
+    "faq": [
+      {
+        "q": "When was Ruskin Bond born?",
+        "a": "He was born on 19 May 1934 in Kasauli, India."
+      },
+      {
+        "q": "What was Ruskin Bond's first novel?",
+        "a": "His first novel was The Room on the Roof, published in 1956."
+      },
+      {
+        "q": "Which award did Ruskin Bond receive in 1992?",
+        "a": "He received the Sahitya Akademi Award in 1992 for Our Trees Still Grow in Dehra."
+      }
+    ],
+    "related": [
+      "vikram-seth",
+      "arundhati-roy",
+      "munshi-premchand"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ruskin_Bond"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Ruskin_Bond_in_Bangalore%2C_India_%28Jim_Ankan_Deka_photography%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Bond was born on 19 May 1934 in Kasauli to Aubrey Bond, an officer in the Royal Air Force, and Edith Bond. He spent his childhood in Jamnagar and Dehradun; his father died in 1944. Educated at Bishop Cotton School in Shimla, he began writing stories as a schoolboy. In 1951 he moved to London, drafting his first novel while working.",
+    "career": "The Room on the Roof appeared in 1956 to critical praise, and Bond returned to India in 1955 to build a writing life in Delhi and then Mussoorie. Novels such as Delhi Is Not Far, collections including Our Trees Still Grow in Dehra, and children's books like The Blue Umbrella made his gentle, observant style famous. Living in Landour near Mussoorie, he has continued writing stories, poems and memoirs for generations of readers. His books remain school and family favourites across India today."
+  },
+  {
+    "slug": "arundhati-roy",
+    "name": "Arundhati Roy",
+    "category": "writers",
+    "profession": "Author",
+    "industry": "Literature",
+    "country": "India",
+    "birthDate": "1961-11-24",
+    "birthPlace": "Shillong, Meghalaya, India",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Arundhati Roy, born in 1961 in Shillong, is an Indian author best known for her novel The God of Small Things, published in 1997. The book, set in Kerala and centred on twins Rahel and Estha, won the Booker Prize for Fiction and became a major international bestseller. Roy is also a prominent political activist and essayist writing on human rights, dams, war and the environment, in collections such as The Algebra of Infinite Justice. Her second novel, The Ministry of Utmost Happiness, appeared in 2017, and she received the PEN Pinter Prize in 2024. Her essays have been translated widely and debated internationally, while her fiction is known for lyrical language, non-linear storytelling and close attention to caste, family secrecy and childhood memory.",
+    "famousWorks": [
+      {
+        "year": 1997,
+        "title": "The God of Small Things"
+      },
+      {
+        "year": 2002,
+        "title": "The Algebra of Infinite Justice"
+      },
+      {
+        "year": 2017,
+        "title": "The Ministry of Utmost Happiness"
+      }
+    ],
+    "awards": [
+      "Booker Prize for Fiction",
+      "PEN Pinter Prize"
+    ],
+    "faq": [
+      {
+        "q": "When was Arundhati Roy born?",
+        "a": "She was born on 24 November 1961 in Shillong, Meghalaya."
+      },
+      {
+        "q": "Which book made Arundhati Roy famous?",
+        "a": "Her 1997 novel The God of Small Things made her famous and won the Booker Prize."
+      },
+      {
+        "q": "What is Arundhati Roy's second novel?",
+        "a": "Her second novel is The Ministry of Utmost Happiness, published in 2017."
+      }
+    ],
+    "related": [
+      "vikram-seth",
+      "amrita-pritam",
+      "ruskin-bond"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arundhati_Roy"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Arundhati_Roy_W.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Roy was born Suzanna Arundhati Roy on 24 November 1961 in Shillong, Meghalaya, to educator Mary Roy and tea planter Rajib Roy. She grew up mainly in Aymanam, Kerala, the village that later inspired her fiction. She studied architecture at the School of Planning and Architecture in Delhi, then wrote film and television screenplays.",
+    "career": "The God of Small Things took Roy several years to write and won the Booker Prize in 1997, bringing her worldwide fame. She then devoted much of her writing to political essays, campaigning against the Narmada dam project and on issues of caste, state violence and globalisation. After two decades she returned to fiction with The Ministry of Utmost Happiness in 2017, while continuing to publish essays and memoirs. Her later memoir writing returned to her mother and childhood in Kerala."
+  },
+  {
+    "slug": "vikram-seth",
+    "name": "Vikram Seth",
+    "category": "writers",
+    "profession": "Novelist and Poet",
+    "industry": "Literature",
+    "country": "India",
+    "birthDate": "1952-06-20",
+    "birthPlace": "Kolkata, West Bengal, India",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Vikram Seth, born in 1952 in Kolkata, is an Indian novelist and poet admired for his command of form, from verse narrative to the vast family saga. His poetry collections include Mappings and Beastly Tales, and his verse novel The Golden Gate appeared in 1986. A Suitable Boy, published in 1993 and set in newly independent India, became one of the longest and most praised English-language novels of its time, followed by An Equal Music in 1999. Seth has received the Padma Shri and a Sahitya Akademi Award, and his work blends Indian and European settings with wit and emotional restraint. He divides his time between India and England, and his reputation rests on patient craftsmanship, musical language and sympathy for characters negotiating love, family expectation and cultural change.",
+    "famousWorks": [
+      {
+        "year": 1986,
+        "title": "The Golden Gate"
+      },
+      {
+        "year": 1993,
+        "title": "A Suitable Boy"
+      },
+      {
+        "year": 1999,
+        "title": "An Equal Music"
+      }
+    ],
+    "awards": [
+      "Padma Shri",
+      "Sahitya Akademi Award",
+      "WH Smith Literary Award"
+    ],
+    "faq": [
+      {
+        "q": "When was Vikram Seth born?",
+        "a": "He was born on 20 June 1952 in Kolkata, West Bengal."
+      },
+      {
+        "q": "What is Vikram Seth's most famous novel?",
+        "a": "A Suitable Boy, published in 1993, is his most famous novel."
+      },
+      {
+        "q": "What form is The Golden Gate written in?",
+        "a": "The Golden Gate is a novel written in verse."
+      }
+    ],
+    "related": [
+      "arundhati-roy",
+      "ruskin-bond",
+      "mulk-raj-anand"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vikram_Seth"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/Vikram_Seth%2C_in_Oxfordshire_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Seth was born on 20 June 1952 in Kolkata, son of Bata executive Prem Nath Seth and Leila Seth, later a high court chief justice. Educated at the Doon School in Dehradun and Tonbridge School in England, he studied philosophy, politics and economics at Corpus Christi College, Oxford, then researched economics at Stanford and studied Chinese in Nanjing.",
+    "career": "Seth's travel book From Heaven Lake described a journey through Tibet and Nepal, and The Golden Gate retold a California love story entirely in verse. A Suitable Boy followed the Mehra family and post-Partition India in sweeping detail, winning the WH Smith Literary Award. An Equal Music explored musicians in Europe, and his memoir Two Lives traced his great-uncle and aunt. He has also translated Chinese poets and written libretti and children's verse. His careful revisions and long gestation periods became part of his reputation."
+  },
+  {
+    "slug": "mulk-raj-anand",
+    "name": "Mulk Raj Anand",
+    "category": "writers",
+    "profession": "Writer",
+    "industry": "Literature",
+    "country": "India",
+    "birthDate": "1905-12-12",
+    "deathDate": "2004-09-28",
+    "birthPlace": "Peshawar, British India (present-day Pakistan)",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Mulk Raj Anand (1905-2004) was an Indian writer in English recognised for depicting the lives of poorer classes in traditional Indian society. Born in Peshawar, in present-day Pakistan, he was a pioneer of Indo-Anglian fiction and, alongside R. K. Narayan and Raja Rao, among the first India-based writers in English to gain an international readership. His protest novel Untouchable appeared in 1935, followed by Coolie and Two Leaves and a Bud, works noted for their insight into caste oppression, poverty and colonial exploitation. He received the Sahitya Akademi Award and the Padma Bhushan. He later chaired the Lalit Kala Akademi, India's national academy of art, and continued writing and editing well into his nineties, remaining a public intellectual until his death in Pune.",
+    "famousWorks": [
+      {
+        "year": 1935,
+        "title": "Untouchable"
+      },
+      {
+        "year": 1936,
+        "title": "Coolie"
+      },
+      {
+        "year": 1937,
+        "title": "Two Leaves and a Bud"
+      }
+    ],
+    "awards": [
+      "Sahitya Akademi Award",
+      "Padma Bhushan"
+    ],
+    "faq": [
+      {
+        "q": "When was Mulk Raj Anand born?",
+        "a": "He was born on 12 December 1905 in Peshawar, in present-day Pakistan."
+      },
+      {
+        "q": "What is Mulk Raj Anand best known for?",
+        "a": "He is known for novels such as Untouchable and Coolie about the lives of India's poor and oppressed."
+      },
+      {
+        "q": "In which language did Mulk Raj Anand write?",
+        "a": "He wrote in English and was a pioneer of Indo-Anglian fiction."
+      }
+    ],
+    "related": [
+      "munshi-premchand",
+      "vikram-seth",
+      "amrita-pritam"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mulk_Raj_Anand"
+    ],
+    "image": "",
+    "imageCredit": "",
+    "earlyLife": "Anand was born on 12 December 1905 in Peshawar, son of army clerk Lal Chand and Ishwar Kaur. He studied at Khalsa College, Amritsar, graduating with honours in 1924, then moved to England, earning a philosophy doctorate in 1929 after study in London and Cambridge. In London he mixed with Bloomsbury writers and developed the socialist convictions that shaped his fiction.",
+    "career": "Untouchable, published in 1935 with a foreword by E. M. Forster, exposed the humiliation of caste through a young sweeper's single day, and Coolie and Two Leaves and a Bud followed quickly. Anand helped found the Progressive Writers' Association in London in 1935, broadcast for the BBC during the Second World War, and after returning to India founded the art magazine Marg in 1946. He wrote novels, stories and autobiographical works for decades. He died in Pune in 2004, shortly before his ninety-ninth birthday."
+  },
+  {
+    "slug": "raja-ravi-varma",
+    "name": "Raja Ravi Varma",
+    "category": "writers",
+    "profession": "Painter",
+    "industry": "Art",
+    "country": "India",
+    "birthDate": "1848-04-29",
+    "deathDate": "1906-10-02",
+    "birthPlace": "Kilimanoor, Kerala, India",
+    "languages": [
+      "Malayalam",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Raja Ravi Varma (1848-1906) was an Indian painter and lithographer whose images of Hindu deities and scenes from epic poetry reached homes across the country. Born in Kilimanoor, Kerala, and closely related to the royal family of Travancore, he combined European academic realism and oil painting with Indian subjects, myths and costumes. Works such as Shakuntala Removing a Thorn from Her Foot, Hamsa Damayanti and Galaxy of Musicians won wide acclaim. By setting up a lithographic press, he made affordable prints of his paintings available to the public, shaping popular visual culture in India for generations. A museum and art gallery in Thiruvananthapuram preserve his works, and his paintings continue to influence calendar art, film design, temple imagery and popular depictions of Indian mythology.",
+    "famousWorks": [
+      {
+        "year": 1889,
+        "title": "Galaxy of Musicians"
+      },
+      {
+        "year": 1898,
+        "title": "Shakuntala Removing a Thorn from Her Foot"
+      },
+      {
+        "year": 1899,
+        "title": "Hamsa Damayanti"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "When was Raja Ravi Varma born?",
+        "a": "He was born on 29 April 1848 in Kilimanoor, Kerala."
+      },
+      {
+        "q": "What is Raja Ravi Varma known for?",
+        "a": "He is known for paintings and affordable lithographs of Hindu deities and scenes from Indian epics."
+      },
+      {
+        "q": "Which is a famous Raja Ravi Varma painting?",
+        "a": "Hamsa Damayanti, painted in 1899, is one of his famous paintings."
+      }
+    ],
+    "related": [
+      "mf-husain",
+      "amrita-pritam",
+      "munshi-premchand"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raja_Ravi_Varma"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Ravivarma1b.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Varma was born on 29 April 1848 in Kilimanoor, in present-day Kerala, into a family connected to the Travancore royal house. His uncle Raja Raja Varma recognised his talent and taught him the basics of painting, and the young artist gained access to the Travancore court. There he studied European oil techniques and portraiture, learning a realism then new in Indian painting.",
+    "career": "Varma travelled widely on commissions, painting portraits for princely courts including Baroda, and created celebrated scenes from the Ramayana, Mahabharata and Puranas. In 1894 he established a lithographic press in Bombay, later moved near Lonavala, which mass-produced oleograph prints of gods, goddesses and epic heroines. These inexpensive images entered temples, homes and calendars everywhere, making his style the visual language of popular Hindu devotion. He died at Kilimanoor in 1906, leaving a vast and influential body of work behind."
+  },
+  {
+    "slug": "mf-husain",
+    "name": "M. F. Husain",
+    "category": "writers",
+    "profession": "Painter and Artist",
+    "industry": "Art",
+    "country": "India",
+    "birthDate": "1915-09-17",
+    "deathDate": "2011-06-09",
+    "birthPlace": "Pandharpur, Maharashtra, India",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "M. F. Husain (1915-2011), full name Maqbool Fida Husain, was an Indian painter and film director who painted narrative works in a modified Cubist style. A founding member of the Bombay Progressive Artists' Group in 1947, he became the most famous figure of Indian modernism, using bold colour and simplified forms inspired by the new India after Partition. His themes included Gandhi, Mother Teresa, the Ramayana and Mahabharata, the British Raj, horses, and motifs of Indian urban and rural life. He received the Padma Shri, Padma Bhushan and Padma Vibhushan. Known for walking barefoot and for his white beard and long brush, he became one of India's most recognisable artists, with works held by major museums and collectors worldwide.",
+    "famousWorks": [
+      {
+        "year": 1955,
+        "title": "Zamin"
+      },
+      {
+        "year": 2000,
+        "title": "Gaja Gamini"
+      },
+      {
+        "year": 2004,
+        "title": "Meenaxi: A Tale of Three Cities"
+      }
+    ],
+    "awards": [
+      "Padma Shri",
+      "Padma Bhushan",
+      "Padma Vibhushan"
+    ],
+    "faq": [
+      {
+        "q": "When was M. F. Husain born?",
+        "a": "He was born on 17 September 1915 in Pandharpur, Maharashtra."
+      },
+      {
+        "q": "What art group did M. F. Husain help found?",
+        "a": "He was a founding member of the Bombay Progressive Artists' Group."
+      },
+      {
+        "q": "What style did M. F. Husain paint in?",
+        "a": "He painted narrative paintings in a modified Cubist style."
+      }
+    ],
+    "related": [
+      "raja-ravi-varma",
+      "amrita-pritam",
+      "arundhati-roy"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/M._F._Husain"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/MFHussain2.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Husain was born on 17 September 1915 in Pandharpur, Maharashtra, into a Sulaimani Bohra family; his mother died young. He grew up partly in Indore, studied art and calligraphy, then attended Bombay's Sir J. J. School of Art. To earn a living in the 1930s he painted cinema billboards, learning scale and popular imagery.",
+    "career": "In 1947 Husain co-founded the Progressive Artists' Group with F. N. Souza and others, breaking from academic styles to forge a modern Indian idiom. Paintings such as Zamin and his celebrated horse series brought international exhibitions and honours, and he later directed films including Gaja Gamini. Controversy over his depictions of Hindu deities led to legal cases and self-exile in his final years; he died in London in 2011. His canvases still command record attention at auctions and retrospectives worldwide today."
   }
 ]

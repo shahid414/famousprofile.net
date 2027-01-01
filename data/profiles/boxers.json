@@ -193,5 +193,66 @@
       "https://en.wikipedia.org/wiki/Canelo_%C3%81lvarez",
       "https://www.reuters.com/sports/canelo-defeats-mbilli-by-unanimous-decision-reclaim-super-middleweight-title-2026-10-31/"
     ]
+  },
+  {
+    "slug": "mary-kom",
+    "name": "Mary Kom",
+    "category": "boxers",
+    "profession": "Olympic Boxer",
+    "industry": "Boxing",
+    "country": "India",
+    "birthDate": "1982-11-24",
+    "birthPlace": "Kagathei, Churachandpur, Manipur, India",
+    "languages": [
+      "Kom",
+      "Hindi",
+      "English"
+    ],
+    "nickname": "Magnificent Mary",
+    "bio": "Mangte Chungneijang Mary Kom is an Indian boxer from Manipur and the most successful woman in amateur boxing history. She is the only woman to win the World Amateur Boxing Championship six times and the only boxer, male or female, to win eight World Championship medals. At the London Olympics in 2012 she won flyweight bronze, becoming the first Indian female boxer to win an Olympic medal. Kom also won Asian Games gold in 2014 and Commonwealth Games gold in 2018. Nicknamed Magnificent Mary, she served as a nominated member of the Rajya Sabha from 2016 to 2022 and received the Padma Vibhushan in 2020. She remains an inspiration for athletes across India.",
+    "famousWorks": [
+      {
+        "year": 2012,
+        "title": "Olympic bronze medal in London"
+      },
+      {
+        "year": 2014,
+        "title": "Asian Games gold medal"
+      },
+      {
+        "year": 2018,
+        "title": "Sixth World Championship title"
+      }
+    ],
+    "awards": [
+      "Major Dhyan Chand Khel Ratna (2009)",
+      "Padma Bhushan (2013)",
+      "Padma Vibhushan (2020)"
+    ],
+    "faq": [
+      {
+        "q": "How many times has Mary Kom won the World Championship?",
+        "a": "She has won the World Amateur Boxing Championship six times."
+      },
+      {
+        "q": "What Olympic medal did Mary Kom win?",
+        "a": "She won a bronze medal at the 2012 London Olympics."
+      },
+      {
+        "q": "Where is Mary Kom from?",
+        "a": "She is from Manipur in north-east India."
+      }
+    ],
+    "related": [
+      "pv-sindhu",
+      "neeraj-chopra"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mary_Kom"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Mary_Kom_with_Pranab_%28cropped%29.jpg/330px-Mary_Kom_with_Pranab_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Kom was born in Kagathei village in Manipur's Churachandpur district, the eldest child of Mangte Tonpa Kom and Mangte Akham Kom, tenant farmers who worked jhum fields. She helped with farm chores while attending school and first pursued athletics. Inspired by fellow Manipuri Dingko Singh's 1998 Asian Games gold, she switched to boxing in 2000 and trained in Imphal, including under state coach M. Narjit Singh.",
+    "career": "Kom's rise was rapid: silver at the first Women's World Championships in 2001, then world titles in 2002, 2005, 2006, 2008 and 2010. Olympic bronze in London in 2012 and Asian Games gold in 2014 widened her fame beyond boxing. In 2018 she won Commonwealth gold and, in New Delhi, a record sixth world title, before adding a World Championship bronze in 2019 to complete her eight world medals across nearly two decades."
   }
 ]

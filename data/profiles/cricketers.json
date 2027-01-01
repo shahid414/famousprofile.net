@@ -81,7 +81,7 @@
       "Punjabi"
     ],
     "nickname": "King Kohli / Run Machine",
-    "bio": "Virat Kohli is an Indian international cricketer regarded as one of the greatest batsmen in the history of the sport and the supreme chase master in white-ball cricket. He holds the world record for the most centuries in One Day Internationals (56 centuries), having surpassed Sachin Tendulkar during the 2023 World Cup. Under his captaincy, India rose to become the undisputed number one Test team in the world. He retired from T20 internationals in June 2024 and Test cricket in May 2025 and now plays ODI cricket for India.",
+    "bio": "Virat Kohli is an Indian international cricketer widely regarded as one of the greatest batsmen in the sport's history and a master of chasing targets in white-ball cricket. Born in Delhi in 1988, he rose through age-group cricket to captain India to the Under-19 World Cup title in 2008, then established himself in the senior side that won the 2011 World Cup and 2013 Champions Trophy. He holds the record for the most One Day International centuries, passing Sachin Tendulkar during the 2023 World Cup. As India captain he built a formidable Test side, including a first series win in Australia. He retired from T20 internationals in 2024 and Tests in 2025, continuing in ODIs.",
     "famousWorks": [
       {
         "year": 2011,
@@ -147,7 +147,9 @@
       "https://indiawest.com/kohli-surpasses-tendulkar-with-record-61st-list-a-century/"
     ],
     "image": "/avatars/virat-kohli.jpg",
-    "imageCredit": "Wikimedia Commons (CC BY-SA / Public Domain)"
+    "imageCredit": "Wikimedia Commons (CC BY-SA / Public Domain)",
+    "earlyLife": "Virat Kohli was born on 5 November 1988 in Delhi to Prem Kohli, a lawyer, and Saroj Kohli. He joined the West Delhi Cricket Academy at the age of nine, where coach Rajkumar Sharma shaped his technique and work ethic. Kohli played for Delhi at under-15 and under-17 level and captained India to victory at the 2008 Under-19 World Cup in Malaysia, months after his father's death in 2006.",
+    "career": "Kohli made his ODI debut against Sri Lanka in 2008 and has represented Royal Challengers Bengaluru in the Indian Premier League since its first season. A member of India's 2011 World Cup and 2013 Champions Trophy winning teams, he became captain across formats and led India to the top of the Test rankings and a first Test series victory in Australia in 2018-19. In 2023 he scored his 50th ODI century, passing Tendulkar's record, and he was part of the 2024 T20 World Cup winning side."
   },
   {
     "slug": "sachin-tendulkar",
@@ -164,7 +166,7 @@
       "English"
     ],
     "nickname": "Master Blaster / God of Cricket",
-    "bio": "Sachin Ramesh Tendulkar is an Indian former international cricketer widely acknowledged as the most complete batsman of his era and the sport's greatest icon. Making his international debut at age sixteen, he played at the highest level for twenty-four years, becoming the only player to score 100 international centuries and over 34,000 runs. In 2014, he became the youngest person and first sportsperson awarded the Bharat Ratna.",
+    "bio": "Sachin Ramesh Tendulkar is an Indian former international cricketer widely acknowledged as the most complete batsman of his era and one of the sport's greatest icons. He made his international debut at sixteen and played at the highest level for twenty-four years, becoming the only player to score 100 international centuries and more than 34,000 international runs. After five previous World Cup campaigns, he finally won the tournament with India on home soil in 2011. In 2010 he became the first man to score a double century in One Day Internationals. In 2014 he became the youngest person and first sportsperson to receive the Bharat Ratna, India's highest civilian award.",
     "famousWorks": [
       {
         "year": 1998,
@@ -218,7 +220,9 @@
       "https://www.icc-cricket.com/news/tendulkar-named-wisden-cricketer-of-the-year"
     ],
     "image": "/avatars/sachin-tendulkar.jpg",
-    "imageCredit": "Wikimedia Commons (CC BY-SA / Public Domain)"
+    "imageCredit": "Wikimedia Commons (CC BY-SA / Public Domain)",
+    "earlyLife": "Sachin Tendulkar was born on 24 April 1973 in Bombay, now Mumbai, to Ramesh Tendulkar, a writer, and Rajni Tendulkar. At Shardashram Vidyamandir school he was coached by Ramakant Achrekar, who moved him to the school for its cricket programme and trained him at Shivaji Park. In 1988 Tendulkar and Vinod Kambli shared an unbroken 664-run partnership in a school match, drawing national attention before his first-class debut for Mumbai.",
+    "career": "Tendulkar made his Test debut against Pakistan in Karachi in 1989 at the age of sixteen and soon became the centrepiece of India's batting. He scored the first men's ODI double century, 200 not out against South Africa in 2010, helped India win the 2011 World Cup, and completed 100 international centuries against Bangladesh in 2012. He retired from ODIs in December 2012 and from Test cricket in November 2013 at Mumbai's Wankhede Stadium, finishing with 15,921 Test runs and 18,426 ODI runs."
   },
   {
     "slug": "wasim-akram",
@@ -375,7 +379,7 @@
       "English"
     ],
     "nickname": "Captain Cool / Thala / Mahi",
-    "bio": "Mahendra Singh Dhoni is an Indian former international cricketer who captained the Indian national team in limited-overs formats from 2007 to 2017 and in Test cricket from 2008 to 2014. He is the only captain in cricket history to win all three major ICC white-ball trophies: the 2007 T20 World Cup, 2011 Cricket World Cup, and 2013 Champions Trophy. Celebrated for his lightning-fast stumpings and ice-cool finishing, he also led Chennai Super Kings to five IPL titles. He was inducted into the ICC Cricket Hall of Fame in 2025, retired as an IPL player in November 2026 and became Chennai Super Kings mentor from IPL 2027.",
+    "bio": "Mahendra Singh Dhoni is an Indian former international cricketer who captained India in limited-overs formats from 2007 to 2017 and in Test cricket from 2008 to 2014. He is the only captain in cricket history to win all three major ICC white-ball trophies: the 2007 T20 World Cup, the 2011 Cricket World Cup and the 2013 Champions Trophy. Celebrated for lightning-fast stumpings, calm decision-making and ice-cool finishing, he also led Chennai Super Kings to five Indian Premier League titles. His unbeaten 91 and match-winning six in the 2011 World Cup final remain defining moments. He was inducted into the ICC Cricket Hall of Fame in 2025, recognising a career that reshaped Indian cricket and inspired a generation from smaller cities.",
     "famousWorks": [
       {
         "year": 2007,
@@ -433,7 +437,9 @@
       "https://www.espncricinfo.com/player/ms-dhoni-28081"
     ],
     "image": "/avatars/ms-dhoni.jpg",
-    "imageCredit": "Wikimedia Commons / MS Dhoni"
+    "imageCredit": "Wikimedia Commons / MS Dhoni",
+    "earlyLife": "Mahendra Singh Dhoni was born on 7 July 1981 in Ranchi, then in Bihar and now in Jharkhand, to Pan Singh and Devaki Devi. At DAV Jawahar Vidya Mandir he played football as a goalkeeper and also played badminton before coach Keshav Banerjee encouraged him to try wicketkeeping for the school cricket team. He later worked as a railway ticket collector at Kharagpur while playing domestic cricket.",
+    "career": "Dhoni made his ODI debut against Bangladesh in 2004 and announced himself with 148 against Pakistan in 2005. Appointed captain for the inaugural World Twenty20 in 2007, he led a young India side to the title, then won the 2011 World Cup with an unbeaten 91 in the final and the 2013 Champions Trophy. He also captained Chennai Super Kings to five IPL titles. Dhoni retired from international cricket in 2020 and entered the ICC Cricket Hall of Fame in 2025."
   },
   {
     "slug": "shoaib-akhtar",
@@ -515,7 +521,7 @@
       "English"
     ],
     "nickname": "Hitman",
-    "bio": "Rohit Gurunath Sharma is an Indian ODI cricketer and former captain who holds the record for the highest individual score in One Day International history (264 against Sri Lanka). The only player in cricket history to score three double centuries in ODIs, he is renowned for his effortless pull shot and destructive power-hitting. He captained India to victory in the 2024 ICC Men's T20 World Cup and the 2025 ICC Champions Trophy, and in November 2025 passed Shahid Afridi's record for most sixes in ODI cricket. He retired from T20 internationals in June 2024 and Test cricket in May 2025, and Shubman Gill replaced him as India ODI captain in October 2025; he now plays ODI cricket only.",
+    "bio": "Rohit Gurunath Sharma is an Indian ODI cricketer and former captain who holds the record for the highest individual score in One Day International history, 264 against Sri Lanka. He is the only player to score three double centuries in ODIs and is renowned for his effortless pull shot, timing and destructive power-hitting once set. After years in the middle order, his move to open the batting in 2013 transformed his career. He captained Mumbai Indians to five Indian Premier League titles and led India to victory in the 2024 ICC Men's T20 World Cup and the 2025 ICC Champions Trophy. He retired from T20 internationals in 2024 and Test cricket in 2025.",
     "famousWorks": [
       {
         "year": 2014,
@@ -579,7 +585,9 @@
       "https://www.insidesport.in/cricket/rohit-sharma-conferred-with-padma-shri-award-joins-kohli-tendulkar-elite-company/"
     ],
     "image": "/avatars/rohit-sharma.jpg",
-    "imageCredit": "Wikimedia Commons / Rohit Sharma"
+    "imageCredit": "Wikimedia Commons / Rohit Sharma",
+    "earlyLife": "Rohit Sharma was born on 30 April 1987 in Nagpur, Maharashtra, and was raised in the Borivali area of Mumbai. His father, Gurunath Sharma, worked in a warehouse; his mother is Purnima. Coach Dinesh Lad spotted Rohit at a camp and arranged a scholarship at Swami Vivekanand International School, where he began as an off-spinner before his batting carried him into Mumbai age-group teams.",
+    "career": "Sharma made his ODI debut against Ireland in 2007 and was part of India's winning squad at the inaugural World Twenty20 that year. Promoted to open in 2013, he scored 264 against Sri Lanka in 2014, the highest ODI score, and a record five centuries at the 2019 World Cup. As captain he led Mumbai Indians to five IPL titles and India to the 2024 T20 World Cup and 2025 Champions Trophy, retiring from T20 internationals in 2024 and Tests in 2025."
   },
   {
     "slug": "brian-lara",
@@ -1050,7 +1058,7 @@
       "English"
     ],
     "nickname": "Haryana Hurricane",
-    "bio": "Kapil Dev Ramlal Nikhanj is an Indian former cricketer who captained India to its maiden Cricket World Cup triumph in 1983, defeating the two-time reigning champion West Indies. A dynamic fast bowler and aggressive middle-order batsman, he held the world record for the greatest number of Test wickets (434 wickets) upon his retirement in 1994. In 2002, Wisden named him the Indian Cricketer of the Century.",
+    "bio": "Kapil Dev Ramlal Nikhanj is an Indian former cricketer who captained India to its maiden Cricket World Cup triumph in 1983, defeating the two-time reigning champions West Indies at Lord's. A dynamic fast bowler and aggressive middle-order batsman, he was the complete all-rounder of his generation, combining swing bowling, fearless hitting and outstanding fielding. His unbeaten 175 against Zimbabwe in that tournament, rescuing India from 17 for five, remains one of the greatest World Cup innings. When he retired in 1994 he held the world record for the most Test wickets, with 434. In 2002 Wisden named him the Indian Cricketer of the Century, ahead of a field of batting greats, underlining his importance to Indian sport.",
     "famousWorks": [
       {
         "year": 1983,
@@ -1099,7 +1107,9 @@
       "https://www.espncricinfo.com/player/kapil-dev-30028"
     ],
     "image": "/avatars/kapil-dev.jpg",
-    "imageCredit": "Wikimedia Commons / Kapil Dev"
+    "imageCredit": "Wikimedia Commons / Kapil Dev",
+    "earlyLife": "Kapil Dev was born on 6 January 1959 in Chandigarh, the sixth of seven children of Ram Lal Nikhanj and Raj Kumari. He studied at DAV School in Chandigarh and trained under coach Desh Prem Azad, who recognised his athleticism and encouraged his fast bowling. Kapil made his first-class debut for Haryana as a teenager in 1975, developing the outswing bowling and attacking batting that later defined his all-round game.",
+    "career": "Kapil Dev made his Test debut against Pakistan in Faisalabad in 1978 and quickly became India's leading fast bowler. As captain at the 1983 World Cup he scored an unbeaten 175 against Zimbabwe after India had fallen to 17 for five, then took the famous running catch to dismiss Viv Richards in the final against West Indies. He retired in 1994 with 434 Test wickets, then a world record, and was named Wisden's Indian Cricketer of the Century in 2002."
   },
   {
     "slug": "javed-miandad",
@@ -1870,7 +1880,7 @@
       "English"
     ],
     "nickname": "Yuvi",
-    "bio": "Yuvraj Singh is an Indian former international cricketer whose heroic all-round performances powered India to two historic World Cup titles: the 2007 ICC World Twenty20 and the 2011 ICC Cricket World Cup. Famed for his flamboyant backlift, brutal striking, and athletic backward point fielding, he hit Stuart Broad for six consecutive sixes in an over in 2007. After winning the 2011 World Cup as Player of the Tournament, he bravely overcame lung cancer.",
+    "bio": "Yuvraj Singh is an Indian former international cricketer whose all-round performances powered India to two historic World Cup titles: the 2007 ICC World Twenty20 and the 2011 ICC Cricket World Cup. Famed for his high backlift, brutal striking and athletic fielding at backward point, he hit Stuart Broad for six consecutive sixes in an over in 2007 and reached fifty from twelve balls. At the 2011 World Cup he was Player of the Tournament, scoring 362 runs and taking fifteen wickets. Soon afterwards he was diagnosed with a cancerous tumour in his lung, underwent treatment, and returned to international cricket, becoming an inspiration well beyond the sport for patients and young cricketers alike across India.",
     "famousWorks": [
       {
         "year": 2002,
@@ -1919,7 +1929,9 @@
       "https://www.espncricinfo.com/player/yuvraj-singh-36084"
     ],
     "image": "/avatars/yuvraj-singh.jpg",
-    "imageCredit": "Wikimedia Commons / Yuvraj Singh"
+    "imageCredit": "Wikimedia Commons / Yuvraj Singh",
+    "earlyLife": "Yuvraj Singh was born on 12 December 1981 in Chandigarh to Yograj Singh, a former India cricketer and actor, and Shabnam Singh. He attended DAV Public School in Chandigarh and enjoyed roller skating and tennis before his father pushed him towards cricket. Yuvraj progressed through Punjab age-group teams and starred at the 2000 Under-19 World Cup, which India won, earning a senior call-up that year.",
+    "career": "Yuvraj made his ODI debut against Kenya in Nairobi in 2000 and shared a famous partnership with Mohammad Kaif in the 2002 NatWest Series final at Lord's. In 2007 he hit six sixes in an over off Stuart Broad and helped India win the inaugural World Twenty20, then was Player of the Tournament as India won the 2011 World Cup. After treatment for a lung tumour he returned to international cricket, and he announced his retirement in 2019."
   },
   {
     "slug": "saqlain-mushtaq",
@@ -2050,5 +2062,354 @@
     ],
     "image": "/avatars/brett-lee.jpg",
     "imageCredit": "Wikimedia Commons / Brett Lee"
+  },
+  {
+    "slug": "sunil-gavaskar",
+    "name": "Sunil Gavaskar",
+    "category": "cricketers",
+    "profession": "Former Opening Batsman and Commentator",
+    "industry": "International Cricket",
+    "country": "India",
+    "birthDate": "1949-07-10",
+    "birthPlace": "Bombay, Dominion of India",
+    "languages": [
+      "Marathi",
+      "Hindi",
+      "English"
+    ],
+    "nickname": "Sunny / Little Master",
+    "bio": "Sunil Gavaskar is an Indian former cricketer and commentator who represented India and Mumbai from 1971 to 1987 and captained the national team. A technically sound opening batsman with exceptional concentration and judgement outside off stump, he faced some of the fastest bowling attacks in history without a helmet for most of his career. He was the first player to pass 10,000 runs in Test cricket and held the record for most Test centuries, with thirty-four, when he retired. Gavaskar was part of India's 1983 Cricket World Cup winning team and is acknowledged as one of the greatest opening batsmen of all time. He later became a leading broadcaster and writer on the game.",
+    "famousWorks": [
+      {
+        "year": 1971,
+        "title": "774 runs in debut Test series against West Indies"
+      },
+      {
+        "year": 1983,
+        "title": "ICC Cricket World Cup winner"
+      },
+      {
+        "year": 1987,
+        "title": "First batsman to reach 10,000 Test runs"
+      }
+    ],
+    "awards": [
+      "Padma Bhushan (1980)"
+    ],
+    "faq": [
+      {
+        "q": "Who was the first batsman to score 10,000 Test runs?",
+        "a": "Sunil Gavaskar was the first batsman to pass 10,000 runs in Test cricket."
+      },
+      {
+        "q": "When did Sunil Gavaskar play for India?",
+        "a": "He represented India from 1971 to 1987."
+      },
+      {
+        "q": "Was Sunil Gavaskar in the 1983 World Cup team?",
+        "a": "Yes, he was part of India's 1983 Cricket World Cup winning team."
+      }
+    ],
+    "related": [
+      "sachin-tendulkar",
+      "rahul-dravid"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sunil_Gavaskar"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Anu_Ranjan%2C_Amruta_Fadnavis%2C_Sunil_Gavaskar%2C_Shashi_Ranjan_graces_the_Gr8_Beti_event_%2802%29_%28cropped_-_Gavaskar%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Sunil Gavaskar was born on 10 July 1949 in Bombay, now Mumbai, to Manohar Gavaskar and Meenal Gavaskar. His maternal uncle, Madhav Mantri, had played Test cricket for India as a wicketkeeper. Gavaskar attended St Xavier's High School and St Xavier's College in Mumbai, captained his university side, and scored heavily in school cricket. Strong Ranji Trophy performances for Mumbai brought selection for India's 1971 West Indies tour.",
+    "career": "Gavaskar made an extraordinary Test debut in the West Indies in 1971, scoring 774 runs in the series as India won there for the first time. Over sixteen years he captained India, was part of the 1983 World Cup winning squad, and in 1987 became the first batsman to reach 10,000 Test runs, retiring with 34 Test centuries. He later became a prominent commentator and writer, and the India-Australia Test trophy bears his name alongside Allan Border's."
+  },
+  {
+    "slug": "rahul-dravid",
+    "name": "Rahul Dravid",
+    "category": "cricketers",
+    "profession": "Former Batsman and Head Coach",
+    "industry": "International Cricket",
+    "country": "India",
+    "birthDate": "1973-01-11",
+    "birthPlace": "Indore, Madhya Pradesh, India",
+    "languages": [
+      "Hindi",
+      "English",
+      "Kannada"
+    ],
+    "nickname": "The Wall / Mr Dependable",
+    "bio": "Rahul Dravid is an Indian former cricketer who captained and later head-coached the Indian national team. Known for his sound technique, patience and ability to bat for long periods under pressure, he earned the nickname 'The Wall' and scored 24,177 runs in international cricket. He is widely regarded as one of the greatest batsmen in the sport's history, equally adept at anchoring a Test innings and adapting to one-day cricket, where he also kept wicket when the team required it. Dravid won the 2002 ICC Champions Trophy as a player and, after coaching India's under-19 side, guided the senior team to victory in the 2024 ICC Men's T20 World Cup as head coach.",
+    "famousWorks": [
+      {
+        "year": 2001,
+        "title": "180 against Australia in the Kolkata Test win"
+      },
+      {
+        "year": 2002,
+        "title": "ICC Champions Trophy winner"
+      },
+      {
+        "year": 2024,
+        "title": "ICC Men's T20 World Cup winning head coach"
+      }
+    ],
+    "awards": [
+      "Padma Shri (2004)",
+      "Padma Bhushan (2013)"
+    ],
+    "faq": [
+      {
+        "q": "Why is Rahul Dravid called The Wall?",
+        "a": "He earned the nickname for his solid defensive technique and ability to bat for long periods."
+      },
+      {
+        "q": "How many international runs did Rahul Dravid score?",
+        "a": "He scored 24,177 runs in international cricket."
+      },
+      {
+        "q": "Did Rahul Dravid coach India to a World Cup title?",
+        "a": "Yes, he was head coach when India won the 2024 ICC Men's T20 World Cup."
+      }
+    ],
+    "related": [
+      "sachin-tendulkar",
+      "sourav-ganguly",
+      "anil-kumble"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rahul_Dravid"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Rahul_Dravid_in_2024.jpg/330px-Rahul_Dravid_in_2024.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Rahul Dravid was born on 11 January 1973 in Indore, Madhya Pradesh, and raised in Bangalore, now Bengaluru. His father, Sharad Dravid, worked for a jam company, and his mother, Pushpa, was a professor of architecture. He studied at St Joseph's Boys' High School, began cricket at twelve under coach Keki Tarapore, and represented Karnataka at under-15, under-17 and under-19 levels before his first-class debut as a teenager.",
+    "career": "Dravid made his ODI debut against Sri Lanka in 1996 and scored 95 on his Test debut against England at Lord's the same year. His 180 against Australia in Kolkata in 2001, in a famous partnership with V. V. S. Laxman, helped India win after following on. He captained India, won the 2002 Champions Trophy as a player, and retired in 2012 with 24,177 international runs. As head coach he led India to the 2024 T20 World Cup title."
+  },
+  {
+    "slug": "sourav-ganguly",
+    "name": "Sourav Ganguly",
+    "category": "cricketers",
+    "profession": "Former Captain and Cricket Administrator",
+    "industry": "International Cricket",
+    "country": "India",
+    "birthDate": "1972-07-08",
+    "birthPlace": "Behala, Calcutta, West Bengal, India",
+    "languages": [
+      "Bengali",
+      "Hindi",
+      "English"
+    ],
+    "nickname": "Dada",
+    "bio": "Sourav Ganguly is an Indian cricket administrator and former cricketer who captained the Indian national team. Regarded as one of India's most successful and influential captains, he built an aggressive, confident side that learned to win overseas, led India to victory in the 2002 ICC Champions Trophy and to the final of the 2003 Cricket World Cup. A stylish left-handed batsman, especially strong through the off side, he scored a century on his Test debut at Lord's in 1996 and formed a celebrated one-day opening partnership with Sachin Tendulkar. Ganguly later served as president of the Board of Control for Cricket in India from 2019 to 2022, remaining a prominent voice in the game.",
+    "famousWorks": [
+      {
+        "year": 1996,
+        "title": "Century on Test debut at Lord's"
+      },
+      {
+        "year": 2002,
+        "title": "ICC Champions Trophy winning captain"
+      },
+      {
+        "year": 2003,
+        "title": "ICC Cricket World Cup finalist captain"
+      }
+    ],
+    "awards": [
+      "Padma Shri (2004)"
+    ],
+    "faq": [
+      {
+        "q": "What is Sourav Ganguly's nickname?",
+        "a": "He is popularly called Dada."
+      },
+      {
+        "q": "Did Sourav Ganguly score a century on Test debut?",
+        "a": "Yes, he scored a century on his Test debut at Lord's in 1996."
+      },
+      {
+        "q": "Which trophy did India win under Ganguly's captaincy in 2002?",
+        "a": "India won the 2002 ICC Champions Trophy under his captaincy."
+      }
+    ],
+    "related": [
+      "rahul-dravid",
+      "sachin-tendulkar",
+      "anil-kumble"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sourav_Ganguly"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Sourav_Ganguly_%28late_2010s%29.jpg/330px-Sourav_Ganguly_%28late_2010s%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Sourav Ganguly was born on 8 July 1972 in Behala, Calcutta, now Kolkata, to Chandidas Ganguly, who ran a printing business, and Nirupa Ganguly. He attended St Xavier's Collegiate School and initially preferred football, but followed his elder brother Snehasish, a first-class cricketer, into the game. He captained Bengal age-group sides, scored heavily in domestic cricket, and earned a first India call-up in 1992.",
+    "career": "Ganguly made his ODI debut against West Indies in 1992, was dropped, then returned in 1996 to score a century on his Test debut at Lord's. Appointed captain in 2000, he backed young players, led India to the shared 2002 Champions Trophy title and the 2003 World Cup final, and famously waved his shirt from the Lord's balcony after the 2002 NatWest Series win. He retired in 2008 and later served as BCCI president from 2019 to 2022."
+  },
+  {
+    "slug": "anil-kumble",
+    "name": "Anil Kumble",
+    "category": "cricketers",
+    "profession": "Former Leg-Spinner, Captain and Coach",
+    "industry": "International Cricket",
+    "country": "India",
+    "birthDate": "1970-10-17",
+    "birthPlace": "Bangalore, Mysore State (now Karnataka), India",
+    "languages": [
+      "Kannada",
+      "Hindi",
+      "English"
+    ],
+    "nickname": "Jumbo",
+    "bio": "Anil Kumble is a former Indian cricketer, captain, coach and commentator who played Test and One Day International cricket over an eighteen-year international career. A right-arm leg-spin bowler regarded as one of the greatest spin bowlers in cricket history, he relied on accuracy, bounce and subtle variation rather than big turn, and took 619 wickets in Test cricket, the most by any Indian bowler. In 1999 he became only the second bowler to take all ten wickets in a Test innings, against Pakistan in Delhi. He captained India late in his career, retired from international cricket in 2008, and later coached the national team and worked in broadcasting and mentoring roles.",
+    "famousWorks": [
+      {
+        "year": 1999,
+        "title": "Ten wickets in a Test innings against Pakistan"
+      },
+      {
+        "year": 2008,
+        "title": "Retired with 619 Test wickets"
+      }
+    ],
+    "awards": [
+      "Padma Shri (2005)"
+    ],
+    "faq": [
+      {
+        "q": "How many Test wickets did Anil Kumble take?",
+        "a": "He took 619 wickets in Test cricket."
+      },
+      {
+        "q": "When did Anil Kumble take ten wickets in an innings?",
+        "a": "He took all ten wickets against Pakistan in Delhi in 1999."
+      },
+      {
+        "q": "What type of bowler was Anil Kumble?",
+        "a": "He was a right-arm leg-spin bowler."
+      }
+    ],
+    "related": [
+      "rahul-dravid",
+      "sourav-ganguly",
+      "jasprit-bumrah"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anil_Kumble"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Anil_Kumble_%281%29.jpg/330px-Anil_Kumble_%281%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Anil Kumble was born on 17 October 1970 in Bangalore, now Bengaluru, to Krishna Swamy and Saroja Kumble. He studied at National High School, Basavanagudi, and earned a mechanical engineering degree from Rashtreeya Vidyalaya College. Kumble began playing for the Young Cricketers club as a teenager and progressed through Karnataka age-group teams into the state Ranji Trophy side by 1989.",
+    "career": "Kumble made his ODI debut against Sri Lanka and his Test debut against England, both in 1990, and became the spearhead of India's attack for nearly two decades. In Delhi in 1999 he took all ten wickets in an innings against Pakistan, only the second bowler in Test history to do so. He captained India in 2007-08, retired later in 2008 with 619 Test wickets, and subsequently coached India and worked as a commentator and mentor in the IPL."
+  },
+  {
+    "slug": "jasprit-bumrah",
+    "name": "Jasprit Bumrah",
+    "category": "cricketers",
+    "profession": "Fast Bowler",
+    "industry": "International Cricket",
+    "country": "India",
+    "birthDate": "1993-12-06",
+    "birthPlace": "Ahmedabad, Gujarat, India",
+    "languages": [
+      "Gujarati",
+      "Hindi",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Jasprit Bumrah is an Indian international cricketer who plays for the national team in all formats and represents Mumbai Indians in the Indian Premier League. Known for his unusual, short run-up and slinging action, pinpoint yorkers and calm temperament at the death overs, he became the first bowler to reach the number one position in the ICC rankings across all three formats. He was also the first Indian bowler to take 100 wickets in Tests, One Day Internationals and Twenty20 Internationals. Bumrah was Player of the Tournament when India won the 2024 T20 World Cup and was named ICC Men's Cricketer of the Year for 2024, cementing his standing among the finest fast bowlers of his generation.",
+    "famousWorks": [
+      {
+        "year": 2024,
+        "title": "ICC Men's T20 World Cup winner"
+      },
+      {
+        "year": 2024,
+        "title": "First bowler ranked No. 1 in all three formats"
+      }
+    ],
+    "awards": [
+      "ICC Men's Cricketer of the Year (2024)"
+    ],
+    "faq": [
+      {
+        "q": "Which IPL team does Jasprit Bumrah play for?",
+        "a": "He plays for Mumbai Indians in the Indian Premier League."
+      },
+      {
+        "q": "What ranking record does Jasprit Bumrah hold?",
+        "a": "He was the first bowler to reach No. 1 in the ICC rankings in all three formats."
+      },
+      {
+        "q": "Did Jasprit Bumrah win the 2024 T20 World Cup?",
+        "a": "Yes, he won the 2024 ICC Men's T20 World Cup with India."
+      }
+    ],
+    "related": [
+      "virat-kohli",
+      "anil-kumble"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jasprit_Bumrah"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Jasprit_Bumrah_in_PMO_New_Delhi.jpg/330px-Jasprit_Bumrah_in_PMO_New_Delhi.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Jasprit Bumrah was born on 6 December 1993 in Ahmedabad, Gujarat. His father, Jasbir Singh, died when Jasprit was five, and he was raised by his mother, Daljit, a schoolteacher. He studied at Nirman High School and developed his distinctive action playing informal cricket, practising yorkers against a wall at home. Gujarat domestic performances brought him to Mumbai Indians, whom he joined in 2013.",
+    "career": "Bumrah made his ODI and T20I debuts against Australia in January 2016 and his Test debut in South Africa in 2018, quickly becoming India's leader across formats. His yorkers and slower balls made him a death-overs specialist for Mumbai Indians and India. He was Player of the Tournament at the 2024 T20 World Cup, which India won, became the first bowler ranked number one in all three formats, and was named ICC Men's Cricketer of the Year for 2024."
+  },
+  {
+    "slug": "mithali-raj",
+    "name": "Mithali Raj",
+    "category": "cricketers",
+    "profession": "Former Batter and Captain",
+    "industry": "International Cricket",
+    "country": "India",
+    "birthDate": "1982-12-03",
+    "birthPlace": "Jodhpur, Rajasthan, India",
+    "languages": [
+      "Telugu",
+      "Hindi",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Mithali Raj is an Indian former cricketer who captained the national women's team from 2004 to 2022, one of the longest captaincy tenures in the sport. She retired as the highest run-scorer in women's international cricket and is ranked among the greatest female cricketers of all time, known for her elegant strokeplay, consistency and composure in run chases. Raj led India to the finals of the 2005 and 2017 Women's Cricket World Cups, the latter a tournament that greatly raised the profile of women's cricket in India. She was the first woman to score 10,000 international runs. Her honours include the Padma Shri and the Major Dhyan Chand Khel Ratna.",
+    "famousWorks": [
+      {
+        "year": 2017,
+        "title": "Captained India to the Women's Cricket World Cup final"
+      },
+      {
+        "year": 2022,
+        "title": "Retired as highest run-scorer in women's international cricket"
+      }
+    ],
+    "awards": [
+      "Arjuna Award (2003)",
+      "Padma Shri (2015)",
+      "Wisden Leading Woman Cricketer in the World (2017)",
+      "Major Dhyan Chand Khel Ratna (2021)"
+    ],
+    "faq": [
+      {
+        "q": "Who is the highest run-scorer in women's international cricket?",
+        "a": "Mithali Raj retired as the highest run-scorer in women's international cricket."
+      },
+      {
+        "q": "How long did Mithali Raj captain India?",
+        "a": "She captained the national team from 2004 to 2022."
+      },
+      {
+        "q": "Did Mithali Raj lead India to a World Cup final?",
+        "a": "Yes, she captained India in the 2017 Women's Cricket World Cup final."
+      }
+    ],
+    "related": [
+      "sachin-tendulkar",
+      "virat-kohli"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mithali_Raj"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Mithali_Raj_with_Padma_Shri_Award_%28cropped%29.jpg/330px-Mithali_Raj_with_Padma_Shri_Award_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Mithali Raj was born on 3 December 1982 in Jodhpur, Rajasthan, to Dorai Raj, an Indian Air Force serviceman, and Leela Raj, and grew up in Hyderabad. She studied at Keyes High School and initially trained in Bharatanatyam dance. Raj took up cricket at ten, accompanying her brother to coaching camps, and trained under Sampath Kumar, soon playing domestic cricket as a teenager.",
+    "career": "Raj made her ODI debut against Ireland in 1999 at sixteen, scoring an unbeaten 114, and became India captain in 2004. She led India to the Women's World Cup finals of 2005 and 2017 and in 2021 became the first woman to reach 10,000 international runs. When she retired in 2022 she was the highest run-scorer in women's international cricket. Her honours include the Arjuna Award, Padma Shri and Major Dhyan Chand Khel Ratna."
   }
 ]

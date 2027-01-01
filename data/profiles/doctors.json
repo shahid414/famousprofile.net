@@ -829,7 +829,7 @@
       "Sanskrit"
     ],
     "nickname": "Father of Surgery & Father of Plastic Surgery",
-    "bio": "Sushruta was an ancient Indian physician and surgeon celebrated worldwide as the 'Father of Surgery' and the 'Father of Plastic Surgery'. Practicing in Varanasi around the 6th century BCE, he compiled the 'Sushruta Samhita', one of the foundational foundational pillars of Ayurvedic and operative surgical literature. Sushruta pioneered reconstructive rhinoplasty using pedicled forehead skin flaps (the 'Indian flap' method still practiced today) to repair amputated noses, as well as extracapsular cataract surgery and kidney stone removal. His text documented over 300 surgical operations, 120 specialized surgical instruments, and strict anatomical dissection practices.",
+    "bio": "Sushruta is the ancient Indian physician and surgeon traditionally credited with the Sushruta Samhita, one of the foundational texts of Ayurveda and a landmark in the history of surgery. His exact dates are unknown: tradition often places him around the sixth century BCE, but modern scholars regard the surviving text as a layered work, composed and revised over centuries, and the details of his own life cannot be verified from contemporary records. The Samhita describes reconstructive nose surgery using a flap of skin, cataract treatment, surgical instruments and the training of students. For this legacy Sushruta is widely honoured as a father of surgery and of plastic surgery in the modern world today.",
     "famousWorks": [
       {
         "year": "600 BCE",
@@ -880,7 +880,9 @@
     "image": "/avatars/sushruta.jpg",
     "imageCredit": "Wikimedia Commons / Sushruta",
     "birthDateDisplay": "date unknown (traditionally placed c. 600 BCE)",
-    "deathDateDisplay": "date unknown (ancient India; exact dates are disputed)"
+    "deathDateDisplay": "date unknown (ancient India; exact dates are disputed)",
+    "earlyLife": "Almost nothing about Sushruta's life can be verified from contemporary records. Later tradition associates him with Kashi, present-day Varanasi, and the Samhita itself presents its teaching as instruction received from Divodasa, king of Kashi, who is identified in later editions with Dhanvantari. Accounts that give Sushruta a precise birth year or detailed family history go beyond what the surviving evidence can support.",
+    "career": "The Sushruta Samhita, in the form that survives, contains 186 chapters covering medicine as well as surgery. Its surgical sections describe operations including reconstruction of the nose with a skin flap, treatment of cataracts, removal of bladder stones, wound care and the use of many specialised instruments. It also sets out how students should practise techniques on models such as gourds and leather, and how the body should be studied. Later commentators preserved and explained the text for centuries."
   },
   {
     "slug": "tu-youyou",
@@ -967,7 +969,7 @@
       "Hindi"
     ],
     "nickname": "The Henry Ford of Heart Surgery",
-    "bio": "Dr. Devi Prasad Shetty is an Indian cardiac surgeon and entrepreneur renowned globally for revolutionizing pediatric and adult open-heart surgery through low-cost, high-volume healthcare delivery. After training at Guy's Hospital in London and serving as Mother Teresa's personal cardiac surgeon in Kolkata, he founded Narayana Health, a network of multi-specialty hospitals performing more cardiac procedures than almost any institution worldwide at a fraction of Western costs. Shetty pioneered micro-health insurance for low-income rural farmers and performed thousands of free operations on neonates with congenital heart defects. He has been decorated with India's prestigious Padma Bhushan and Padma Shri awards.",
+    "bio": "Devi Prasad Shetty is an Indian cardiac surgeon and healthcare entrepreneur best known for making heart surgery affordable to large numbers of patients. After training in London and working in Kolkata, where he treated Mother Teresa, he founded Narayana Hrudayalaya in Bengaluru, the hospital that grew into Narayana Health. His model uses high patient volumes and streamlined processes to cut the cost of complex surgery while treating many poor patients at subsidised rates. Shetty also helped create Yeshasvini, a low-cost health insurance scheme for farmers in Karnataka. India has honoured him with the Padma Shri and the Padma Bhushan. His work has made him a leading voice in debates on affordable healthcare in India and beyond.",
     "famousWorks": [
       {
         "year": 1989,
@@ -1021,7 +1023,9 @@
       "https://www.wsj.com/articles/SB125875892887958111"
     ],
     "image": "/avatars/devi-shetty.jpg",
-    "imageCredit": "Wikimedia Commons / Devi Shetty"
+    "imageCredit": "Wikimedia Commons / Devi Shetty",
+    "earlyLife": "Shetty was born on 8 May 1953 in Kinnigoli, in Karnataka, the eighth of nine children. As a school student he heard that Christiaan Barnard had performed the first heart transplant and decided to become a heart surgeon. He studied medicine at Kasturba Medical College in Mangalore, then trained in cardiothoracic surgery at Guy's Hospital in London and became a fellow of the Royal College of Surgeons of England.",
+    "career": "Shetty returned to India in 1989 and built a cardiac surgery programme at B. M. Birla Hospital in Kolkata, where he performed India's first neonatal heart surgery and later treated Mother Teresa. He then moved to Bengaluru and founded Narayana Hrudayalaya, applying high-volume, low-cost methods to cardiac and other specialist care. Through Narayana Health and the Yeshasvini insurance scheme for Karnataka farmers, he extended treatment to many patients who could not otherwise afford it."
   },
   {
     "slug": "jonas-salk",

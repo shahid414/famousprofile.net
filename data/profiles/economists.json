@@ -278,5 +278,66 @@
     ],
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Mario_Bergara_en_2025_%28cropped%29.jpg/500px-Mario_Bergara_en_2025_%28cropped%29.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "manmohan-singh",
+    "name": "Manmohan Singh",
+    "category": "economists",
+    "profession": "Economist and Prime Minister of India",
+    "industry": "Economics and Government",
+    "country": "India",
+    "birthDate": "1932-09-26",
+    "deathDate": "2024-12-26",
+    "birthPlace": "Gah, Punjab Province, British India (present-day Pakistan)",
+    "languages": [
+      "Punjabi",
+      "Hindi",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Manmohan Singh was an Indian economist and statesman who served as prime minister of India from 2004 to 2014. Born in Gah, in present-day Pakistan, he migrated to India with his family during Partition and went on to study at Panjab University, Cambridge and Oxford. After working for the United Nations and holding senior economic posts in India, including governor of the Reserve Bank, he became finance minister in 1991 and led the reforms that liberalised India's economy. As prime minister he led two full terms, oversaw a period of rapid growth and concluded the India-United States civil nuclear agreement. He died in 2024, aged 92. He was India's first Sikh prime minister.",
+    "famousWorks": [
+      {
+        "year": 1991,
+        "title": "Economic liberalisation reforms as Finance Minister"
+      },
+      {
+        "year": 2004,
+        "title": "Prime Minister of India (2004-2014)"
+      },
+      {
+        "year": 2008,
+        "title": "India-United States civil nuclear agreement"
+      }
+    ],
+    "awards": [
+      "Padma Vibhushan (1987)"
+    ],
+    "faq": [
+      {
+        "q": "When was Manmohan Singh prime minister?",
+        "a": "He served as prime minister from 2004 to 2014."
+      },
+      {
+        "q": "What reforms is Singh known for?",
+        "a": "As finance minister in 1991 he led India's economic liberalisation reforms."
+      },
+      {
+        "q": "Where was Manmohan Singh born?",
+        "a": "He was born on 26 September 1932 in Gah, in present-day Pakistan."
+      }
+    ],
+    "related": [
+      "narendra-modi",
+      "atal-bihari-vajpayee",
+      "apj-abdul-kalam"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manmohan_Singh"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Official_Portrait_of_the_Prime_Minister_Dr._Manmohan_Singh_%283x4_cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Singh was born on 26 September 1932 in Gah, a village in Punjab Province in British India, to Gurmukh Singh and Amrit Kaur. His family moved to India during Partition in 1947 and settled in Amritsar. He studied economics at Panjab University, took first-class honours at the University of Cambridge in 1957, and completed a DPhil at the University of Oxford in 1962.",
+    "career": "Singh taught economics and worked for the United Nations before joining the Indian government as an economic adviser in the 1970s. He served as governor of the Reserve Bank of India from 1982 to 1985 and later as deputy chairman of the Planning Commission. As finance minister from 1991 to 1996 he dismantled many controls on industry and trade during a balance-of-payments crisis. He became prime minister in 2004 and remained in office until 2014."
   }
 ]

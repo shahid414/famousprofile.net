@@ -34,8 +34,9 @@ export default function RankedList({ items, country, showHeading = true }: { ite
       <ol className="space-y-8">
         {items.map((p, i) => {
           const v = votes[p.slug] || 0;
+          const isFirstOfCategory = items.findIndex((x) => x.category === p.category) === i;
           return (
-            <li key={p.slug} className="border-b border-slate-200 dark:border-slate-800 pb-8">
+            <li key={p.slug} id={isFirstOfCategory ? `profession-${p.category}` : undefined} className="border-b border-slate-200 dark:border-slate-800 pb-8 scroll-mt-24">
               <h3 className="flex items-center gap-2 text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
                 <span className="inline-flex items-center justify-center min-w-8 h-8 px-1.5 bg-black text-white text-base font-extrabold">{i + 1}</span>
                 <Link href={`/people/${p.slug}`} className="hover:underline">{p.name}</Link>

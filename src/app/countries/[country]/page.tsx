@@ -125,8 +125,8 @@ export default function CountryDetailPage({ params }: Props) {
     .sort((a, b) => parseDate(a.birthDate)!.getTime() - parseDate(b.birthDate)!.getTime());
   const oldestOverall = allByBirth[0];
 
-  const faqs: { q: string; a: string }[] = [];
-  if (featured.length) {
+  const faqs: { q: string; a: string }[] = [...(content?.faqs || [])];
+  if (featured.length && faqs.length < 6) {
     faqs.push({
       q: `Who are the most famous people from ${current.country}?`,
       a: `Well-known personalities from ${current.country} documented on ProfileBook include ${featured.map((p) => p.name).join(", ")}. This is an editorial selection, not a popularity ranking.`,
@@ -136,7 +136,7 @@ export default function CountryDetailPage({ params }: Props) {
     q: `How many famous people from ${current.country} are listed on ProfileBook?`,
     a: `ProfileBook currently lists ${profiles.length} personalities from ${current.country}, grouped by profession below. New verified profiles are added gradually.`,
   });
-  if (groupList.length) {
+  if (groupList.length && faqs.length < 6) {
     faqs.push({
       q: `Which professions are represented among famous people from ${current.country}?`,
       a: `The profiles cover ${groupList.map(([c, list]) => `${categoryLabel(c).toLowerCase()} (${list.length})`).join(", ")}.`,
@@ -213,6 +213,19 @@ export default function CountryDetailPage({ params }: Props) {
         {heading}
       </h1>
 
+      {/* Top quick answer (only where curated for this country) */}
+      {content?.topQuickAnswer && (
+        <section className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 md:p-8 shadow-sm space-y-2">
+          <h2 className="text-xl font-bold text-slate-900 dark:text-white">Quick Answer</h2>
+          <p className="font-semibold text-slate-900 dark:text-white">
+            {content.topQuickAnswer.q}
+          </p>
+          <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300">
+            {content.topQuickAnswer.a}
+          </p>
+        </section>
+      )}
+
       {/* Vote banner */}
       <div className="bg-slate-100 dark:bg-slate-800/70 py-4 px-4 text-center">
         <p className="text-lg sm:text-xl font-bold text-slate-800 dark:text-slate-100">
@@ -229,6 +242,38 @@ export default function CountryDetailPage({ params }: Props) {
           the order for other visitors.
         </p>
       </div>
+
+      {/* Ranking methodology (only where curated for this country) */}
+      {content?.rankingNote && (
+        <section className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 md:p-8 shadow-sm space-y-2">
+          <h2 className="text-xl font-bold text-slate-900 dark:text-white">
+            How This List Is Ranked
+          </h2>
+          <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300">
+            {content.rankingNote}
+          </p>
+        </section>
+      )}
+
+      {/* List heading: keeps H1 -> H2 -> H3 hierarchy */}
+      <h2 className="text-2xl font-bold text-slate-900 dark:text-white pt-2">
+        Top {profiles.length} {heading}
+      </h2>
+
+      {/* Profession navigation: chips jump to first entry of each profession */}
+      {groupList.length > 1 && (
+        <nav aria-label="Professions" className="flex gap-2 overflow-x-auto pb-1">
+          {groupList.map(([cat, list]) => (
+            <a
+              key={cat}
+              href={`#profession-${cat}`}
+              className="shrink-0 px-3.5 py-1.5 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-indigo-400"
+            >
+              {categoryLabel(cat)} ({list.length})
+            </a>
+          ))}
+        </nav>
+      )}
 
       <RankedList
         showHeading={false}
@@ -255,6 +300,11 @@ export default function CountryDetailPage({ params }: Props) {
         <h2 className="text-xl font-bold text-slate-900 dark:text-white">
           About Famous People from {current.country}
         </h2>
+        {content?.aboutSubheading && (
+          <h3 className="font-semibold text-slate-900 dark:text-white">
+            {content.aboutSubheading}
+          </h3>
+        )}
         {content ? (
           content.intro.map((para, i) => (
             <p key={i} className="text-sm sm:text-base text-slate-600 dark:text-slate-300">
@@ -272,6 +322,42 @@ export default function CountryDetailPage({ params }: Props) {
           <strong className="text-slate-900 dark:text-white">{profiles.length}</strong> profiles documented
         </p>
       </section>
+
+      {/* Field-wise thematic headings with linked names (only where curated) */}
+      {content?.fieldSections && content.fieldSections.length > 0 && (
+        <section className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 md:p-8 shadow-sm space-y-5">
+          <h2 className="text-xl font-bold text-slate-900 dark:text-white">
+            Famous {demonym} People by Field
+          </h2>
+          {content.fieldSections.map((section) => {
+            const people = section.slugs
+              .map((s) => profiles.find((p) => p.slug === s))
+              .filter((p): p is Profile => Boolean(p));
+            if (!people.length) return null;
+            return (
+              <div key={section.field} className="space-y-1">
+                <h3 className="font-semibold text-slate-900 dark:text-white">
+                  {section.field}:{" "}
+                  {people.map((p, i) => (
+                    <span key={p.slug}>
+                      {i > 0 ? (i === people.length - 1 ? " and " : ", ") : ""}
+                      <Link
+                        href={`/people/${p.slug}`}
+                        className="text-indigo-600 dark:text-indigo-400 hover:underline"
+                      >
+                        {p.name}
+                      </Link>
+                    </span>
+                  ))}
+                </h3>
+                <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300">
+                  {section.text}
+                </p>
+              </div>
+            );
+          })}
+        </section>
+      )}
 
       {/* External resources (only where curated for this country) */}
       {content?.externalLinks && content.externalLinks.length > 0 && (
@@ -354,23 +440,11 @@ export default function CountryDetailPage({ params }: Props) {
               , born {fmtDate(parseDate(oldestOverall.birthDate)!)}.
             </li>
           )}
+          {content?.quickAnswers?.map((answer) => (
+            <li key={answer}>{answer}</li>
+          ))}
         </ul>
       </section>
-
-      {/* Profession navigation */}
-      {groupList.length > 1 && (
-        <nav aria-label="Professions" className="flex gap-2 overflow-x-auto pb-1">
-          {groupList.map(([cat, list]) => (
-            <a
-              key={cat}
-              href={`#${cat}`}
-              className="shrink-0 px-3.5 py-1.5 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-indigo-400"
-            >
-              {categoryLabel(cat)} ({list.length})
-            </a>
-          ))}
-        </nav>
-      )}
 
       {faqs.length > 0 && (
         <section className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 md:p-8 shadow-sm space-y-4">

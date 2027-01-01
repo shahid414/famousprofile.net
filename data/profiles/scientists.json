@@ -1752,7 +1752,7 @@
       "German"
     ],
     "nickname": "Architect of Stellar Evolution",
-    "bio": "Subrahmanyan Chandrasekhar was an Indian-American theoretical astrophysicist who spent his professional life in the United States. He shared the 1983 Nobel Prize in Physics with William A. Fowler for mathematical studies of the physical processes of importance to the structure and evolution of the stars. In 1930, at the age of just nineteen, Chandrasekhar calculated the maximum mass of a stable white dwarf star (the Chandrasekhar limit, ~1.44 solar masses), beyond which gravitational collapse forces the star into a neutron star or black hole.",
+    "bio": "Subrahmanyan Chandrasekhar was an Indian-American theoretical astrophysicist whose mathematics changed how scientists understand the lives and deaths of stars. At only nineteen, he worked out the greatest mass a stable white dwarf can have, now called the Chandrasekhar limit, about 1.44 times the mass of the Sun. A heavier stellar remnant, he showed, cannot be held up by electron pressure and must collapse further. He spent most of his career at the University of Chicago and wrote major works on stellar structure, radiative transfer, stellar dynamics and black holes. In 1983 he shared the Nobel Prize in Physics with William A. Fowler. NASA later named its Chandra X-ray Observatory in his honour. His name remains attached to fundamental ideas in modern astrophysics.",
     "famousWorks": [
       {
         "year": 1930,
@@ -1799,7 +1799,9 @@
       "https://www.nobelprize.org/prizes/physics/1983/chandrasekhar/biographical/"
     ],
     "image": "/avatars/subrahmanyan-chandrasekhar.jpg",
-    "imageCredit": "Wikimedia Commons / University of Chicago (1983)"
+    "imageCredit": "Wikimedia Commons / University of Chicago (1983)",
+    "earlyLife": "Chandrasekhar was born on 19 October 1910 in Lahore. His family settled in Madras, now Chennai, in 1918, and he was educated at home before attending Hindu High School. He studied physics at Presidency College, Madras, graduating in 1930. A Government of India scholarship then took him to Trinity College, Cambridge, where he completed his doctorate in 1933 and became a fellow of the college.",
+    "career": "He joined the University of Chicago in 1937, beginning at its Yerkes Observatory, and remained on its faculty for the rest of his life. His early work explained white dwarf structure, while later research ranged across stellar atmospheres, radiative transfer, hydrodynamics, plasma physics and the mathematical theory of black holes. He also edited The Astrophysical Journal and supervised research students. His books, including An Introduction to the Study of Stellar Structure and The Mathematical Theory of Black Holes, became references. He died in Chicago in 1995."
   },
   {
     "slug": "abdus-salam",
@@ -2160,5 +2162,767 @@
     ],
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Gonzalo_Tancredi_en_diciembre_de_2022_-_BugWarp_%28cropped%29.jpg/500px-Gonzalo_Tancredi_en_diciembre_de_2022_-_BugWarp_%28cropped%29.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "apj-abdul-kalam",
+    "name": "A. P. J. Abdul Kalam",
+    "category": "scientists",
+    "profession": "Aerospace Engineer and President of India",
+    "industry": "Space and Defence Science",
+    "country": "India",
+    "birthDate": "1931-10-15",
+    "deathDate": "2015-07-27",
+    "birthPlace": "Rameswaram, Madras Presidency, British India",
+    "languages": [
+      "Tamil",
+      "English"
+    ],
+    "nickname": "Missile Man of India",
+    "bio": "Avul Pakir Jainulabdeen Abdul Kalam was an Indian aerospace engineer, science administrator and president whose career linked laboratory research with public life. He spent four decades mainly with the Defence Research and Development Organisation and the Indian Space Research Organisation, helping build India's satellite launch vehicles and guided missile programmes. As project director of SLV-III, he led the team that placed the Rohini satellite in orbit in 1980. His later missile work earned him the popular name Missile Man of India. Kalam received the Bharat Ratna in 1997, served as president from 2002 to 2007, and inspired many young readers through books such as Wings of Fire. His life story remains a popular example of scientific ambition and public service in modern India.",
+    "famousWorks": [
+      {
+        "year": 1980,
+        "title": "SLV-III satellite launch vehicle programme"
+      },
+      {
+        "year": 1998,
+        "title": "Pokhran-II tests (scientific leadership role)"
+      },
+      {
+        "year": 1999,
+        "title": "Wings of Fire"
+      }
+    ],
+    "awards": [
+      "Padma Vibhushan (1990)",
+      "Bharat Ratna (1997)"
+    ],
+    "faq": [
+      {
+        "q": "Why is Kalam called the Missile Man of India?",
+        "a": "The nickname reflects his work on ballistic missile and launch vehicle technology."
+      },
+      {
+        "q": "When was Kalam president of India?",
+        "a": "He served as president from 2002 to 2007."
+      },
+      {
+        "q": "Where was A. P. J. Abdul Kalam born?",
+        "a": "He was born on 15 October 1931 in Rameswaram, Tamil Nadu."
+      }
+    ],
+    "related": [
+      "manmohan-singh",
+      "narendra-modi",
+      "rabindranath-tagore"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A._P._J._Abdul_Kalam"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/A._P._J._Abdul_Kalam.jpg/960px-A._P._J._Abdul_Kalam.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Kalam was born on 15 October 1931 in Rameswaram, Tamil Nadu, into a family of modest means. As a schoolboy he helped support the household by delivering newspapers. He studied at Schwartz Higher Secondary School in Ramanathapuram, graduated in physics from St. Joseph's College, Tiruchirappalli, in 1954, and then studied aerospace engineering at the Madras Institute of Technology, where flight became his lasting ambition.",
+    "career": "After graduating, Kalam worked at DRDO on projects including a small hovercraft, then joined India's early space effort under Vikram Sarabhai. At ISRO he directed the SLV-III programme, whose successful 1980 flight put Rohini into near-Earth orbit. Returning to defence research, he led the Integrated Guided Missile Development Programme and later became scientific adviser to the government, playing a leading organisational role during the Pokhran-II tests of 1998. Elected president in 2002, he promoted education, technology and youth engagement, and continued lecturing to students after leaving office."
+  },
+  {
+    "slug": "srinivasa-ramanujan",
+    "name": "Srinivasa Ramanujan",
+    "category": "scientists",
+    "profession": "Mathematician",
+    "industry": "Science",
+    "country": "India",
+    "birthDate": "1887-12-22",
+    "deathDate": "1920-04-26",
+    "birthPlace": "Erode, Tamil Nadu, India",
+    "languages": [
+      "Tamil",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Srinivasa Ramanujan was an Indian mathematician of extraordinary originality whose work reshaped number theory, infinite series, continued fractions and mathematical analysis. Largely self-taught and working far from major research centres, he filled notebooks with formulas that often arrived without formal proof yet proved deeply important. In 1913 he wrote to G. H. Hardy at Cambridge, who recognised the brilliance of the enclosed results and arranged for him to come to England. Their collaboration produced landmark work, including research on partitions. Ramanujan was elected a Fellow of the Royal Society and of Trinity College in 1918, but illness cut short his life; he died in India in 1920, aged thirty-two. His notebooks continue to inspire research more than a century later.",
+    "famousWorks": [
+      {
+        "year": 1914,
+        "title": "Modular Equations and Approximations to Pi"
+      },
+      {
+        "year": 1915,
+        "title": "Highly Composite Numbers"
+      },
+      {
+        "year": 1918,
+        "title": "Asymptotic Formulae in Combinatory Analysis"
+      }
+    ],
+    "awards": [
+      "Fellow of the Royal Society",
+      "Fellow of Trinity College, Cambridge"
+    ],
+    "faq": [
+      {
+        "q": "When was Srinivasa Ramanujan born?",
+        "a": "He was born on 22 December 1887 in Erode, Tamil Nadu."
+      },
+      {
+        "q": "What is Ramanujan best known for?",
+        "a": "He is known for contributions to number theory, infinite series, continued fractions and mathematical analysis."
+      },
+      {
+        "q": "Who recognised Ramanujan's talent at Cambridge?",
+        "a": "The mathematician G. H. Hardy recognised his work and arranged for him to come to Cambridge."
+      }
+    ],
+    "related": [
+      "cv-raman",
+      "pc-mahalanobis",
+      "subrahmanyan-chandrasekhar"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Srinivasa_Ramanujan-Add._MS_a94_version2_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Ramanujan was born on 22 December 1887 in Erode, Tamil Nadu, and grew up mainly in Kumbakonam. At Town High School he excelled across subjects, but a borrowed copy of Carr's Synopsis of Pure Mathematics awakened his intense interest in advanced mathematics. He won a scholarship to Government College, Kumbakonam, yet neglected other subjects for mathematics and lost it, leaving him without a conventional degree.",
+    "career": "In 1912 Ramanujan became a clerk in the accounts section of the Madras Port Trust, while continuing research and publishing in the Journal of the Indian Mathematical Society. His 1913 letter to Hardy led to Trinity College, Cambridge, in 1914, where Hardy and J. E. Littlewood helped him develop rigorous proofs. He published important papers on highly composite numbers, approximations to pi and partitions, received a research degree in 1916, and won major fellowships in 1918 despite serious illness."
+  },
+  {
+    "slug": "cv-raman",
+    "name": "C. V. Raman",
+    "category": "scientists",
+    "profession": "Physicist",
+    "industry": "Science",
+    "country": "India",
+    "birthDate": "1888-11-07",
+    "deathDate": "1970-11-21",
+    "birthPlace": "Tiruchirappalli, Tamil Nadu, India",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Chandrasekhara Venkata Raman was an Indian physicist whose research on light made him one of the country's most celebrated scientists. Working with K. S. Krishnan, he discovered in 1928 that light passing through a transparent material can emerge with a changed wavelength, an effect now called Raman scattering or the Raman effect. The discovery gave scientists a powerful way to study the structure and vibrations of molecules. Raman received the Nobel Prize in Physics in 1930, becoming the first Asian and non-White recipient of that prize. He later directed the Indian Institute of Science and founded the Raman Research Institute in Bengaluru, where he worked until his death. India marks National Science Day on the anniversary of the Raman effect discovery.",
+    "famousWorks": [
+      {
+        "year": 1928,
+        "title": "Discovery of the Raman Effect"
+      },
+      {
+        "year": 1948,
+        "title": "Raman Research Institute"
+      }
+    ],
+    "awards": [
+      "Nobel Prize in Physics",
+      "Bharat Ratna",
+      "Fellow of the Royal Society"
+    ],
+    "faq": [
+      {
+        "q": "When was C. V. Raman born?",
+        "a": "He was born on 7 November 1888 in Tiruchirappalli, Tamil Nadu."
+      },
+      {
+        "q": "What did C. V. Raman discover?",
+        "a": "He discovered the Raman effect, the change in wavelength when light is scattered by a transparent material."
+      },
+      {
+        "q": "Which Nobel Prize did C. V. Raman win?",
+        "a": "He won the Nobel Prize in Physics in 1930 for his work on the scattering of light."
+      }
+    ],
+    "related": [
+      "srinivasa-ramanujan",
+      "satyendra-nath-bose",
+      "subrahmanyan-chandrasekhar"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/C._V._Raman"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Sir_CV_Raman.JPG",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Raman was born on 7 November 1888 in Tiruchirappalli, Tamil Nadu. He completed school early, entered Presidency College in Madras, and topped the University of Madras bachelor's examination in physics while still in his teens. He went on to earn a master's degree and published his first research paper, on the diffraction of light, while still a graduate student. Limited research opportunities then pushed him toward government service.",
+    "career": "Raman joined the Indian Finance Service in Calcutta in 1907 but pursued experiments after hours at the Indian Association for the Cultivation of Science. In 1917 he became Palit Professor of Physics at the University of Calcutta, where the Raman effect was discovered in 1928. He founded the Indian Journal of Physics, moved to Bengaluru in 1933 as the first Indian director of the Indian Institute of Science, helped establish the Indian Academy of Sciences, and founded the Raman Research Institute in 1948."
+  },
+  {
+    "slug": "homi-bhabha",
+    "name": "Homi J. Bhabha",
+    "category": "scientists",
+    "profession": "Nuclear Physicist",
+    "industry": "Science",
+    "country": "India",
+    "birthDate": "1909-10-30",
+    "deathDate": "1966-01-24",
+    "birthPlace": "Mumbai, Maharashtra, India",
+    "languages": [
+      "English"
+    ],
+    "nickname": "Father of the Indian nuclear programme",
+    "bio": "Homi Jehangir Bhabha was an Indian nuclear physicist and institution builder widely regarded as the father of India's nuclear programme. His theoretical work included Bhabha scattering, describing electron-positron scattering, and with Walter Heitler he developed the cascade theory of cosmic rays. Bhabha believed independent India needed its own advanced research institutions and trained scientists. He founded the Tata Institute of Fundamental Research in 1945 and the Atomic Energy Establishment at Trombay in 1954, later renamed the Bhabha Atomic Research Centre in his honour. As first chairman of the Atomic Energy Commission, he shaped India's atomic energy policy before dying in an air crash in 1966. His vision joined fundamental research, nuclear energy and national self-reliance in a single programme.",
+    "famousWorks": [
+      {
+        "year": 1937,
+        "title": "Cascade Theory of Cosmic Rays"
+      },
+      {
+        "year": 1945,
+        "title": "Tata Institute of Fundamental Research"
+      },
+      {
+        "year": 1954,
+        "title": "Atomic Energy Establishment, Trombay"
+      }
+    ],
+    "awards": [
+      "Padma Bhushan",
+      "Fellow of the Royal Society",
+      "Adams Prize"
+    ],
+    "faq": [
+      {
+        "q": "When was Homi J. Bhabha born?",
+        "a": "He was born on 30 October 1909 in Bombay, now Mumbai."
+      },
+      {
+        "q": "What is Bhabha scattering?",
+        "a": "It is his work describing electron-positron scattering in theoretical physics."
+      },
+      {
+        "q": "Which institutions did Homi Bhabha found?",
+        "a": "He founded the Tata Institute of Fundamental Research and the Atomic Energy Establishment at Trombay."
+      }
+    ],
+    "related": [
+      "vikram-sarabhai",
+      "cv-raman",
+      "meghnad-saha"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Homi_J._Bhabha"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Homi_Jehangir_Bhabha_1960s.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Bhabha was born on 30 October 1909 in Bombay, now Mumbai. He studied at Cathedral and John Connon School and Elphinstone College before going to Gonville and Caius College, Cambridge. He first read mechanical engineering, but his real interest was theoretical physics. At Cambridge he moved into physics research and came into contact with leading scientists including Paul Dirac and Ralph Fowler.",
+    "career": "Bhabha's Cambridge research on cosmic rays and quantum electrodynamics established his international reputation. Returning to India in 1939, he joined the Indian Institute of Science in Bengaluru. With support from the Tata Trusts, he founded the Tata Institute of Fundamental Research in Mumbai in 1945. He became first chairman of the Atomic Energy Commission in 1948, helped create the Department of Atomic Energy, and established the Trombay atomic energy establishment in 1954, building the institutional base for India's nuclear programme."
+  },
+  {
+    "slug": "vikram-sarabhai",
+    "name": "Vikram Sarabhai",
+    "category": "scientists",
+    "profession": "Physicist and Astronomer",
+    "industry": "Science",
+    "country": "India",
+    "birthDate": "1919-08-12",
+    "deathDate": "1971-12-30",
+    "birthPlace": "Ahmedabad, Gujarat, India",
+    "languages": [
+      "English",
+      "Gujarati",
+      "Hindi"
+    ],
+    "nickname": "Father of the Indian space programme",
+    "bio": "Vikram Ambalal Sarabhai was an Indian physicist and astronomer regarded as the father of the Indian space programme. A cosmic-ray researcher, he argued that space technology should serve development, communications, weather forecasting and education rather than prestige alone. He founded the Physical Research Laboratory in Ahmedabad in 1947 and helped establish the Indian Institute of Management Ahmedabad. Sarabhai led the Indian National Committee for Space Research from its creation in 1962, oversaw India's first rocket launches from Thumba, and became the first chairman of the Indian Space Research Organisation when it was formed in 1969. He also chaired the Atomic Energy Commission after Homi Bhabha's death. His development-first vision still shapes the public purpose of India's space activities today.",
+    "famousWorks": [
+      {
+        "year": 1947,
+        "title": "Physical Research Laboratory"
+      },
+      {
+        "year": 1961,
+        "title": "Indian Institute of Management Ahmedabad"
+      },
+      {
+        "year": 1969,
+        "title": "Indian Space Research Organisation"
+      }
+    ],
+    "awards": [
+      "Padma Bhushan",
+      "Padma Vibhushan",
+      "Shanti Swarup Bhatnagar Prize"
+    ],
+    "faq": [
+      {
+        "q": "When was Vikram Sarabhai born?",
+        "a": "He was born on 12 August 1919 in Ahmedabad, Gujarat."
+      },
+      {
+        "q": "Why is Vikram Sarabhai called the father of the Indian space programme?",
+        "a": "He led India's early space research and was the first chairman of the Indian Space Research Organisation."
+      },
+      {
+        "q": "Which institutions did Vikram Sarabhai help establish?",
+        "a": "He helped establish the Physical Research Laboratory and the Indian Institute of Management Ahmedabad."
+      }
+    ],
+    "related": [
+      "homi-bhabha",
+      "kalpana-chawla",
+      "meghnad-saha"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vikram_Sarabhai"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Dr_Vikram_Sarabhai_ISRO.webp",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Sarabhai was born on 12 August 1919 in Ahmedabad, Gujarat. After Gujarat College, he went to St. John's College, Cambridge, completing the natural sciences tripos in 1940. The Second World War brought him back to India, where he researched cosmic rays at the Indian Institute of Science under C. V. Raman. He returned to Cambridge after the war and received his doctorate in 1947.",
+    "career": "On returning to India, Sarabhai founded the Physical Research Laboratory in 1947, initially focused on cosmic rays and the upper atmosphere. He promoted science education, management training and industrial research alongside his physics. In 1962 he took charge of India's space research committee, and the Thumba Equatorial Rocket Launching Station began launches the following year. When ISRO was created in 1969 he became its first chairman, setting a development-focused course for Indian space activity before his death in 1971."
+  },
+  {
+    "slug": "jagdish-chandra-bose",
+    "name": "Jagadish Chandra Bose",
+    "category": "scientists",
+    "profession": "Physicist and Botanist",
+    "industry": "Science",
+    "country": "India",
+    "birthDate": "1858-11-30",
+    "deathDate": "1937-11-23",
+    "birthPlace": "Munshiganj, Bengal Presidency, British India (present-day Bangladesh)",
+    "languages": [
+      "Bengali",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Jagadish Chandra Bose was a Bengali physicist, botanist and writer whose experiments crossed boundaries that later science often kept apart. He pioneered research on radio and microwave optics, building apparatus to generate and detect very short electromagnetic waves, and used semiconductor junctions to detect radio waves. He then turned to plant physiology, inventing sensitive instruments such as the crescograph to measure tiny plant movements and responses to stimuli. Bose argued that plant and animal tissues showed comparable responses. In 1917 he founded the Bose Institute in Kolkata, an early interdisciplinary research centre, and directed it until his death in 1937. He is also considered a father of Bengali science fiction. His instruments and ideas influenced later generations of researchers.",
+    "famousWorks": [
+      {
+        "year": 1902,
+        "title": "Response in the Living and Non-Living"
+      },
+      {
+        "year": 1906,
+        "title": "Plant Response as a Means of Physiological Investigation"
+      },
+      {
+        "year": 1917,
+        "title": "Bose Institute"
+      }
+    ],
+    "awards": [
+      "Fellow of the Royal Society",
+      "Knight Bachelor"
+    ],
+    "faq": [
+      {
+        "q": "When was Jagadish Chandra Bose born?",
+        "a": "He was born on 30 November 1858 in Munshiganj, in present-day Bangladesh."
+      },
+      {
+        "q": "What fields did Jagadish Chandra Bose work in?",
+        "a": "He worked in physics, botany and science fiction, including pioneering research on radio microwave optics."
+      },
+      {
+        "q": "Which institute did Jagadish Chandra Bose found?",
+        "a": "He founded the Bose Institute in 1917 and directed it until his death."
+      }
+    ],
+    "related": [
+      "satyendra-nath-bose",
+      "meghnad-saha",
+      "salim-ali"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jagadish_Chandra_Bose"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/J.C.Bose.JPG",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Bose was born on 30 November 1858 in Munshiganj, in present-day Bangladesh. His father wanted him to begin in a Bengali-language school before studying in English. He later attended St. Xavier's College in Calcutta, where physics attracted him. Bose went to England to study medicine, but ill health forced him to give it up; instead he studied natural sciences at Christ's College, Cambridge, graduating in 1884.",
+    "career": "Bose returned to India and became a professor of physics at Presidency College, Calcutta, working despite limited funding and equipment. In the 1890s he demonstrated wireless transmission of millimetre waves and developed detectors, lenses and other microwave apparatus. He later investigated electrical and mechanical responses in plants, using the crescograph and automatic recorders to register minute movements. After retiring from Presidency College, he founded the Bose Institute in 1917 and led its interdisciplinary research for the rest of his life."
+  },
+  {
+    "slug": "satyendra-nath-bose",
+    "name": "Satyendra Nath Bose",
+    "category": "scientists",
+    "profession": "Theoretical Physicist",
+    "industry": "Science",
+    "country": "India",
+    "birthDate": "1894-01-01",
+    "deathDate": "1974-02-04",
+    "birthPlace": "Kolkata, West Bengal, India",
+    "languages": [
+      "Bengali",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Satyendra Nath Bose was an Indian theoretical physicist and mathematician whose 1924 paper on Planck's law changed the foundations of quantum physics. Working at the University of Dhaka, he derived the radiation formula using a new way of counting light quanta. After a journal rejected the paper, he sent it to Albert Einstein, who recognised its importance, translated it into German and arranged publication. Einstein extended the method to atoms, creating Bose-Einstein statistics and predicting the Bose-Einstein condensate. Paul Dirac later named the particles obeying this statistics bosons after Bose. He became a Fellow of the Royal Society and received the Padma Vibhushan in 1954. Few single papers have carried an Indian scientist's name so deeply into physics.",
+    "famousWorks": [
+      {
+        "year": 1924,
+        "title": "Planck's Law and the Hypothesis of Light Quanta"
+      }
+    ],
+    "awards": [
+      "Padma Vibhushan",
+      "Fellow of the Royal Society"
+    ],
+    "faq": [
+      {
+        "q": "When was Satyendra Nath Bose born?",
+        "a": "He was born on 1 January 1894 in Kolkata, West Bengal."
+      },
+      {
+        "q": "What is Satyendra Nath Bose best known for?",
+        "a": "He is known for Bose-Einstein statistics and the theory of the Bose-Einstein condensate."
+      },
+      {
+        "q": "What are bosons named after?",
+        "a": "Bosons, the particles described by Bose's statistics, were named after Satyendra Nath Bose by Paul Dirac."
+      }
+    ],
+    "related": [
+      "jagdish-chandra-bose",
+      "cv-raman",
+      "meghnad-saha"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Satyendra_Nath_Bose"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/SatyenBose1925.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Bose was born on 1 January 1894 in Kolkata, West Bengal. He attended Hindu School and then Presidency College, where Jagadish Chandra Bose and Prafulla Chandra Ray were among his teachers. He stood first in his bachelor's and master's examinations in mathematics, with his friend Meghnad Saha second in both. Bose never took a doctorate, yet he quickly stood out as an exceptional scholar.",
+    "career": "Bose lectured at the University of Calcutta, where he and Saha translated Einstein's relativity papers into English, before joining the new University of Dhaka in 1921. There he wrote the 1924 paper that founded Bose-Einstein statistics. He spent time in Europe, meeting Einstein and other leading physicists, then built up physics teaching and research at Dhaka. In 1945 he returned to Kolkata as a professor at the University of Calcutta, later also serving as vice-chancellor of Visva-Bharati University."
+  },
+  {
+    "slug": "meghnad-saha",
+    "name": "Meghnad Saha",
+    "category": "scientists",
+    "profession": "Astrophysicist",
+    "industry": "Science",
+    "country": "India",
+    "birthDate": "1893-10-06",
+    "deathDate": "1956-02-16",
+    "birthPlace": "Shaoratoli, Dhaka, Bengal Presidency, British India (present-day Bangladesh)",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Meghnad Saha was an Indian astrophysicist whose theory of thermal ionisation transformed the interpretation of starlight. His Saha ionisation equation, published in 1920, connected the spectral classes of stars with their actual temperatures and pressures, allowing astronomers to understand stellar atmospheres far more accurately. Saha built major physics research at Allahabad and later founded the Institute of Nuclear Physics in Kolkata, now named after him. He was elected a Fellow of the Royal Society and also entered public life, serving in India's Parliament. His career joined fundamental astrophysics with institution building and a strong belief that science should serve national development. His equation remains a standard tool in astrophysics and a landmark of Indian science.",
+    "famousWorks": [
+      {
+        "year": 1920,
+        "title": "Ionisation in the Solar Chromosphere"
+      },
+      {
+        "year": 1949,
+        "title": "Institute of Nuclear Physics, Kolkata"
+      }
+    ],
+    "awards": [
+      "Fellow of the Royal Society"
+    ],
+    "faq": [
+      {
+        "q": "When was Meghnad Saha born?",
+        "a": "He was born on 6 October 1893 in Shaoratoli, near Dhaka, in present-day Bangladesh."
+      },
+      {
+        "q": "What is the Saha ionisation equation?",
+        "a": "It relates the spectral classes of stars to their actual temperatures through thermal ionisation."
+      },
+      {
+        "q": "Which institute did Meghnad Saha found?",
+        "a": "He founded the Institute of Nuclear Physics in Kolkata in 1949."
+      }
+    ],
+    "related": [
+      "satyendra-nath-bose",
+      "subrahmanyan-chandrasekhar",
+      "homi-bhabha"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Meghnad_Saha"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Dr-Meghnad-Saha.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Saha was born in 1893 in Shaoratoli, near Dhaka, in present-day Bangladesh. He did well at school in Dhaka, won scholarships, and entered Presidency College in Calcutta, where Satyendra Nath Bose was his classmate and Jagadish Chandra Bose and Prafulla Chandra Ray were among the teachers. Saha took degrees in mathematics and applied mathematics, standing second to Bose, and began lecturing at the University of Calcutta.",
+    "career": "At Calcutta, Saha worked on relativity, spectroscopy and the physics of stellar atmospheres, leading to his ionisation theory in 1920. In 1923 he moved to the University of Allahabad, where he built a strong physics department and research school, especially in spectroscopy. He founded the National Academy of Sciences, India, and after returning to Kolkata established the Institute of Nuclear Physics in 1949. Elected to Parliament in independent India, he spoke for scientific planning and education."
+  },
+  {
+    "slug": "pc-mahalanobis",
+    "name": "P. C. Mahalanobis",
+    "category": "scientists",
+    "profession": "Statistician",
+    "industry": "Science",
+    "country": "India",
+    "birthDate": "1893-06-29",
+    "deathDate": "1972-06-28",
+    "birthPlace": "Kolkata, West Bengal, India",
+    "languages": [
+      "Bengali",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Prasanta Chandra Mahalanobis was an Indian scientist and statistician who helped create modern statistics as a tool for understanding society. He is best remembered for the Mahalanobis distance, a measure that compares data points while allowing for correlation between variables. He founded the Indian Statistical Institute in 1931 and pioneered large-scale sample surveys, showing that carefully chosen samples could estimate crops, incomes and social conditions more quickly and cheaply than complete counts. Mahalanobis also made pioneering anthropometric studies in India and served on independent India's first Planning Commission. His birthday, 29 June, is celebrated as National Statistics Day. His work gave independent India practical ways to measure its people, farms, industries and economy.",
+    "famousWorks": [
+      {
+        "year": 1931,
+        "title": "Indian Statistical Institute"
+      },
+      {
+        "year": 1936,
+        "title": "On the Generalised Distance in Statistics"
+      }
+    ],
+    "awards": [
+      "Padma Vibhushan",
+      "Fellow of the Royal Society"
+    ],
+    "faq": [
+      {
+        "q": "When was P. C. Mahalanobis born?",
+        "a": "He was born on 29 June 1893 in Kolkata, West Bengal."
+      },
+      {
+        "q": "What is the Mahalanobis distance?",
+        "a": "It is a statistical measure introduced by P. C. Mahalanobis for measuring distance between points in data."
+      },
+      {
+        "q": "Which institute did P. C. Mahalanobis found?",
+        "a": "He founded the Indian Statistical Institute in 1931."
+      }
+    ],
+    "related": [
+      "srinivasa-ramanujan",
+      "meghnad-saha",
+      "satyendra-nath-bose"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Prasanta_Chandra_Mahalanobis"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Portrait_of_Prasanta_Chandra_Mahalanobis.webp",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Mahalanobis was born on 29 June 1893 in Calcutta, now Kolkata. He was educated at the Brahmo Boys School and Presidency College, where his teachers included Jagadish Chandra Bose and Prafulla Chandra Ray. He graduated with honours in physics in 1912, then went to England and joined King's College, Cambridge, studying physics and mathematics and working at the Cavendish Laboratory before returning to India.",
+    "career": "Mahalanobis taught physics at Presidency College while a statistical laboratory grew around him, applying statistics to anthropology, meteorology and other problems. In 1931 he founded the Indian Statistical Institute and later started its journal Sankhya. His survey work, beginning with crop estimation, led to the National Sample Survey in 1950 and influenced statistical practice internationally. As a planner, he helped shape India's Second Five-Year Plan and its emphasis on industrialisation and data-based policy."
+  },
+  {
+    "slug": "salim-ali",
+    "name": "Salim Ali",
+    "category": "scientists",
+    "profession": "Ornithologist",
+    "industry": "Science",
+    "country": "India",
+    "birthDate": "1896-11-12",
+    "deathDate": "1987-06-20",
+    "birthPlace": "Mumbai, Maharashtra, India",
+    "languages": [
+      "English"
+    ],
+    "nickname": "Birdman of India",
+    "bio": "Salim Moizuddin Abdul Ali was an Indian ornithologist and naturalist, often called the Birdman of India. He was the first Indian to conduct systematic bird surveys across the country, travelling region by region to record species, habitats and seasonal movements. His books, especially The Book of Indian Birds and the Handbook of the Birds of India and Pakistan, brought serious ornithology to generations of readers. Ali became a central figure in the Bombay Natural History Society, helped establish the Bharatpur bird sanctuary, now Keoladeo National Park, and campaigned to protect Silent Valley in Kerala. He received the Padma Vibhushan in 1976. His field notes and books still guide birdwatchers, researchers and conservationists across the Indian subcontinent.",
+    "famousWorks": [
+      {
+        "year": 1941,
+        "title": "The Book of Indian Birds"
+      },
+      {
+        "year": 1968,
+        "title": "Handbook of the Birds of India and Pakistan"
+      },
+      {
+        "year": 1985,
+        "title": "The Fall of a Sparrow"
+      }
+    ],
+    "awards": [
+      "Padma Bhushan",
+      "Padma Vibhushan"
+    ],
+    "faq": [
+      {
+        "q": "When was Salim Ali born?",
+        "a": "He was born on 12 November 1896 in Bombay, now Mumbai."
+      },
+      {
+        "q": "Why is Salim Ali called the Birdman of India?",
+        "a": "He conducted the first systematic bird surveys across India and popularised ornithology through his books."
+      },
+      {
+        "q": "Which famous bird book did Salim Ali write?",
+        "a": "He wrote The Book of Indian Birds, first published in 1941."
+      }
+    ],
+    "related": [
+      "jagdish-chandra-bose",
+      "ms-swaminathan",
+      "kalpana-chawla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Salim_Ali"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Salim_ali_mns.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Ali was born on 12 November 1896 in Bombay, now Mumbai, and was raised by his uncle after losing his parents young. A yellow-throated sparrow he shot with an air gun was identified for him at the Bombay Natural History Society. Ill health interrupted his schooling, and he spent years in Burma helping with family mining and timber work before completing zoology studies at St. Xavier's College.",
+    "career": "Ali worked as a guide-lecturer at Bombay's Prince of Wales Museum, then trained in ornithology in Berlin under Erwin Stresemann in 1929. When suitable posts proved scarce, he proposed systematic surveys of India's princely states for the Bombay Natural History Society, work that produced much of the data behind his books. As curator, secretary and later president of the society, he strengthened its research and used his influence to protect wetlands and forests, including Bharatpur and Silent Valley."
+  },
+  {
+    "slug": "kalpana-chawla",
+    "name": "Kalpana Chawla",
+    "category": "scientists",
+    "profession": "Astronaut and Aerospace Engineer",
+    "industry": "Spaceflight",
+    "country": "India",
+    "birthDate": "1962-03-17",
+    "deathDate": "2003-02-01",
+    "birthPlace": "Karnal, Haryana, India",
+    "languages": [
+      "English",
+      "Punjabi"
+    ],
+    "nickname": "",
+    "bio": "Kalpana Chawla was an Indian-born American astronaut, aerospace engineer and pilot, and the first woman of Indian heritage to fly into space. After engineering studies in India and the United States, she researched airflow around aircraft at NASA's Ames Research Center and in private industry. Selected as an astronaut in 1994, she flew as a mission specialist on STS-87 in 1997, operating the shuttle's robotic arm and conducting experiments. Her second flight, STS-107 in 2003, was a dedicated research mission studying microgravity. Chawla died with her six crewmates on 1 February 2003 when the Space Shuttle Columbia broke apart during re-entry. Schools, streets and a spacecraft have since been named in her memory in India and America.",
+    "famousWorks": [
+      {
+        "year": 1997,
+        "title": "STS-87 Spaceflight"
+      },
+      {
+        "year": 2003,
+        "title": "STS-107 Spaceflight"
+      }
+    ],
+    "awards": [
+      "Congressional Space Medal of Honor",
+      "NASA Distinguished Service Medal",
+      "NASA Space Flight Medal"
+    ],
+    "faq": [
+      {
+        "q": "When was Kalpana Chawla born?",
+        "a": "She was born on 17 March 1962 in Karnal, Haryana, India."
+      },
+      {
+        "q": "Why is Kalpana Chawla famous?",
+        "a": "She was the first woman of Indian heritage to fly into space, flying on STS-87 and STS-107."
+      },
+      {
+        "q": "How did Kalpana Chawla die?",
+        "a": "She died on 1 February 2003 when the Space Shuttle Columbia disintegrated during re-entry."
+      }
+    ],
+    "related": [
+      "vikram-sarabhai",
+      "homi-bhabha",
+      "cnr-rao"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kalpana_Chawla"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Kalpana_Chawla%2C_NASA_photo_portrait_in_orange_suit.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Chawla was born on 17 March 1962 in Karnal, Haryana. She studied at Tagore Baal Niketan Senior Secondary School in Karnal, then moved to Chandigarh to study aeronautical engineering at Punjab Engineering College, graduating in 1982. She emigrated to the United States, earning a master's degree in aerospace engineering from the University of Texas at Arlington and a doctorate from the University of Colorado Boulder in 1988.",
+    "career": "Chawla began her career at NASA's Ames Research Center in 1988, working on computational fluid dynamics and powered-lift aerodynamics. She later became a vice-president and research scientist at Overset Methods, Inc., while also earning pilot licences. After becoming a United States citizen, she applied to the astronaut corps and was selected in December 1994. She flew on STS-87 in 1997 and returned to space on STS-107, serving as mission specialist on Columbia's final flight in 2003."
+  },
+  {
+    "slug": "ms-swaminathan",
+    "name": "M. S. Swaminathan",
+    "category": "scientists",
+    "profession": "Geneticist and Plant Breeder",
+    "industry": "Science",
+    "country": "India",
+    "birthDate": "1925-08-07",
+    "deathDate": "2023-09-28",
+    "birthPlace": "Kumbakonam, Tamil Nadu, India",
+    "languages": [
+      "Tamil",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Mankombu Sambasivan Swaminathan was an Indian geneticist, plant breeder and humanitarian who became a global leader of the Green Revolution. He is called the main architect of the Green Revolution in India for introducing and developing high-yielding varieties of wheat and rice suited to Indian conditions. Working with Norman Borlaug, Indian farmers and fellow scientists, he helped raise food production and avert famine-like conditions in India and Pakistan during the 1960s. Swaminathan later led major agricultural research institutions, received the first World Food Prize in 1987, and founded the M. S. Swaminathan Research Foundation in Chennai in 1988 to link science with farmers' livelihoods. His later work stressed farmers' incomes, nutrition and farming that protects soil and water.",
+    "famousWorks": [
+      {
+        "year": 1966,
+        "title": "Introduction of High-Yielding Wheat Varieties in India"
+      },
+      {
+        "year": 1988,
+        "title": "M. S. Swaminathan Research Foundation"
+      }
+    ],
+    "awards": [
+      "World Food Prize",
+      "Padma Vibhushan",
+      "Bharat Ratna"
+    ],
+    "faq": [
+      {
+        "q": "When was M. S. Swaminathan born?",
+        "a": "He was born on 7 August 1925 in Kumbakonam, Tamil Nadu."
+      },
+      {
+        "q": "What is M. S. Swaminathan known for?",
+        "a": "He is known as the main architect of India's Green Revolution through high-yielding wheat and rice varieties."
+      },
+      {
+        "q": "Which prize did M. S. Swaminathan receive in 1987?",
+        "a": "He received the first World Food Prize in 1987."
+      }
+    ],
+    "related": [
+      "salim-ali",
+      "cnr-rao",
+      "kalpana-chawla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/M._S._Swaminathan"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Monkombu_Sambasivan_Swaminathan_-_Kolkata_2013-01-07_2674.JPG",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Swaminathan was born on 7 August 1925 in Kumbakonam, Tamil Nadu. After schooling in Kumbakonam he studied zoology at Maharaja's College in Thiruvananthapuram. The Bengal famine of 1943 helped turn him toward agriculture, and he took a further degree in agricultural science at Coimbatore before postgraduate study in genetics and plant breeding at the Indian Agricultural Research Institute in New Delhi.",
+    "career": "Swaminathan completed a PhD in genetics at the University of Cambridge in 1952, then returned to India and joined the Indian Agricultural Research Institute, rising to head its genetics division and later direct the institute. He adapted high-yielding wheat varieties for Indian farms and promoted the scientific and policy changes behind the Green Revolution. He went on to lead the Indian Council of Agricultural Research and the International Rice Research Institute, then founded his Chennai research foundation in 1988."
+  },
+  {
+    "slug": "cnr-rao",
+    "name": "C. N. R. Rao",
+    "category": "scientists",
+    "profession": "Chemist",
+    "industry": "Science",
+    "country": "India",
+    "birthDate": "1934-06-30",
+    "birthPlace": "Bengaluru, Karnataka, India",
+    "languages": [
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Chintamani Nagesa Ramachandra Rao is an Indian chemist known mainly for work in solid-state and structural chemistry, the study of how atoms are arranged inside solids and how that arrangement controls their properties. His research has ranged across metal oxides, phase transitions, superconductivity and nanomaterials. Rao completed his BSc from Mysore University at seventeen, his MSc from Banaras Hindu University at nineteen, and a PhD from Purdue University at twenty-four. He directed the Indian Institute of Science from 1984 to 1994 and founded the Jawaharlal Nehru Centre for Advanced Scientific Research in Bengaluru in 1989. His honours include the Bharat Ratna and the Royal Medal. His long career also made him a mentor to generations of Indian materials chemists.",
+    "famousWorks": [
+      {
+        "year": 1978,
+        "title": "Phase Transitions in Solids"
+      },
+      {
+        "year": 1989,
+        "title": "Jawaharlal Nehru Centre for Advanced Scientific Research"
+      }
+    ],
+    "awards": [
+      "Bharat Ratna",
+      "Padma Vibhushan",
+      "Royal Medal",
+      "Fellow of the Royal Society"
+    ],
+    "faq": [
+      {
+        "q": "When was C. N. R. Rao born?",
+        "a": "He was born on 30 June 1934 in Bengaluru, Karnataka."
+      },
+      {
+        "q": "What field is C. N. R. Rao known for?",
+        "a": "He is known for solid-state and structural chemistry."
+      },
+      {
+        "q": "Which centre did C. N. R. Rao found in 1989?",
+        "a": "He founded the Jawaharlal Nehru Centre for Advanced Scientific Research in Bengaluru."
+      }
+    ],
+    "related": [
+      "ms-swaminathan",
+      "cv-raman",
+      "kalpana-chawla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/C._N._R._Rao"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Chintamani_Nagesa_Ramachandra_Rao_03650.JPG",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Rao was born on 30 June 1934 in Bengaluru, Karnataka, in a family that valued learning. He studied at Central College, Bengaluru, and earned his BSc from Mysore University in 1951 while still seventeen. He completed an MSc in chemistry at Banaras Hindu University two years later, then went to Purdue University in the United States, finishing his PhD in 1958.",
+    "career": "Rao joined the Indian Institute of Science as a lecturer in 1959, moved to the new Indian Institute of Technology Kanpur in 1963, and returned to Bengaluru in the 1970s to build the Solid State and Structural Chemistry Unit. As director of the Indian Institute of Science from 1984 to 1994, he expanded its research and faculty. In 1989 he founded the Jawaharlal Nehru Centre for Advanced Scientific Research, where he continued work on oxides, nanomaterials and energy-related chemistry."
   }
 ]

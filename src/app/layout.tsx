@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Oswald } from "next/font/google";
 import "./globals.css";
-import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import SplashScreen from "@/components/SplashScreen";
 import { SITE_URL } from "@/lib/site";
@@ -121,7 +120,6 @@ export default function RootLayout({
       </head>
       <body className={`${inter.variable} ${oswald.variable} font-sans min-h-screen flex flex-col antialiased`}>
         <SplashScreen />
-        <Header />
         <main className="pb-content flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
           {children}
         </main>

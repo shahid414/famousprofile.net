@@ -1257,5 +1257,388 @@
     ],
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Deborah_Rodriguez.jpg/500px-Deborah_Rodriguez.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "pv-sindhu",
+    "name": "P. V. Sindhu",
+    "category": "athletes",
+    "profession": "Badminton Player",
+    "industry": "Badminton",
+    "country": "India",
+    "birthDate": "1995-07-05",
+    "birthPlace": "Hyderabad, Andhra Pradesh (now Telangana), India",
+    "languages": [
+      "Telugu",
+      "Hindi",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Pusarla Venkata Sindhu is an Indian badminton player from Hyderabad and one of India's most successful Olympians. She won silver at the Rio 2016 Olympics, losing the final to Carolina Marín, and bronze at the Tokyo Games held in 2021, becoming the second Indian to win individual medals at consecutive Olympics. In 2019 she beat Nozomi Okuhara in Basel to become the first Indian to win a badminton World Championship title. Sindhu reached a career-high world ranking of No. 2 in April 2017 and won Commonwealth Games singles gold in 2022. India has honoured her with the Padma Shri, the Major Dhyan Chand Khel Ratna and the Padma Bhushan, among other national honours.",
+    "famousWorks": [
+      {
+        "year": 2016,
+        "title": "Olympic silver medal in Rio"
+      },
+      {
+        "year": 2019,
+        "title": "Badminton World Championship title"
+      },
+      {
+        "year": 2021,
+        "title": "Tokyo Olympic bronze medal"
+      }
+    ],
+    "awards": [
+      "Arjuna Award (2013)",
+      "Padma Shri (2015)",
+      "Major Dhyan Chand Khel Ratna (2016)",
+      "Padma Bhushan (2020)"
+    ],
+    "faq": [
+      {
+        "q": "How many Olympic medals has P. V. Sindhu won?",
+        "a": "She has won two Olympic medals: silver in 2016 and bronze at the Tokyo Olympics."
+      },
+      {
+        "q": "When did P. V. Sindhu become world champion?",
+        "a": "She won the badminton World Championship in 2019."
+      },
+      {
+        "q": "What is P. V. Sindhu's full name?",
+        "a": "Her full name is Pusarla Venkata Sindhu."
+      }
+    ],
+    "related": [
+      "mary-kom",
+      "neeraj-chopra"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/P._V._Sindhu"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/NAC_Jewellers_Honors_Olympic_Silver_Medalist_PV_Sindhu.jpg/330px-NAC_Jewellers_Honors_Olympic_Silver_Medalist_PV_Sindhu.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Born in Hyderabad on 5 July 1995, Sindhu is the younger daughter of P. V. Ramana and P. Vijaya, both national-level volleyball players. Inspired by Pullela Gopichand's 2001 All England title, she chose badminton instead and began training at eight under Mehboob Ali in Secunderabad. She later joined Gopichand's academy in Hyderabad, where long daily journeys to training became part of her childhood routine.",
+    "career": "Sindhu announced herself internationally as a teenager, winning World Championship bronze medals in 2013 and 2014 before her Rio silver made her a national star. She lost the 2017 world final, then won the title two years later with a dominant display in Basel. Her Tokyo bronze confirmed her reputation as a player who peaks at major championships. She added Commonwealth Games singles gold in Birmingham in 2022, while injuries and coaching changes later interrupted her consistency on the world tour."
+  },
+  {
+    "slug": "neeraj-chopra",
+    "name": "Neeraj Chopra",
+    "category": "athletes",
+    "profession": "Javelin Thrower",
+    "industry": "Athletics",
+    "country": "India",
+    "birthDate": "1997-12-24",
+    "birthPlace": "Khandra, Haryana, India",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nickname": "Sarpanch",
+    "bio": "Neeraj Chopra is an Indian javelin thrower from Khandra village in Haryana and the most successful track and field athlete in India's history. He won gold at the Tokyo Olympics in 2021, becoming the first Indian to win Olympic gold in athletics and the first Asian to win the Olympic javelin title. In 2023 he became the first Indian to win a World Athletics Championships gold medal, and he followed it with silver at the Paris Olympics in 2024. Chopra has also won Commonwealth Games, Asian Games and Asian Championships titles, plus the Diamond League trophy. His honours include the Major Dhyan Chand Khel Ratna and the Padma Shri, and he also serves as an officer in the Indian Army.",
+    "famousWorks": [
+      {
+        "year": 2021,
+        "title": "Olympic gold medal in Tokyo"
+      },
+      {
+        "year": 2023,
+        "title": "World Championship gold medal"
+      },
+      {
+        "year": 2024,
+        "title": "Olympic silver medal in Paris"
+      }
+    ],
+    "awards": [
+      "Arjuna Award (2018)",
+      "Major Dhyan Chand Khel Ratna (2021)",
+      "Padma Shri (2022)"
+    ],
+    "faq": [
+      {
+        "q": "When did Neeraj Chopra win Olympic gold?",
+        "a": "He won javelin gold at the Tokyo Olympics in 2021."
+      },
+      {
+        "q": "What medal did Neeraj Chopra win in Paris 2024?",
+        "a": "He won a silver medal at the 2024 Paris Olympics."
+      },
+      {
+        "q": "Where is Neeraj Chopra from?",
+        "a": "He is from Khandra village in Haryana, India."
+      }
+    ],
+    "related": [
+      "pv-sindhu",
+      "mary-kom"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neeraj_Chopra"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Neeraj_Chopra_Olympic_gold_medalist.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Born on 24 December 1997 to farmer Satish Kumar and Saroj Devi, Chopra grew up in a large joint family in Khandra, near Panipat. Concerned that he was overweight as a teenager, his family encouraged him to exercise at a gym in Panipat. Watching athletes at the nearby Shivaji Stadium, he tried the javelin, was noticed by thrower Jaiveer Choudhary, and later trained in Panchkula under Naseem Ahmad.",
+    "career": "Chopra won the World Under-20 title in 2016 and joined the Indian Army the same year, gaining support through its Mission Olympics programme. Asian, Commonwealth and Asian Games golds followed before his Tokyo triumph. He took World Championship silver in 2022 and became the first Indian to win the Diamond League, then completed his set of major titles with world gold in Budapest in 2023 and Olympic silver in Paris a year later."
+  },
+  {
+    "slug": "viswanathan-anand",
+    "name": "Viswanathan Anand",
+    "category": "athletes",
+    "profession": "Chess Grandmaster",
+    "industry": "Chess",
+    "country": "India",
+    "birthDate": "1969-12-11",
+    "birthPlace": "Mayiladuthurai, Tamil Nadu, India",
+    "languages": [
+      "Tamil",
+      "English"
+    ],
+    "nickname": "Vishy",
+    "bio": "Viswanathan Anand is an Indian chess grandmaster from Tamil Nadu and a former World Chess Champion, widely credited with transforming chess in India. He became the country's first grandmaster in 1988 and won the FIDE World Championship in 2000. Anand then won the undisputed world title in 2007 and defended it in 2008, 2010 and 2012, before losing to Magnus Carlsen in 2013. He was the fourth player in history to pass the 2800 Elo rating mark, held the world No. 1 ranking for 21 months in total, and also won World Rapid and World Blitz titles. India awarded him the Padma Vibhushan in 2007. He remains one of India's most decorated sportspersons.",
+    "famousWorks": [
+      {
+        "year": 1988,
+        "title": "First chess grandmaster from India"
+      },
+      {
+        "year": 2000,
+        "title": "FIDE World Chess Champion"
+      },
+      {
+        "year": 2007,
+        "title": "Undisputed World Chess Champion"
+      }
+    ],
+    "awards": [
+      "Padma Shri (1988)",
+      "Major Dhyan Chand Khel Ratna (1991-92)",
+      "Padma Bhushan (2000)",
+      "Padma Vibhushan (2007)"
+    ],
+    "faq": [
+      {
+        "q": "Who was India's first chess grandmaster?",
+        "a": "Viswanathan Anand became India's first grandmaster in 1988."
+      },
+      {
+        "q": "How many undisputed world titles did Anand win?",
+        "a": "He won four undisputed World Chess Championship titles."
+      },
+      {
+        "q": "What is Viswanathan Anand's nickname?",
+        "a": "He is widely known as Vishy."
+      }
+    ],
+    "related": [
+      "neeraj-chopra",
+      "pv-sindhu"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Viswanathan_Anand"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Viswanathan_Anand_%282016%29_%28cropped%29.jpeg/330px-Viswanathan_Anand_%282016%29_%28cropped%29.jpeg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Born in Mayiladuthurai on 11 December 1969, Anand grew up largely in Madras. His mother, Susheela, taught him chess when he was six, and he developed his game at the Tal Chess Club. He won the Indian national sub-junior championship at 14 with a perfect score, became an international master at 15, and in 1987 became the first Indian to win the World Junior Championship.",
+    "career": "Anand challenged Garry Kasparov for the world title in 1995 and, after years near the top, won the FIDE knockout championship in 2000. His victory in the 2007 Mexico City tournament made him undisputed champion, and successful defences against Vladimir Kramnik, Veselin Topalov and Boris Gelfand followed. Known for his speed of calculation, he later won the World Rapid Championship again in 2017, aged 47, and has served as a FIDE deputy president."
+  },
+  {
+    "slug": "milkha-singh",
+    "name": "Milkha Singh",
+    "category": "athletes",
+    "profession": "Sprinter",
+    "industry": "Athletics",
+    "country": "India",
+    "birthDate": "1929-11-20",
+    "deathDate": "2021-06-18",
+    "birthPlace": "Govindpura, Punjab, British India (now Punjab, Pakistan)",
+    "languages": [
+      "Punjabi",
+      "Hindi",
+      "English"
+    ],
+    "nickname": "The Flying Sikh",
+    "bio": "Milkha Singh was an Indian sprinter known as the Flying Sikh, and one of independent India's first sporting heroes. Introduced to athletics while serving in the Indian Army, he won 200 metres and 400 metres gold at the 1958 Asian Games and the 440 yards title at that year's Commonwealth Games in Cardiff, becoming the first Indian athlete to win Commonwealth athletics gold. He added two more Asian Games golds in 1962. Singh represented India at three Olympic Games and finished fourth in the 400 metres final at Rome in 1960, missing bronze by a narrow margin. He received the Padma Shri in 1959 and died in Chandigarh in 2021.",
+    "famousWorks": [
+      {
+        "year": 1958,
+        "title": "Commonwealth Games 440 yards gold in Cardiff"
+      },
+      {
+        "year": 1958,
+        "title": "Asian Games 200 m and 400 m gold in Tokyo"
+      },
+      {
+        "year": 1960,
+        "title": "Fourth place in the Olympic 400 metres final in Rome"
+      },
+      {
+        "year": 1962,
+        "title": "Asian Games 400 m and 4 x 400 m relay gold in Jakarta"
+      }
+    ],
+    "awards": [
+      "Padma Shri (1959)"
+    ],
+    "faq": [
+      {
+        "q": "Why is Milkha Singh called the Flying Sikh?",
+        "a": "He acquired the nickname after a successful 1960 race in Pakistan, following a post-race comment by General Ayub Khan."
+      },
+      {
+        "q": "What was Milkha Singh's best Olympic result?",
+        "a": "He finished fourth in the 400 metres final at the 1960 Rome Olympics in 45.73 seconds."
+      },
+      {
+        "q": "When did Milkha Singh die?",
+        "a": "He died in Chandigarh on 18 June 2021, aged 91."
+      }
+    ],
+    "related": [
+      "neeraj-chopra",
+      "pt-usha",
+      "viswanathan-anand"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Milkha_Singh"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Milkha_Singh.jpg/330px-Milkha_Singh.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Born in Govindpura in Punjab, in present-day Pakistan, Singh was orphaned during the violence of Partition in 1947, when his parents, a brother and two sisters were killed. He escaped to Delhi and lived for a time with his married sister's family. Persuaded by a brother to try for the Indian Army, he was accepted on his fourth attempt in 1951 and posted to Secunderabad.",
+    "career": "Army athletics gave Singh his start: after finishing sixth in a recruits' cross-country run, he was selected for special training. He reached the 1956 Melbourne Olympics, where meeting champion Charles Jenkins shaped his training. Golds at the 1958 Asian and Commonwealth Games followed, then his famous fourth place in Rome in 1960 and further Asian titles in Jakarta in 1962. He raced at a third Olympics in Tokyo in 1964 before retiring from the army that year."
+  },
+  {
+    "slug": "pt-usha",
+    "name": "P. T. Usha",
+    "category": "athletes",
+    "profession": "Sprinter and Hurdler",
+    "industry": "Athletics",
+    "country": "India",
+    "birthDate": "1964-06-27",
+    "birthPlace": "Koothali, Perambra, Kerala, India",
+    "languages": [
+      "Malayalam",
+      "English"
+    ],
+    "nickname": "Payyoli Express / Golden Girl",
+    "bio": "P. T. Usha is a retired Indian sprinter and hurdler from Kerala, nicknamed the Payyoli Express and the Golden Girl. She won four gold and seven silver medals at the Asian Games and five gold medals at the 1985 Asian Championships in Jakarta. At the 1984 Los Angeles Olympics she finished fourth in the 400 metres hurdles, one hundredth of a second behind the bronze medallist, in one of Indian sport's most famous near-misses. Usha retired from competition in 2000 and later founded an athletics school to train young runners. In 2022 she entered the Rajya Sabha and became the first woman president of the Indian Olympic Association. She also received the Padma Shri.",
+    "famousWorks": [
+      {
+        "year": 1984,
+        "title": "Fourth place in the Olympic 400 metres hurdles final"
+      },
+      {
+        "year": 1985,
+        "title": "Five gold medals at the Asian Championships in Jakarta"
+      },
+      {
+        "year": 1986,
+        "title": "Four gold medals at the Asian Games in Seoul"
+      },
+      {
+        "year": 2022,
+        "title": "First woman president of the Indian Olympic Association"
+      }
+    ],
+    "awards": [
+      "Arjuna Award (1984)",
+      "Padma Shri (1985)"
+    ],
+    "faq": [
+      {
+        "q": "How many Asian Games medals did P. T. Usha win?",
+        "a": "She won four gold and seven silver medals at the Asian Games."
+      },
+      {
+        "q": "What happened to P. T. Usha at the 1984 Olympics?",
+        "a": "She finished fourth in the 400 metres hurdles final in 55.42 seconds, one hundredth of a second behind the bronze medallist."
+      },
+      {
+        "q": "Why is P. T. Usha called the Payyoli Express?",
+        "a": "The nickname comes from Payyoli, the Kerala town where she grew up."
+      }
+    ],
+    "related": [
+      "milkha-singh",
+      "mary-kom",
+      "pv-sindhu"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/P.T._Usha"
+    ],
+    "image": "",
+    "imageCredit": "",
+    "earlyLife": "Pilavullakandi Thekkeparambil Usha was born on 27 June 1964 in Koothali, near Perambra in Kerala, and grew up in Payyoli, the town behind her nickname. In 1977 she was among the girls training at the Kerala government's sports division in Kannur, where coach O. M. Nambiar noticed her lean build and fast walking style and began coaching her.",
+    "career": "Usha rose quickly through national competition and won Asian Games silver medals in Delhi in 1982 before her fourth place at the Los Angeles Olympics two years later. Her peak came in the mid-1980s, with five golds at the 1985 Asian Championships and four golds at the 1986 Seoul Asian Games. She continued competing until 2000, then turned to coaching and sports administration, joining the Rajya Sabha and leading the Indian Olympic Association from 2022."
+  },
+  {
+    "slug": "saina-nehwal",
+    "name": "Saina Nehwal",
+    "category": "athletes",
+    "profession": "Badminton Player",
+    "industry": "Badminton",
+    "country": "India",
+    "birthDate": "1990-03-17",
+    "birthPlace": "Hisar, Haryana, India",
+    "languages": [
+      "Haryanvi",
+      "Hindi",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Saina Nehwal is an Indian former badminton player from Hisar, Haryana, who helped make badminton a major sport in India. She won 24 international titles, including ten Superseries titles, and reached the world No. 1 ranking in April 2015. At the London Olympics in 2012 she became the first Indian badminton player to win an Olympic medal, taking bronze in the women's singles. Nehwal represented India at three Olympic Games and won Commonwealth Games singles gold in 2010 and 2018. Her honours include the Major Dhyan Chand Khel Ratna, the Padma Shri and the Padma Bhushan. She confirmed her retirement in January 2026. She remains a role model for young Indian badminton players.",
+    "famousWorks": [
+      {
+        "year": 2008,
+        "title": "BWF World Junior Championships title"
+      },
+      {
+        "year": 2010,
+        "title": "Commonwealth Games women's singles gold"
+      },
+      {
+        "year": 2012,
+        "title": "Olympic women's singles bronze in London"
+      },
+      {
+        "year": 2015,
+        "title": "Reached world number one ranking"
+      },
+      {
+        "year": 2018,
+        "title": "Commonwealth Games women's singles gold"
+      }
+    ],
+    "awards": [
+      "Arjuna Award",
+      "Major Dhyan Chand Khel Ratna",
+      "Padma Shri",
+      "Padma Bhushan (2016)"
+    ],
+    "faq": [
+      {
+        "q": "Which Olympic medal did Saina Nehwal win?",
+        "a": "She won women's singles bronze at the London 2012 Olympics, becoming the first Indian badminton player to win an Olympic medal."
+      },
+      {
+        "q": "When did Saina Nehwal become world number one?",
+        "a": "She reached the world number one ranking in April 2015."
+      },
+      {
+        "q": "How many international titles did Saina Nehwal win?",
+        "a": "She won 24 international titles, including ten Superseries titles."
+      }
+    ],
+    "related": [
+      "pv-sindhu",
+      "pt-usha",
+      "mary-kom"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saina_Nehwal"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Ms._Saina_Nehwal%2C_Badminton_player_shares_her_inspirational_journey_with_the_audience_under_the_series_-_Her_Story_-_My_Story_at_Rashtrapati_Bhavan%2C_in_New_Delhi_on_July_11%2C_2024_%282%29.jpg/330px-thumbnail.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Born on 17 March 1990 to Harvir Singh Nehwal and Usha Rani Nehwal, Saina grew up in a badminton family: her mother had played at state level in Haryana. When her father's work took the family to Hyderabad in 1998, she took up badminton at eight, training first at the Lal Bahadur Shastri Stadium and later at Pullela Gopichand's academy.",
+    "career": "Nehwal won the Philippines Open at 16 and the World Junior title in 2008, then broke into the world's elite with a run of Superseries victories. Commonwealth gold in Delhi in 2010 and Olympic bronze in London in 2012 made her a national star. She reached world No. 1 in 2015, added a second Commonwealth title in 2018, and battled injuries in her later seasons before confirming her retirement in 2026."
   }
 ]

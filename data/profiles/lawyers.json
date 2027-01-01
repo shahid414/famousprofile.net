@@ -220,5 +220,66 @@
     ],
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Grossespiell.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "br-ambedkar",
+    "name": "B. R. Ambedkar",
+    "category": "lawyers",
+    "profession": "Jurist and Social Reformer",
+    "industry": "Law and Social Reform",
+    "country": "India",
+    "birthDate": "1891-04-14",
+    "deathDate": "1956-12-06",
+    "birthPlace": "Mhow, Central India Agency, British India",
+    "languages": [
+      "Marathi",
+      "English",
+      "Hindi"
+    ],
+    "nickname": "Babasaheb",
+    "bio": "Bhimrao Ramji Ambedkar was an Indian jurist, economist, social reformer and politician who chaired the committee that drafted the Constitution of India. Born in Mhow in 1891 into a Mahar Dalit family treated as untouchable, he overcame severe discrimination to study in Bombay, at Columbia University in New York and at the London School of Economics, and was called to the bar at Gray's Inn. Ambedkar campaigned against caste discrimination and untouchability, demanded political safeguards for depressed classes, and signed the Poona Pact in 1932. He served as India's first law and justice minister and helped frame constitutional protections for equality and fundamental rights. In 1956 he converted to Buddhism, inspiring the Dalit Buddhist movement. His writings, including Annihilation of Caste, remain central to debates on social justice.",
+    "famousWorks": [
+      {
+        "year": 1923,
+        "title": "The Problem of the Rupee"
+      },
+      {
+        "year": 1936,
+        "title": "Annihilation of Caste"
+      },
+      {
+        "year": 1950,
+        "title": "Constitution of India (chair of the drafting committee)"
+      }
+    ],
+    "awards": [
+      "Bharat Ratna (1990, posthumous)"
+    ],
+    "faq": [
+      {
+        "q": "What is B. R. Ambedkar best known for?",
+        "a": "He chaired the committee that drafted the Constitution of India."
+      },
+      {
+        "q": "When was Ambedkar born?",
+        "a": "He was born on 14 April 1891 in Mhow, in present-day Madhya Pradesh."
+      },
+      {
+        "q": "Why did Ambedkar convert to Buddhism?",
+        "a": "He renounced Hinduism in protest against caste discrimination and converted to Buddhism in 1956."
+      }
+    ],
+    "related": [
+      "mahatma-gandhi",
+      "jyotirao-phule",
+      "rajendra-prasad"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/B._R._Ambedkar"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Dr._Bhimrao_Ambedkar_%28lighting%29.jpg/960px-Dr._Bhimrao_Ambedkar_%28lighting%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Ambedkar was born on 14 April 1891 at Mhow, a military cantonment in present-day Madhya Pradesh, the fourteenth child of Ramji Maloji Sakpal, a subedar in the British Indian Army, and Bhimabai Sakpal. At school he faced segregation and humiliation because of his caste. Despite this, he passed matriculation in Bombay in 1907, graduated from Elphinstone College in 1912, and won a Baroda scholarship to Columbia University.",
+    "career": "Ambedkar earned advanced degrees in economics, was called to the bar, and returned to India to lead campaigns for access to water, temples and education. He represented depressed classes at the Round Table Conferences, founded political organisations, and wrote extensively on caste, law and economics. As law minister and drafting committee chairman, he shaped India's Constitution. He resigned from the cabinet in 1951, later converted to Buddhism in October 1956, and died in New Delhi that December."
   }
 ]

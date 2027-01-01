@@ -591,7 +591,7 @@
       "Urdu"
     ],
     "nickname": "Nightingale of India",
-    "bio": "Lata Mangeshkar was an iconic Indian playback singer whose career spanned over seven decades across more than thirty-six regional and foreign languages. Regarded as one of the most revered and influential vocalists in the history of Indian music, she recorded thousands of songs for classic Hindi cinema. In 2001, she received India's highest civilian honor, the Bharat Ratna, in recognition of her peerless cultural legacy.",
+    "bio": "Lata Mangeshkar was an Indian playback singer whose clear, expressive voice defined Hindi film music for generations. Born in Indore in 1929, she began working in films as a teenager after her father, classical singer and theatre artist Deenanath Mangeshkar, died. Her breakthrough came with 'Aayega Aanewala' in Mahal (1949), and she went on to record thousands of songs in Hindi, Marathi, Bengali and many other languages. Known as the Nightingale of India, she sang for leading composers and actresses across more than seven decades, from 'Pyar Kiya To Darna Kya' to 'Tujhe Dekha To'. India awarded her the Bharat Ratna, its highest civilian honour, in 2001. Her diction and emotional restraint influenced later playback singers.",
     "famousWorks": [
       {
         "year": 1949,
@@ -644,7 +644,9 @@
       "https://www.britannica.com/biography/Lata-Mangeshkar"
     ],
     "image": "/avatars/lata-mangeshkar.jpg",
-    "imageCredit": "Wikimedia Commons / Lata Mangeshkar"
+    "imageCredit": "Wikimedia Commons / Lata Mangeshkar",
+    "earlyLife": "Lata Mangeshkar was born on 28 September 1929 in Indore, the eldest child of Deenanath Mangeshkar, a classical singer and Marathi theatre artist, and his wife Shevanti. She received early musical training from her father and grew up among siblings who also entered music, including Asha Bhosle. When Deenanath died in 1942, Lata began singing and acting in Marathi and Hindi films to help support the family.",
+    "career": "After early film work in Kolhapur and Mumbai, Lata Mangeshkar found wide recognition with 'Aayega Aanewala' from Mahal in 1949. She became the preferred voice of many leading actresses and worked with composers including Naushad, Shankar-Jaikishan, Madan Mohan and R. D. Burman. Her patriotic song 'Aye Mere Watan Ke Logo' in 1963 became closely associated with national remembrance. She received the Dadasaheb Phalke Award, the Padma Vibhushan and, in 2001, the Bharat Ratna."
   },
   {
     "slug": "bob-marley",
@@ -1657,7 +1659,7 @@
       "Punjabi"
     ],
     "nickname": "Rafi Sahab",
-    "bio": "Mohammad Rafi was one of the greatest and most versatile Indian playback singers of all time, acclaimed for his unmatched vocal range and emotional depth. Capable of singing classical ragas, soul-stirring ghazals, energetic rock-and-roll, and romantic ballads, he was the musical voice for generations of Bollywood icons including Dilip Kumar and Dev Anand. His legacy remains immortal across South Asia.",
+    "bio": "Mohammad Rafi was an Indian playback singer widely regarded as one of the greatest voices in Hindi cinema. Born in Kotla Sultan Singh in Punjab in 1924, he trained in Hindustani classical music in Lahore and moved to Bombay in 1944. His remarkable range and ability to match an actor's screen personality made him the singing voice of stars such as Dilip Kumar, Dev Anand and Shammi Kapoor. He moved easily between romantic songs, ghazals, qawwalis, devotional numbers and lively dance tracks, recording thousands of songs in Hindi and regional languages. He received the Padma Shri in 1967 and a National Film Award in 1977. His duets with Lata Mangeshkar and Asha Bhosle remain especially loved.",
     "famousWorks": [
       {
         "year": 1957,
@@ -1711,7 +1713,9 @@
       "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Mohammed_Rafi"
     ],
     "image": "/avatars/mohammad-rafi.jpg",
-    "imageCredit": "Wikimedia Commons / Mohammed Rafi"
+    "imageCredit": "Wikimedia Commons / Mohammed Rafi",
+    "earlyLife": "Mohammad Rafi was born on 24 December 1924 in Kotla Sultan Singh to Haji Ali Mohammad and Allah Rakhi. As a boy he imitated the chants of a fakir, and after the family moved to Lahore in 1935 he studied classical music with teachers including Ustad Abdul Wahid Khan and Firoze Nizami. He sang for All India Radio Lahore and made his playback debut in the Punjabi film Gul Baloch.",
+    "career": "Rafi moved to Bombay in 1944 and gradually built his Hindi film career, working closely with composer Naushad among many others. By the 1950s and 1960s he was a dominant playback voice, equally convincing in classical-based songs, romantic melodies and energetic numbers for actors such as Shammi Kapoor. His celebrated recordings include songs from Pyaasa, Chaudhvin Ka Chand and Guide. He won six Filmfare Awards for Best Male Playback Singer and the Padma Shri in 1967, remaining active until his death in 1980."
   },
   {
     "slug": "kishore-kumar",
@@ -1730,7 +1734,7 @@
       "Urdu"
     ],
     "nickname": "Kishore Da",
-    "bio": "Kishore Kumar was an extraordinary Indian playback singer, actor, lyricist, and film director renowned for his unmatched versatility, comic genius, and soul-stirring baritone voice. Famous for introducing yodeling into Indian film music, he gave voice to Rajesh Khanna and Amitabh Bachchan during the golden eras of Bollywood. He won eight Filmfare Awards for Best Male Playback Singer, a record later tied by Arijit Singh.",
+    "bio": "Kishore Kumar was an Indian playback singer, actor, composer and filmmaker celebrated for his warm baritone, comic timing and unmatched versatility. Born in Khandwa in 1929, he had no formal classical training and learned by listening closely to singers such as K. L. Saigal. After years of acting and singing, his playback career transformed with Aradhana in 1969, making him the voice of Rajesh Khanna and later Amitabh Bachchan. He popularised yodelling in Hindi film songs and moved effortlessly between romance, melancholy and playful numbers. He won eight Filmfare Awards for Best Male Playback Singer, a record later tied by Arijit Singh. His songs remain central to Hindi cinema's popular memory today.",
     "famousWorks": [
       {
         "year": 1969,
@@ -1783,7 +1787,9 @@
       "https://en.wikipedia.org/wiki/Muqaddar_Ka_Sikandar_(1978_film)"
     ],
     "image": "/avatars/kishore-kumar.jpg",
-    "imageCredit": "Wikimedia Commons / Kishore Kumar"
+    "imageCredit": "Wikimedia Commons / Kishore Kumar",
+    "earlyLife": "Kishore Kumar was born Abhas Kumar Ganguly on 4 August 1929 in Khandwa, the youngest brother of actor Ashok Kumar. He studied in Indore but left college and followed his brother into the Bombay film industry. Although he received no formal classical training, he developed his singing by listening to records, those of K. L. Saigal, whose style influenced his early work before he found a voice of his own.",
+    "career": "Kishore Kumar first worked as a chorus singer and actor, appearing in films while recording occasional playback songs. Composer S. D. Burman gave him important opportunities, and Aradhana (1969) made him Hindi cinema's leading male playback singer. He became closely identified with Rajesh Khanna and Amitabh Bachchan and recorded enduring songs including 'Roop Tera Mastana' and 'Pal Pal Dil Ke Paas'. Also a composer and director, he won eight Filmfare Awards for Best Male Playback Singer before his death in 1987."
   },
   {
     "slug": "atif-aslam",
@@ -3624,5 +3630,502 @@
     ],
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Ana_Prada_en_vivo.jpg/500px-Ana_Prada_en_vivo.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "ar-rahman",
+    "name": "A. R. Rahman",
+    "category": "singers",
+    "profession": "Music composer and singer",
+    "industry": "Indian cinema music",
+    "country": "India",
+    "birthDate": "1967-01-06",
+    "birthPlace": "Madras, Madras State, India",
+    "languages": [
+      "Tamil",
+      "Hindi",
+      "English"
+    ],
+    "nickname": "ARR",
+    "bio": "A. R. Rahman is an Indian composer, record producer and singer whose film music reshaped modern Indian cinema. Born A. S. Dileep Kumar in Madras in 1967, he began as a keyboard player and advertising jingle composer before director Mani Ratnam gave him his film break with Roja in 1992. His blend of Indian classical and folk traditions with electronic production, orchestral writing and contemporary pop created a distinctive sound heard in films such as Bombay, Dil Se, Lagaan and Rockstar. International recognition followed with Slumdog Millionaire, for which he won two Academy Awards. He has also received Grammy Awards, National Film Awards and the Padma Bhushan. He continues to compose for Indian and international productions.",
+    "famousWorks": [
+      {
+        "year": 1992,
+        "title": "Roja"
+      },
+      {
+        "year": 2008,
+        "title": "Slumdog Millionaire"
+      },
+      {
+        "year": 2011,
+        "title": "Rockstar"
+      }
+    ],
+    "awards": [
+      "Academy Award",
+      "Grammy Award",
+      "Padma Bhushan",
+      "National Film Award"
+    ],
+    "faq": [
+      {
+        "q": "When was A. R. Rahman born?",
+        "a": "He was born on 6 January 1967 in Madras, now Chennai."
+      },
+      {
+        "q": "What was A. R. Rahman's first film score?",
+        "a": "His film-scoring career began with the Tamil film Roja (1992)."
+      },
+      {
+        "q": "How many Academy Awards has A. R. Rahman won?",
+        "a": "He has won two Academy Awards."
+      }
+    ],
+    "related": [
+      "asha-bhosle",
+      "shreya-ghoshal",
+      "arijit-singh"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A._R._Rahman"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/AR_Rahman_at_Premier_Futsal_Press_Meet_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "A. R. Rahman was born A. S. Dileep Kumar on 6 January 1967 in Madras. His father, R. K. Shekhar, was a film composer and conductor who died when Rahman was a child, after which music became a means of supporting the family. He learned keyboard, played in bands and worked as a session musician and arranger, including for composer Ilaiyaraaja, while also composing advertising jingles before entering films.",
+    "career": "Rahman's film-scoring career began with Mani Ratnam's Tamil film Roja in 1992, whose music brought him immediate national attention. He went on to compose for Tamil and Hindi cinema, including Bombay, Dil Se, Lagaan, Rang De Basanti and Rockstar, often writing songs that became popular far beyond their films. His score and the song 'Jai Ho' for Slumdog Millionaire won Academy Awards, and he has received multiple Grammy and National Film Awards. India conferred the Padma Bhushan on him in 2010."
+  },
+  {
+    "slug": "asha-bhosle",
+    "name": "Asha Bhosle",
+    "category": "singers",
+    "profession": "Playback singer",
+    "industry": "Indian cinema music",
+    "country": "India",
+    "birthDate": "1933-09-08",
+    "deathDate": "2026-04-12",
+    "birthPlace": "Goar, Sangli State, British India",
+    "languages": [
+      "Hindi",
+      "Marathi"
+    ],
+    "nickname": "",
+    "bio": "Asha Bhosle was an Indian playback singer renowned for her versatility, rhythmic precision and expressive soprano voice. Born in Sangli State in 1933 into the musical Mangeshkar family, she began singing in films as a child after her father Deenanath Mangeshkar died. Long overshadowed by her elder sister Lata Mangeshkar, she built a distinct identity through collaborations with O. P. Nayyar and R. D. Burman, excelling in cabaret numbers, romantic songs, ghazals, folk and devotional music. Across a career of more than eight decades she recorded in many Indian languages and won two National Film Awards, the Dadasaheb Phalke Award and the Padma Vibhushan. Her adaptability allowed her to reinvent herself across changing musical eras.",
+    "famousWorks": [
+      {
+        "year": 1971,
+        "title": "Caravan"
+      },
+      {
+        "year": 1981,
+        "title": "Umrao Jaan"
+      },
+      {
+        "year": 1995,
+        "title": "Rangeela"
+      }
+    ],
+    "awards": [
+      "Padma Vibhushan",
+      "Dadasaheb Phalke Award",
+      "National Film Award"
+    ],
+    "faq": [
+      {
+        "q": "When was Asha Bhosle born?",
+        "a": "She was born on 8 September 1933 in Sangli State, British India."
+      },
+      {
+        "q": "Who was Asha Bhosle's elder sister?",
+        "a": "Her elder sister was singer Lata Mangeshkar."
+      },
+      {
+        "q": "When did Asha Bhosle die?",
+        "a": "She died on 12 April 2026, according to Wikipedia."
+      }
+    ],
+    "related": [
+      "lata-mangeshkar",
+      "ar-rahman",
+      "sonu-nigam"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Asha_Bhosle"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Ashaji.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Asha Bhosle was born Asha Mangeshkar on 8 September 1933 in Sangli State to classical singer and theatre artist Deenanath Mangeshkar and his wife Shevanti. Her elder sister was Lata Mangeshkar. After their father died when Asha was nine, the family eventually settled in Mumbai and the sisters sang and acted in films to support the household. Asha's first film song was for the Marathi film Majha Bal in 1943.",
+    "career": "Bhosle made her Hindi playback debut in Chunariya in 1948 and spent years singing varied assignments before O. P. Nayyar's music, notably Naya Daur, brought her wider prominence. Her partnership with R. D. Burman produced many defining Hindi film songs in the 1960s and 1970s, while Umrao Jaan showed her mastery of the ghazal. She later reached new generations through Rangeela and independent albums. Her honours included two National Film Awards, the Dadasaheb Phalke Award in 2000 and the Padma Vibhushan in 2008."
+  },
+  {
+    "slug": "sonu-nigam",
+    "name": "Sonu Nigam",
+    "category": "singers",
+    "profession": "Playback singer",
+    "industry": "Indian cinema music",
+    "country": "India",
+    "birthDate": "1973-07-30",
+    "birthPlace": "Faridabad, Haryana, India",
+    "languages": [
+      "Hindi",
+      "Kannada",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Sonu Nigam is an Indian playback singer, composer and television presenter known for his wide vocal range and technical control. Born in Faridabad in 1973 to singer Agam Kumar Nigam, he performed on stage as a small child and moved to Mumbai to pursue film singing. Early comparisons with Mohammad Rafi gave way to a distinctive style heard in songs from Border, Pardes, Kabhi Khushi Kabhie Gham and Kal Ho Naa Ho, the last earning him a National Film Award. He also became a popular host of Sa Re Ga Ma and a successful recording artist with albums such as Deewana. India awarded him the Padma Shri in 2022. His live concerts draw audiences across India and the diaspora.",
+    "famousWorks": [
+      {
+        "year": 2001,
+        "title": "Kabhi Khushi Kabhie Gham"
+      },
+      {
+        "year": 2004,
+        "title": "Main Hoon Na"
+      },
+      {
+        "year": 2006,
+        "title": "Fanaa"
+      }
+    ],
+    "awards": [
+      "Padma Shri",
+      "National Film Award",
+      "Filmfare Award"
+    ],
+    "faq": [
+      {
+        "q": "When was Sonu Nigam born?",
+        "a": "He was born on 30 July 1973 in Faridabad, Haryana."
+      },
+      {
+        "q": "In which languages does Sonu Nigam mainly sing?",
+        "a": "He sings predominantly in Hindi- and Kannada-language films."
+      },
+      {
+        "q": "Which civilian honour did Sonu Nigam receive?",
+        "a": "He was honoured with the Padma Shri in 2022."
+      }
+    ],
+    "related": [
+      "asha-bhosle",
+      "shreya-ghoshal",
+      "arijit-singh"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sonu_Nigam"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Sonu_Nigam123.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Sonu Nigam was born on 30 July 1973 in Faridabad to Agam Kumar Nigam, a singer, and Shobha Nigam. He began singing at the age of four, joining his father on stage to perform Mohammad Rafi's 'Kya Hua Tera Wada', and later accompanied him to weddings and engagements. He received training in classical music from Ustad Ghulam Mustafa Khan, before moving to Mumbai to seek playback work.",
+    "career": "Nigam's early Mumbai years included Rafi tribute recordings and small film assignments, while hosting the television music show Sa Re Ga Ma from 1995 made him a familiar face. Songs in Border and Pardes established him as a leading playback singer, and his 1999 album Deewana was a major popular success. He sang extensively in Hindi and Kannada films, winning a National Film Award for the title song of Kal Ho Naa Ho. He received the Padma Shri in 2022."
+  },
+  {
+    "slug": "shreya-ghoshal",
+    "name": "Shreya Ghoshal",
+    "category": "singers",
+    "profession": "Playback singer",
+    "industry": "Indian cinema music",
+    "country": "India",
+    "birthDate": "1984-03-12",
+    "birthPlace": "Berhampore, West Bengal, India",
+    "languages": [
+      "Hindi",
+      "Bengali",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Shreya Ghoshal is an Indian playback singer admired for her wide vocal range, clear tone and command of both classical-based and contemporary film songs. Born in Berhampore, West Bengal, in 1984 and raised largely in Rawatbhata, Rajasthan, she began learning music at four and formal classical training at six. Winning the television show Sa Re Ga Ma at sixteen brought her to filmmaker Sanjay Leela Bhansali, who gave her a celebrated playback debut in Devdas in 2002. She has since recorded in many Indian languages for leading composers, with notable work in films including Jab We Met and Bajirao Mastani. She has received five National Film Awards. Her live performances are known for their precision and warmth.",
+    "famousWorks": [
+      {
+        "year": 2002,
+        "title": "Devdas"
+      },
+      {
+        "year": 2007,
+        "title": "Jab We Met"
+      },
+      {
+        "year": 2015,
+        "title": "Bajirao Mastani"
+      }
+    ],
+    "awards": [
+      "National Film Award",
+      "Filmfare Award"
+    ],
+    "faq": [
+      {
+        "q": "When was Shreya Ghoshal born?",
+        "a": "She was born on 12 March 1984 in Berhampore, West Bengal."
+      },
+      {
+        "q": "What was Shreya Ghoshal's Bollywood playback debut?",
+        "a": "She debuted with Devdas (2002)."
+      },
+      {
+        "q": "How many National Film Awards has she received?",
+        "a": "She has received five National Film Awards."
+      }
+    ],
+    "related": [
+      "sonu-nigam",
+      "arijit-singh",
+      "sanjay-leela-bhansali"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shreya_Ghoshal"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Shreya_Ghoshal_Behindwoods_Gold_Icons_Awards_2023_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Shreya Ghoshal was born on 12 March 1984 in Berhampore, West Bengal, to Bishwajit Ghoshal, an electrical engineer, and Sarmistha Ghoshal. She grew up in Rawatbhata, Rajasthan. Her mother helped her practise from the age of four, and at six she began Hindustani classical training. After the family moved to Mumbai, she trained further, including with composer Kalyanji, and won the television singing competition Sa Re Ga Ma at sixteen.",
+    "career": "Ghoshal's victory on Sa Re Ga Ma brought her to the attention of Sanjay Leela Bhansali's family, leading to her playback debut as the voice of Paro in Devdas (2002). 'Bairi Piya' won her a National Film Award and a Filmfare Award, an exceptional start to a film career. She became a leading playback singer across Hindi and regional cinema, recording for composers including A. R. Rahman, Pritam and Sanjay Leela Bhansali. She has received five National Film Awards for Best Female Playback Singer."
+  },
+  {
+    "slug": "arijit-singh",
+    "name": "Arijit Singh",
+    "category": "singers",
+    "profession": "Singer and composer",
+    "industry": "Indian music",
+    "country": "India",
+    "birthDate": "1987-04-25",
+    "birthPlace": "Jiaganj, West Bengal, India",
+    "languages": [
+      "Hindi",
+      "Bengali",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Arijit Singh is an Indian singer, composer and music producer regarded as one of the defining playback voices of contemporary Hindi cinema. Born in Jiaganj, West Bengal, in 1987, he trained in Indian classical music and first appeared on the reality show Fame Gurukul in 2005. After working as a music programmer and assistant to leading composers, he made his Hindi playback debut with 'Phir Mohabbat' in 2011. 'Tum Hi Ho' from Aashiqui 2 brought him wide recognition in 2013, and his emotive singing has since shaped numerous film soundtracks. He has won National Film Awards and eight Filmfare Awards for Best Male Playback Singer, tying Kishore Kumar's record. His voice became a signature sound of modern Hindi film romance.",
+    "famousWorks": [
+      {
+        "year": 2011,
+        "title": "Phir Mohabbat"
+      },
+      {
+        "year": 2013,
+        "title": "Tum Hi Ho"
+      },
+      {
+        "year": 2016,
+        "title": "Ae Dil Hai Mushkil"
+      }
+    ],
+    "awards": [
+      "National Film Award",
+      "Filmfare Award"
+    ],
+    "faq": [
+      {
+        "q": "When was Arijit Singh born?",
+        "a": "He was born on 25 April 1987 in Jiaganj, West Bengal."
+      },
+      {
+        "q": "Which song brought Arijit Singh wider recognition?",
+        "a": "Tum Hi Ho from Aashiqui 2 (2013) brought him wider recognition."
+      },
+      {
+        "q": "On which reality show did Arijit Singh start?",
+        "a": "He was a contestant on Fame Gurukul in 2005."
+      }
+    ],
+    "related": [
+      "shreya-ghoshal",
+      "sonu-nigam",
+      "ar-rahman"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arijit_Singh"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Arijit_singh_in_2026.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Arijit Singh was born on 25 April 1987 in Jiaganj, in West Bengal's Murshidabad district. He grew up in a musical household and received training in Indian classical music and tabla from teachers including Rajendra Prasad Hazari, Dhirendra Prasad Hazari and Birendra Prasad Hazari. In 2005 he moved into the national spotlight as a contestant on the television reality show Fame Gurukul, although he did not win the competition.",
+    "career": "After Fame Gurukul, Singh worked behind the scenes as a music programmer and assistant to composers including Shankar-Ehsaan-Loy, Pritam and Mithoon. His Hindi playback debut came with 'Phir Mohabbat' in Murder 2 in 2011, followed by wider fame through 'Tum Hi Ho' in Aashiqui 2. He became the most sought-after male playback singer of his generation, known especially for romantic songs. His honours include National Film Awards and eight Filmfare Awards for Best Male Playback Singer."
+  },
+  {
+    "slug": "ms-subbulakshmi",
+    "name": "M. S. Subbulakshmi",
+    "category": "singers",
+    "profession": "Carnatic singer",
+    "industry": "Indian classical music",
+    "country": "India",
+    "birthDate": "1916-09-16",
+    "deathDate": "2004-12-11",
+    "birthPlace": "Madurai, Madras Presidency, British India",
+    "languages": [
+      "Tamil",
+      "Telugu",
+      "Sanskrit"
+    ],
+    "nickname": "MS",
+    "bio": "M. S. Subbulakshmi was an Indian Carnatic singer whose voice became synonymous with devotion, grace and classical mastery. Born Madurai Shanmukhavadivu Subbulakshmi in Madurai in 1916, she grew up in a musical family and performed publicly while still young. Her concerts, film role as the saint-poet Meera and recordings of devotional works such as the Venkateswara Suprabhatam reached listeners far beyond the Carnatic concert hall. In 1966 she became the first Indian musician to perform at the United Nations General Assembly. She was the first musician awarded the Bharat Ratna, India's highest civilian honour, and also received the Ramon Magsaysay Award. Her recordings continue to introduce new listeners to Carnatic music.",
+    "famousWorks": [
+      {
+        "year": 1945,
+        "title": "Meera"
+      },
+      {
+        "year": 1966,
+        "title": "United Nations General Assembly performance"
+      },
+      {
+        "year": 1974,
+        "title": "Ramon Magsaysay Award"
+      }
+    ],
+    "awards": [
+      "Bharat Ratna",
+      "Ramon Magsaysay Award",
+      "Padma Vibhushan"
+    ],
+    "faq": [
+      {
+        "q": "When was M. S. Subbulakshmi born?",
+        "a": "She was born on 16 September 1916 in Madurai, British India."
+      },
+      {
+        "q": "Which honour was she the first musician to receive?",
+        "a": "She was the first musician awarded the Bharat Ratna."
+      },
+      {
+        "q": "When did M. S. Subbulakshmi die?",
+        "a": "She died on 11 December 2004."
+      }
+    ],
+    "related": [
+      "lata-mangeshkar",
+      "ravi-shankar",
+      "asha-bhosle"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/M._S._Subbulakshmi"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/M._S._Subbulakshmi_%2803%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "M. S. Subbulakshmi was born on 16 September 1916 in Madurai, then in the Madras Presidency. Her mother, Shanmukhavadivu, was a veena player, and music surrounded her childhood. She began learning Carnatic music young, made early recordings as a girl and was performing in public by her early teens. She later received advanced training from the eminent vocalist Semmangudi Srinivasa Iyer, whose guidance helped shape her mature concert style.",
+    "career": "Subbulakshmi rose to prominence through Carnatic concerts and Tamil films, most famously playing the saint-poet in Meera in the 1940s. With her husband, journalist and publisher T. Sadasivam, she built a career that combined concert music, devotional recordings and public service. Her 1966 performance at the United Nations General Assembly introduced Carnatic music to a global audience. She received the Ramon Magsaysay Award in 1974 and became the first musician to receive the Bharat Ratna."
+  },
+  {
+    "slug": "ravi-shankar",
+    "name": "Ravi Shankar",
+    "category": "singers",
+    "profession": "Sitarist and composer",
+    "industry": "Indian classical music",
+    "country": "India",
+    "birthDate": "1920-04-07",
+    "deathDate": "2012-12-11",
+    "birthPlace": "Banaras, Banaras State, British India",
+    "languages": [
+      "Bengali",
+      "Hindi",
+      "English"
+    ],
+    "nickname": "Pandit",
+    "bio": "Ravi Shankar was an Indian sitarist and composer who did more than almost anyone to introduce Hindustani classical music to Western audiences. Born in Banaras in 1920, he spent part of his youth touring Europe and India as a dancer with his brother Uday Shankar's troupe before devoting himself to the sitar under guru Allauddin Khan. His concerts, recordings and collaborations influenced musicians including George Harrison, while appearances at Monterey and the Concert for Bangladesh brought Indian classical music to mass audiences. He also composed for films, including Satyajit Ray's Apu trilogy and Gandhi. India awarded him the Bharat Ratna in 1999. He continued performing and teaching into advanced old age.",
+    "famousWorks": [
+      {
+        "year": 1967,
+        "title": "Monterey Pop Festival performance"
+      },
+      {
+        "year": 1971,
+        "title": "The Concert for Bangladesh"
+      },
+      {
+        "year": 1982,
+        "title": "Gandhi (film score)"
+      }
+    ],
+    "awards": [
+      "Bharat Ratna",
+      "Grammy Award",
+      "Padma Vibhushan"
+    ],
+    "faq": [
+      {
+        "q": "When was Ravi Shankar born?",
+        "a": "He was born on 7 April 1920 in Banaras, British India."
+      },
+      {
+        "q": "Which instrument did Ravi Shankar play?",
+        "a": "He was a virtuoso of the sitar."
+      },
+      {
+        "q": "When did Ravi Shankar die?",
+        "a": "He died on 11 December 2012."
+      }
+    ],
+    "related": [
+      "zakir-hussain",
+      "ms-subbulakshmi",
+      "satyajit-ray"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ravi_Shankar"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Ravi_Shankar.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Ravi Shankar was born on 7 April 1920 in Banaras into a Bengali family. His father, Shyam Shankar, was a lawyer, and his elder brother Uday Shankar was a dancer. Ravi toured with Uday's dance troupe in India and Europe during his youth and encountered Western classical music and jazz. He then gave up dance to study sitar with Allauddin Khan at Maihar, beginning the training that shaped his career.",
+    "career": "Shankar worked with All India Radio and composed for Indian films before building an international concert career from the 1950s. His association with George Harrison and performances at the Monterey Pop Festival and the Concert for Bangladesh made him a central figure in the West's encounter with Indian music. He wrote concertos and film scores, including for Satyajit Ray and Gandhi, and won Grammy Awards. He received the Bharat Ratna, India's highest civilian honour, in 1999."
+  },
+  {
+    "slug": "zakir-hussain",
+    "name": "Zakir Hussain",
+    "category": "singers",
+    "profession": "Tabla player and composer",
+    "industry": "Indian classical music",
+    "country": "India",
+    "birthDate": "1951-03-09",
+    "deathDate": "2024-12-15",
+    "birthPlace": "Bombay, Bombay State, India",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nickname": "Ustad",
+    "bio": "Zakir Hussain was an Indian tabla player and composer widely regarded as the greatest tabla virtuoso of his generation. Born in Bombay in 1951, he was the eldest son and pupil of Alla Rakha, Ravi Shankar's celebrated accompanist. Based for much of his career in the San Francisco Bay Area, he moved between Hindustani classical concerts and collaborations with jazz, rock and world-music artists. As a founder of Shakti with John McLaughlin and a collaborator with Mickey Hart on Planet Drum, he helped create modern world fusion. His honours included the Padma Vibhushan, the Sangeet Natak Akademi Award and four Grammy Awards. His playing made the tabla a lead voice for global audiences.",
+    "famousWorks": [
+      {
+        "year": 1973,
+        "title": "Shakti"
+      },
+      {
+        "year": 1991,
+        "title": "Planet Drum"
+      },
+      {
+        "year": 2024,
+        "title": "Grammy Awards for As We Speak"
+      }
+    ],
+    "awards": [
+      "Padma Vibhushan",
+      "Sangeet Natak Akademi Award",
+      "Grammy Award"
+    ],
+    "faq": [
+      {
+        "q": "When was Zakir Hussain born?",
+        "a": "He was born on 9 March 1951 in Bombay, now Mumbai."
+      },
+      {
+        "q": "Who was Zakir Hussain's father?",
+        "a": "His father was tabla player Alla Rakha."
+      },
+      {
+        "q": "When did Zakir Hussain die?",
+        "a": "He died on 15 December 2024."
+      }
+    ],
+    "related": [
+      "ravi-shankar",
+      "ar-rahman",
+      "ms-subbulakshmi"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zakir_Hussain_(musician)"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Ustad_Zakir_Hussain_1.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Zakir Hussain was born on 9 March 1951 in Bombay to tabla master Alla Rakha and Bavi Begum. He began learning tabla from his father as a small child and was performing publicly while still young, later touring internationally in his teens. His upbringing combined rigorous training in the Punjab gharana with exposure to the many musicians who visited the family home, preparing him for both classical and cross-cultural work.",
+    "career": "Hussain moved to the United States in 1970 and settled in the San Francisco Bay Area, where he performed and taught. He co-founded the fusion group Shakti with guitarist John McLaughlin, and his work with Mickey Hart on Planet Drum won the first Grammy Award for Best World Music Album. He collaborated across classical, jazz and popular music while remaining a leading tabla soloist and accompanist. India awarded him the Padma Vibhushan in 2023, and he won three Grammy Awards in 2024."
   }
 ]

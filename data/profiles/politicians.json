@@ -1245,5 +1245,662 @@
     ],
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Yamand%C3%BA_Orsi_dic_2025.jpg/500px-Yamand%C3%BA_Orsi_dic_2025.jpg",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "slug": "mahatma-gandhi",
+    "name": "Mahatma Gandhi",
+    "category": "politicians",
+    "profession": "Lawyer and Independence Leader",
+    "industry": "Politics and Civil Rights",
+    "country": "India",
+    "birthDate": "1869-10-02",
+    "deathDate": "1948-01-30",
+    "birthPlace": "Porbandar, Kathiawar Agency, British India",
+    "languages": [
+      "Gujarati",
+      "Hindi",
+      "English"
+    ],
+    "nickname": "Mahatma / Bapu",
+    "bio": "Mohandas Karamchand Gandhi was an Indian lawyer and anti-colonial leader whose campaigns of nonviolent resistance helped end British rule in India. Born in Porbandar in 1869 and trained as a barrister in London, he spent more than two decades in South Africa, where opposition to racial discrimination shaped his ideas of satyagraha, or truth-force. After returning to India in 1915, he became the leading figure of the independence movement, directing the Non-Cooperation Movement, the 1930 Salt March and the Quit India Movement. Gandhi also campaigned against untouchability and for Hindu-Muslim unity, simple living and village self-reliance. India became independent in 1947 amid Partition violence, which he worked to calm. He was assassinated in New Delhi on 30 January 1948, and his methods later influenced civil-rights movements worldwide.",
+    "famousWorks": [
+      {
+        "year": 1909,
+        "title": "Hind Swaraj"
+      },
+      {
+        "year": 1930,
+        "title": "Salt March to Dandi"
+      },
+      {
+        "year": 1927,
+        "title": "My Experiments with Truth"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "When was Mahatma Gandhi born?",
+        "a": "He was born on 2 October 1869 in Porbandar, in present-day Gujarat."
+      },
+      {
+        "q": "What was the Salt March?",
+        "a": "In 1930 Gandhi walked to Dandi to protest the British salt tax by making salt from seawater."
+      },
+      {
+        "q": "How did Gandhi die?",
+        "a": "He was assassinated in New Delhi on 30 January 1948."
+      }
+    ],
+    "related": [
+      "jawaharlal-nehru",
+      "sardar-vallabhbhai-patel",
+      "sarojini-naidu"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mahatma_Gandhi"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Mahatma-Gandhi%2C_studio%2C_1931.jpg/960px-Mahatma-Gandhi%2C_studio%2C_1931.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Gandhi was born on 2 October 1869 in Porbandar, in present-day Gujarat, into a Hindu merchant family. His father, Karamchand Gandhi, served as a diwan in princely states, and his mother, Putlibai, was deeply religious. Gandhi studied in Rajkot, married Kasturba in adolescence, and travelled to London in 1888 to study law. He was called to the bar at the Inner Temple in 1891 before returning to India.",
+    "career": "After struggling to build a legal practice in India, Gandhi accepted work in South Africa in 1893 and remained there until 1914, organising Indian resistance to discriminatory laws and developing satyagraha. Back in India, he founded Sabarmati Ashram and led campaigns at Champaran and Kheda before launching nationwide movements in 1920, 1930 and 1942. Repeatedly imprisoned by the British, he negotiated with colonial leaders while urging nonviolence, religious harmony and social reform. He opposed Partition, toured riot-affected regions in 1947, and was assassinated the following January."
+  },
+  {
+    "slug": "jawaharlal-nehru",
+    "name": "Jawaharlal Nehru",
+    "category": "politicians",
+    "profession": "First Prime Minister of India",
+    "industry": "Politics and Government",
+    "country": "India",
+    "birthDate": "1889-11-14",
+    "deathDate": "1964-05-27",
+    "birthPlace": "Allahabad, North-Western Provinces, British India",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nickname": "Pandit Nehru",
+    "bio": "Jawaharlal Nehru was an Indian independence leader and the first prime minister of independent India, serving from 15 August 1947 until his death in 1964. Born in Allahabad in 1889 to lawyer and Congress leader Motilal Nehru, he was educated in England and trained as a barrister before joining the freedom movement. A close associate of Mahatma Gandhi, Nehru became a leading voice for complete independence, socialism, secularism and democratic government. As prime minister, he promoted parliamentary institutions, industrial development, scientific research, public education and land and social reforms. With other leaders, he helped shape the Non-Aligned Movement during the Cold War. Nehru also wrote influential books, including An Autobiography and The Discovery of India, and received the Bharat Ratna in 1955.",
+    "famousWorks": [
+      {
+        "year": 1929,
+        "title": "Letters from a Father to His Daughter"
+      },
+      {
+        "year": 1936,
+        "title": "An Autobiography"
+      },
+      {
+        "year": 1946,
+        "title": "The Discovery of India"
+      }
+    ],
+    "awards": [
+      "Bharat Ratna (1955)"
+    ],
+    "faq": [
+      {
+        "q": "When did Nehru become prime minister?",
+        "a": "He became India's first prime minister on 15 August 1947."
+      },
+      {
+        "q": "How long did Nehru serve as prime minister?",
+        "a": "He served from 1947 until his death on 27 May 1964."
+      },
+      {
+        "q": "What books did Nehru write?",
+        "a": "His books include An Autobiography and The Discovery of India."
+      }
+    ],
+    "related": [
+      "mahatma-gandhi",
+      "indira-gandhi",
+      "sardar-vallabhbhai-patel"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jawaharlal_Nehru"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Nehru_in_the_Netherlands%2C_1957.jpg/960px-Nehru_in_the_Netherlands%2C_1957.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Nehru was born on 14 November 1889 in Allahabad, now Prayagraj, the son of Motilal Nehru, a prosperous lawyer, and Swarup Rani. Educated first by tutors at home, he later attended Harrow School and Trinity College, Cambridge, where he studied natural sciences. He then trained in law at the Inner Temple in London and was called to the bar in 1912 before returning to India.",
+    "career": "Nehru practised law briefly, joined the Indian National Congress, and was drawn into Gandhi's Non-Cooperation Movement. He served several terms as Congress president, spent many years in British prisons, and wrote major works during imprisonment. After independence he led India's first government for nearly seventeen years, overseeing constitution-making, planned economic development, expansion of education and science, and a foreign policy of non-alignment. His final years were marked by the 1962 war with China and declining health before his death in 1964."
+  },
+  {
+    "slug": "sardar-vallabhbhai-patel",
+    "name": "Sardar Vallabhbhai Patel",
+    "category": "politicians",
+    "profession": "First Deputy Prime Minister of India",
+    "industry": "Politics and Government",
+    "country": "India",
+    "birthDate": "1875-10-31",
+    "deathDate": "1950-12-15",
+    "birthPlace": "Nadiad, Bombay Presidency, British India",
+    "languages": [
+      "Gujarati",
+      "Hindi",
+      "English"
+    ],
+    "nickname": "Sardar / Iron Man of India",
+    "bio": "Vallabhbhai Patel was an Indian independence activist, lawyer and statesman who served as India's first deputy prime minister and home minister from 1947 until his death in 1950. Born in Nadiad, Gujarat, in 1875, he built a successful legal practice before joining Mahatma Gandhi's campaigns. Patel organised farmers during the Kheda and Bardoli satyagrahas; success at Bardoli in 1928 earned him the title Sardar, meaning leader. A senior Congress figure, he was repeatedly imprisoned during the freedom struggle. After independence, Patel led the political integration of hundreds of princely states into the Indian Union, combining negotiation with firmness when rulers resisted. That achievement, central to creating a united India, made him known as the Iron Man of India. He received the Bharat Ratna posthumously in 1991.",
+    "famousWorks": [
+      {
+        "year": 1928,
+        "title": "Bardoli Satyagraha"
+      },
+      {
+        "year": 1947,
+        "title": "Political integration of princely states into India"
+      },
+      {
+        "year": 1947,
+        "title": "First Deputy Prime Minister and Home Minister of India"
+      }
+    ],
+    "awards": [
+      "Bharat Ratna (1991, posthumous)"
+    ],
+    "faq": [
+      {
+        "q": "Why is Vallabhbhai Patel called the Iron Man of India?",
+        "a": "The name reflects his firm leadership in integrating princely states into independent India."
+      },
+      {
+        "q": "When was Patel born?",
+        "a": "He was born on 31 October 1875 in Nadiad, in present-day Gujarat."
+      },
+      {
+        "q": "What offices did Patel hold after independence?",
+        "a": "He was India's first deputy prime minister and home minister."
+      }
+    ],
+    "related": [
+      "mahatma-gandhi",
+      "jawaharlal-nehru",
+      "rajendra-prasad"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vallabhbhai_Patel"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Sardar_patel_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Patel was born on 31 October 1875 in Nadiad, in present-day Gujarat, into a farming family. He studied in local schools, passed his matriculation, and worked to support further education. After qualifying as a pleader, he practised law in Gujarat, then travelled to England and was called to the bar at the Middle Temple in 1913. Returning home, he established a successful practice in Ahmedabad.",
+    "career": "Patel entered public life through Ahmedabad's municipality and joined Gandhi's Kheda Satyagraha in 1918. He later led the Bardoli tax protest, served as Congress president in 1931, and spent periods in prison during national campaigns. As home minister after 1947, he handled internal security, refugee resettlement and the integration of princely states, including difficult cases such as Junagadh and Hyderabad. Patel died in Bombay on 15 December 1950, leaving a reputation for administrative strength and national unity."
+  },
+  {
+    "slug": "indira-gandhi",
+    "name": "Indira Gandhi",
+    "category": "politicians",
+    "profession": "Prime Minister of India",
+    "industry": "Politics and Government",
+    "country": "India",
+    "birthDate": "1917-11-19",
+    "deathDate": "1984-10-31",
+    "birthPlace": "Allahabad, United Provinces of Agra and Oudh, British India",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nickname": "Iron Lady of India",
+    "bio": "Indira Gandhi was an Indian stateswoman who served as prime minister from 1966 to 1977 and again from 1980 until her assassination in 1984. The daughter of Jawaharlal Nehru, India's first prime minister, she remains the country's first and only female prime minister. Educated in India and England, she rose through the Congress party and became information and broadcasting minister before succeeding Lal Bahadur Shastri. Her governments nationalised major banks, abolished princely privy purses, supported Bangladesh during its 1971 liberation war and promoted agricultural and industrial programmes. Her declaration of the Emergency in 1975, which suspended civil liberties and led to widespread arrests, remains highly controversial. After losing power in 1977, she returned in 1980. She was assassinated by her bodyguards in New Delhi in 1984, months after Operation Blue Star.",
+    "famousWorks": [
+      {
+        "year": 1969,
+        "title": "Nationalisation of major Indian banks"
+      },
+      {
+        "year": 1971,
+        "title": "Leadership during the Bangladesh Liberation War"
+      },
+      {
+        "year": 1975,
+        "title": "Declaration of the Emergency"
+      }
+    ],
+    "awards": [
+      "Bharat Ratna (1971)"
+    ],
+    "faq": [
+      {
+        "q": "When did Indira Gandhi serve as prime minister?",
+        "a": "She served from 1966 to 1977 and again from 1980 to 1984."
+      },
+      {
+        "q": "Who was Indira Gandhi's father?",
+        "a": "Her father was Jawaharlal Nehru, India's first prime minister."
+      },
+      {
+        "q": "How did Indira Gandhi die?",
+        "a": "She was assassinated in New Delhi on 31 October 1984."
+      }
+    ],
+    "related": [
+      "jawaharlal-nehru",
+      "lal-bahadur-shastri",
+      "rajendra-prasad"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Indira_Gandhi"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Indira_Gandhi_official_portrait.png/960px-Indira_Gandhi_official_portrait.png",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Indira Priyadarshini Nehru was born on 19 November 1917 in Allahabad, the only child of Jawaharlal Nehru and Kamala Nehru. Her childhood was shaped by the independence movement, her father's frequent imprisonment and her mother's ill health. She studied in India and Switzerland, then attended Somerville College, Oxford, though illness interrupted her studies. In 1942 she married Feroze Gandhi, a Congress activist and journalist.",
+    "career": "Indira Gandhi worked closely with her father after independence, became Congress president in 1959, and entered the cabinet in 1964. As prime minister from 1966, she asserted control over the party, pursued bank nationalisation and food-security measures, and led India during the 1971 war. The Emergency damaged her reputation and contributed to electoral defeat in 1977, but she rebuilt support and returned to office in 1980. Her second term faced regional insurgencies, culminating in Operation Blue Star and her assassination on 31 October 1984."
+  },
+  {
+    "slug": "subhas-chandra-bose",
+    "name": "Subhas Chandra Bose",
+    "category": "politicians",
+    "profession": "Independence Leader",
+    "industry": "Politics and Independence Movement",
+    "country": "India",
+    "birthDate": "1897-01-23",
+    "deathDate": "1945-08-18",
+    "birthPlace": "Cuttack, Bengal Presidency, British India",
+    "languages": [
+      "Bengali",
+      "Hindi",
+      "English"
+    ],
+    "nickname": "Netaji",
+    "bio": "Subhas Chandra Bose was an Indian anti-colonial nationalist who favoured a more militant route to independence than Mahatma Gandhi's nonviolent campaigns. Born in Cuttack in 1897, he studied at Cambridge and passed the Indian Civil Service examination, but resigned in 1921 to join the freedom movement. Bose rose within the Indian National Congress and served as its president in 1938 and again in 1939, before resigning after conflict with Gandhi and other leaders and founding the Forward Bloc. During the Second World War he escaped British surveillance, travelled to Germany and later Southeast Asia, and led the Indian National Army. In 1943 he headed the Provisional Government of Free India. Official accounts say he died after a plane crash in Taiwan on 18 August 1945, although that account has long been disputed.",
+    "famousWorks": [
+      {
+        "year": 1935,
+        "title": "The Indian Struggle"
+      },
+      {
+        "year": 1938,
+        "title": "President of the Indian National Congress"
+      },
+      {
+        "year": 1943,
+        "title": "Provisional Government of Free India and Indian National Army leadership"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "What does Netaji mean?",
+        "a": "Netaji is an honorific meaning respected leader."
+      },
+      {
+        "q": "What army did Bose lead?",
+        "a": "He led the Indian National Army during the Second World War."
+      },
+      {
+        "q": "When did Subhas Chandra Bose die?",
+        "a": "Wikipedia records his death on 18 August 1945 in Taiwan, though some followers have disputed the account."
+      }
+    ],
+    "related": [
+      "mahatma-gandhi",
+      "jawaharlal-nehru",
+      "bhagat-singh"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Subhas_Chandra_Bose"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Subhas_Chandra_Bose_NRB.jpg/960px-Subhas_Chandra_Bose_NRB.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Bose was born on 23 January 1897 in Cuttack, in present-day Odisha, into a Bengali family. His father, Janakinath Bose, was a lawyer, and his mother was Prabhabati Devi. Educated in Cuttack and Calcutta, he was expelled from Presidency College after a confrontation involving a British professor, later graduating from Scottish Church College. He then studied at Cambridge and qualified for the Indian Civil Service before resigning.",
+    "career": "Bose worked with Congress leader Chittaranjan Das, organised youth and labour groups, and was imprisoned repeatedly by the British. Elected Congress president twice, he pressed for complete independence and a socialist programme, then formed the Forward Bloc in 1939. After escaping India in 1941, he sought Axis support, first in Germany and then with Japan in Southeast Asia. From 1943 he commanded the Indian National Army and led the Azad Hind government until Japan's defeat in 1945."
+  },
+  {
+    "slug": "bhagat-singh",
+    "name": "Bhagat Singh",
+    "category": "politicians",
+    "profession": "Revolutionary Independence Activist",
+    "industry": "Independence Movement",
+    "country": "India",
+    "birthDate": "1907-09-27",
+    "deathDate": "1931-03-23",
+    "birthPlace": "Banga, Punjab Province, British India (present-day Punjab, Pakistan)",
+    "languages": [
+      "Punjabi",
+      "Hindi",
+      "Urdu",
+      "English"
+    ],
+    "nickname": "Shaheed-e-Azam",
+    "bio": "Bhagat Singh was an Indian anti-colonial revolutionary who became one of the most remembered martyrs of the independence movement. Born in 1907 in Banga, in Punjab in present-day Pakistan, he grew up in a family involved in political activism and was radicalised by British repression, including the 1919 Jallianwala Bagh massacre. As a young man he joined revolutionary networks and helped reorganise the Hindustan Socialist Republican Association. In 1928 he took part in the killing of British police officer John Saunders in Lahore, an act intended to avenge the death of leader Lala Lajpat Rai. In 1929 he and Batukeshwar Dutt threw bombs in the Central Legislative Assembly in Delhi and surrendered. After trials and a long prison hunger strike, Bhagat Singh was executed in Lahore in 1931, aged twenty-three.",
+    "famousWorks": [
+      {
+        "year": 1928,
+        "title": "Hindustan Socialist Republican Association activism"
+      },
+      {
+        "year": 1929,
+        "title": "Central Legislative Assembly bombing protest"
+      },
+      {
+        "year": 1930,
+        "title": "Why I Am an Atheist (essay)"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "When was Bhagat Singh born?",
+        "a": "He was born on 27 September 1907 in Banga, in present-day Pakistan."
+      },
+      {
+        "q": "Why was Bhagat Singh executed?",
+        "a": "He was convicted in the Lahore Conspiracy Case and executed on 23 March 1931."
+      },
+      {
+        "q": "What happened in the Assembly bombing?",
+        "a": "In 1929 Bhagat Singh and Batukeshwar Dutt threw bombs in the Central Legislative Assembly as a protest and courted arrest."
+      }
+    ],
+    "related": [
+      "subhas-chandra-bose",
+      "mahatma-gandhi",
+      "rani-lakshmibai"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bhagat_Singh"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Lahore_conspiracy_case_poster_9th_Oct_193o_jindal_sunam_12x9_copy_%28cropped%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Bhagat Singh was born on 27 September 1907 in Banga village, Punjab, into a Sikh family with a history of anti-colonial activity. He attended school in Lahore and was deeply affected by the Jallianwala Bagh massacre and the Non-Cooperation Movement. He later studied at National College, Lahore, read widely in revolutionary and socialist literature, and left home to avoid an arranged marriage and devote himself to activism.",
+    "career": "Bhagat Singh joined the Hindustan Republican Association, wrote for revolutionary publications, and helped form the Naujawan Bharat Sabha. With comrades in the Hindustan Socialist Republican Association, he participated in the 1928 Saunders killing and the 1929 Assembly bombing protest. In prison he undertook a hunger strike demanding better treatment for political prisoners and wrote essays, including Why I Am an Atheist. Convicted in the Lahore Conspiracy Case, he was executed with Rajguru and Sukhdev on 23 March 1931."
+  },
+  {
+    "slug": "rajendra-prasad",
+    "name": "Rajendra Prasad",
+    "category": "politicians",
+    "profession": "First President of India",
+    "industry": "Politics and Government",
+    "country": "India",
+    "birthDate": "1884-12-03",
+    "deathDate": "1963-02-28",
+    "birthPlace": "Ziradei, Bengal Presidency, British India",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nickname": "Desh Ratna",
+    "bio": "Rajendra Prasad was an Indian politician, lawyer, journalist and scholar who served as the first president of India from 1950 to 1962. Born in Ziradei, Bihar, in 1884, he excelled academically, studied law in Calcutta and built a legal career before joining Mahatma Gandhi's Champaran campaign in 1917. A leading Congress figure from Bihar, Prasad took part in the Non-Cooperation, Civil Disobedience and Quit India movements and was imprisoned several times. He served as president of the Indian National Congress and later presided over the Constituent Assembly that framed India's Constitution. Elected president when India became a republic, he served two terms, the longest tenure of any Indian president. Known for simplicity and scholarship, he received the Bharat Ratna in 1962 and died the following year.",
+    "famousWorks": [
+      {
+        "year": 1946,
+        "title": "India Divided"
+      },
+      {
+        "year": 1946,
+        "title": "President of the Constituent Assembly of India"
+      },
+      {
+        "year": 1950,
+        "title": "First President of India"
+      }
+    ],
+    "awards": [
+      "Bharat Ratna (1962)"
+    ],
+    "faq": [
+      {
+        "q": "Who was India's first president?",
+        "a": "Rajendra Prasad served as India's first president from 1950 to 1962."
+      },
+      {
+        "q": "Where was Rajendra Prasad born?",
+        "a": "He was born on 3 December 1884 in Ziradei, in present-day Bihar."
+      },
+      {
+        "q": "How many terms did Prasad serve?",
+        "a": "He served two terms as president."
+      }
+    ],
+    "related": [
+      "mahatma-gandhi",
+      "br-ambedkar",
+      "jawaharlal-nehru"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rajendra_Prasad"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Rajendra_Prasad_%28Indian_President%29%2C_signed_image_for_Walter_Nash_%28NZ_Prime_Minister%29%2C_1958_%2816017609534%29.jpg/960px-Rajendra_Prasad_%28Indian_President%29%2C_signed_image_for_Walter_Nash_%28NZ_Prime_Minister%29%2C_1958_%2816017609534%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Rajendra Prasad was born on 3 December 1884 in Ziradei village, in present-day Bihar, into a farming family. A gifted student, he studied in Chapra and Patna before entering Presidency College, Calcutta. He earned degrees in arts and law from the University of Calcutta and later a doctorate in law. He practised in Calcutta and Patna and also taught law for a period.",
+    "career": "Prasad joined Gandhi's Champaran Satyagraha in 1917, gave up legal practice during Non-Cooperation, and became a central Congress organiser in Bihar. He edited newspapers, worked in earthquake relief in 1934, served as Congress president, and was jailed during the Quit India Movement. After independence he was a Union minister, president of the Constituent Assembly, and then India's first president from 1950 to 1962. He retired to Patna and died there on 28 February 1963."
+  },
+  {
+    "slug": "lal-bahadur-shastri",
+    "name": "Lal Bahadur Shastri",
+    "category": "politicians",
+    "profession": "Prime Minister of India",
+    "industry": "Politics and Government",
+    "country": "India",
+    "birthDate": "1904-10-02",
+    "deathDate": "1966-01-11",
+    "birthPlace": "Mughalsarai, United Provinces of Agra and Oudh, British India",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nickname": "Nanhe",
+    "bio": "Lal Bahadur Shastri was an Indian politician and statesman who served as prime minister from 1964 until his death in 1966. Born in Mughalsarai in 1904, he was influenced by Mahatma Gandhi as a student, joined the independence movement and spent years in British prisons. After independence he held important posts in Uttar Pradesh and the Union government, including railways minister and home minister. Shastri succeeded Jawaharlal Nehru in June 1964 and was known for personal simplicity, integrity and calm leadership. During the 1965 war with Pakistan, he popularised the slogan Jai Jawan Jai Kisan, honouring soldiers and farmers. He travelled to Tashkent to sign a peace declaration with Pakistan in January 1966 and died there shortly afterwards. He received the Bharat Ratna posthumously that year.",
+    "famousWorks": [
+      {
+        "year": 1964,
+        "title": "Prime Minister of India"
+      },
+      {
+        "year": 1965,
+        "title": "Jai Jawan Jai Kisan slogan"
+      },
+      {
+        "year": 1966,
+        "title": "Tashkent Declaration"
+      }
+    ],
+    "awards": [
+      "Bharat Ratna (1966, posthumous)"
+    ],
+    "faq": [
+      {
+        "q": "When did Lal Bahadur Shastri become prime minister?",
+        "a": "He became prime minister in June 1964 after Jawaharlal Nehru's death."
+      },
+      {
+        "q": "What does Jai Jawan Jai Kisan mean?",
+        "a": "It means hail the soldier, hail the farmer."
+      },
+      {
+        "q": "Where did Shastri die?",
+        "a": "He died in Tashkent on 11 January 1966."
+      }
+    ],
+    "related": [
+      "jawaharlal-nehru",
+      "indira-gandhi",
+      "mahatma-gandhi"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lal_Bahadur_Shastri"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/22/Lal_Bahadur_Shastri_%28from_stamp%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Shastri was born Lal Bahadur Srivastava on 2 October 1904 in Mughalsarai, in present-day Uttar Pradesh. His father, a schoolteacher, died when he was very young, and he was raised by his mother and relatives in modest circumstances. Educated in Varanasi, he joined Gandhi's Non-Cooperation Movement as a teenager. He later studied at Kashi Vidyapeeth and received the title Shastri, which he adopted as his surname.",
+    "career": "Shastri became a Congress organiser in Uttar Pradesh, participated in salt and civil-disobedience campaigns, and was imprisoned repeatedly. After 1947 he served in the state government, then as Union railways minister; he resigned in 1956 after a major train accident, accepting moral responsibility. Later home minister, he succeeded Nehru as prime minister in 1964, promoted food production and led India during the 1965 war. He died in Tashkent on 11 January 1966, soon after signing the Tashkent Declaration."
+  },
+  {
+    "slug": "atal-bihari-vajpayee",
+    "name": "Atal Bihari Vajpayee",
+    "category": "politicians",
+    "profession": "Prime Minister of India and Poet",
+    "industry": "Politics and Literature",
+    "country": "India",
+    "birthDate": "1924-12-25",
+    "deathDate": "2018-08-16",
+    "birthPlace": "Gwalior, Gwalior State, British India",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Atal Bihari Vajpayee was an Indian statesman and Hindi poet who served as prime minister from 1998 to 2004, after a brief thirteen-day term in 1996. Born in Gwalior in 1924, he joined the Rashtriya Swayamsevak Sangh as a young man, worked as a journalist and entered politics through the Bharatiya Jana Sangh. He later co-founded the Bharatiya Janata Party and became its most widely accepted national leader. Vajpayee served as external affairs minister from 1977 to 1979 and spent decades in Parliament, admired across parties for oratory and moderation. As prime minister, his government conducted the Pokhran-II nuclear tests in 1998, fought the Kargil conflict in 1999 and pursued dialogue with Pakistan, including Lahore bus diplomacy. He was the first non-Congress prime minister to complete a full term.",
+    "famousWorks": [
+      {
+        "year": 1998,
+        "title": "Pokhran-II nuclear tests under his government"
+      },
+      {
+        "year": 1999,
+        "title": "Lahore bus diplomacy"
+      },
+      {
+        "year": 1998,
+        "title": "Prime Minister of India (1998-2004)"
+      }
+    ],
+    "awards": [
+      "Padma Vibhushan (1992)",
+      "Bharat Ratna (2015)"
+    ],
+    "faq": [
+      {
+        "q": "When was Atal Bihari Vajpayee prime minister?",
+        "a": "He served briefly in 1996 and then from 1998 to 2004."
+      },
+      {
+        "q": "Which party did Vajpayee co-found?",
+        "a": "He was a co-founder and senior leader of the Bharatiya Janata Party."
+      },
+      {
+        "q": "When was Vajpayee born?",
+        "a": "He was born on 25 December 1924 in Gwalior."
+      }
+    ],
+    "related": [
+      "narendra-modi",
+      "lal-bahadur-shastri",
+      "indira-gandhi"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Atal_Bihari_Vajpayee"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Atal_Bihari_Vajpayee_%28crop_2%29.jpg/960px-Atal_Bihari_Vajpayee_%28crop_2%29.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Vajpayee was born on 25 December 1924 in Gwalior, in present-day Madhya Pradesh, into a Brahmin family of teachers and poets. He studied in Gwalior and Kanpur, earning a master's degree in political science. Drawn to nationalist politics as a student, he joined the Rashtriya Swayamsevak Sangh and later worked as a journalist and editor for publications linked to that movement.",
+    "career": "Vajpayee was elected to the Lok Sabha in 1957 and became a leading figure in the Bharatiya Jana Sangh, then co-founded the Bharatiya Janata Party in 1980. He served as external affairs minister in the Janata government and led the opposition for many years. Prime minister briefly in 1996, he returned in 1998 at the head of a coalition, overseeing nuclear tests, economic reforms, infrastructure programmes and peace efforts with Pakistan. He retired from active politics after 2004 and died in New Delhi in 2018."
+  },
+  {
+    "slug": "narendra-modi",
+    "name": "Narendra Modi",
+    "category": "politicians",
+    "profession": "Prime Minister of India",
+    "industry": "Politics and Government",
+    "country": "India",
+    "birthDate": "1950-09-17",
+    "birthPlace": "Vadnagar, Bombay State, India",
+    "languages": [
+      "Gujarati",
+      "Hindi",
+      "English"
+    ],
+    "nickname": "",
+    "bio": "Narendra Damodardas Modi is an Indian politician who has served as prime minister of India since 26 May 2014. Born in Vadnagar, Gujarat, in 1950, he was introduced to the Rashtriya Swayamsevak Sangh as a child and became a full-time RSS worker before moving into the Bharatiya Janata Party in the 1980s. Modi rose through party organisation, became chief minister of Gujarat in 2001 and held that office until 2014, the longest tenure in the state's history. His time in Gujarat included rapid economic growth and criticism over the government's handling of the 2002 riots. In 2014 he led the BJP to a parliamentary majority, the first for a single party since 1984, and has since won further national elections. He represents Varanasi in Parliament.",
+    "famousWorks": [
+      {
+        "year": 2001,
+        "title": "Chief Minister of Gujarat (2001-2014)"
+      },
+      {
+        "year": 2014,
+        "title": "Prime Minister of India"
+      },
+      {
+        "year": 2014,
+        "title": "Launch of Swachh Bharat Mission"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "When did Narendra Modi become prime minister?",
+        "a": "He became prime minister on 26 May 2014."
+      },
+      {
+        "q": "Where was Narendra Modi born?",
+        "a": "He was born on 17 September 1950 in Vadnagar, Gujarat."
+      },
+      {
+        "q": "Which constituency does Modi represent?",
+        "a": "He is the Member of Parliament for Varanasi."
+      }
+    ],
+    "related": [
+      "atal-bihari-vajpayee",
+      "manmohan-singh",
+      "indira-gandhi"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Narendra_Modi"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/The_official_portrait_of_Shri_Narendra_Modi%2C_the_Prime_Minister_of_the_Republic_of_India.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Modi was born on 17 September 1950 in Vadnagar, in present-day Gujarat, the third of six children of Damodardas Modi and Heeraben Modi. His family ran a small grocery and tea business, and as a boy he helped at a tea stall near Vadnagar railway station. He completed his schooling in Vadnagar, was introduced to the RSS at a young age, and later earned degrees through distance education.",
+    "career": "Modi became a full-time RSS organiser in Gujarat in the early 1970s, worked during the Emergency period, and was assigned to the BJP in 1985. He rose to party general secretary, then chief minister of Gujarat in 2001, winning repeated state elections. In 2014 he led the BJP's national campaign and became prime minister, launching programmes including Swachh Bharat and Jan Dhan Yojana. Re-elected in 2019 and 2024, he began a third consecutive term in June 2024."
+  },
+  {
+    "slug": "rani-lakshmibai",
+    "name": "Rani Lakshmibai",
+    "category": "politicians",
+    "profession": "Queen of Jhansi",
+    "industry": "Politics and Resistance",
+    "country": "India",
+    "birthDate": "1827",
+    "birthDateDisplay": "1827-1830, or 1835 (exact birth date unknown)",
+    "deathDate": "1858-06-18",
+    "birthPlace": "Varanasi, British India",
+    "languages": [
+      "Marathi",
+      "Hindi"
+    ],
+    "nickname": "Jhansi ki Rani",
+    "bio": "Lakshmibai, Rani of Jhansi, was one of the leading figures of the Indian Rebellion of 1857 and remains a powerful symbol of resistance to British rule. Born Manikarnika Tambe into a Marathi family in Varanasi, her birth year is disputed, with sources giving dates from about 1827 to 1835. She married Gangadhar Rao, raja of Jhansi, and after his death in 1853 the British East India Company rejected her adopted son's succession and annexed Jhansi under the Doctrine of Lapse. Lakshmibai appealed against annexation, then assumed leadership when rebellion reached Jhansi in 1857. She defended the city against British forces in 1858, escaped, joined other rebel leaders and fought at Gwalior, where she died on 18 June 1858.",
+    "famousWorks": [
+      {
+        "year": 1853,
+        "title": "Protests against annexation of Jhansi under the Doctrine of Lapse"
+      },
+      {
+        "year": 1858,
+        "title": "Defence of Jhansi"
+      },
+      {
+        "year": 1858,
+        "title": "Battle of Gwalior"
+      }
+    ],
+    "awards": [],
+    "faq": [
+      {
+        "q": "Who was Rani Lakshmibai?",
+        "a": "She was the queen of Jhansi and a leading figure in the Indian Rebellion of 1857."
+      },
+      {
+        "q": "When was Rani Lakshmibai born?",
+        "a": "Her exact birth date is unknown; sources place her birth in 1827-1830 or in 1835."
+      },
+      {
+        "q": "How did Rani Lakshmibai die?",
+        "a": "She died on 18 June 1858 during fighting at Gwalior."
+      }
+    ],
+    "related": [
+      "bhagat-singh",
+      "subhas-chandra-bose",
+      "mahatma-gandhi"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lakshmibai,_Rani_of_Jhansi"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Rani_of_jhansi.jpg",
+    "imageCredit": "Wikimedia Commons",
+    "earlyLife": "Manikarnika Tambe, known in childhood as Manu, was born in Varanasi to Moropant Tambe, a Marathi Brahmin in service with a Maratha noble household, and his wife Bhagirathi. Her birth year is uncertain: British sources tended toward 1827, many Indian sources preferred 1835, and some historians place it around 1828 to 1830. She later married Gangadhar Rao of Jhansi and took the name Lakshmibai.",
+    "career": "After Gangadhar Rao died in 1853, Lakshmibai protested the East India Company's annexation of Jhansi and sought recognition of her adopted son Damodar Rao. When rebellion spread in 1857, she took control of Jhansi's administration and defences. British forces besieged the city in 1858; she escaped and joined Tatya Tope and other leaders. After helping capture Gwalior, she was killed fighting British troops there on 18 June 1858, becoming a lasting nationalist heroine."
   }
 ]
